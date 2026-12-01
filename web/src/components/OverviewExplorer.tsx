@@ -39,7 +39,7 @@ interface OverviewExplorerProps {
 const PANE_TITLES = [
   'The field',
   'Every score, ranked and explained',
-  'Five verdicts',
+  'Pillar verdicts',
   'Rank tracker',
   'Two scales, one index',
   'Scale and score',
@@ -47,7 +47,7 @@ const PANE_TITLES = [
 
 const PANE_WHATS = [
   'Every scored country at once, with the edition median marked.',
-  'All countries on one score axis, each score split into its five weighted pillar contributions.',
+  'All countries on one score axis, each score split into its weighted pillar contributions.',
   'The selected country’s rank inside each pillar.',
   'Ranks across editions for countries scored in every one of them.',
   'Where min–max and z-score put the same country, sorted by the size of the difference.',
@@ -215,7 +215,7 @@ export default function OverviewExplorer({ label }: OverviewExplorerProps) {
       <CompositionChart model={{ ...compositionModel, rows: shownComposition }} />
       <figcaption className="pane__caption">
         Every country in the selected group by default — no cut-off unless you
-        choose one. A decomposition, not an illustration: the five contributions
+        choose one. A decomposition, not an illustration: the pillar contributions
         sum to the score. {CAVEATS[1]}
       </figcaption>
       <Disclosure table={compositionTable(compositionModel)} label={TABLES[1]} />

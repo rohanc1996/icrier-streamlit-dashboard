@@ -44,12 +44,19 @@ WEB_DIR = REPO_ROOT / "data" / "derived" / "web"
 OUT_FILE = WEB_DIR / "editions.json"
 DOWNLOAD_DIR = WEB_DIR / "downloads"
 
-# 2027 is deliberately absent: absolute values are incomplete and relative
-# denominators are not final. Adding it here is the single switch once the
-# edition is signed off.
-YEARS = ("2024", "2025", "2026")
+# 2027 is included with the two data layers the team is publishing now:
+# absolute and relative. The combined blend is withheld for 2027 until the
+# absolute file is complete (18 indicators are still empty), so the year
+# exposes exactly the bases listed in BASIS_ALLOW.
+YEARS = ("2024", "2025", "2026", "2027")
 METHODS = {"full_minmax": scaling.METHOD_FULL, "z": scaling.METHOD_Z}
 BASIS_ORDER = ("absolute", "relative", "combined")
+
+# Per-year basis allow-list. A year absent from this map exposes every basis
+# whose files exist (the default). 2027 is absolute + relative only.
+BASIS_ALLOW: dict[str, tuple[str, ...]] = {
+    "2027": ("absolute", "relative"),
+}
 
 GDP_FILE = REPO_ROOT / "data" / "reference" / "GDP data for SIDE 2027.xlsx - side subset USD.csv"
 GDP_YEAR = "2025"
@@ -138,15 +145,20 @@ def load_gdp() -> dict[str, float]:
 
 
 def source_paths(year: str) -> dict[str, Path]:
-    """Bases that actually exist for an edition."""
+    """Bases that actually exist for an edition, after the per-year allow-list."""
+    allowed = BASIS_ALLOW.get(year, BASIS_ORDER)
     paths = {}
     absolute = loader.DATASETS[year]["Absolute"]
     relative = loader.DATASETS[year]["Relative"]
-    if absolute.exists():
+    if absolute.exists() and "absolute" in allowed:
         paths["absolute"] = absolute
-    if relative.exists():
+    if relative.exists() and "relative" in allowed:
         paths["relative"] = relative
-    if "absolute" in paths and "relative" in paths:
+    if (
+        "combined" in allowed
+        and "absolute" in paths
+        and "relative" in paths
+    ):
         paths["combined"] = relative  # placeholder; both are loaded for a blend
     return paths
 

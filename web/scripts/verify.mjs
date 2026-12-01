@@ -288,8 +288,8 @@ try {
 
   await check('the filter bar names the active view in text', async () => {
     const text = (await overview.locator('.filterbar__selection').innerText()).replace(/\s+/g, ' ');
-    expectMatch(text, /Combined \(50–50\)/, 'basis in summary');
-    expectMatch(text, /2026/, 'year in summary');
+    expectMatch(text, /Absolute/, 'basis in summary');
+    expectMatch(text, /2027/, 'year in summary');
     expectMatch(text, /All countries/, 'group in summary');
     expectMatch(text, /Z-score/, 'normalization in summary');
     return JSON.stringify(text.trim());
@@ -414,7 +414,7 @@ try {
     await settle(overview);
     const headline = await pane(3).locator('.verdicts__headline').innerText();
     expectMatch(headline, /United States/, 'verdict headline');
-    expectEqual(await pane(3).locator('.verdicts__row').count(), 5, 'verdict rows');
+    expectEqual(await pane(3).locator('.verdicts__row').count(), 4, 'verdict rows');
     return headline.trim().split('\n')[0];
   });
 
@@ -531,6 +531,22 @@ try {
     return 'Relative disabled on 2025, Absolute active';
   });
 
+  await check('2027 exposes absolute and relative, not combined', async () => {
+    await overview.goto(`${server.base}/?year=2027&basis=relative&pane=2`, { waitUntil: 'load' });
+    await settle(overview);
+    const summary = (await overview.locator('.filterbar__selection').innerText()).replace(/\s+/g, ' ');
+    expectMatch(summary, /Relative/, 'relative basis active');
+    expectMatch(summary, /2027/, '2027 selected');
+    const combined = overview.locator('input[name="score-basis"][value="combined"]');
+    expect(await combined.isDisabled(), 'combined is enabled for 2027');
+    const rows = await pane(2).locator('.composition__row').count();
+    expectEqual(rows, 71, 'composition rows on 2027 relative');
+    await overview.locator('.filterbar__toggle').click();
+    const hint = await overview.locator('.filterbar__hint').first().innerText();
+    expectMatch(hint, /absolute and relative/i, 'year basis hint');
+    return `2027 relative: ${rows} rows; combined disabled`;
+  });
+
   await check('downloads are real CSV links', async () => {
     const links = await overview.locator('.downloads a').evaluateAll((nodes) =>
       nodes.map((node) => node.getAttribute('href')),
@@ -557,10 +573,10 @@ try {
     await overview.locator('.filterbar__reset').click();
     await settle(overview);
     const summary = await overview.locator('.filterbar__selection').innerText();
-    expectMatch(summary, /Combined \(50–50\)/, 'basis after reset');
+    expectMatch(summary, /Absolute/, 'basis after reset');
     expectMatch(summary, /All countries/, 'group after reset');
     expectEqual(new URL(overview.url()).search, '', 'query string after reset');
-    return 'back to combined / 2026 / all / min–max';
+    return 'back to absolute / 2027 / all / min–max';
   });
 
   await check('arrow keys move panes and Home/End jump to the ends', async () => {

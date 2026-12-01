@@ -103,8 +103,9 @@ export default function FilterBar({ filters, onChange, onReset, summary }: Filte
         </div>
         {availableBasis.length < BASIS_ORDER.length && (
           <p className="filterbar__hint">
-            Relative and combined exist for 2026 only — earlier editions published
-            absolute values.
+            {`Only ${availableBasis
+              .map((basis) => (BASIS_LABELS[basis] ?? basis).toLowerCase())
+              .join(' and ')} scores exist for ${filters.year}.`}
           </p>
         )}
       </ControlGroup>
