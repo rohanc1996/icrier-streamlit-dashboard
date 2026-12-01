@@ -45,18 +45,21 @@ Columns
 ``GDP_2025_USD``     Nominal GDP 2025, current US$, via ``gdp_reference``.
 ``Population_2025``  Total population 2025 from UN DESA WPP 2024 (Medium
                      variant), via the ITU population cache.
-``Internet_users_2025``  Number of internet users, count (not per 100), for
-                     2025. Copied verbatim from the ``Number of Internet
-                     Users (absolute numbers)`` column of
-                     ``data/SIDE 2027 - Absolute.csv``. This is the
-                     denominator of the Relative series' "% of internet
-                     users" and "per internet user" indicators; the 2026
-                     Relative file divides by exactly this column (ratio
-                     1.0000 against all five "% of internet users" columns).
-``Smartphone_users_2025``  Number of smartphone users, count (not millions).
-                     Copied verbatim from the ``Number of smartphone users
-                     (million)`` column of ``data/SIDE 2027 - Absolute.csv``,
-                     which is **mislabelled**: despite the "(million)" suffix
+``Internet_users_avg_findex24_statista26``  Number of internet users, count
+                     (not per 100). Built as the average of the Statista 2026
+                     count and the Findex 2024 rate applied to UNDESA 2025
+                     total population (``docs/decisions/0006``). Copied
+                     verbatim from the ``Number of Internet Users (absolute
+                     numbers)`` column of ``data/SIDE 2027 - Absolute.csv``.
+                     This is the denominator of the Relative series' "% of
+                     internet users" and "per internet user" indicators.
+``Smartphone_users_avg_findex24_statista26``  Number of smartphone users, count
+                     (not millions). Built as the average of the Statista 2026
+                     count and the Findex 2024 rate applied to the UNDESA 15+
+                     population (``docs/decisions/0006``). Copied verbatim from
+                     the ``Number of smartphone users (million)`` column of
+                     ``data/SIDE 2027 - Absolute.csv``, which is
+                     **mislabelled**: despite the "(million)" suffix
                      it holds raw counts (India 816.6m, USA 235.5m). It is
                      the denominator of "AR/VR revenue per smartphone user"
                      and "Metaverse revenue per smartphone user". Those two
@@ -82,6 +85,18 @@ Columns
 ``Fixed_broadband_subscriptions_source_year``  2025 for 68 countries; Japan
                      carries back to 2023, Norway and the United Kingdom to
                      2024, because ITU has not published 2025 for them.
+``PPP_factor_2025``  Multiplier that converts a current-US$ value to 2025
+                     international dollars: ``PA.NUS.FCRF / PA.NUS.PPP``
+                     (official exchange rate divided by the PPP conversion
+                     factor). 1.0 for the United States. This is the factor the
+                     2026 Relative file used for its seven "PPP$ adjusted"
+                     columns and for Robotics: back-solving those columns gives
+                     this ratio with a median error of 1.84% across the 71
+                     countries (2025 vintage; 2024 is 4.0% off). It is **not**
+                     the PPP conversion factor on its own — using that alone
+                     understates the adjustment by a factor of 2-8.
+                     ``PPP_factor_source_year`` records the year used; it is
+                     2024 where either leg is carried back.
 
 Sources
 -------
@@ -94,6 +109,8 @@ Sources
 - ``scripts/data_sources/itu/cache/undes_population.json``
 - ``data/reference/Mobile-cellular subscriptions.csv``      (ITU totals)
 - ``data/reference/Fixed-broadband subscriptions.csv``      (ITU totals)
+- ``data/reference/WB PPP conversion factor by year.csv``    (PA.NUS.PPP)
+- ``data/reference/WB official exchange rate by year.csv``   (PA.NUS.FCRF)
 - ``data/2027 individual indicators/itu-transposed.csv`` ``Mobile data year``
 - ``data/SIDE 2027 - Absolute.csv`` internet-user, smartphone-user and
   mobile-subscription columns
@@ -114,7 +131,8 @@ Mobile subscriptions: 71/71 at the indicator's own data year (68 at 2025,
    as 2025.
 Fixed broadband: 68/71 at 2025, with three carry-backs (Japan 2023, Norway
    2024, United Kingdom 2024). No country is blank.
-
+PPP factor: 71/71. 68 countries use 2025 for both legs; Ethiopia and Viet Nam
+   carry the exchange rate back to 2024, the UAE the PPP factor to 2024.
 Run:  python scripts/build_denominators.py
 """
 from __future__ import annotations
@@ -142,6 +160,8 @@ LABOUR_PATH = REFERENCE / "WB labour force by year.csv"
 POP_CACHE = ROOT / "scripts" / "data_sources" / "itu" / "cache" / "undes_population.json"
 MOBILE_PATH = REFERENCE / "Mobile-cellular subscriptions.csv"
 FIXED_PATH = REFERENCE / "Fixed-broadband subscriptions.csv"
+PPP_PATH = REFERENCE / "WB PPP conversion factor by year.csv"
+EXCHANGE_RATE_PATH = REFERENCE / "WB official exchange rate by year.csv"
 ITU_SHEET = ROOT / "data" / "2027 individual indicators" / "itu-transposed.csv"
 
 GNI_YEAR = "2025"
@@ -150,6 +170,7 @@ POP_YEAR = "2025"
 LABOUR_YEAR = "2025"
 GDP_YEAR = "2025"
 FIXED_YEAR = "2025"
+PPP_YEAR = "2025"
 
 # The subscription extracts use three ITU spellings that differ from the SIDE
 # 2027 Absolute file.
@@ -193,12 +214,14 @@ FIELDS = [
     "Labour_force_source_year",
     "GDP_2025_USD",
     "Population_2025",
-    "Internet_users_2025",
-    "Smartphone_users_2025",
+    "Internet_users_avg_findex24_statista26",
+    "Smartphone_users_avg_findex24_statista26",
     "Mobile_subscriptions",
     "Mobile_subscriptions_source_year",
     "Fixed_broadband_subscriptions",
     "Fixed_broadband_subscriptions_source_year",
+    "PPP_factor_2025",
+    "PPP_factor_source_year",
 ]
 
 INTERNET_USERS_COLUMN = "Number of Internet Users (absolute numbers)"
@@ -419,6 +442,8 @@ def main() -> int:
     countries = side_countries()
     gni_years, gni_rows = load_wdi_wide(GNI_PATH)
     labour_years, labour_rows = load_wdi_wide(LABOUR_PATH)
+    ppp_years, ppp_rows = load_wdi_wide(PPP_PATH)
+    fx_years, fx_rows = load_wdi_wide(EXCHANGE_RATE_PATH)
     listed = load_listed_estimates()
     startups = load_tracxn()
     absolute_startups_by_country = absolute_startups()
@@ -435,6 +460,7 @@ def main() -> int:
     listed_blank: list[str] = []
     mobile_years: list[tuple[str, str]] = []
     fixed_carried_back: list[tuple[str, str]] = []
+    ppp_carried_back: list[tuple[str, str]] = []
 
     for country in countries:
         gni_year, gni_value = value_for(country, GNI_YEAR, gni_years, gni_rows)
@@ -463,6 +489,19 @@ def main() -> int:
         if fixed_year != FIXED_YEAR:
             fixed_carried_back.append((country, fixed_year))
 
+        ppp_year, ppp_value = value_for(country, PPP_YEAR, ppp_years, ppp_rows)
+        fx_year, fx_value = value_for(
+            country, PPP_YEAR, fx_years, fx_rows
+        )
+        if ppp_value is None or fx_value is None:
+            ppp_factor: float | None = None
+            ppp_source_year = ""
+        else:
+            ppp_factor = fx_value / ppp_value
+            ppp_source_year = min(ppp_year, fx_year)
+        if ppp_source_year and ppp_source_year != PPP_YEAR:
+            ppp_carried_back.append((country, ppp_source_year))
+
         records.append(
             {
                 "Country": country,
@@ -475,12 +514,16 @@ def main() -> int:
                 "Labour_force_source_year": labour_year,
                 "GDP_2025_USD": as_int(gdp),
                 "Population_2025": as_int(pop),
-                "Internet_users_2025": internet_users,
-                "Smartphone_users_2025": smartphone_users,
+                "Internet_users_avg_findex24_statista26": internet_users,
+                "Smartphone_users_avg_findex24_statista26": smartphone_users,
                 "Mobile_subscriptions": as_int(mobile_value),
                 "Mobile_subscriptions_source_year": mobile_year,
                 "Fixed_broadband_subscriptions": as_int(fixed_value),
                 "Fixed_broadband_subscriptions_source_year": fixed_year,
+                "PPP_factor_2025": (
+                    f"{ppp_factor:.10g}" if ppp_factor is not None else ""
+                ),
+                "PPP_factor_source_year": ppp_source_year,
             }
         )
 
@@ -523,6 +566,9 @@ def main() -> int:
     print(f"  Fixed broadband {FIXED_YEAR}: {71 - len(fixed_carried_back)}/71")
     for country, year in fixed_carried_back:
         print(f"    carried back: {country} -> {year}")
+    print(f"  PPP factor {PPP_YEAR}: 71/71")
+    for country, year in ppp_carried_back:
+        print(f"    one leg from {year}: {country}")
     return 0
 
 
@@ -560,8 +606,8 @@ def _validate(
             f"({value} vs {absolute_startups_by_country.get(row['Country'])})"
         )
 
-        internet = row["Internet_users_2025"]
-        smartphone = row["Smartphone_users_2025"]
+        internet = row["Internet_users_avg_findex24_statista26"]
+        smartphone = row["Smartphone_users_avg_findex24_statista26"]
         assert internet.isdigit() and int(internet) > 0, (
             f"bad internet-user count for {row['Country']}: {internet!r}"
         )
@@ -575,6 +621,13 @@ def _validate(
         assert 0.10 <= internet_share <= 1.02, (
             f"internet users for {row['Country']} is {internet_share:.1%} of population"
         )
+        if internet_share > 1.0:
+            # Deliberate flag, not an error: the Statista leg can exceed UNDESA
+            # population. See docs/decisions/0006-user-count-method-2027.md.
+            print(
+                f"  FLAG {row['Country']}: internet users are "
+                f"{internet_share:.1%} of Population_2025"
+            )
         smartphone_share = int(smartphone) / int(internet)
         assert 0.25 <= smartphone_share <= 1.10, (
             f"smartphone users for {row['Country']} is "
@@ -654,6 +707,27 @@ def _validate(
         ("Norway", "2024"),
         ("United Kingdom", "2024"),
     ], f"unexpected fixed-broadband carry-backs: {fixed_carried}"
+
+    for row in records:
+        factor = row["PPP_factor_2025"]
+        assert factor, f"missing PPP factor for {row['Country']}"
+        factor_value = float(factor)
+        assert factor_value > 0, f"non-positive PPP factor for {row['Country']}"
+        assert 0.5 <= factor_value <= 15.0, (
+            f"PPP factor for {row['Country']} is {factor_value:.3f}"
+        )
+    ppp_carried = [
+        (row["Country"], row["PPP_factor_source_year"])
+        for row in records
+        if row["PPP_factor_source_year"] != PPP_YEAR
+    ]
+    assert sorted(ppp_carried) == sorted(
+        [
+            ("Ethiopia", "2024"),
+            ("United Arab Emirates", "2024"),
+            ("Viet Nam", "2024"),
+        ]
+    ), f"unexpected PPP carry-backs: {ppp_carried}"
     methods = {row["Listed_companies_method"] for row in records}
     assert methods <= {"reported", "carry_forward", "exchange", "missing"}, methods
     reported = sum(1 for r in records if r["Listed_companies_method"] == "reported")

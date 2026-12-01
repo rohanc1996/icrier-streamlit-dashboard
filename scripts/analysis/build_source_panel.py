@@ -19,11 +19,10 @@ Columns
     population) multiplied by the matching UN DESA population. 2025 is blank
     for the 38 countries where ITU still reports 2024.
 ``Internet_Findex_2024_totalpop_m``
-    Global Findex 2024 rate (age 15+) applied to **total** population. This is
-    deliberately not the demographically consistent count: it matches the
-    convention used by SIDE 2026/2027, where the Findex rate is applied to the
-    whole population before being averaged with ITU. Averaging the ITU and
-    Findex count columns here therefore reproduces ``SIDE 2026``.
+    Global Findex 2024 rate (age 15+) applied to **UNDESA 2025 total**
+    population. This is deliberately not the demographically consistent count:
+    it matches the SIDE 2027 method (``docs/decisions/0006``), where the
+    internet Findex rate is applied to the whole population.
 ``Smartphone_Statista_2026_m``
     ``data/2027 individual indicators/statista_2026 Smartphone Users by
     Country.csv``. Caveat: of the 70 source links on that page, 46 are
@@ -34,6 +33,11 @@ Columns
 ``Smartphone_Findex_2024_m``
     Findex 2024 shared + main smartphone use (age 15+), as built by
     ``scripts/data_sources/smartphone/build_smartphone_users_csv.py``.
+``Internet_avg_findex24_statista26_m`` /
+``Smartphone_avg_findex24_statista26_m``
+    The final 2027 averages, read from the two transposed files so this panel
+    cannot drift from the scored series. Internet uses UNDESA 2025 total
+    population; smartphone uses UNDESA 15+ population.
 
 There is no Statista 2025 export in the repo. ``SIDE 2025 - Absolute.csv`` is
 not a substitute: it has 59 countries under different names and its smartphone
@@ -103,6 +107,8 @@ COLUMNS = [
     "Smartphone_Statista_2026_m",
     "Smartphone_SIDE2026_report_m",
     "Smartphone_Findex_2024_m",
+    "Internet_avg_findex24_statista26_m",
+    "Smartphone_avg_findex24_statista26_m",
 ]
 
 
@@ -207,11 +213,28 @@ def main() -> int:
         ROOT / "data" / "2027 individual indicators" / "smartphone-users-transposed.csv",
         index_col=0,
     )
+    inet_avg_row = (
+        ROOT
+        / "data"
+        / "2027 individual indicators"
+        / "internet-users-transposed.csv"
+    )
+    inet = pd.read_csv(inet_avg_row, index_col=0)
     popula = json.loads(POP_CACHE.read_text(encoding="utf-8"))
     itu = itu_internet_by_year()
 
     fx_internet = numeric(it.loc["% of population using the internet (Findex, age 15+)"])
     fx_smartphone = numeric(sp.loc["Findex smartphone users (absolute numbers)"])
+    inet_avg = numeric(
+        inet.loc[
+            "Number of internet users (average of Statista and Findex, absolute numbers)"
+        ]
+    )
+    phone_avg = numeric(
+        sp.loc[
+            "Number of smartphone users (average of Statista and Findex, absolute numbers)"
+        ]
+    )
 
     old_internet = numeric(side_2026["Number of Internet Users (absolute numbers)"])
     old_smartphone = numeric(side_2026["Number of smartphone users (million)"])
@@ -245,13 +268,19 @@ def main() -> int:
                 "Internet_ITU_2024_m": millions(itu_2024),
                 "Internet_ITU_2025_m": millions(itu_2025),
                 "Internet_Findex_2024_totalpop_m": millions(
-                    fxi / 100 * pop_2024 if pd.notna(fxi) else None
+                    fxi / 100 * pop_2025 if pd.notna(fxi) else None
                 ),
                 "Smartphone_Statista_2026_m": already_millions(st_smartphone.get(country)),
                 "Smartphone_SIDE2026_report_m": millions(
                     old_smartphone.get(country) if country in old_smartphone.index else None
                 ),
                 "Smartphone_Findex_2024_m": millions(fxs if pd.notna(fxs) else None),
+                "Internet_avg_findex24_statista26_m": millions(
+                    inet_avg.get(country)
+                ),
+                "Smartphone_avg_findex24_statista26_m": millions(
+                    phone_avg.get(country)
+                ),
             }
         )
 
