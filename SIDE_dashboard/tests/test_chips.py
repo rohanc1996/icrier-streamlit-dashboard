@@ -1009,10 +1009,15 @@ def test_2027_extension() -> None:
 
     d27 = data.numeric_df.set_index("Country")
     d26 = loader.load_app_data(loader.sources_for("2026")["Absolute"]).numeric_df.set_index("Country")
+    # 2027 corrects the Consumer Spend unit (thousands -> canonical millions,
+    # ADR 0012); the frozen 2026 file keeps the old scale, so compare after
+    # applying the 1000x unit correction.
+    unit_corrections = {"Consumer Spend on Mobile Apps (millions USD)": 1000.0}
     mismatched = []
     for col in sorted(expected_cf):
         joined = d27[[col]].join(d26[[col]], rsuffix="_26").dropna()
-        if not (joined[col] == joined[col + "_26"]).all():
+        factor = unit_corrections.get(col, 1.0)
+        if not np.allclose(joined[col] * factor, joined[col + "_26"], rtol=1e-9, atol=1e-9):
             mismatched.append(col)
     check("carried-forward values equal the 2026 source", not mismatched,
           f"mismatched: {mismatched}")

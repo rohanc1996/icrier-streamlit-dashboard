@@ -3,7 +3,7 @@
 
 Question: for every SIDE country, does the value in
 ``data/reference/Mobile-cellular subscriptions.csv`` agree with the
-``Mobile Cellular Subscriptions in millions (absolute numbers)`` column of
+``Mobile Cellular Subscriptions (absolute numbers)`` column of
 ``data/SIDE 2027 - Absolute.csv``, once both are read for the same year?
 
 Why this is not a tautology
@@ -42,7 +42,7 @@ FIXED_REF = ROOT / "data" / "reference" / "Fixed-broadband subscriptions.csv"
 ITU_SHEET = ROOT / "data" / "2027 individual indicators" / "itu-transposed.csv"
 OUT = ROOT / "data" / "derived" / "subscription_denominator_reconciliation.csv"
 
-MOBILE_ABS_COLUMN = "Mobile Cellular Subscriptions in millions (absolute numbers)"
+MOBILE_ABS_COLUMN = "Mobile Cellular Subscriptions (absolute numbers)"
 MOBILE_DATA_YEAR = "Mobile data year"
 TARGET_YEAR = "2025"
 

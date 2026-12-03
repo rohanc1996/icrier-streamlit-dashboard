@@ -8,7 +8,7 @@ Applies to (canonical dataset columns):
 
 Writes into the pillar-wise Innovate/Connect/Protect sheets, the consolidated
 Absolute CSV, and the Relative CSV (from the 2026 *Relative* values, so the
-per-company origin of NumF AI Companies is preserved).
+per-1,000-LLC origin of NumF AI Companies is preserved).
 
 Values are copied verbatim; countries with no 2026 value stay blank.  Provenance
 is recorded separately in ``data/reference/2027 - carried forward.csv``.
@@ -114,15 +114,21 @@ def fill_pillar(path: Path, prefix: str, column: str, values: dict[str, str]) ->
     return written
 
 
-def fill_combined(path: Path, source: dict[str, dict[str, str]]) -> dict[str, int]:
+def fill_combined(
+    path: Path,
+    source: dict[str, dict[str, str]],
+    rename: dict[str, str] | None = None,
+) -> dict[str, int]:
     rows, ends = read_rows(path)
     header = rows[0]
     country_idx = header.index("Country")
+    rename = rename or {}
     counts = {}
     for column in COLUMNS:
-        if column not in header:
-            raise SystemExit(f"column not found: {column!r} in {path.name}")
-        col = header.index(column)
+        target = rename.get(column, column)
+        if target not in header:
+            raise SystemExit(f"column not found: {target!r} in {path.name}")
+        col = header.index(target)
         n = 0
         for row in rows[1:]:
             if len(row) <= country_idx or not row[country_idx].strip():
@@ -155,7 +161,8 @@ def main() -> None:
         print(f"  {column:38s} {n} cells")
 
     print("consolidated relative (from 2026 Relative):")
-    for column, n in fill_combined(REL_2027, rel_values).items():
+    rel_rename = {"Newly Funded AI Companies": "Newly Funded AI Companies per 1,000 LLCs"}
+    for column, n in fill_combined(REL_2027, rel_values, rename=rel_rename).items():
         print(f"  {column:38s} {n} cells")
 
 

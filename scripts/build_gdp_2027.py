@@ -34,7 +34,7 @@ class RatioSpec:
 RATIOS: tuple[RatioSpec, ...] = (
     RatioSpec(
         target_column="Total digitally delivered services (million USD) as percent of GDP USD",
-        numerator_column="Digitally delivered services (exports)",
+        numerator_column="Digitally delivered services (exports, million USD)",
         indicator_year="2025",
     ),
 )

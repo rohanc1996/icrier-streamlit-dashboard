@@ -95,7 +95,7 @@ MAPPING: dict[str, dict[str, str | None]] = {
             "Fixed-broadband Internet traffic (EB)",
         "Total monthly mobile broadband internet traffic (EB)":
             "Mobile broadband internet traffic (EB)",
-        "Value of digital transactions in billion dollars":
+        "Value of digital transactions in million dollars":
             "Value of digital payment transactions (millions of dollars)",
         "Users of Digital Payments (in millions)":
             "Users of Digital Payments (in millions)",
@@ -134,7 +134,7 @@ MAPPING: dict[str, dict[str, str | None]] = {
             "Consumer and Industrial IoT revenues (millions of USD)",
         "AR/VR Revenues in mn $":
             "AR/ VR revenues (millions of USD)",
-        "Metaverse Revenues in bn $":
+        "Metaverse Revenues in mn $":
             "Metaverse revenue (millions of USD)",
         "DeFi Revenue in mn $":
             "DeFi revenue (millions of USD)",
@@ -156,7 +156,7 @@ MAPPING: dict[str, dict[str, str | None]] = {
             "AI Research and Development- score",
     },
     "SIDE 2027 Absolute - Protect.csv": {
-        "Cybersecurity Revenue in billion USD":
+        "Cybersecurity Revenue in million USD":
             "Cybersecurity revenue (Mn USD)",
         "Number of Secure servers":
             "Number of Secure servers",
@@ -190,6 +190,46 @@ MAPPING: dict[str, dict[str, str | None]] = {
             "Data-centre water-stress exposure (0-100)",
     },
 }
+
+
+# 2027 header corrections.  The consolidated file is keyed by the canonical
+# 2026 headers in ``MAPPING``; these fixes are applied to the output header (and
+# to every mapped target) so the published 2027 labels describe the values.
+HEADER_FIXES: dict[str, str] = {
+    "Mobile Cellular Subscriptions in millions (absolute numbers)":
+        "Mobile Cellular Subscriptions (absolute numbers)",
+    "Number of smartphone users (million)":
+        "Number of smartphone users (absolute numbers)",
+    "Number of internet users (16-64 years) using social media for work related activities":
+        "% of social media users aged 16+ using social media for work-related activities",
+    "Consumer Spend on Mobile Apps (millions USD)":
+        "Consumer Spend on Mobile Apps (thousands USD)",
+    "Number of users of digital health applications":
+        "Number of users of digital health applications (millions)",
+    "Number of e-commerce users":
+        "Number of e-commerce users (millions)",
+    "Number of video on demand users":
+        "Number of video on demand users (millions)",
+    "Digitally delivered services (imports)":
+        "Digitally delivered services (imports, million USD)",
+    "Digitally delivered services (exports)":
+        "Digitally delivered services (exports, million USD)",
+    "ICT Goods imports":
+        "ICT Goods imports (million USD)",
+    "ICT Goods exports":
+        "ICT Goods exports (million USD)",
+}
+
+
+def apply_header_fixes(
+    header: list[str], data: dict[str, list[str]]
+) -> None:
+    """Rename corrected 2027 headers in place, moving their data with them."""
+    for old, new in HEADER_FIXES.items():
+        if old not in header:
+            continue
+        header[header.index(old)] = new
+        data[new] = data.pop(old)
 
 
 def parse_number(text: str) -> str:
@@ -228,6 +268,7 @@ def add_column(header: list[str], data: dict[str, list[str]], name: str, n: int)
 
 def main() -> None:
     header, countries, data = read_output()
+    apply_header_fixes(header, data)
     country_index = {country: idx for idx, country in enumerate(countries)}
     n = len(countries)
 
@@ -247,6 +288,7 @@ def main() -> None:
             target = mapping[name]
             if target is None:
                 continue
+            target = HEADER_FIXES.get(target, target)
             add_column(header, data, target, n)
             for offset, src_country in enumerate(src_countries):
                 country = COUNTRY_MAP.get(src_country, src_country)

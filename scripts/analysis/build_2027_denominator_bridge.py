@@ -31,7 +31,7 @@ OUT = ROOT / "deliverables" / "2027-internet-denominator" / "bridge-2026-2027.cs
 ARVR = "AR/ VR revenues (millions of USD)"
 METAVERSE = "Metaverse revenue (millions of USD)"
 INTERNET = "Number of Internet Users (absolute numbers)"
-SMARTPHONE = "Number of smartphone users (million)"
+SMARTPHONE = "Number of smartphone users (absolute numbers)"
 
 
 def main() -> int:

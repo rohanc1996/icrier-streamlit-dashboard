@@ -166,6 +166,14 @@ RELATIVE_TO_CANONICAL = {
     "Renewable energy share of electricity production (%)": "Total renewable energy production (GWh)",
     "Relative AAL by Climate (% of Exposed value) for the Telecom Sector - Existing Climate": "AAL by Climate (Million USD) for the Telecom Sector- Existing Climate",
     "% of availability zones hosting high AI capability (Tier 1) GPUs": "Availability zones hosting high AI capability (Tier 1) GPUs",
+    # 2027 header-unit corrections (docs/decisions/0012).
+    "Number of Start-ups per 1,000 LLCs": "Number of Start-ups",
+    "% of population using AI": "Number of AI users",
+    "AI private investment (% of GDP)": "Total AI Private Investment in Millions",
+    "Consumer spend per internet user on mobile apps (USD PPP)": "Consumer Spend on Mobile Apps (millions USD)",
+    "Share of population using the internet": "Number of Internet Users (absolute numbers)",
+    "Share of population using smartphones": "Number of smartphone users (million)",
+    "Newly Funded AI Companies per 1,000 LLCs": "Newly Funded AI Companies",
 }
 # Relative-file columns that are metadata or duplicate variants, never indicators.
 RELATIVE_DROP = {"BLOC"}
@@ -186,6 +194,33 @@ EDITION_ADJUSTMENTS: dict[str, dict[str, tuple[str, float]]] = {
         "Cybersecurity revenue (Bn USD)": ("Cybersecurity revenue (Mn USD)", 1000.0),
         "Consumer IoT revenues (billions of USD)": ("Consumer and Industrial IoT revenues (millions of USD)", 1000.0),
         "Number of people who made or received a digital payment": ("Users of Digital Payments (in millions)", 1e-6),
+    },
+    # 2027 header-unit corrections (docs/decisions/0012).  The published 2027
+    # labels describe the values; these aliases keep the canonical framework
+    # keys (and therefore the CHIPS scores) unchanged.
+    "2027": {
+        "Mobile Cellular Subscriptions (absolute numbers)":
+            ("Mobile Cellular Subscriptions in millions (absolute numbers)", 1.0),
+        "Number of smartphone users (absolute numbers)":
+            ("Number of smartphone users (million)", 1.0),
+        "% of social media users aged 16+ using social media for work-related activities":
+            ("Number of internet users (16-64 years) using social media for work related activities", 1.0),
+        # The CSV expresses app spend in thousands of USD; the canonical column
+        # is in millions, so convert on load (min-max scoring is unchanged).
+        "Consumer Spend on Mobile Apps (thousands USD)":
+            ("Consumer Spend on Mobile Apps (millions USD)", 0.001),
+        "Number of users of digital health applications (millions)":
+            ("Number of users of digital health applications", 1.0),
+        "Number of e-commerce users (millions)":
+            ("Number of e-commerce users", 1.0),
+        "Number of video on demand users (millions)":
+            ("Number of video on demand users", 1.0),
+        "Digitally delivered services (imports, million USD)":
+            ("Digitally delivered services (imports)", 1.0),
+        "Digitally delivered services (exports, million USD)":
+            ("Digitally delivered services (exports)", 1.0),
+        "ICT Goods imports (million USD)": ("ICT Goods imports", 1.0),
+        "ICT Goods exports (million USD)": ("ICT Goods exports", 1.0),
     },
 }
 
@@ -220,15 +255,15 @@ FRIENDLY_NAMES = {
     "Median Mobile Download Speeds (Mbps)": "Mobile download speed (Mbps)",
     "Median Fixed Broadband Download Speed (Mbps)": "Fixed broadband download speed (Mbps)",
     "Number of Internet Users (absolute numbers)": "Internet users",
-    "Mobile Cellular Subscriptions in millions (absolute numbers)": "Mobile cellular subscriptions (millions)",
+    "Mobile Cellular Subscriptions in millions (absolute numbers)": "Mobile cellular subscriptions",
     "Population covered by LTE (Absolute numbers)": "Population covered by LTE",
-    "Number of smartphone users (million)": "Smartphone users (millions)",
+    "Number of smartphone users (million)": "Smartphone users",
     "Gender gap - Number of women that need to use the internet (or stop using the internet, if negative) to achieve parity in internet penetration rate": "Gender gap in internet use",
-    "Number of internet users (16-64 years) using social media for work related activities": "Social media use for work (16-64 yrs)",
+    "Number of internet users (16-64 years) using social media for work related activities": "Social media use for work (% of social media users 16+)",
     "Number of users of digital food delivery platforms (millions)": "Food delivery platform users (millions)",
     "Number of users of digital health applications": "Digital health app users",
     "Number of e-commerce users": "E-commerce users",
-    "Consumer Spend on Mobile Apps (millions USD)": "Consumer app spend (USD millions)",
+    "Consumer Spend on Mobile Apps (millions USD)": "Consumer app spend",
     "Number of video on demand users": "Video-on-demand users",
     "Online Services Index": "Online services index",
     "Fixed-broadband Internet traffic (EB)": "Fixed broadband traffic (EB)",
@@ -266,7 +301,7 @@ FRIENDLY_NAMES = {
     "Net electricity production from Renewables (Hydro, Geo, Solar, Wind, Other) (GWh)": "Renewable electricity production (GWh)",
     "Total renewable energy production (GWh)": "Total renewable energy production (GWh)",
     "AAL by Climate (Million USD) for the Telecom Sector- Existing Climate": "Climate-adjusted telecom losses (USD millions)",
-    "Number of AI users": "Number of AI users",
+    "Number of AI users": "AI users",
     "Compute capacity": "Compute capacity",
     "Open Data Score": "Open data score",
     "AI Infrastructure": "AI infrastructure score",
@@ -277,7 +312,7 @@ FRIENDLY_NAMES = {
     "Development: Open Source models score": "Open-source models score",
     "Relative AI Skill Penetration": "Relative AI skill penetration",
     "AI Talent Pillar Score": "AI talent score",
-    "Total AI Private Investment in Millions": "Total AI private investment (USD millions)",
+    "Total AI Private Investment in Millions": "AI private investment",
     "Newly Funded AI Companies": "Newly funded AI companies",
     "AI commercial": "AI commercial score",
     "AI Innovation - Research": "AI research innovation score",
@@ -452,9 +487,20 @@ def load_app_data(path: Path | str = DATA_FILE) -> AppData:
     edition_country_names = (
         EDITION_COUNTRY_NAMES.get(_edition_match.group(1), {}) if _edition_match else {}
     )
+    applied_adjustments: dict[str, tuple[str, float]] = {}
     if edition_adjustments:
-        raw = raw.rename(columns={src: dst for src, (dst, _m) in edition_adjustments.items()})
-        raw.columns = _dedupe_columns(raw.columns)
+        # Only apply an adjustment when its source header is actually present.
+        # Otherwise, after the relative-file rename, a canonical column that
+        # happens to share the target name (e.g. per-user consumer spend) would
+        # be rescaled a second time.
+        applied_adjustments = {
+            src: spec for src, spec in edition_adjustments.items() if src in raw.columns
+        }
+        if applied_adjustments:
+            raw = raw.rename(
+                columns={src: dst for src, (dst, _m) in applied_adjustments.items()}
+            )
+            raw.columns = _dedupe_columns(raw.columns)
 
     # Drop pandas' auto-generated "Unnamed: N" columns. They are stray cells in
     # the source sheet, not real indicators, so they must never reach the
@@ -477,7 +523,7 @@ def load_app_data(path: Path | str = DATA_FILE) -> AppData:
         numeric_df[col] = parse_numeric(df[col])
 
     # Rescale the adjusted columns (e.g. billions -> millions) after parsing.
-    for _src, (dst, mult) in edition_adjustments.items():
+    for _src, (dst, mult) in applied_adjustments.items():
         if dst in numeric_df.columns:
             numeric_df[dst] = numeric_df[dst] * mult
 

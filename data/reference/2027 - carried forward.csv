@@ -8,5 +8,5 @@ Open Data Score,2026,all,No update from Open Data Watch; same values as 2026,202
 Number of Secure servers,2026,all,Source not updated; kept the same as the previous edition,2026-12-03
 AAL by Climate (Million USD) for the Telecom Sector- Existing Climate,2026,all,Same source vintage as 2026; values carried,2026-12-03
 Price of cheapest smartphone (PPP$),2026,all,GDIP published no 2025/2026 raw data; re-used the SIDE 2026 series,2026-12-03
-Consumer Spend on Mobile Apps (millions USD),2026,all,DataReportal 2027 report has no country-level data; kept 2026 values,2026-12-03
+Consumer Spend on Mobile Apps (millions USD),2026,all,DataReportal 2027 report has no country-level data; kept 2026 values (2027 CSV stores them in thousands - ADR 0012),2026-12-03
 Responsible AI - Conference Submissions on RAI Topics (Total),2026,all,2026 submissions not updated; 2026 values carried,2026-12-03

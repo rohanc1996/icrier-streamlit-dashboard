@@ -59,10 +59,9 @@ Columns
                      (not millions). Built as the average of the Statista 2026
                      count and the Findex 2024 rate applied to the UNDESA 15+
                      population (``docs/decisions/0006``). Copied verbatim from
-                     the ``Number of smartphone users (million)`` column of
-                     ``data/SIDE 2027 - Absolute.csv``, which is
-                     **mislabelled**: despite the "(million)" suffix
-                     it holds raw counts (India 816.6m, USA 235.5m). It was
+                     the ``Number of smartphone users (absolute numbers)`` column of
+                     ``data/SIDE 2027 - Absolute.csv``, which holds raw counts
+                     (India 816.6m, USA 235.5m). It was
                      the denominator of "AR/VR revenue per smartphone user"
                      and "Metaverse revenue per smartphone user" in the 2026
                      Relative file; the 2027 series uses internet users instead
@@ -191,7 +190,7 @@ REFERENCE_ALIASES = {
 # else the two agree to within one subscription.
 MOBILE_ABS_OVERRIDES = {"Serbia"}
 
-MOBILE_ABS_COLUMN = "Mobile Cellular Subscriptions in millions (absolute numbers)"
+MOBILE_ABS_COLUMN = "Mobile Cellular Subscriptions (absolute numbers)"
 MOBILE_DATA_YEAR_ROW = "Mobile data year"
 
 # WDI uses its own country spellings for five SIDE countries.
@@ -228,7 +227,7 @@ FIELDS = [
 ]
 
 INTERNET_USERS_COLUMN = "Number of Internet Users (absolute numbers)"
-SMARTPHONE_USERS_COLUMN = "Number of smartphone users (million)"
+SMARTPHONE_USERS_COLUMN = "Number of smartphone users (absolute numbers)"
 
 
 def load_reference_wide(path: Path) -> dict[str, dict[str, str]]:
@@ -329,7 +328,7 @@ def absolute_user_counts() -> dict[str, tuple[str, str]]:
     """Return (internet users, smartphone users) from the 2027 Absolute file.
 
     Both values are raw country counts. The smartphone column is labelled
-    "(million)" in the source but holds counts; it is copied verbatim so the
+    "(absolute numbers)" in the 2027 file; it is copied verbatim so the
     denominator equals the 2027 Absolute numerator of the same indicator.
     """
     with ABSOLUTE.open(newline="", encoding="utf-8-sig") as handle:

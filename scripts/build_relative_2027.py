@@ -73,6 +73,22 @@ RENAMES = {
     "Metaverse revenue (PPP$ adjusted) per smartphone user": (
         "Metaverse revenue (PPP$ adjusted) per internet user"
     ),
+    # 2027 header-unit corrections (docs/decisions/0012).
+    "Number of Start-ups per limited liability company": (
+        "Number of Start-ups per 1,000 LLCs"
+    ),
+    "Number of AI users": "% of population using AI",
+    "Total AI Private Investment in Millions": "AI private investment (% of GDP)",
+    "Consumer Spend per internet user on Mobile Apps (millions USD)  PPP per internet user": (
+        "Consumer spend per internet user on mobile apps (USD PPP)"
+    ),
+    "% of population using the internet": (
+        "Share of population using the internet"
+    ),
+    "% of population using smartphones users": (
+        "Share of population using smartphones"
+    ),
+    "Newly Funded AI Companies": "Newly Funded AI Companies per 1,000 LLCs",
 }
 
 
