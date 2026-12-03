@@ -24,12 +24,11 @@ support a well-defined subset of the 2026 column set.
 | Prices (4) | `price × 1200 ÷ (GNI_pc × PPP_factor)`; smartphone `× 12` |
 | Population shares (5) | `x ÷ Population_2025`, scaled |
 | Internet-user shares (5) | `x ÷ Internet_users_avg_findex24_statista26` |
-| Smartphone-user shares (2) | `x ÷ Smartphone_users_avg_findex24_statista26 × 1e6 × PPP` |
 | Traffic (2) | `EB × 1e9 ÷ subscription count` (annual) |
 | GDP shares (2) | `x × 1e6 ÷ GDP_2025` |
 | Labour force (1) | `thousands ÷ Labour_force_2025 × 100` |
 | Start-ups (1) | `funding ÷ Startups_tracxn` |
-| PPP per user (5) + Robotics | `x × 1e6 ÷ user × PPP_factor` |
+| PPP per user (7) + Robotics | `x × 1e6 ÷ Internet_users_avg_findex24_statista26 × PPP_factor` |
 | Scores copied (15) | verbatim from Absolute |
 
 ### Three recipes the headers understate
@@ -77,7 +76,7 @@ The published file mixes conventions, and the 2027 build matches it:
 | % of population using smartphones | 18.5% | 2026 used a different penetration series |
 | Mobile traffic per subscription | 17.9% | 2026 column does not reconcile with any subscription count |
 | Prices | 9–13% | 1-dp rounding and the 2024→2025 income update |
-| AR/VR, Metaverse | 7% | smartphone denominator differs, as above |
+| AR/VR, Metaverse | 18% | 2027 uses internet users, 2026 smartphone users (0011) |
 | Internet-user shares | 0.8–2% | method change in 0006 (median +2%, up to 12%) |
 | Email leaks, Robotics | 2–4% | Absolute numerator was revised for 2027 |
 

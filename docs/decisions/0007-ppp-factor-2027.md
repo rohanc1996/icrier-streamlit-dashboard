@@ -7,7 +7,8 @@
 
 Seven 2027 Relative columns are labelled **"PPP$ adjusted"**: mobile-app spend,
 digital-payment value, IoT revenue, DeFi revenue and cybersecurity revenue (per
-internet user), plus AR/VR and Metaverse revenue (per smartphone user). Robotics
+internet user), plus AR/VR and Metaverse revenue (per internet user since 0011;
+per smartphone user in the 2026 file). Robotics
 is not labelled that way but behaves identically. Each converts a current-US$
 value to international dollars before dividing by its user count.
 

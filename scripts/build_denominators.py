@@ -52,7 +52,9 @@ Columns
                      verbatim from the ``Number of Internet Users (absolute
                      numbers)`` column of ``data/SIDE 2027 - Absolute.csv``.
                      This is the denominator of the Relative series' "% of
-                     internet users" and "per internet user" indicators.
+                     internet users" and "per internet user" indicators,
+                     including AR/VR and Metaverse revenue since 2027
+                     (``docs/decisions/0011``).
 ``Smartphone_users_avg_findex24_statista26``  Number of smartphone users, count
                      (not millions). Built as the average of the Statista 2026
                      count and the Findex 2024 rate applied to the UNDESA 15+
@@ -60,11 +62,12 @@ Columns
                      the ``Number of smartphone users (million)`` column of
                      ``data/SIDE 2027 - Absolute.csv``, which is
                      **mislabelled**: despite the "(million)" suffix
-                     it holds raw counts (India 816.6m, USA 235.5m). It is
+                     it holds raw counts (India 816.6m, USA 235.5m). It was
                      the denominator of "AR/VR revenue per smartphone user"
-                     and "Metaverse revenue per smartphone user". Those two
-                     columns are additionally PPP-adjusted; that factor is
-                     *not* in this file.
+                     and "Metaverse revenue per smartphone user" in the 2026
+                     Relative file; the 2027 series uses internet users instead
+                     (``docs/decisions/0011``), so the column now supports the
+                     smartphone-population indicator and its validation.
 ``Mobile_subscriptions``  Mobile-cellular subscriptions, count (not millions),
                      for ``Mobile_subscriptions_source_year``. Taken from
                      ``data/reference/Mobile-cellular subscriptions.csv`` in the

@@ -144,6 +144,9 @@ RELATIVE_TO_CANONICAL = {
     "Consumer IoT revenues (USD PPP$ adjusted) per internet user": "Consumer and Industrial IoT revenues (millions of USD)",
     "AR/ VR revenues (PPP$ adjusted) per smartphone user": "AR/ VR revenues (millions of USD)",
     "Metaverse revenue (PPP$ adjusted) per smartphone user": "Metaverse revenue (millions of USD)",
+    # 2027 switched these two to an internet-user base (docs/decisions/0011).
+    "AR/ VR revenues (PPP$ adjusted) per internet user": "AR/ VR revenues (millions of USD)",
+    "Metaverse revenue (PPP$ adjusted) per internet user": "Metaverse revenue (millions of USD)",
     "DeFi revenue (millions of USD PPP$ adjusted) per internet user": "DeFi revenue (millions of USD)",
     "Robotics revenue (millions of USD)": "Robotics revenue (millions of USD)",
     "Robotics revenue (PPP$ adjusted) per internet user": "Robotics revenue (millions of USD)",

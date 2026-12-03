@@ -22,6 +22,11 @@ the published values because the headers do not state a denominator:
 The seven "PPP$ adjusted" columns multiply by ``PPP_factor_2025`` =
 ``FCRF / PPP``, the factor the 2026 file used (median reconciliation 1.84%).
 
+2027 also switches AR/VR and Metaverse revenue from a per-smartphone-user to a
+per-internet-user base, matching the other technology-revenue columns. Those
+two headers are renamed here; the 2026 file keeps its smartphone denominator
+(docs/decisions/0011).
+
 Run:  python scripts/build_relative_2027.py --dry-run
       python scripts/build_relative_2027.py
 """
@@ -58,6 +63,15 @@ RENAMES = {
     ),
     "Mobile broadband internet traffic (GB per subscription)": (
         "Mobile broadband internet traffic (GB per subscription per year)"
+    ),
+    # 2027 switches AR/VR and Metaverse from a smartphone-user to an internet-user
+    # base so every user-normalised technology-revenue column shares one
+    # denominator (docs/decisions/0011).
+    "AR/ VR revenues (PPP$ adjusted) per smartphone user": (
+        "AR/ VR revenues (PPP$ adjusted) per internet user"
+    ),
+    "Metaverse revenue (PPP$ adjusted) per smartphone user": (
+        "Metaverse revenue (PPP$ adjusted) per internet user"
     ),
 }
 
@@ -243,14 +257,14 @@ SPECS: tuple[Spec, ...] = (
     Spec(
         "AR/ VR revenues (PPP$ adjusted) per smartphone user",
         "AR/ VR revenues (millions of USD)",
-        "smartphone",
+        "iu",
         1e6,
         ppp=True,
     ),
     Spec(
         "Metaverse revenue (PPP$ adjusted) per smartphone user",
         "Metaverse revenue (millions of USD)",
-        "smartphone",
+        "iu",
         1e6,
         ppp=True,
     ),
@@ -331,12 +345,17 @@ BUILT_ELSEWHERE = {
     "Total digitally delivered services (million USD)": 71,
     "NCSI Index Score": 66,
     "Availability zones hosting high AI capability (Tier 1) GPUs": 38,
-    "Relative AAL by Climate (% of Exposed value) for the Telecom Sector - Existing Climate": 71,
+    # Canonical name: the loader maps the Relative header
+    # "Relative AAL by Climate (% of Exposed value) ..." onto the Absolute name.
+    "AAL by Climate (Million USD) for the Telecom Sector- Existing Climate": 71,
 }
 
 DENOMINATOR_COLUMNS = {
     "pop": ("Population_2025", 1.0),
     "iu": ("Internet_users_avg_findex24_statista26", 1.0),
+    # No SPEC uses "smartphone" since 2027 switched AR/VR and Metaverse to "iu"
+    # (docs/decisions/0011); kept because the denominator table still publishes
+    # the count and the smartphone-share check in build_denominators uses it.
     "smartphone": ("Smartphone_users_avg_findex24_statista26", 1.0),
     "labour": ("Labour_force_2025", 1.0),
     "startups": ("Startups_tracxn", 1.0),

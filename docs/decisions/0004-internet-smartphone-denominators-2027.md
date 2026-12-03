@@ -2,6 +2,9 @@
 
 - **Date:** 2026-11-25
 - **Status:** accepted
+- **Updated:** 2026-12-03 — the two per-smartphone columns now use internet
+  users in the 2027 edition (see 0011). The smartphone count stays in the
+  denominator table for the smartphone-population indicator.
 
 ## Context
 
