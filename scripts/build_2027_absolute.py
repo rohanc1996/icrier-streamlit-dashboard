@@ -89,6 +89,8 @@ MAPPING: dict[str, dict[str, str | None]] = {
             "Consumer Spend on Mobile Apps (millions USD)",
         "Video On Demand Users ( millions)":
             "Number of video on demand users",
+        "Online Services Index":
+            "Online Services Index",
         "Total monthly fixed broadband internet traffic (EB)":
             "Fixed-broadband Internet traffic (EB)",
         "Total monthly mobile broadband internet traffic (EB)":
@@ -99,11 +101,14 @@ MAPPING: dict[str, dict[str, str | None]] = {
             "Users of Digital Payments (in millions)",
         "Digitally delivered services (imports, Million USD)":
             "Digitally delivered services (imports)",
-        "Digitally delivered services (exports, Million USD) Imports":
+        "Digitally delivered services (exports, Million USD)":
             "Digitally delivered services (exports)",
         "Digitally delivered services (Net exports, Million USD)": None,
-        "Digitally Manufacturing goods ? Net exports ? Computers, phones , chips,": None,
-        "ICT sector employment (thousands)":
+        "ICT Goods imports":
+            "ICT Goods imports",
+        "ICT Goods exports":
+            "ICT Goods exports",
+        "Information & Communications sector employment (thousands)":
             "Employment: ICT sector (thousands)",
         "Open Data score":
             "Open Data Score",

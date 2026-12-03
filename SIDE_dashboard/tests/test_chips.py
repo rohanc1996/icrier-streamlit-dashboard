@@ -929,8 +929,8 @@ def test_2027_extension() -> None:
 
     pillars, unresolved = H.resolve_hierarchy(data.numeric_df.columns)
     check("2027 spec has no unresolved names", not unresolved)
-    check("2027 spec adds 5 indicators to the baseline (63 leaves)",
-          len(H.all_leaves(pillars)) == 63)
+    check("2027 spec adds 8 indicators and retires 1 (65 leaves)",
+          len(H.all_leaves(pillars)) == 65)
 
     def sub(pillar_name, sub_name):
         for pillar in pillars:
@@ -946,19 +946,35 @@ def test_2027_extension() -> None:
     check("Preparedness has equal weights",
           np.allclose([leaf.weight for leaf in prep.leaves], 1 / 3))
 
+    apps = sub("HARNESS", "Apps and platform")
+    apps_names = [leaf.name for leaf in apps.leaves]
+    check("Online Services Index is in HARNESS · Apps and platform",
+          "Online Services Index" in apps_names)
+    check("Apps and platform has seven equal weights",
+          np.allclose([leaf.weight for leaf in apps.leaves], 1 / 7))
+
     real = sub("HARNESS", "Real Economy")
+    real_names = [leaf.name for leaf in real.leaves]
     check("digitally delivered imports is in Real Economy",
-          "Digitally delivered services (imports)" in [leaf.name for leaf in real.leaves])
+          "Digitally delivered services (imports)" in real_names)
+    check("ICT Goods imports is in Real Economy",
+          "ICT Goods imports" in real_names)
+    check("ICT Goods exports is in Real Economy",
+          "ICT Goods exports" in real_names)
+    check("digitally delivered net exports is not in the framework",
+          not any("Net exports" in name for name in real_names))
     check("Real Economy has equal weights",
-          np.allclose([leaf.weight for leaf in real.leaves], 1 / 3))
+          np.allclose([leaf.weight for leaf in real.leaves], 1 / 5))
 
     ai = sub("HARNESS", "AI")
     ai_names = [leaf.name for leaf in ai.leaves]
     check("AI Human Capital is in HARNESS · AI", "AI Human Capital" in ai_names)
     check("AI tech-cycle exposure is in HARNESS · AI",
           "AI tech cycle trade exposure (% of GDP)" in ai_names)
+    check("vibrancy skill penetration retired for 2027",
+          "AI Skilled population (vibrancy)" not in ai_names)
     check("HARNESS · AI has equal weights",
-          np.allclose([leaf.weight for leaf in ai.leaves], 1 / 6))
+          np.allclose([leaf.weight for leaf in ai.leaves], 1 / 5))
 
     sustain = sub("SUSTAINABILITY", "Sustainability")
     sustain_names = [leaf.name for leaf in sustain.leaves]

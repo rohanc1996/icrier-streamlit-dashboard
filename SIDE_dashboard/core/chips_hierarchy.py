@@ -300,12 +300,19 @@ HIERARCHY = [
 #
 # 2027 adds (all with the default equal weights inside their group):
 #   - PROTECT · Preparedness  -> NCSI Index Score (Preparedness becomes equal)
-#   - HARNESS · Real Economy  -> digitally delivered services (imports)
+#   - HARNESS · Apps and platform -> Online Services Index (group becomes equal)
+#   - HARNESS · Real Economy  -> digitally delivered services (imports),
+#                                ICT Goods imports, ICT Goods exports
 #   - HARNESS · AI            -> AI Human Capital + AI tech-cycle trade exposure
+#   - HARNESS · AI            -> retires "AI Skilled population (vibrancy)",
+#                                which has no 2027 data (2026 still scores it)
 #   - SUSTAINABILITY          -> Data-centre water-stress exposure (0-100)
 EDITION_2027_SENTINELS = {
     "NCSI Index Score",
+    "Online Services Index",
     "Digitally delivered services (imports)",
+    "ICT Goods imports",
+    "ICT Goods exports",
     "AI Human Capital",
     "AI tech cycle trade exposure (% of GDP)",
     "Data-centre water-stress exposure (0-100)",
@@ -334,12 +341,29 @@ def _extend_2027(spec: list[dict]) -> list[dict]:
     preparedness["indicators"] = [(name, None) for name, _ in preparedness["indicators"]]
     preparedness["indicators"].append(("NCSI Index Score", None))
 
+    apps = _find_sub_pillar(out, "HARNESS", "Apps and platform")
+    apps["indicators"] = [(name, None) for name, _ in apps["indicators"]]
+    apps["indicators"].append(("Online Services Index", None))
+
     real_economy = _find_sub_pillar(out, "HARNESS", "Real Economy")
     real_economy["indicators"] = [(name, None) for name, _ in real_economy["indicators"]]
-    real_economy["indicators"].append(("Digitally delivered services (imports)", None))
+    real_economy["indicators"].extend(
+        [
+            ("Digitally delivered services (imports)", None),
+            ("ICT Goods imports", None),
+            ("ICT Goods exports", None),
+        ]
+    )
 
     harness_ai = _find_sub_pillar(out, "HARNESS", "AI")
-    harness_ai["indicators"] = [(name, None) for name, _ in harness_ai["indicators"]]
+    # 2027 drops the vibrancy skill-penetration leaf: it has no 2027 data and
+    # would only be dropped again at aggregation time.  The baseline keeps it
+    # so 2026 (30/71 filled) is scored exactly as before.
+    harness_ai["indicators"] = [
+        (name, None)
+        for name, _ in harness_ai["indicators"]
+        if name != "AI Skilled population (vibrancy)"
+    ]
     harness_ai["indicators"].extend(
         [
             ("AI Human Capital", None),

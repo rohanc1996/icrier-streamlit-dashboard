@@ -208,6 +208,24 @@ SPECS: tuple[Spec, ...] = (
         "labour",
         100,
     ),
+    Spec(
+        "ICT Goods imports (% of GDP)",
+        "ICT Goods imports",
+        "gdp",
+        1e8,
+    ),
+    Spec(
+        "ICT Goods exports (% of GDP)",
+        "ICT Goods exports",
+        "gdp",
+        1e8,
+    ),
+    # HARNESS · Apps and platforms: the index is already a 0-1 score.
+    Spec(
+        "Online Services Index",
+        "Online Services Index",
+        copy=True,
+    ),
     # INNOVATE · Investments and startups
     Spec(
         "Total funding till date of Startups having their Head Quarters or atleast one office location in India per startup (Millions of USD)",
@@ -434,7 +452,7 @@ def main() -> int:
     denominators = build_denominators(den)
     ppp = den["PPP_factor_2025"].astype(float)
 
-    assert len(SPECS) == 42, f"expected 42 columns to write, got {len(SPECS)}"
+    assert len(SPECS) == 45, f"expected 45 columns to write, got {len(SPECS)}"
     for spec in SPECS:
         assert spec.absolute_column in absolute.columns, (
             f"Absolute column missing: {spec.absolute_column!r}"
@@ -458,6 +476,15 @@ def main() -> int:
 
     rows = list(csv.reader(RELATIVE.open(newline="", encoding="utf-8-sig")))
     header = rows[0]
+    # 2027 adds indicators the committed Relative file may not carry yet.  Append
+    # their headers and widen every row so the cells can be written in place.
+    for spec in SPECS:
+        candidates = (spec.header, RENAMES.get(spec.header, spec.header))
+        if any(candidate in header for candidate in candidates):
+            continue
+        header.append(spec.header)
+        for row in rows[1:]:
+            row.extend([""] * (len(header) - len(row)))
     country_index = header.index("Country")
     indexes = {spec.header: resolve_header(header, spec) for spec in SPECS}
 
