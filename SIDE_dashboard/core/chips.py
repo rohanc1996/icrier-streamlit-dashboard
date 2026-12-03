@@ -77,6 +77,7 @@ class NodeResult:
     score: float | None = None  # 0-1 aggregated score when present
     nominal_weight: float = 0.0  # weight within its parent (as specified)
     effective_weight: float = 0.0  # weight actually applied after reweighting
+    carried_forward: bool = False  # value copied from an earlier edition
     children: list = field(default_factory=list)
 
 
@@ -320,6 +321,18 @@ def _mark_overrides(node: NodeResult, country: str, overrides: dict | None) -> N
         _mark_overrides(child, country, overrides)
 
 
+def _mark_carried_forward(node: NodeResult, cols_by_name: dict[str, str | None],
+                          carried: set[str]) -> None:
+    """Flag indicator nodes whose value was carried forward from an earlier edition."""
+    if not carried:
+        return
+    if node.kind == "indicator":
+        column = cols_by_name.get(node.name)
+        node.carried_forward = bool(column and column in carried)
+    for child in node.children:
+        _mark_carried_forward(child, cols_by_name, carried)
+
+
 def aggregate_country(
     data,
     country: str,
@@ -352,6 +365,11 @@ def aggregate_country(
     if chips_node.score is not None:
         chips_node.score = round(chips_node.score * 100, 2) / 100
     _mark_overrides(chips_node, country, indicator_overrides)
+    _mark_carried_forward(
+        chips_node,
+        {leaf.name: leaf.column for leaf in H.all_leaves(pillars)},
+        set((getattr(data, "carried_forward", {}) or {}).keys()),
+    )
     coverage = _coverage(row, pillars)
     coverage["pillars_present"] = sum(1 for pr in pillar_results if pr.status == "present")
     return CountryResult(country=country, chips=chips_node, coverage=coverage, pillars=pillar_results)

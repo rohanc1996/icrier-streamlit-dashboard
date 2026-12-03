@@ -473,7 +473,8 @@ def _methodology(data, pillars, unresolved) -> None:
    (inverted for lower-is-better indicators such as prices and risk).""")
 
     st.markdown("#### The indicator map")
-    table = H.hierarchy_table(pillars)
+    carried = set(getattr(data, "carried_forward", {}) or {})
+    table = H.hierarchy_table(pillars, carried_forward=carried)
     ui.show_table(table, height=520)
     if unresolved:
         st.warning(f"Unresolved indicator names: {', '.join(unresolved)} — these are treated "
@@ -482,6 +483,10 @@ def _methodology(data, pillars, unresolved) -> None:
                "indicators each carry 25% of that sub-pillar). At the top, the CHI pillars carry "
                "25% of the index and the PS pillars 12.5% each. Hover any cell in the charts to "
                "see which rule applied.")
+    if carried:
+        st.caption(f"⚠️ **Carried forward:** {len(carried)} indicator(s) use the previous "
+                   "edition's values because the source published no 2026 update "
+                   "(marked *yes* in the table above). Their weights are unchanged.")
 
     others = [c for c in data.indicators if data.categories.get(c) == NOT_IN_FRAMEWORK_LABEL]
     with st.expander(f"🧺 Indicators not in the CHIPS framework ({len(others)})"):

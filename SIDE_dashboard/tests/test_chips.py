@@ -987,6 +987,47 @@ def test_2027_extension() -> None:
           loader.resolve_higher_is_better(
               "Data-centre water-stress exposure (0-100)") is False)
 
+    # Carried-forward provenance: declared, matching the source year, and
+    # surfaced on the result tree.
+    carried = getattr(data, "carried_forward", {})
+    expected_cf = {
+        "Compute capacity",
+        "AI Research and Development- score",
+        "Newly Funded AI Companies",
+        "Public trust score",
+        "Safety and security",
+        "Open Data Score",
+        "Number of Secure servers",
+        "AAL by Climate (Million USD) for the Telecom Sector- Existing Climate",
+        "Price of cheapest smartphone (PPP$)",
+        "Consumer Spend on Mobile Apps (millions USD)",
+        "Responsible AI - Conference Submissions on RAI Topics (Total)",
+    }
+    check("2027 carried-forward columns are declared", expected_cf <= set(carried))
+    check("carried-forward columns point at 2026",
+          all(carried.get(col) == "2026" for col in expected_cf))
+
+    d27 = data.numeric_df.set_index("Country")
+    d26 = loader.load_app_data(loader.sources_for("2026")["Absolute"]).numeric_df.set_index("Country")
+    mismatched = []
+    for col in sorted(expected_cf):
+        joined = d27[[col]].join(d26[[col]], rsuffix="_26").dropna()
+        if not (joined[col] == joined[col + "_26"]).all():
+            mismatched.append(col)
+    check("carried-forward values equal the 2026 source", not mismatched,
+          f"mismatched: {mismatched}")
+
+    def _walk(node):
+        yield node
+        for child in node.children:
+            yield from _walk(child)
+
+    result = chips.aggregate_country(data, "India", pillars=pillars)
+    flagged = {n.name for n in _walk(result.chips)
+               if n.kind == "indicator" and n.carried_forward}
+    check("carried-forward flag reaches the result tree",
+          "Public trust score" in flagged, f"flagged: {sorted(flagged)}")
+
     # Earlier editions must keep the baseline (58 leaves) and no NCSI.
     baseline, _ = H.resolve_hierarchy(["Price of mobile data and voice basket (HC) PPP"])
     check("non-2027 columns keep the 58-leaf baseline",

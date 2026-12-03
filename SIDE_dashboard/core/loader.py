@@ -17,8 +17,9 @@ The result is an :class:`AppData` object that all dashboard views consume.
 """
 from __future__ import annotations
 
+import csv
 import re
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 from pathlib import Path
 
 import numpy as np
@@ -80,6 +81,28 @@ def default_year() -> str | None:
 DATA_SOURCES = DATASETS[DEFAULT_YEAR]
 DATA_FILE = DATA_SOURCES["Absolute"]  # headless default (scripts / tests)
 MIN_VALID_VALUES = 5
+
+# Optional provenance sidecars.  ``data/reference/<year> - carried forward.csv``
+# lists the indicators whose values were copied from an earlier edition because
+# the source did not publish them for this one.  The dashboard uses it to flag
+# those columns (and to let weights be judged with that in mind); it never
+# changes a value or the published method.
+CARRY_FORWARD_DIR = DATA_DIR / "reference"
+
+
+def load_carried_forward(year: str) -> dict[str, str]:
+    """Indicator column -> source edition, from the year's provenance sidecar."""
+    path = CARRY_FORWARD_DIR / f"{year} - carried forward.csv"
+    if not path.exists():
+        return {}
+    entries: dict[str, str] = {}
+    with path.open(newline="", encoding="utf-8-sig") as fh:
+        for row in csv.DictReader(fh):
+            name = (row.get("indicator") or "").strip()
+            source = (row.get("source_edition") or "").strip()
+            if name and source:
+                entries[name] = source
+    return entries
 
 # --------------------------------------------------------------------------
 # Relative dataset: rename its "relative" (per-GNI / per-capita / % / per-user)
@@ -394,6 +417,7 @@ class AppData:
     friendly_names: dict[str, str]
     categories: dict[str, str]
     higher_is_better: dict[str, bool]
+    carried_forward: dict[str, str] = field(default_factory=dict)
 
 
 @st.cache_data(show_spinner="Loading the SIDE dataset...")
@@ -467,6 +491,15 @@ def load_app_data(path: Path | str = DATA_FILE) -> AppData:
     }
     higher_is_better = {c: resolve_higher_is_better(c) for c in indicators}
 
+    # Provenance: which indicators were copied forward from an earlier edition.
+    edition = _edition_match.group(1) if _edition_match else ""
+    by_key = {canonical_key(c): c for c in numeric_df.columns}
+    carried_forward: dict[str, str] = {}
+    for name, source in load_carried_forward(edition).items():
+        column = name if name in numeric_df.columns else by_key.get(canonical_key(name))
+        if column is not None:
+            carried_forward[column] = source
+
     return AppData(
         df=df,
         numeric_df=numeric_df,
@@ -475,6 +508,7 @@ def load_app_data(path: Path | str = DATA_FILE) -> AppData:
         friendly_names=friendly_names,
         categories=categories,
         higher_is_better=higher_is_better,
+        carried_forward=carried_forward,
     )
 
 

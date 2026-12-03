@@ -238,6 +238,7 @@ def _framework_table(data, spec: list[dict]) -> pd.DataFrame:
     raw = _raw_weight_map(spec)
     loc = _locate_map(spec)
     rows = []
+    carried = getattr(data, "carried_forward", {}) or {}
     for col in data.indicators:
         if col in JUNK_ADDABLE:
             continue
@@ -249,6 +250,7 @@ def _framework_table(data, spec: list[dict]) -> pd.DataFrame:
                 "Group": GROUP_NONE,
                 "Pillar": "—",
                 "Weight in group (%)": None,
+                "Carried forward": carried.get(col, ""),
             })
         else:
             pillar, sub, group = loc[name]
@@ -259,6 +261,7 @@ def _framework_table(data, spec: list[dict]) -> pd.DataFrame:
                 "Group": group if group else GROUP_NONE,
                 "Pillar": pillar,
                 "Weight in group (%)": None if w is None else float(w) * 100,
+                "Carried forward": carried.get(col, ""),
             })
     return pd.DataFrame(rows)
 
@@ -616,7 +619,7 @@ def render(data, method=scaling.METHOD_Z, data_file: str | Path | None = None,
             hide_index=True,
             width="stretch",
             num_rows="fixed",
-            disabled={"Indicator": True, "Pillar": True},
+            disabled={"Indicator": True, "Pillar": True, "Carried forward": True},
             column_config={
                 "Indicator": st.column_config.TextColumn("Indicator"),
                 "Sub-pillar": st.column_config.SelectboxColumn(
@@ -635,6 +638,11 @@ def render(data, method=scaling.METHOD_Z, data_file: str | Path | None = None,
                     "Weight in group (%)", min_value=0.0, format="%.1f",
                     help="Weight of the indicator within its group (%). The group's "
                          "members must total 100%."),
+                "Carried forward": st.column_config.TextColumn(
+                    "Carried forward", width="small",
+                    help="The edition whose values this indicator uses, because the "
+                         "current edition's source published none. Adjust its weight "
+                         "if carried data should count for less."),
             },
         )
         spec = _spec_from_table(data, spec, edited)
@@ -644,6 +652,10 @@ def render(data, method=scaling.METHOD_Z, data_file: str | Path | None = None,
                    "weight column to change how much an indicator counts within its group. "
                    "Moving or adding an indicator usually means re-balancing the affected "
                    "groups to 100% — dropping one re-balances the survivors automatically.")
+        if getattr(data, "carried_forward", None):
+            st.caption("**Carried forward** marks indicators whose values were copied from an "
+                       "earlier edition because the current source published none. Consider a "
+                       "lower weight for those if the carried values should count for less.")
 
     _empty_group_warnings(spec)
 

@@ -647,10 +647,16 @@ def sub_pillar_keys(pillars: list[Pillar]) -> list[str]:
     return [f"{p.name} · {sp.name}" for p in pillars for sp in p.sub_pillars]
 
 
-def hierarchy_table(pillars: list[Pillar]):
-    """One row per indicator: pillar, sub-pillar, group, weights, column."""
+def hierarchy_table(pillars: list[Pillar], carried_forward: set[str] | None = None):
+    """One row per indicator: pillar, sub-pillar, group, weights, column.
+
+    ``carried_forward`` is the set of dataset columns whose values were copied
+    from an earlier edition; those rows are marked so the reader can judge the
+    weight with that in mind.
+    """
     import pandas as pd
 
+    carried = carried_forward or set()
     rows = []
     for p in pillars:
         for sp in p.sub_pillars:
@@ -665,6 +671,7 @@ def hierarchy_table(pillars: list[Pillar]):
                             "Dataset column": leaf.column or "—",
                             "Weight in group": round(leaf.weight, 4),
                             "Group weight": round(g.weight, 4),
+                            "Carried forward": "yes" if leaf.column in carried else "",
                         })
             else:
                 for leaf in sp.leaves:
@@ -676,5 +683,6 @@ def hierarchy_table(pillars: list[Pillar]):
                         "Dataset column": leaf.column or "—",
                         "Weight in group": round(leaf.weight, 4),
                         "Group weight": None,
+                        "Carried forward": "yes" if leaf.column in carried else "",
                     })
     return pd.DataFrame(rows)
