@@ -184,7 +184,7 @@ MAPPING: dict[str, dict[str, str | None]] = {
             "Patents filed (2000-2024) in Smart Grids",
         "Total renewable energy production (GWh)\n":
             "Total renewable energy production (GWh)",
-        "Relative Average Annual Loss by Climate (USD million)":
+        "Average Annual Loss by Climate (USD million)":
             "AAL by Climate (Million USD) for the Telecom Sector- Existing Climate",
         "Data-centre water-stress exposure (0-100)":
             "Data-centre water-stress exposure (0-100)",

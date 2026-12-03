@@ -331,6 +331,7 @@ BUILT_ELSEWHERE = {
     "Total digitally delivered services (million USD)": 71,
     "NCSI Index Score": 66,
     "Availability zones hosting high AI capability (Tier 1) GPUs": 38,
+    "Relative AAL by Climate (% of Exposed value) for the Telecom Sector - Existing Climate": 71,
 }
 
 DENOMINATOR_COLUMNS = {
