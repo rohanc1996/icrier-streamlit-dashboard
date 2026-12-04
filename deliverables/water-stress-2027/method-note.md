@@ -116,8 +116,15 @@ centres".
 ./.venv/bin/python scripts/data_sources/datacenters/fetch_epoch.py
 ./.venv/bin/python scripts/data_sources/datacenters/spatial_join.py
 ./.venv/bin/python scripts/analysis/datacenter_water_stress.py
-./.venv/bin/python scripts/build_2027_absolute.py
+./.venv/bin/python scripts/merge_individual_indicator.py
 ```
+
+The last step writes the series into both `SIDE 2027 - Absolute.csv` and
+`SIDE 2027 - Relative.csv` directly from
+`data/2027 individual indicators/datacenter_water_stress.csv`. That file is the
+source of truth for this indicator; the pillar-wise sheet is not in the loop, so
+a refresh of the pillar sheets cannot drop the column. The merge is idempotent
+and preserves each file's line endings.
 
 Large raw downloads land in `data/derived/water_stress/raw/`, which is
 gitignored. The PeeringDB snapshot must not be committed: its AUP forbids bulk

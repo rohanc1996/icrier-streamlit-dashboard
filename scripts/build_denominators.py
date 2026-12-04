@@ -135,6 +135,17 @@ Fixed broadband: 68/71 at 2025, with three carry-backs (Japan 2023, Norway
    2024, United Kingdom 2024). No country is blank.
 PPP factor: 71/71. 68 countries use 2025 for both legs; Ethiopia and Viet Nam
    carry the exchange rate back to 2024, the UAE the PPP factor to 2024.
+``AAL_exposed_value_USD``  Exposed value of telecom capital at risk from the
+   current climate, USD, from ``data/2027 individual indicators/
+   aal-transposed.csv`` (extracted from the GIRI AAL workbook). Denominator of
+   the Relative "Relative AAL by Climate (% of Exposed value)" indicator.
+``Total_electricity_generation_GWh``  Total national electricity generation,
+   GWh, built by ``scripts/data_sources/ember/fetch_generation.py`` and read
+   from ``data/derived/ember_total_generation.csv``. 2023 vintage, the year
+   that reproduces the published renewable shares most closely. Ukraine has no
+   Ember 2023 value, so 2022 is used; ``Electricity_generation_source_year``
+   records the year. Denominator of the Relative "Renewable energy share of
+   electricity production (%)" indicator.
 Run:  python scripts/build_denominators.py
 """
 from __future__ import annotations
@@ -165,6 +176,8 @@ FIXED_PATH = REFERENCE / "Fixed-broadband subscriptions.csv"
 PPP_PATH = REFERENCE / "WB PPP conversion factor by year.csv"
 EXCHANGE_RATE_PATH = REFERENCE / "WB official exchange rate by year.csv"
 ITU_SHEET = ROOT / "data" / "2027 individual indicators" / "itu-transposed.csv"
+AAL_EXPOSED_PATH = ROOT / "data" / "2027 individual indicators" / "aal-transposed.csv"
+EMBER_GENERATION_PATH = ROOT / "data" / "derived" / "ember_total_generation.csv"
 
 GNI_YEAR = "2025"
 LISTED_YEAR = "2025"
@@ -173,6 +186,7 @@ LABOUR_YEAR = "2025"
 GDP_YEAR = "2025"
 FIXED_YEAR = "2025"
 PPP_YEAR = "2025"
+EMBER_YEAR = "2023"
 
 # The subscription extracts use three ITU spellings that differ from the SIDE
 # 2027 Absolute file.
@@ -224,6 +238,9 @@ FIELDS = [
     "Fixed_broadband_subscriptions_source_year",
     "PPP_factor_2025",
     "PPP_factor_source_year",
+    "AAL_exposed_value_USD",
+    "Total_electricity_generation_GWh",
+    "Electricity_generation_source_year",
 ]
 
 INTERNET_USERS_COLUMN = "Number of Internet Users (absolute numbers)"
@@ -343,6 +360,29 @@ def absolute_user_counts() -> dict[str, tuple[str, str]]:
         }
 
 
+def load_aal_exposed() -> dict[str, str]:
+    """Return the AAL exposed value (USD) per country from the GIRI extract."""
+    with AAL_EXPOSED_PATH.open(newline="", encoding="utf-8-sig") as handle:
+        return {
+            row["Country"].strip(): row["Exposed value (USD)"].strip().replace(",", "")
+            for row in csv.DictReader(handle)
+            if row["Country"].strip()
+        }
+
+
+def load_ember_generation() -> dict[str, tuple[str, str]]:
+    """Return ``{country: (generation GWh, source year)}`` from the Ember build."""
+    with EMBER_GENERATION_PATH.open(newline="", encoding="utf-8-sig") as handle:
+        return {
+            row["Country"].strip(): (
+                row["Total_electricity_generation_GWh"].strip().replace(",", ""),
+                row["Source_year"].strip(),
+            )
+            for row in csv.DictReader(handle)
+            if row["Country"].strip()
+        }
+
+
 def load_wdi_wide(path: Path) -> tuple[list[str], dict[str, list[str]]]:
     """Return (years, rows keyed by WDI country name) for a WDI wide extract."""
     with path.open(newline="", encoding="utf-8-sig") as handle:
@@ -455,6 +495,8 @@ def main() -> int:
     fixed_reference = load_reference_wide(FIXED_PATH)
     mobile_data_years = load_mobile_data_years()
     absolute_mobile = load_absolute_mobile()
+    aal_exposed = load_aal_exposed()
+    ember_generation = load_ember_generation()
 
     records: list[dict[str, str]] = []
     gni_carried_back: list[tuple[str, str, float]] = []
@@ -463,6 +505,7 @@ def main() -> int:
     mobile_years: list[tuple[str, str]] = []
     fixed_carried_back: list[tuple[str, str]] = []
     ppp_carried_back: list[tuple[str, str]] = []
+    generation_carried_back: list[tuple[str, str]] = []
 
     for country in countries:
         gni_year, gni_value = value_for(country, GNI_YEAR, gni_years, gni_rows)
@@ -504,6 +547,11 @@ def main() -> int:
         if ppp_source_year and ppp_source_year != PPP_YEAR:
             ppp_carried_back.append((country, ppp_source_year))
 
+        generation, generation_year = ember_generation[country]
+        exposed = aal_exposed[country]
+        if generation_year != EMBER_YEAR:
+            generation_carried_back.append((country, generation_year))
+
         records.append(
             {
                 "Country": country,
@@ -526,6 +574,9 @@ def main() -> int:
                     f"{ppp_factor:.10g}" if ppp_factor is not None else ""
                 ),
                 "PPP_factor_source_year": ppp_source_year,
+                "AAL_exposed_value_USD": exposed,
+                "Total_electricity_generation_GWh": generation,
+                "Electricity_generation_source_year": generation_year,
             }
         )
 
@@ -538,6 +589,13 @@ def main() -> int:
         user_counts,
         absolute_mobile,
     )
+    for row in records:
+        exposed_value = row["AAL_exposed_value_USD"]
+        assert exposed_value, f"missing AAL exposed value for {row['Country']}"
+        assert float(exposed_value) > 0, f"non-positive AAL exposed value for {row['Country']}"
+        generation_value = row["Total_electricity_generation_GWh"]
+        assert generation_value, f"missing electricity generation for {row['Country']}"
+        assert float(generation_value) > 0, f"non-positive generation for {row['Country']}"
 
     OUT.parent.mkdir(parents=True, exist_ok=True)
     with OUT.open("w", newline="", encoding="utf-8") as handle:
@@ -571,6 +629,10 @@ def main() -> int:
     print(f"  PPP factor {PPP_YEAR}: 71/71")
     for country, year in ppp_carried_back:
         print(f"    one leg from {year}: {country}")
+    print(f"  AAL exposed value (USD): {len(records)}/71")
+    print(f"  Total electricity generation {EMBER_YEAR}: {71 - len(generation_carried_back)}/71")
+    for country, year in generation_carried_back:
+        print(f"    carried back: {country} -> {year}")
     return 0
 
 

@@ -354,6 +354,42 @@ SPECS: tuple[Spec, ...] = (
         "Responsible AI - Conference Submissions on RAI Topics (Total)",
         copy=True,
     ),
+    # SUSTAINABILITY.  Derived from the Absolute file and the denominator table,
+    # so the 2027 values are reproducible rather than pasted from the source
+    # workbook.  VC is plain USD per person: 1000x smaller than the 2026
+    # Relative column, which was effectively thousands of USD per person, so
+    # the back-test uses abs_scale=1000 to compare against it (ADR 0013).
+    Spec(
+        "E-waste generated (kg per capita) - directly from source",
+        "E-waste generated (million kg)",
+        "pop",
+        1e6,
+    ),
+    Spec(
+        "E-waste generated (kg per internet user) - calculated as total divided by internet users",
+        "E-waste generated (million kg)",
+        "iu",
+        1e6,
+    ),
+    Spec(
+        "VC investments in AI and environmental sustainability by country (USD million) per capita",
+        "VC investments in AI and environmental sustainability by country (USD million)",
+        "pop",
+        1e6,
+        backtest_scale=1e3,
+    ),
+    Spec(
+        "Renewable energy share of electricity production (%)",
+        "Total renewable energy production (GWh)",
+        "elec_gen",
+        100,
+    ),
+    Spec(
+        "Relative AAL by Climate (% of Exposed value) for the Telecom Sector - Existing Climate",
+        "AAL by Climate (Million USD) for the Telecom Sector- Existing Climate",
+        "aal_exposed",
+        1e8,
+    ),
 )
 
 # Built by other scripts; never written here, but must already be populated.
@@ -361,9 +397,6 @@ BUILT_ELSEWHERE = {
     "Total digitally delivered services (million USD)": 71,
     "NCSI Index Score": 66,
     "Availability zones hosting high AI capability (Tier 1) GPUs": 38,
-    # Canonical name: the loader maps the Relative header
-    # "Relative AAL by Climate (% of Exposed value) ..." onto the Absolute name.
-    "AAL by Climate (Million USD) for the Telecom Sector- Existing Climate": 71,
 }
 
 DENOMINATOR_COLUMNS = {
@@ -378,6 +411,8 @@ DENOMINATOR_COLUMNS = {
     "gdp": ("GDP_2025_USD", 1.0),
     "fixed_subs": ("Fixed_broadband_subscriptions", 1.0),
     "mobile_subs": ("Mobile_subscriptions", 1.0),
+    "elec_gen": ("Total_electricity_generation_GWh", 1.0),
+    "aal_exposed": ("AAL_exposed_value_USD", 1.0),
 }
 
 
@@ -488,7 +523,7 @@ def main() -> int:
     denominators = build_denominators(den)
     ppp = den["PPP_factor_2025"].astype(float)
 
-    assert len(SPECS) == 45, f"expected 45 columns to write, got {len(SPECS)}"
+    assert len(SPECS) == 50, f"expected 50 columns to write, got {len(SPECS)}"
     for spec in SPECS:
         assert spec.absolute_column in absolute.columns, (
             f"Absolute column missing: {spec.absolute_column!r}"

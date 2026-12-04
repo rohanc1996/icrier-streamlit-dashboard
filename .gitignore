@@ -5,3 +5,7 @@
 
 # Water-stress indicator: large third-party downloads and AUP-restricted snapshots
 data/derived/water_stress/
+
+# Ember yearly electricity download (15 MB); the small derived total-generation
+# table in data/derived/ember_total_generation.csv is tracked instead.
+data/derived/ember/

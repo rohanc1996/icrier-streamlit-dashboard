@@ -44,6 +44,10 @@ per capita (106 m³) while its facilities sit in a basin that is not stressed.
    on thin evidence.
 6. SUSTAINABILITY becomes a seven-indicator equal-weighted group (1/7 each),
    applied only when the 2027-only column is present.
+7. `data/2027 individual indicators/datacenter_water_stress.csv` is the source
+   of truth. `scripts/merge_individual_indicator.py` writes it into both the
+   Absolute and Relative editions, bypassing the pillar-wise sheets so that a
+   refresh of those sheets cannot silently drop the series.
 
 ## Consequences
 
