@@ -17,8 +17,8 @@ Mapping policy
 The pillar files use the CHIPS spec names, while the consolidated file uses
 the canonical 2026 headers the loader / CHIPS hierarchy are keyed on.  Every
 source indicator is mapped explicitly to its canonical column below.  The two
-duplicate ``AI Infrastructure`` columns stay as they are: the framework uses
-``AI Infrastructure.1`` (the Tortoise series), so only that column is filled.
+the empty duplicate ``AI Infrastructure`` column is dropped; the framework uses
+``AI Infrastructure.1`` (the Tortoise series), which is the only one filled.
 
 Run:  python scripts/build_2027_absolute.py
 """
@@ -85,7 +85,7 @@ MAPPING: dict[str, dict[str, str | None]] = {
             "Number of users of digital health applications",
         "E-commerce users ( million)":
             "Number of e-commerce users",
-        "Consumer Spend on Mobile Apps (millions USD)":
+        "Consumer Spend on Mobile Apps (thousands USD)":
             "Consumer Spend on Mobile Apps (millions USD)",
         "Video On Demand Users ( millions)":
             "Number of video on demand users",
@@ -160,6 +160,8 @@ MAPPING: dict[str, dict[str, str | None]] = {
             "Cybersecurity revenue (Mn USD)",
         "Number of Secure servers":
             "Number of Secure servers",
+        "NCSI Index Score":
+            "NCSI Index Score",
         "Ransomware attacks 30 day average":
             "Ransomware attacks 30 day average",
         "Ransomware victims":
