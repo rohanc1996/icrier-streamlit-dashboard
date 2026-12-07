@@ -112,7 +112,7 @@ def load_carried_forward(year: str) -> dict[str, str]:
 # --------------------------------------------------------------------------
 RELATIVE_TO_CANONICAL = {
     "Price of mobile data and voice basket (HC) (% of GNI PC)": "Price of mobile data and voice basket (HC) (PPP)",
-    "Price of mobile data and voice basket (HC) (% of GNI PC).1": "Price of mobile data and voice basket (LC) (PPP)",
+    "Price of mobile data and voice basket (LC) (% of GNI PC)": "Price of mobile data and voice basket (LC) (PPP)",
     "Price of cheapest smartphone (% of GNI per capita)": "Price of cheapest smartphone (PPP$)",
     "Price of fixed broadband internet (% of GNI)": "Price of fixed broadband internet (PPP)",
     "Median Mobile Download Speeds (Mbps)": "Median Mobile Download Speeds (Mbps)",

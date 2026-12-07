@@ -45,3 +45,16 @@ PROTECT,Preparedness,,NCSI Index Score,National Cyber Security Index (NCSI)
 PROTECT,Risk of Attack,35,Ransomware attacks 30 day average,30-day weighted average
 PROTECT,,36,Ransomware victims,Updated
 PROTECT,,37,Total number of email leaks,Updated
+CONNECT,,,Price of mobile data and voice basket (HC)  (% of GNI PC),"PPP$ price as % of monthly GNI per capita (GNI 2025, PPP); derived from the absolute series (x1200 / GNI PPP)."
+CONNECT,,,Price of mobile data and voice basket (LC)  (% of GNI PC),"PPP$ price as % of monthly GNI per capita (GNI 2025, PPP); derived from the absolute series (x1200 / GNI PPP)."
+CONNECT,,,Price of cheapest smartphone (% of GNI per capita),"PPP$ price as % of annual GNI per capita (GNI 2025, PPP); 12x the monthly basis."
+CONNECT,,,Price of fixed broadband internet (% of GNI),"PPP$ price as % of monthly GNI per capita (GNI 2025, PPP); derived from the absolute series."
+CONNECT,,,Median Mobile Download Speeds (Mbps),Carried unchanged from Absolute (Mbps).
+CONNECT,,,Median Fixed Broadband Download Speed (Mbps),Carried unchanged from Absolute (Mbps).
+CONNECT,,,Share of population using the internet,"Share of population using the internet, stored as a fraction 0-1 (population 2025)."
+CONNECT,,,Mobile Cellular Subscriptions per 100 population,Subscriptions per 100 population (population 2025).
+CONNECT,,,% of Population covered by LTE,% of population covered by LTE (population 2025).
+CONNECT,,,Share of population using smartphones,"Share of population using smartphones, stored as a fraction 0-1 (population 2025)."
+CONNECT,,,% of population using AI,% of population using AI; working-age population base per Microsoft.
+CONNECT,,,Compute capacity,Carried unchanged from Absolute (govt readiness index).
+CONNECT,,,AI Infrastructure.1,Carried unchanged from Absolute (Tortoise relative index).

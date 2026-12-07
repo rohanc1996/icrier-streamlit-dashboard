@@ -142,7 +142,7 @@ SPECS: tuple[Spec, ...] = (
         1200,
     ),
     Spec(
-        "Price of mobile data and voice basket (HC)  (% of GNI PC).1",
+        "Price of mobile data and voice basket (LC)  (% of GNI PC)",
         "Price of mobile data and voice basket (LC) (PPP)",
         "gni_ppp",
         1200,
