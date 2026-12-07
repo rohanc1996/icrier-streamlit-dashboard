@@ -3,7 +3,7 @@
 PeeringDB is a crowd-maintained interconnection database.  Its AUP permits use
 for research and analysis but forbids bulk redistribution, so the snapshot this
 script writes is *never* committed; only country-level aggregates derived from
-it enter the repository.  See `docs/decisions/0006-datacenter-water-stress.md`.
+it enter the repository.  See `docs/decisions/0015-datacenter-water-stress.md`.
 
 The API is rate limited.  A full sweep of ~5,900 facilities takes several
 minutes at one page per three seconds, so the default settings are deliberately

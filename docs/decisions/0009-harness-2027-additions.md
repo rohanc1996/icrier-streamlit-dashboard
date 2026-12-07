@@ -39,7 +39,7 @@ resolve against the untouched baseline.
 
 ## Consequences
 
-- CHIPS carries **65 leaves** for 2027 (62 before).
+- CHIPS carries **65 leaves** for 2027 (58 before).
 - Real Economy loses coverage: ICT Goods have 62/71 countries, employment 55/71.
   Four countries (Algeria, Ethiopia, Iraq, Ukraine) contribute only 2 of the 5
   leaves. Aggregation redistributes the missing weight; the group is not dropped

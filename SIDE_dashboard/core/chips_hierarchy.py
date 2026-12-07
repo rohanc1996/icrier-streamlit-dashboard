@@ -372,7 +372,7 @@ def _extend_2027(spec: list[dict]) -> list[dict]:
     )
 
     # SUSTAINABILITY gains one indicator.  It is a risk measure (higher = worse),
-    # so the loader inverts it; see document 0006 in docs/decisions/.
+    # so the loader inverts it; see document 0015 in docs/decisions/.
     sustainability = _find_sub_pillar(out, "SUSTAINABILITY", "Sustainability")
     sustainability["indicators"] = [(name, None) for name, _ in sustainability["indicators"]]
     sustainability["indicators"].append(("Data-centre water-stress exposure (0-100)", None))

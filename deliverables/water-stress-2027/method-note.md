@@ -1,10 +1,12 @@
 # Data-centre water-stress exposure (0–100) — method note
 
-Indicator for the 2027 SIDE edition, SUSTAINABILITY pillar. Prototype status:
-the series is built and wired into the framework, but the pillar will not
-display a score until the other six SUSTAINABILITY indicators carry values in
-`data/SIDE 2027 - Absolute.csv` (they are currently blank, so the group is
-dropped by the >50%-missing rule in `core/chips.py`).
+Indicator for the 2027 SIDE edition, SUSTAINABILITY pillar. It is part of the
+2027 framework: SUSTAIN scores **65 of the 71** SIDE countries, each on the four
+to five components that carry data (of seven) reweighted to 1.0. The six without
+a pillar — Algeria, Ethiopia, Iraq, Kuwait, Morocco and Sri Lanka — miss both VC
+and water-stress exposure, leaving three components and tripping the
+>50%-missing rule in `core/chips.py`. See
+`docs/decisions/0013-sustain-2027.md` for the component list and coverage.
 
 ## What it measures
 
@@ -18,7 +20,7 @@ of it a country has: a 1 GW campus in a dry basin weighs far more than a small d
 center in a wet one, but a country with three facilities is scored on the same 
 0–100 scale as one with three hundred. Absolute
 exposure is reported separately (`mw_high`, `share_mw_high_pct`) and does not
-enter the composite — see `docs/decisions/0006-datacenter-water-stress.md`.
+enter the composite — see `docs/decisions/0015-datacenter-water-stress.md`.
 
 ## Sources
 

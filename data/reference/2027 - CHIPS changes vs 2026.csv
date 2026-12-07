@@ -1,2 +1,10 @@
 indicator,dataset_column,change,kind,coverage_2026,coverage_2027,reason
+NCSI Index Score,NCSI Index Score,added,framework,0,66,New PROTECT - Preparedness leaf; the group moved to equal weights (ADR 0009)
+Online Services Index,Online Services Index,added,framework,0,71,New HARNESS - Apps and platform leaf; the group moved to seven equal leaves (ADR 0009)
+Digitally delivered services (imports),Digitally delivered services (imports),added,framework,0,71,New HARNESS - Real Economy leaf; net exports dropped as double counting (ADR 0009)
+ICT Goods imports,ICT Goods imports,added,framework,0,62,Replaces the empty 'Net exports' placeholder in HARNESS - Real Economy (ADR 0009)
+ICT Goods exports,ICT Goods exports,added,framework,0,62,Replaces the empty 'Net exports' placeholder in HARNESS - Real Economy (ADR 0009)
+AI Human Capital,AI Human Capital,added,framework,0,70,New HARNESS - AI leaf (ADR 0009)
+AI tech cycle trade exposure (% of GDP),AI tech cycle trade exposure (% of GDP),added,framework,0,61,New HARNESS - AI leaf (ADR 0009)
+Data-centre water-stress exposure (0-100),Data-centre water-stress exposure (0-100),added,framework,0,65,"New SUSTAINABILITY leaf; risk measure, inverted on load (ADR 0015)"
 AI Skilled population (vibrancy),Relative AI Skill Penetration,dropped,framework,30,0,No 2027 data from the Vibrancy Index; retired from the 2027 CHIPS spec

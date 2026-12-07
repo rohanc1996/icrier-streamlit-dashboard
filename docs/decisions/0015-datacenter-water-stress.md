@@ -1,7 +1,8 @@
-# 0006 — Data-centre water-stress exposure in the SUSTAINABILITY pillar
+# 0015 — Data-centre water-stress exposure in the SUSTAINABILITY pillar
 
 - **Date:** 2026-11-27
-- **Status:** proposed
+- **Status:** accepted (2026-12-04, when the leaf entered the 2027 CHIPS spec
+  under ADR 0013)
 
 ## Context
 

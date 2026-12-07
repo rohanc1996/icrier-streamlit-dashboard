@@ -1,0 +1,74 @@
+Indicator,Pillar · Sub-pillar,Countries present,Missing,Missing countries,Source,Latest vintage,Notes
+AI Infrastructure.1,CONNECT · AI,68,3,Ecuador; Guatemala; Kazakhstan,,2025,3 missing
+Compute capacity,CONNECT · AI,71,0,,,2026,carried forward from 2026
+Median Fixed Broadband Download Speed (Mbps),CONNECT · Quality,70,1,Russian Federation,,2026,1 missing
+Median Mobile Download Speeds (Mbps),CONNECT · Quality,68,3,Ethiopia; Russian Federation; Rwanda,,2026,3 missing
+Mobile Cellular Subscriptions in millions (absolute numbers),CONNECT · Access,71,0,,,not recorded,vintage not recorded
+Number of AI users,CONNECT · AI,71,0,,,2026,
+Number of Internet Users (absolute numbers),CONNECT · Access,71,0,,,2026,
+Number of smartphone users (million),CONNECT · Access,71,0,,,not recorded,vintage not recorded
+Population covered by LTE (Absolute numbers),CONNECT · Access,71,0,,,2025,
+Price of cheapest smartphone (PPP$),CONNECT · Affordability,64,7,Austria; Ethiopia; Ghana; Indonesia; Malaysia; Nigeria; Pakistan,,2024,carried forward from 2026; 7 missing
+Price of fixed broadband internet (PPP),CONNECT · Affordability,71,0,,,2025,
+Price of mobile data and voice basket (HC) (PPP),CONNECT · Affordability,71,0,,,not recorded,vintage not recorded
+Price of mobile data and voice basket (LC) (PPP),CONNECT · Affordability,71,0,,,2025,
+AI Human Capital,HARNESS · AI,70,1,New Zealand,https://globalaiindex.org/rankings/,2026,1 missing
+AI Talent Pillar Score,HARNESS · AI,68,3,Ecuador; Guatemala; Kazakhstan,https://observer.co.uk/data/global-ai,2025,3 missing
+AI tech cycle trade exposure (% of GDP),HARNESS · AI,61,10,Algeria; Bangladesh; Costa Rica; Greece; Italy; New Zealand; Russian Federation; Rwanda; Singapore; Sri Lanka,"IMF WEO October 2026, Figure 1.1",2025,10 missing
+Consumer Spend on Mobile Apps (millions USD),HARNESS · Apps and platform,55,16,,,2026,carried forward from 2026; 16 missing
+Development: Open Source models score,HARNESS · AI,68,3,Ecuador; Guatemala; Kazakhstan,https://observer.co.uk/data/global-ai,2025,3 missing
+Digitally delivered services (imports),HARNESS · Real Economy,71,0,,,not recorded,vintage not recorded
+Employment: ICT sector (thousands),HARNESS · Real Economy,55,16,,ILOSTAT https://rshiny.ilo.org/dataexplorer52/?lang=en&segment=indicator&id=EMP_TEMP_ECO_OCU_NB_A&channel=ilostat,2025,16 missing
+Fixed-broadband Internet traffic (EB),HARNESS · Data Intensity,53,18,,https://datahub.itu.int/query/?i=13067&y=2024-2026,2025,18 missing
+ICT Goods exports,HARNESS · Real Economy,62,9,Algeria; Bangladesh; Ethiopia; Iraq; Qatar; Russian Federation; Ukraine; United Arab Emirates; Viet Nam,,not recorded,vintage not recorded; 9 missing
+ICT Goods imports,HARNESS · Real Economy,62,9,Algeria; Bangladesh; Ethiopia; Iraq; Qatar; Russian Federation; Ukraine; United Arab Emirates; Viet Nam,,not recorded,vintage not recorded; 9 missing
+Mobile broadband internet traffic (EB),HARNESS · Data Intensity,64,7,Finland; Japan; Norway; Saudi Arabia; Sweden; Türkiye; Ukraine,ITU,2025,7 missing
+Number of e-commerce users,HARNESS · Apps and platform,71,0,,,not recorded,vintage not recorded
+Number of internet users (16-64 years) using social media for work related activities,HARNESS · Apps and platform,51,20,,,not recorded,vintage not recorded; 20 missing
+Number of users of digital food delivery platforms (millions),HARNESS · Apps and platform,71,0,,Statista https://www.statista.com/outlook/emo/online-food-delivery/argentina/#buyers,2026,
+Number of users of digital health applications,HARNESS · Apps and platform,71,0,,,not recorded,vintage not recorded
+Number of video on demand users,HARNESS · Apps and platform,71,0,,,not recorded,vintage not recorded
+Online Services Index,HARNESS · Apps and platform,71,0,,UN E-Gov Survey,2026,
+Open Data Score,HARNESS · AI,71,0,,https://odin.opendatawatch.com/,2024,carried forward from 2026
+Total digitally delivered services (million USD),HARNESS · Real Economy,71,0,,,not recorded,vintage not recorded
+Users of Digital Payments (in millions),HARNESS · Fintech,71,0,,https://www.statista.com/outlook/fmo/payments/digital-payments/united-states/#users,2026,
+Value of digital payment transactions (millions of dollars),HARNESS · Fintech,71,0,,https://www.statista.com/outlook/fmo/payments/digital-payments/custom?token=GPDERN4Djs5zfYirtCD_a_106wfYznEzVh3UsU4q0qu5O_F0Eac3Fgdvn1jRt7QPsuOcD9NXEfBER35RkbcgcQUwE-7EmfLtuP6MI2k2eKU=&currency=USD/#transaction-value,2026,
+AI commercial,INNOVATE · AI,68,3,Ecuador; Guatemala; Kazakhstan,Tortoise,not recorded,vintage not recorded; 3 missing
+AI Innovation - Research,INNOVATE · AI,68,3,Ecuador; Guatemala; Kazakhstan,Tortoise,not recorded,vintage not recorded; 3 missing
+AI Research and Development- score,INNOVATE · AI,34,37,,Vibrancy Index,2026,carried forward from 2026; 37 missing
+AR/ VR revenues (millions of USD),INNOVATE · Other Emerging Technology,52,19,,Statista,not recorded,vintage not recorded; 19 missing
+Consumer and Industrial IoT revenues (millions of USD),INNOVATE · Other Emerging Technology,71,0,,Statista,not recorded,vintage not recorded
+Crypto Index Score,INNOVATE · Other Emerging Technology,71,0,,Chainalysis,not recorded,vintage not recorded
+DeFi revenue (millions of USD),INNOVATE · Other Emerging Technology,65,6,Austria; Chile; Denmark; Germany; Portugal; Viet Nam,Statista,not recorded,vintage not recorded; 6 missing
+Drones revenue (millions of USD),INNOVATE · Other Emerging Technology,70,1,Ukraine,Statista,not recorded,vintage not recorded; 1 missing
+Metaverse revenue (millions of USD),INNOVATE · Other Emerging Technology,57,14,,Statista,not recorded,vintage not recorded; 14 missing
+Newly Funded AI Companies,INNOVATE · AI,32,39,,Vibrancy Index,2026,carried forward from 2026; 39 missing
+Number of Start-ups,INNOVATE · Investments and Startups,0,71,,Traxcn,not recorded,vintage not recorded; no values
+Robotics revenue (millions of USD),INNOVATE · Other Emerging Technology,69,2,Chile; Iraq,Statista,not recorded,vintage not recorded; 2 missing
+Total AI Private Investment in Millions,INNOVATE · AI,70,1,Algeria,"Old Source: Vibrancy Index, New source: OWID from CSET (US BLS)",not recorded,vintage not recorded; 1 missing
+Total funding till date of Startups having their Head Quarters or atleast one office location in India (Millions of USD),INNOVATE · Investments and Startups,71,0,,Traxcn,not recorded,vintage not recorded
+Valuation of Unicorns (Millions of USD),INNOVATE · Investments and Startups,70,1,Iraq,"Old source: World Population Review, New source: WIPO",not recorded,vintage not recorded; 1 missing
+Cybersecurity revenue (Mn USD),PROTECT · Preparedness,71,0,,,2026,
+NCSI Index Score,PROTECT · Preparedness,66,5,Israel; Russian Federation; Sri Lanka; Thailand; Viet Nam,,not recorded,vintage not recorded; 5 missing
+Number of Secure servers,PROTECT · Preparedness,71,0,,,2024,carried forward from 2026
+Public trust score,PROTECT · AI,63,8,Costa Rica; Dominican Republic; Ecuador; Guatemala; Kazakhstan; Kuwait; United States of America; Uzbekistan,,2026,"sheet year field reads ""unable to open site, 'internal error' message""; carried forward from 2026; 8 missing"
+Ransomware attacks 30 day average,PROTECT · Risk of Attack,70,1,United States of America,,2026,1 missing
+Ransomware victims,PROTECT · Risk of Attack,69,2,Rwanda; Singapore,,2026,2 missing
+Responsible AI - Conference Submissions on RAI Topics (Total),PROTECT · AI,28,43,,,2026,carried forward from 2026; 43 missing
+Safety and security,PROTECT · AI,71,0,,,2025,carried forward from 2026
+Total number of email leaks (Quarterly average) (2022 Q3 - 2025 Q3),PROTECT · Risk of Attack,71,0,,,2023,
+AAL by Climate (Million USD) for the Telecom Sector- Existing Climate,SUSTAINABILITY · Sustainability,71,0,,,2026,carried forward from 2026
+Data-centre water-stress exposure (0-100),SUSTAINABILITY · Sustainability,65,6,Algeria; Ethiopia; Iraq; Kuwait; Morocco; Sri Lanka,,not recorded,vintage not recorded; 6 missing
+E-waste generated (million kg),SUSTAINABILITY · Sustainability,71,0,,,2026,carried forward from 2026
+Number of energy and digital startups,SUSTAINABILITY · Sustainability,0,71,,,not recorded,vintage not recorded; no values
+Patents filed (2000-2024) in Smart Grids,SUSTAINABILITY · Sustainability,0,71,,,not recorded,vintage not recorded; no values
+Total renewable energy production (GWh),SUSTAINABILITY · Sustainability,71,0,,,2026,carried forward from 2026
+VC investments in AI and environmental sustainability by country (USD million),SUSTAINABILITY · Sustainability,35,36,,,not recorded,vintage not recorded; 36 missing
+AI Infrastructure,not in framework,0,71,,,not recorded,vintage not recorded; no values; outside the CHIPS framework
+Apps and Platforms,not in framework,0,71,,,not recorded,vintage not recorded; no values; outside the CHIPS framework
+Availability zones hosting high AI capability (Tier 1) GPUs,not in framework,38,33,,https://oecd.ai/en/data?selectedArea=ai-compute&selectedVisualization=gpu-availability-by-country-and-ai-capability,2027,33 missing; outside the CHIPS framework
+Compute Capacity (Rmax) in Millions,not in framework,0,71,,,not recorded,vintage not recorded; no values; outside the CHIPS framework
+E-waste generated (kg per internet user) - calculated as total divided by internet users,not in framework,71,0,,,not recorded,vintage not recorded; outside the CHIPS framework
+Patents filed (2000-2024) in Information/Communication Technologies for Electromobility,not in framework,0,71,,,not recorded,vintage not recorded; no values; outside the CHIPS framework
+Relative AI Skill Penetration,not in framework,0,71,,,not recorded,vintage not recorded; no values; outside the CHIPS framework
+Share of total electricity generated that is renewable,not in framework,0,71,,,not recorded,vintage not recorded; no values; outside the CHIPS framework

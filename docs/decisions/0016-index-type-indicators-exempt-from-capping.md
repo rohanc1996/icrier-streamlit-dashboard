@@ -1,4 +1,4 @@
-# 0002 — Index-type indicators are exempt from percentile capping
+# 0016 — Index-type indicators are exempt from percentile capping
 
 - **Date:** 2026-11-25
 - **Status:** proposed
