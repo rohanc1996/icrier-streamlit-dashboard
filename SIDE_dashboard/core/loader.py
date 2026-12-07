@@ -174,6 +174,13 @@ RELATIVE_TO_CANONICAL = {
     "Share of population using the internet": "Number of Internet Users (absolute numbers)",
     "Share of population using smartphones": "Number of smartphone users (million)",
     "Newly Funded AI Companies per 1,000 LLCs": "Newly Funded AI Companies",
+    # 2027 Relative columns that were missing or empty after the first build
+    # (docs/decisions/0014).  Drones is a per-capita proxy and social media was
+    # restated as a share of social-media users (ADR 0012), so both headers
+    # state their base; they still resolve to the original leaf.
+    "Digitally delivered services (imports, million USD) as percent of GDP": "Digitally delivered services (imports)",
+    "Drones revenue per capita (USD)": "Drones revenue (millions of USD)",
+    "% of social media users aged 16+ using social media for work-related activities": "Number of internet users (16-64 years) using social media for work related activities",
 }
 # Relative-file columns that are metadata or duplicate variants, never indicators.
 RELATIVE_DROP = {"BLOC"}

@@ -27,6 +27,17 @@ per-internet-user base, matching the other technology-revenue columns. Those
 two headers are renamed here; the 2026 file keeps its smartphone denominator
 (docs/decisions/0011).
 
+Five columns added after the first 2027 build closed the leaves the Relative
+file had left empty or missing (docs/decisions/0014): digitally delivered
+services imports as % of GDP, AI Human Capital, AI tech-cycle trade exposure,
+drones revenue per capita and the social-media-for-work share.  Drones is a
+documented proxy marked ``proxy=True``: its 2026 denominator is not
+reproducible from the files we hold, so the back-test reports a rank
+correlation rather than a level error.  Social media is carried as published
+because the 2027 source already states a share, on a different base from 2026.
+Start-ups per 1,000 LLCs stays empty — the registered-company denominator is
+not in the repo.
+
 Run:  python scripts/build_relative_2027.py --dry-run
       python scripts/build_relative_2027.py
 """
@@ -77,6 +88,15 @@ RENAMES = {
     "Number of Start-ups per limited liability company": (
         "Number of Start-ups per 1,000 LLCs"
     ),
+    # 2027 proxy denominator (docs/decisions/0014).  The value is no longer per
+    # capita of the same numerator, so the header says what it is.
+    "Drones revenue (millions of USD)": "Drones revenue per capita (USD)",
+    # The 2027 Absolute file states this column as a percent of social-media
+    # users aged 16+ (ADR 0012); 2026 held a count of internet users aged 16-64.
+    # It is already an intensity, so it is carried as published.
+    "% of internet users (16-64 years) using social media for work related activities": (
+        "% of social media users aged 16+ using social media for work-related activities"
+    ),
     "Number of AI users": "% of population using AI",
     "Total AI Private Investment in Millions": "AI private investment (% of GDP)",
     "Consumer Spend per internet user on Mobile Apps (millions USD)  PPP per internet user": (
@@ -103,6 +123,13 @@ class Spec:
     ppp: bool = False
     copy: bool = False
     backtest_scale: float = 1.0
+    # Denominator that does not match the 2026 column's own base: the level
+    # breaks by construction, so the back-test reports rank agreement instead
+    # of a percentage error (docs/decisions/0014).
+    proxy: bool = False
+    # False when the 2026 column measured something else and no comparison is
+    # meaningful (docs/decisions/0014).
+    backtest: bool = True
 
 
 # Denominator keys resolved against data/denominators.csv.
@@ -204,6 +231,17 @@ SPECS: tuple[Spec, ...] = (
         "iu",
         1e8,
     ),
+    # HARNESS · Apps and platforms.  The 2027 source is already a percentage --
+    # of social-media users aged 16+, not of internet users (ADR 0012) -- so it
+    # is carried unchanged.  That base differs from the 2026 column's (a count
+    # of 16-64 internet users), so there is nothing to back-test and levels are
+    # not comparable across editions (docs/decisions/0014).
+    Spec(
+        "% of internet users (16-64 years) using social media for work related activities",
+        "Number of internet users (16-64 years) using social media for work related activities",
+        copy=True,
+        backtest=False,
+    ),
     # HARNESS · Data Intensity: annual GB per subscription.
     Spec(
         "Fixed-broadband Internet traffic per subscriber (GB)",
@@ -247,6 +285,14 @@ SPECS: tuple[Spec, ...] = (
     Spec(
         "ICT Goods exports (% of GDP)",
         "ICT Goods exports",
+        "gdp",
+        1e8,
+    ),
+    # HARNESS · Real Economy.  Same scale as the ICT Goods pair: the source is
+    # million USD, so 1e6 (to USD) x 100 (to percent).
+    Spec(
+        "Digitally delivered services (imports, million USD) as percent of GDP",
+        "Digitally delivered services (imports)",
         "gdp",
         1e8,
     ),
@@ -298,6 +344,17 @@ SPECS: tuple[Spec, ...] = (
         1e6,
         ppp=True,
     ),
+    # Drones revenue is sourced in million USD.  The 2026 Relative column's
+    # implied denominator swings between 0.13 and 0.82 x population from one
+    # country to the next, so it is not a per-capita view of the same numerator;
+    # 2027 derives per capita and, again, order holds (2026 rank rho 0.96).
+    Spec(
+        "Drones revenue (millions of USD)",
+        "Drones revenue (millions of USD)",
+        "pop",
+        1e6,
+        proxy=True,
+    ),
     Spec("Crypto Index Score", "Crypto Index Score", copy=True),
     # PROTECT
     Spec(
@@ -340,6 +397,15 @@ SPECS: tuple[Spec, ...] = (
         copy=True,
     ),
     Spec("AI Talent Pillar Score", "AI Talent Pillar Score", copy=True),
+    # Both are already normalised in the Absolute file: a 0-100 index and a
+    # percent-of-GDP share, so the Relative run carries them unchanged, like
+    # NCSI and the Online Services Index (docs/decisions/0014).
+    Spec("AI Human Capital", "AI Human Capital", copy=True),
+    Spec(
+        "AI tech cycle trade exposure (% of GDP)",
+        "AI tech cycle trade exposure (% of GDP)",
+        copy=True,
+    ),
     Spec(
         "Total AI Private Investment in Millions",
         "Total AI Private Investment in Millions",
@@ -470,8 +536,13 @@ def compute(spec: Spec, country: str, absolute, denominators, ppp, abs_scale: fl
     return value
 
 
-def backtest() -> list[tuple[str, int, float]]:
-    """Recompute the 2026 series with the same recipes and report the gap."""
+def backtest() -> list[tuple[str, int, float, float | None]]:
+    """Recompute the 2026 series with the same recipes and report the gap.
+
+    Proxy specs are compared on rank correlation because their denominator
+    differs from the 2026 column's by construction; a percentage error there
+    measures the base change, not a mistake.
+    """
     import pandas as pd
 
     abs26 = load_app_data(ROOT / "data" / "SIDE 2026 - Absolute.csv").numeric_df.set_index("Country")
@@ -480,12 +551,15 @@ def backtest() -> list[tuple[str, int, float]]:
     denominators = build_denominators(den26)
     ppp = den26["PPP_factor_2025"].astype(float)
 
-    rows: list[tuple[str, int, float]] = []
+    rows: list[tuple[str, int, float, float | None]] = []
     for spec in SPECS:
+        if not spec.backtest:
+            continue
         canonical = RELATIVE_TO_CANONICAL.get(spec.header, spec.header)
         if canonical not in rel26.columns:
             continue
         errors: list[float] = []
+        pairs: list[tuple[float, float]] = []
         for country in abs26.index:
             if country not in den26.index:
                 continue
@@ -501,9 +575,16 @@ def backtest() -> list[tuple[str, int, float]]:
             if value is None or pd.isna(actual) or actual == 0:
                 continue
             errors.append(abs(value - actual) / abs(actual))
-        if errors:
-            errors.sort()
-            rows.append((spec.header, len(errors), errors[len(errors) // 2]))
+            pairs.append((value, float(actual)))
+        if not errors:
+            continue
+        errors.sort()
+        rho: float | None = None
+        if spec.proxy and len(pairs) > 2:
+            computed = pd.Series([p[0] for p in pairs]).rank()
+            published = pd.Series([p[1] for p in pairs]).rank()
+            rho = float(computed.corr(published))
+        rows.append((spec.header, len(errors), errors[len(errors) // 2], rho))
     return rows
 
 
@@ -523,7 +604,7 @@ def main() -> int:
     denominators = build_denominators(den)
     ppp = den["PPP_factor_2025"].astype(float)
 
-    assert len(SPECS) == 50, f"expected 50 columns to write, got {len(SPECS)}"
+    assert len(SPECS) == 55, f"expected 55 columns to write, got {len(SPECS)}"
     for spec in SPECS:
         assert spec.absolute_column in absolute.columns, (
             f"Absolute column missing: {spec.absolute_column!r}"
@@ -541,9 +622,14 @@ def main() -> int:
         )
 
     print("2026 back-test (same recipes, 2025 denominator table):")
-    for header, count, median in sorted(backtest(), key=lambda r: -r[2]):
-        flag = "  <-- check" if median > 0.20 else ""
-        print(f"  n={count:>2}  median {median * 100:5.1f}%  {header[:62]}{flag}")
+    rows_bt = backtest()
+    rows_bt.sort(key=lambda r: (1 - r[3]) if r[3] is not None else r[2], reverse=True)
+    for header, count, median, rho in rows_bt:
+        if rho is not None:
+            print(f"  n={count:>2}  rank rho {rho:5.3f}  {header[:62]} (proxy)")
+        else:
+            flag = "  <-- check" if median > 0.20 else ""
+            print(f"  n={count:>2}  median {median * 100:5.1f}%  {header[:62]}{flag}")
 
     rows = list(csv.reader(RELATIVE.open(newline="", encoding="utf-8-sig")))
     header = rows[0]

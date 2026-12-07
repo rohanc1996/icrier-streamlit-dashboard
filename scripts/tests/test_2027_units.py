@@ -164,6 +164,31 @@ def main() -> int:
         r["Newly Funded AI Companies"].dropna().between(0, 1).all(),
     )
 
+    # Columns added to close the Relative gaps (docs/decisions/0014).
+    check(
+        "relative imports is percent of GDP",
+        r["Digitally delivered services (imports)"].dropna().between(0, 100).all(),
+    )
+    check(
+        "relative AI human capital is a 0-100 index",
+        r["AI Human Capital"].dropna().between(0, 100).all(),
+    )
+    check(
+        "relative tech cycle exposure is a percent of GDP",
+        r["AI tech cycle trade exposure (% of GDP)"].dropna().between(-5, 10).all(),
+    )
+    check(
+        "relative drones is USD per capita, not million USD",
+        r["Drones revenue (millions of USD)"].dropna().between(0, 20).all(),
+    )
+    check(
+        "relative social media for work is a share",
+        r[
+            "Number of internet users (16-64 years) using social media for work "
+            "related activities"
+        ].dropna().between(0, 100).all(),
+    )
+
     failed = [c for c in checks if not c[1]]
     for name, ok, detail in checks:
         print(("PASS" if ok else "FAIL"), name, detail)
