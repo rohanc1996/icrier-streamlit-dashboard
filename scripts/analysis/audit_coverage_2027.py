@@ -254,15 +254,22 @@ def findings(results: dict[str, dict]) -> str:
         for row in results["absolute"]["rows"]
         if row["framework"] and row["vintage"] == "not recorded"
     ]
-    by_pillar: dict[str, int] = {}
+    undated_by: dict[str, int] = {}
+    total_by: dict[str, int] = {}
+    for row in results["absolute"]["rows"]:
+        if not row["framework"]:
+            continue
+        total_by[row["pillar"]] = total_by.get(row["pillar"], 0) + 1
     for row in undated:
-        by_pillar[row["pillar"]] = by_pillar.get(row["pillar"], 0) + 1
-    counts = ", ".join(f"{pillar} {count}" for pillar, count in sorted(by_pillar.items()))
+        undated_by[row["pillar"]] = undated_by.get(row["pillar"], 0) + 1
+    counts = ", ".join(
+        f"{pillar} {count}/{total_by[pillar]}" for pillar, count in sorted(undated_by.items())
+    )
     lines.append(
         f"{len(undated)} of the 65 framework indicators carry no usable year in the "
-        f"pillar sheets ({counts}). INNOVATE's sheet has no `Year` column at all and "
-        "SUSTAINABILITY's is empty, so absence here is a property of the working "
-        "sheets, not necessarily of the data. Full list in the CSV."
+        f"pillar sheets ({counts}). INNOVATE's sheet has no `Year` column at all, and "
+        "SUSTAINABILITY records only the VC year, so absence here is a property of the "
+        "working sheets, not necessarily of the data. Full list in the CSV."
     )
     lines.append("")
 
@@ -291,10 +298,12 @@ def threat_lines(results: dict[str, dict]) -> list[str]:
     vc = abs_rows.get("VC investments in AI and environmental sustainability by country (USD million)")
     if vc:
         threats.append(
-            f"**VC investment** scores only {vc['present']}/71 and has no vintage recorded. "
-            "ADR 0013 records that the series is not a refresh of 2026 (the ratio ranges "
-            "0.01x to 292x on overlapping countries), so the source definition and year "
-            "need confirming before publication."
+            f"**VC investment** scores only {vc['present']}/71 (vintage {vc['vintage']}) "
+            "and the largest VC markets, including the United States and China, are "
+            "absent. ADR 0013 records that the 2026 edition carries 2024/2025 data, so "
+            "the 0.01x-292x ratio on overlapping countries mixes a real year-on-year move "
+            "with a change in coverage. The source definition still needs confirming "
+            "before publication."
         )
 
     sparse = sorted(

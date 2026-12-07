@@ -62,6 +62,14 @@ and the two investigation `findings.md` files.
   *Sources: `mismatch-investigation-between-published-report-and-raw-data.md:161-162`;
   `relative min-max values mismatch re-analysis (ransomware fix)/findings.md:68-69`.*
 
+- **VC investments in AI and environmental sustainability — vintage:** the 2026
+  edition's values are **2024/2025 data**, while the 2027 edition carries **2026
+  data**. The two editions are different vintages, so the series should not be
+  read as a year-on-year trend and its levels are not comparable across the two
+  reports. The 2027 year in
+  `data/2027 pillar-wise/SIDE 2027 Absolute - Sustain.csv`; see
+  `docs/decisions/0013-sustain-2027.md`.
+
 ## Appendix: Dashboard-only fixes (not published-report errors)
 
 These were corrected in the dashboard/repository and are recorded here for audit
