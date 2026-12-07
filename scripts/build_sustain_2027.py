@@ -23,6 +23,11 @@ The remaining SUSTAIN extract columns (energy startups, smart-grid patents,
 AAL) are empty in the source and are deliberately left alone, as is the
 mis-scaled ``Net electricity production from Renewables`` column.
 
+The source extract (``data/Absolute-sustain.csv``) is no longer in the
+repository, so this script cannot be re-run against 2027; it is kept for the
+record.  The three series now live in the combined file and in the pillar-wise
+sheet, which ``scripts/sync_pillar_from_absolute.py`` keeps in step.
+
 Run:
     ./.venv/bin/python scripts/build_sustain_2027.py --dry-run
     ./.venv/bin/python scripts/build_sustain_2027.py
