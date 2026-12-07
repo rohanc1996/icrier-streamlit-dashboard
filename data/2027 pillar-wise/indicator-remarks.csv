@@ -1,0 +1,47 @@
+Pillar,Sub -Pillar,#,Indicator,Remarks
+CONNECT,,1,Price of mobile data and voice basket (HC) PPP,"2026 not released by ITU yet, but they might by the end of the year"
+CONNECT,,2,Price of mobile data and voice basket (LC) PPP,2026 not released by ITU yet
+CONNECT,,3,Price of cheapest smartphone in USD PPP,"2025 and 2026 raw data not published by GDIP, so we re-use SIDE 2026 data"
+CONNECT,,4,"Fixed (broadband) internet price, USD PPP",2026 not released by ITU yet
+CONNECT,,5,Median Mobile Download Speeds (Mbps),"Dated September 2026, can update early next year."
+CONNECT,,6,Median Fixed Broadband Download Speeds (Mbps),"Dated September 2026, can update early next year."
+CONNECT,,7,Number of internet users,average of the Statista 2026 count and the Findex 2024 rate applied to the UNDESA 2025 total population
+CONNECT,,8,Mobile cellular subscriptions,2026 not released by ITU yet
+CONNECT,,9,Population covered by LTE,2026 not released by ITU yet; we can also upgrade to 5G population cover here
+CONNECT,,10,Number of smart phone users,"Running into a problem with the statista estimate that we combine with findex (number of smartphones, and number of users of shared smartphone) data and then scale with UNDESA 15+ population counts. The statista estimates are too high, so our method leads to >100% values in many cases"
+CONNECT,,,Number of AI users,"Q2 2026; microsoft calculates the percentages using working-age population numbers from the world-bank, so we do the same now. The mistake in SIDE 2026 is added to the list of corrections we'll disclose later."
+CONNECT,,,Compute capacity (Govt readiness),Oxford publishes 2026 in Jan 2027
+CONNECT,,,AI Infrastructure (Tortoise),Published under the Observer (acquired by Tortoise media in 2025).
+HARNESS,Apps and platforms (merge the fintech indicators here only if the public sector wage indicator doesnt work),11,Social media for work-related activities (% of social media users aged 16+),"data reportral gives relative values, 20 missing"
+HARNESS,,13,Number of users of digital health applications (millions),"Check why the numbers are so different ?- data used for 2025 is not correctly documented, checked for 2024 numbers they fit the current statista data used for 2026"
+HARNESS,,14,E-commerce users ( million),"Updated Oct 2026, 54 countries show a decline if we carry forward 2025 values from SIDE 2026 however on statista they show an increase (probably because values were updated for 2025 later and and they put most recent values for 2026? Eg : mexico)"
+HARNESS,,15,Consumer Spend on Mobile Apps (thousands USD),kept the same as last year because datareportal 2027 Global Overview Report does not contain this country-level indicator
+HARNESS,,16,Video On Demand Users ( millions),Updated Sep 2026
+HARNESS,Data Intensity,18,Total monthly fixed broadband internet traffic (EB),53 countries available for year 2025
+HARNESS,,19,Total monthly mobile broadband internet traffic (EB),59 countries available for year 2025
+HARNESS,,20,Value of digital transactions in million dollars,"Updated Jun 2026, However the difference in values is quite high compared to last year data which does not match. Similar issue for this indicator occurred when data was collected for SIDE 2026 as well"
+HARNESS,,21,Users of Digital Payments (in millions),Updated Jun 2026
+HARNESS,Real Economy,22,"Digitally delivered services (imports, Million USD)",Updated July 2026
+HARNESS,,23,"Digitally delivered services (exports, Million USD)","Updated July 2026, checked against dowloaded file for SIDE 2026 data, the 2025 values have been updated by WTO"
+HARNESS,,26,Information & Communications sector employment (thousands),"The 2025 values have been updated, the values marked in orange are of 2024. This is employment in the information and communications sector (ISIC-Rev.4) not ICT - there is a significant overlap but this includes publishing and broadcasting and excludes the manufacturing and repair ones."
+HARNESS,AI,,Open Data score,"Same as last years, no updates"
+HARNESS,,,AI Human Capital,Tortoise has scores for human capital
+HARNESS,,,AI Talent Pillar,Observer / Tortoise
+HARNESS,,,Availability zones hosting high AI capability (Tier 1) GPUs,New
+HARNESS,,,AI tech cycle trade exposure ( % of GDP),New (61/71)
+INNOVATE,Investments and Startups,23,No. of start -ups,"No filter used. All the firms in Tracxn are used, assuming that all VC funding is towards high growth firms (i.e. startups and scaleups)"
+INNOVATE,,24,Total Unicorn Valuation in,New alternate source found. Percent values are not too different from last years so should be fine to use.
+INNOVATE,,25,Total funding till date of Startups,"No filter used. All the firms in Tracxn are used, assuming that all VC funding is towards high growth firms (i.e. startups and scaleups)"
+INNOVATE,,27,AR/VR Revenues in mn $,fix the missing ones here
+INNOVATE,,29,DeFi Revenue in mn $,"added, series changed a lot"
+INNOVATE,,30,Robotics revenue in mn $,"added, series changed a little"
+INNOVATE,,31,Drones revenue  in mn $,will add
+INNOVATE,AI,,Estimated funding raised by privately held AI companies (millions),No Update from Vibrancy but report has few countries. Have added alternate data from OWID
+INNOVATE,,,Newly Funded AI Companies (vibrancy),No Update - look for alternate source
+INNOVATE,,,AI Research and Development- score (vibrancy),No Update
+PROTECT,Preparedness,33,Cybersecurity Revenue in million USD,"Statista estimate, with the most recent update on Aug'26"
+PROTECT,,34,Number of Secure servers,"Kept the same, as data has not been updated"
+PROTECT,Preparedness,,NCSI Index Score,National Cyber Security Index (NCSI)
+PROTECT,Risk of Attack,35,Ransomware attacks 30 day average,30-day weighted average
+PROTECT,,36,Ransomware victims,Updated
+PROTECT,,37,Total number of email leaks,Updated
