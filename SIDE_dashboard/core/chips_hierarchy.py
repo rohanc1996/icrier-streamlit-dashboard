@@ -47,6 +47,8 @@ COLUMN_ALIASES = {
     "Mobile cellular subscriptions": "Mobile Cellular Subscriptions in millions (absolute numbers)",
     "Population covered by LTE": "Population covered by LTE (Absolute numbers)",
     "Number of smart phone users": "Number of smartphone users (million)",
+    # CONNECT · Access, 2027 only (docs/decisions/0021).  Lower is better.
+    "Gender gap in internet use": "Gender gap - Number of women that need to use the internet (or stop using the internet, if negative) to achieve parity in internet penetration rate",
     # CONNECT · AI
     "% of population that are using AI": "Number of AI users",
     "Compute capacity (Govt readiness)": "Compute capacity",
@@ -299,6 +301,7 @@ HIERARCHY = [
 # the baseline framework and scores.
 #
 # 2027 adds (all with the default equal weights inside their group):
+#   - CONNECT · Access        -> Gender gap in internet use
 #   - PROTECT · Preparedness  -> NCSI Index Score (Preparedness becomes equal)
 #   - HARNESS · Apps and platform -> Online Services Index (group becomes equal)
 #   - HARNESS · Real Economy  -> digitally delivered services (imports),
@@ -336,6 +339,14 @@ def _extend_2027(spec: list[dict]) -> list[dict]:
     group defaults to equal weights once the new members are added.
     """
     out = copy.deepcopy(spec)
+
+    # CONNECT · Access gains one indicator: the gender gap in internet use.
+    # It is a shortfall (higher = worse), so the loader inverts it.
+    connect_access = _find_sub_pillar(out, "CONNECT", "Access")
+    connect_access["indicators"] = [
+        (name, None) for name, _ in connect_access["indicators"]
+    ]
+    connect_access["indicators"].append(("Gender gap in internet use", None))
 
     preparedness = _find_sub_pillar(out, "PROTECT", "Preparedness")
     preparedness["indicators"] = [(name, None) for name, _ in preparedness["indicators"]]

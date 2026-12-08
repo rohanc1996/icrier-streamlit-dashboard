@@ -9,6 +9,7 @@ CONNECT,Absolute,,7,Number of internet users,average of the Statista 2026 count 
 CONNECT,Absolute,,8,Mobile cellular subscriptions,2026 not released by ITU yet
 CONNECT,Absolute,,9,Population covered by LTE,2026 not released by ITU yet; we can also upgrade to 5G population cover here
 CONNECT,Absolute,,10,Number of smart phone users,"Running into a problem with the statista estimate that we combine with findex (number of smartphones, and number of users of shared smartphone) data and then scale with UNDESA 15+ population counts. The statista estimates are too high, so our method leads to >100% values in many cases"
+CONNECT,Absolute,,11,Number of women needed to reach gender parity in internet use,"WDI IT.NET.USER.MA.ZS / FE.ZS, latest year 2020-2025 per country; women needed = WPP 2024 female population x (male rate - female rate). Blank before 2020 and where WDI has no gender split (Nigeria, Rwanda, South Africa)."
 CONNECT,Absolute,,,Number of AI users,"Q2 2026; microsoft calculates the percentages using working-age population numbers from the world-bank, so we do the same now. The mistake in SIDE 2026 is added to the list of corrections we'll disclose later."
 CONNECT,Absolute,,,Compute capacity (Govt readiness),Oxford publishes 2026 in Jan 2027
 CONNECT,Absolute,,,AI Infrastructure (Tortoise),Published under the Observer (acquired by Tortoise media in 2025).

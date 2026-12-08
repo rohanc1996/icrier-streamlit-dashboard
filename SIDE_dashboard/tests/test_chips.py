@@ -929,8 +929,8 @@ def test_2027_extension() -> None:
 
     pillars, unresolved = H.resolve_hierarchy(data.numeric_df.columns)
     check("2027 spec has no unresolved names", not unresolved)
-    check("2027 spec adds 8 indicators and retires 1 (65 leaves)",
-          len(H.all_leaves(pillars)) == 65)
+    check("2027 spec adds 9 indicators and retires 1 (66 leaves)",
+          len(H.all_leaves(pillars)) == 66)
 
     def sub(pillar_name, sub_name):
         for pillar in pillars:
@@ -945,6 +945,18 @@ def test_2027_extension() -> None:
     check("NCSI is in PROTECT · Preparedness", "NCSI Index Score" in names)
     check("Preparedness has equal weights",
           np.allclose([leaf.weight for leaf in prep.leaves], 1 / 3))
+
+    access = sub("CONNECT", "Access")
+    access_names = [leaf.name for leaf in access.leaves]
+    check("gender gap is in CONNECT · Access",
+          "Gender gap in internet use" in access_names, str(access_names))
+    check("Access has five equal weights",
+          np.allclose([leaf.weight for leaf in access.leaves], 1 / 5))
+    check("gender gap is inverted (lower is better)",
+          data.higher_is_better.get(
+              "Gender gap - Number of women that need to use the internet "
+              "(or stop using the internet, if negative) to achieve parity in "
+              "internet penetration rate") is False)
 
     apps = sub("HARNESS", "Apps and platform")
     apps_names = [leaf.name for leaf in apps.leaves]

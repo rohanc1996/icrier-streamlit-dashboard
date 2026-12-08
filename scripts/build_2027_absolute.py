@@ -33,6 +33,15 @@ OUT = ROOT / "data" / "SIDE 2027 - Absolute.csv"
 
 MISSING_TOKENS = {"", "-", "--", "N/A", "Not in 2026 table"}
 
+# The 2026 header for this column was damaged by a find-and-replace ("need" ->
+# "neeGenderd") and lost its leading "Gender".  Correct spelling restores the
+# loader's friendly name and its "higher is better = False" flag.
+GENDER_HEADER = (
+    "Gender gap - Number of women that need to use the internet "
+    "(or stop using the internet, if negative) to achieve parity in internet "
+    "penetration rate"
+)
+
 # Short labels used in the pillar files -> canonical country names in the
 # consolidated file.  The other 63 countries are identical in both.
 COUNTRY_MAP = {
@@ -69,6 +78,8 @@ MAPPING: dict[str, dict[str, str | None]] = {
             "Population covered by LTE (Absolute numbers)",
         "Number of smart phone users":
             "Number of smartphone users (million)",
+        "Number of women needed to reach gender parity in internet use":
+            GENDER_HEADER,
         "Number of AI users":
             "Number of AI users",
         "Compute capacity (Govt readiness)":
@@ -198,6 +209,9 @@ MAPPING: dict[str, dict[str, str | None]] = {
 # 2026 headers in ``MAPPING``; these fixes are applied to the output header (and
 # to every mapped target) so the published 2027 labels describe the values.
 HEADER_FIXES: dict[str, str] = {
+    " gap - Number of women that neeGenderd to use the internet "
+    "(or stop using the internet, if negative) to achieve parity in internet "
+    "penetration rate": GENDER_HEADER,
     "Mobile Cellular Subscriptions in millions (absolute numbers)":
         "Mobile Cellular Subscriptions (absolute numbers)",
     "Number of smartphone users (million)":

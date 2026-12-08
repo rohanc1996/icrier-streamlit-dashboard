@@ -199,6 +199,18 @@ SPECS: tuple[Spec, ...] = (
         "pop",
         1,
     ),
+    # CONNECT · Access, 2027.  The Absolute column is a headcount -- women who
+    # would need to start using the internet for the female rate to match the
+    # male rate -- so the comparable form is per 1,000 internet users
+    # (docs/decisions/0021).
+    Spec(
+        "Share of women needed per 1,000 internet users",
+        "Gender gap - Number of women that need to use the internet "
+        "(or stop using the internet, if negative) to achieve parity in internet "
+        "penetration rate",
+        "iu",
+        1000,
+    ),
     # HARNESS · Apps and platforms: % of internet users.
     Spec(
         "Percent of internet users using digital food delivery platforms",
@@ -604,7 +616,7 @@ def main() -> int:
     denominators = build_denominators(den)
     ppp = den["PPP_factor_2025"].astype(float)
 
-    assert len(SPECS) == 55, f"expected 55 columns to write, got {len(SPECS)}"
+    assert len(SPECS) == 56, f"expected 56 columns to write, got {len(SPECS)}"
     for spec in SPECS:
         assert spec.absolute_column in absolute.columns, (
             f"Absolute column missing: {spec.absolute_column!r}"

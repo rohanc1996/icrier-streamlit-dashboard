@@ -121,6 +121,10 @@ RELATIVE_TO_CANONICAL = {
     "Mobile Cellular Subscriptions per 100 population": "Mobile Cellular Subscriptions in millions (absolute numbers)",
     "% of Population covered by LTE": "Population covered by LTE (Absolute numbers)",
     "% of population using smartphones users": "Number of smartphone users (million)",
+    # CONNECT · Access, 2027: the Absolute column is a headcount of women who
+    # would need to start using the internet to reach parity; the Relative
+    # column restates it per 1,000 internet users (docs/decisions/0021).
+    "Share of women needed per 1,000 internet users": "Gender gap - Number of women that need to use the internet (or stop using the internet, if negative) to achieve parity in internet penetration rate",
     "% of internet users (16-64 years) using social media for work related activities": "Number of internet users (16-64 years) using social media for work related activities",
     "Percent of internet users using digital food delivery platforms": "Number of users of digital food delivery platforms (millions)",
     "Percent of internet users using digital health applications": "Number of users of digital health applications",
