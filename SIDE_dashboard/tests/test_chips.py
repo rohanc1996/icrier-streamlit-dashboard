@@ -1077,6 +1077,79 @@ def test_empty_edition_chips() -> None:
         check("empty edition chips column can be rounded", False, str(exc))
 
 
+def test_cross_dataset_pillars() -> None:
+    """The combined view resolves the hierarchy per dataset (ADR 0018)."""
+    print("\nCombined view: per-dataset hierarchy resolution")
+    from core import loader
+
+    for year in ("2026", "2027"):
+        try:
+            paths = loader.sources_for(year)
+        except (FileNotFoundError, KeyError):
+            print(f"  skip {year} (data files not found)")
+            continue
+        if set(paths) != {"Relative", "Absolute"}:
+            print(f"  skip {year} (data files not found)")
+            continue
+
+        abs_data = loader.load_app_data(paths["Absolute"])
+        rel_data = loader.load_app_data(paths["Relative"])
+        abs_pillars, _ = H.resolve_hierarchy(abs_data.numeric_df.columns)
+        rel_pillars, _ = H.resolve_hierarchy(rel_data.numeric_df.columns)
+
+        # The blend zips pillar/child structures, so both sides must be identical.
+        abs_leaves = [(leaf.name, round(leaf.weight, 12)) for leaf in H.all_leaves(abs_pillars)]
+        rel_leaves = [(leaf.name, round(leaf.weight, 12)) for leaf in H.all_leaves(rel_pillars)]
+        check(f"{year}: Relative and Absolute share the same leaves and weights",
+              abs_leaves == rel_leaves)
+
+        # The bug behind ADR 0018: reusing the Absolute-resolved leaves on the
+        # Relative frame must fall back to missing values, never raise.
+        try:
+            chips.chips_table(rel_data, pillars=abs_pillars)
+            check(f"{year}: Absolute-resolved pillars on the Relative frame do not raise", True)
+        except KeyError as exc:  # pragma: no cover - regression detail
+            check(f"{year}: Absolute-resolved pillars on the Relative frame do not raise",
+                  False, f"KeyError({exc})")
+
+        # Absent columns must land as all-missing scores, not borrowed values.
+        score = chips.score_matrix(rel_data, abs_pillars)
+        absent_names = [leaf.name for leaf in H.all_leaves(abs_pillars)
+                        if leaf.column and leaf.column not in rel_data.numeric_df.columns]
+        check(f"{year}: columns absent from the Relative frame score as missing",
+              all(score[name].isna().all() for name in absent_names),
+              f"absent: {absent_names}")
+
+        bad = [leaf.column for leaf in H.all_leaves(rel_pillars)
+               if leaf.column and leaf.column not in rel_data.numeric_df.columns]
+        check(f"{year}: Relative pillars resolve to columns the Relative frame carries",
+              not bad, f"missing: {bad}")
+
+        rel_table = chips.chips_table(rel_data, pillars=rel_pillars)
+        abs_table = chips.chips_table(abs_data, pillars=abs_pillars)
+        check(f"{year}: both base runs score countries",
+              bool(rel_table["chips"].notna().any()) and bool(abs_table["chips"].notna().any()))
+        blended = blend.blended_chips_table(rel_table, abs_table)
+        check(f"{year}: the blend produces scores", bool(blended["chips"].notna().any()))
+
+        if year == "2027":
+            exports = next(leaf for leaf in H.all_leaves(rel_pillars)
+                           if leaf.name == "Digitally delivered services (exports)")
+            check("2027: Relative exports resolves to a Relative column",
+                  exports.column is not None
+                  and exports.column in rel_data.numeric_df.columns,
+                  f"column={exports.column!r}")
+            check("2027: Relative exports carries values",
+                  exports.column is not None
+                  and bool(rel_data.numeric_df[exports.column].notna().any()))
+
+        if year == "2026":
+            lc = next(leaf for leaf in H.all_leaves(rel_pillars)
+                      if leaf.name == "Price of mobile data and voice basket (LC) PPP")
+            check("2026: frozen Relative LC stays unresolved (ADR 0017)",
+                  lc.column is None, f"column={lc.column!r}")
+
+
 # ---------------------------------------------------------------------------
 # Runner
 # ---------------------------------------------------------------------------
@@ -1105,6 +1178,7 @@ def run_all() -> int:
     test_2025_country_names()
     test_2027_extension()
     test_empty_edition_chips()
+    test_cross_dataset_pillars()
     print()
     if FAILURES:
         print(f"{len(FAILURES)} FAILURE(S) of {PASSED + len(FAILURES)} checks: {FAILURES}")

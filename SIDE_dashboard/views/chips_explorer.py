@@ -40,6 +40,22 @@ def _default_country(data) -> str:
     return DEFAULT_COUNTRY if DEFAULT_COUNTRY in data.country_list else data.country_list[0]
 
 
+def _combined_datasets(sources: dict):
+    """Load both base datasets and resolve the CHIPS hierarchy against each.
+
+    The Relative file expresses every indicator under its own headers, and some
+    differ from the Absolute file's (2027 digitally delivered services exports,
+    for example).  Resolving once and reusing those leaves on the other frame
+    would index a column that is not there, so each run gets its own
+    resolution.  See docs/decisions/0018.
+    """
+    rel_data = load_app_data(sources["Relative"])
+    abs_data = load_app_data(sources["Absolute"])
+    rel_pillars, _ = H.resolve_hierarchy(rel_data.numeric_df.columns)
+    abs_pillars, _ = H.resolve_hierarchy(abs_data.numeric_df.columns)
+    return rel_data, rel_pillars, abs_data, abs_pillars
+
+
 def _clicked_country(selection) -> str | None:
     """Pull the clicked country out of a plotly ``on_select`` payload."""
     try:
@@ -99,10 +115,9 @@ def render(data, method=scaling.METHOD_Z, data_file: str | None = None,
              "the Relative run's values.",
     )
     if combined:
-        rel_data = load_app_data(sources["Relative"])
-        abs_data = load_app_data(sources["Absolute"])
-        rel_scores = chips.chips_table(rel_data, pillars=pillars, method=method)
-        abs_scores = chips.chips_table(abs_data, pillars=pillars, method=method)
+        rel_data, rel_pillars, abs_data, abs_pillars = _combined_datasets(sources)
+        rel_scores = chips.chips_table(rel_data, pillars=rel_pillars, method=method)
+        abs_scores = chips.chips_table(abs_data, pillars=abs_pillars, method=method)
         scores = blend.blended_chips_table(rel_scores, abs_scores)
         st.caption("ℹ️ Combined view: **sub-pillar, pillar and CHIPS scores are the "
                    "50/50 mean of the Relative and Absolute runs**; indicators and "
@@ -142,7 +157,7 @@ def render(data, method=scaling.METHOD_Z, data_file: str | None = None,
     elif section == SECTIONS[1]:
         _map_panel(data, scores)
     elif section == SECTIONS[2]:
-        _drilldown(data, scores, pillars, method, combined)
+        _drilldown(data, scores, pillars, method, combined, sources)
     elif section == SECTIONS[3]:
         _missingness(data, scores, pillars, method)
     else:
@@ -215,7 +230,8 @@ def _map_panel(data, scores) -> None:
     st.plotly_chart(fig, key="chips_map", on_select=_on_map_select, selection_mode="points")
 
 
-def _drilldown(data, scores, pillars, method, combined: bool = False) -> None:
+def _drilldown(data, scores, pillars, method, combined: bool = False,
+               sources: dict | None = None) -> None:
     ui.explainer(
         "🔍",
         "Open a country to see every pillar and indicator.",
@@ -229,10 +245,9 @@ def _drilldown(data, scores, pillars, method, combined: bool = False) -> None:
                            index=data.country_list.index(default), key="ch_country")
 
     if combined:
-        rel_data = load_app_data(sources["Relative"])
-        abs_data = load_app_data(sources["Absolute"])
-        res = chips.aggregate_country(rel_data, country, pillars=pillars, method=method)
-        res_abs = chips.aggregate_country(abs_data, country, pillars=pillars, method=method)
+        rel_data, rel_pillars, abs_data, abs_pillars = _combined_datasets(sources)
+        res = chips.aggregate_country(rel_data, country, pillars=rel_pillars, method=method)
+        res_abs = chips.aggregate_country(abs_data, country, pillars=abs_pillars, method=method)
     else:
         res = chips.aggregate_country(data, country, pillars=pillars, method=method)
         res_abs = None
@@ -286,11 +301,12 @@ def _drilldown(data, scores, pillars, method, combined: bool = False) -> None:
                    "HARNESS teal, INNOVATE orange, PROTECT red, SUSTAINABILITY green) shaded by "
                    "score — darker = higher. Grey = no data or dropped by a rule.")
 
-    _whatif_panel(data, pillars, country, res, res_abs, method, combined)
-    _movers_panel(data, pillars, country, res, res_abs, method, combined)
+    _whatif_panel(data, pillars, country, res, res_abs, method, combined, sources)
+    _movers_panel(data, pillars, country, res, res_abs, method, combined, sources)
 
 
-def _whatif_panel(data, pillars, country, res, res_abs, method, combined: bool) -> None:
+def _whatif_panel(data, pillars, country, res, res_abs, method, combined: bool,
+                  sources: dict | None = None) -> None:
     st.markdown("#### What-if: how much does one sub-pillar matter?")
     keys = H.sub_pillar_keys(pillars)
     target = st.selectbox("Sub-pillar to simulate", ["— choose one —"] + keys, key="ch_sim_target")
@@ -327,15 +343,14 @@ def _whatif_panel(data, pillars, country, res, res_abs, method, combined: bool) 
         override = {target: ("present", value)}
 
     if combined:
-        rel_data = load_app_data(sources["Relative"])
-        abs_data = load_app_data(sources["Absolute"])
-        scen_rel = chips.aggregate_country(rel_data, country, pillars=pillars,
+        rel_data, rel_pillars, abs_data, abs_pillars = _combined_datasets(sources)
+        scen_rel = chips.aggregate_country(rel_data, country, pillars=rel_pillars,
                                            override=override, method=method)
-        scen_abs = chips.aggregate_country(abs_data, country, pillars=pillars,
+        scen_abs = chips.aggregate_country(abs_data, country, pillars=abs_pillars,
                                            override=override, method=method)
         new = blend.blended_chips_score(scen_rel, scen_abs)
-        rel_table = chips.chips_table(rel_data, pillars=pillars, override=override, method=method)
-        abs_table = chips.chips_table(abs_data, pillars=pillars, override=override, method=method)
+        rel_table = chips.chips_table(rel_data, pillars=rel_pillars, override=override, method=method)
+        abs_table = chips.chips_table(abs_data, pillars=abs_pillars, override=override, method=method)
         scen_scores = blend.blended_chips_table(rel_table, abs_table)
     else:
         scen = chips.aggregate_country(data, country, pillars=pillars, override=override, method=method)
@@ -361,7 +376,8 @@ def _whatif_panel(data, pillars, country, res, res_abs, method, combined: bool) 
                    "recomputed across all countries under the same scenario.")
 
 
-def _movers_panel(data, pillars, country, res, res_abs, method, combined: bool) -> None:
+def _movers_panel(data, pillars, country, res, res_abs, method, combined: bool,
+                  sources: dict | None = None) -> None:
     with st.expander("📊 Which sub-pillars move this country's score most?"):
         ui.explainer(
             "💡",
@@ -373,15 +389,15 @@ def _movers_panel(data, pillars, country, res, res_abs, method, combined: bool) 
             ),
         )
         actual = (blend.blended_chips_score(res, res_abs) if combined else res.chips.score)
+        if combined:
+            rel_data, rel_pillars, abs_data, abs_pillars = _combined_datasets(sources)
         movers = []
         for key in H.sub_pillar_keys(pillars):
             override = {key: ("absent", None)}
             if combined:
-                rel_data = load_app_data(sources["Relative"])
-                abs_data = load_app_data(sources["Absolute"])
-                r = chips.aggregate_country(rel_data, country, pillars=pillars,
+                r = chips.aggregate_country(rel_data, country, pillars=rel_pillars,
                                             override=override, method=method)
-                ra = chips.aggregate_country(abs_data, country, pillars=pillars,
+                ra = chips.aggregate_country(abs_data, country, pillars=abs_pillars,
                                              override=override, method=method)
                 new = blend.blended_chips_score(r, ra)
             else:

@@ -248,7 +248,11 @@ def score_matrix(
     base = data.numeric_df[["Country"]].copy()
     out = {}
     for leaf in H.all_leaves(pillars):
-        if leaf.column is None:
+        # A leaf resolved against another dataset (the combined view, a saved
+        # custom spec, a later edition's file) may name a column this frame does
+        # not carry.  Treat that as missing, exactly like an unresolved leaf,
+        # instead of raising KeyError.  See docs/decisions/0018.
+        if leaf.column is None or leaf.column not in data.numeric_df.columns:
             out[leaf.name] = np.nan
         else:
             raw = data.numeric_df[leaf.column]
