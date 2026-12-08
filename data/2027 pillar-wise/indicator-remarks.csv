@@ -1,60 +1,81 @@
-Pillar,Sub -Pillar,#,Indicator,Remarks
-CONNECT,,1,Price of mobile data and voice basket (HC) PPP,"2026 not released by ITU yet, but they might by the end of the year"
-CONNECT,,2,Price of mobile data and voice basket (LC) PPP,2026 not released by ITU yet
-CONNECT,,3,Price of cheapest smartphone in USD PPP,"2025 and 2026 raw data not published by GDIP, so we re-use SIDE 2026 data"
-CONNECT,,4,"Fixed (broadband) internet price, USD PPP",2026 not released by ITU yet
-CONNECT,,5,Median Mobile Download Speeds (Mbps),"Dated September 2026, can update early next year."
-CONNECT,,6,Median Fixed Broadband Download Speeds (Mbps),"Dated September 2026, can update early next year."
-CONNECT,,7,Number of internet users,average of the Statista 2026 count and the Findex 2024 rate applied to the UNDESA 2025 total population
-CONNECT,,8,Mobile cellular subscriptions,2026 not released by ITU yet
-CONNECT,,9,Population covered by LTE,2026 not released by ITU yet; we can also upgrade to 5G population cover here
-CONNECT,,10,Number of smart phone users,"Running into a problem with the statista estimate that we combine with findex (number of smartphones, and number of users of shared smartphone) data and then scale with UNDESA 15+ population counts. The statista estimates are too high, so our method leads to >100% values in many cases"
-CONNECT,,,Number of AI users,"Q2 2026; microsoft calculates the percentages using working-age population numbers from the world-bank, so we do the same now. The mistake in SIDE 2026 is added to the list of corrections we'll disclose later."
-CONNECT,,,Compute capacity (Govt readiness),Oxford publishes 2026 in Jan 2027
-CONNECT,,,AI Infrastructure (Tortoise),Published under the Observer (acquired by Tortoise media in 2025).
-HARNESS,Apps and platforms (merge the fintech indicators here only if the public sector wage indicator doesnt work),11,Social media for work-related activities (% of social media users aged 16+),"data reportral gives relative values, 20 missing"
-HARNESS,,13,Number of users of digital health applications (millions),"Check why the numbers are so different ?- data used for 2025 is not correctly documented, checked for 2024 numbers they fit the current statista data used for 2026"
-HARNESS,,14,E-commerce users ( million),"Updated Oct 2026, 54 countries show a decline if we carry forward 2025 values from SIDE 2026 however on statista they show an increase (probably because values were updated for 2025 later and and they put most recent values for 2026? Eg : mexico)"
-HARNESS,,15,Consumer Spend on Mobile Apps (thousands USD),kept the same as last year because datareportal 2027 Global Overview Report does not contain this country-level indicator
-HARNESS,,16,Video On Demand Users ( millions),Updated Sep 2026
-HARNESS,Data Intensity,18,Total monthly fixed broadband internet traffic (EB),53 countries available for year 2025
-HARNESS,,19,Total monthly mobile broadband internet traffic (EB),59 countries available for year 2025
-HARNESS,,20,Value of digital transactions in million dollars,"Updated Jun 2026, However the difference in values is quite high compared to last year data which does not match. Similar issue for this indicator occurred when data was collected for SIDE 2026 as well"
-HARNESS,,21,Users of Digital Payments (in millions),Updated Jun 2026
-HARNESS,Real Economy,22,"Digitally delivered services (imports, Million USD)",Updated July 2026
-HARNESS,,23,"Digitally delivered services (exports, Million USD)","Updated July 2026, checked against dowloaded file for SIDE 2026 data, the 2025 values have been updated by WTO"
-HARNESS,,26,Information & Communications sector employment (thousands),"The 2025 values have been updated, the values marked in orange are of 2024. This is employment in the information and communications sector (ISIC-Rev.4) not ICT - there is a significant overlap but this includes publishing and broadcasting and excludes the manufacturing and repair ones."
-HARNESS,AI,,Open Data score,"Same as last years, no updates"
-HARNESS,,,AI Human Capital,Tortoise has scores for human capital
-HARNESS,,,AI Talent Pillar,Observer / Tortoise
-HARNESS,,,Availability zones hosting high AI capability (Tier 1) GPUs,New
-HARNESS,,,AI tech cycle trade exposure ( % of GDP),New (61/71)
-INNOVATE,Investments and Startups,23,No. of start -ups,"No filter used. All the firms in Tracxn are used, assuming that all VC funding is towards high growth firms (i.e. startups and scaleups)"
-INNOVATE,,24,Total Unicorn Valuation in,New alternate source found. Percent values are not too different from last years so should be fine to use.
-INNOVATE,,25,Total funding till date of Startups,"No filter used. All the firms in Tracxn are used, assuming that all VC funding is towards high growth firms (i.e. startups and scaleups)"
-INNOVATE,,27,AR/VR Revenues in mn $,fix the missing ones here
-INNOVATE,,29,DeFi Revenue in mn $,"added, series changed a lot"
-INNOVATE,,30,Robotics revenue in mn $,"added, series changed a little"
-INNOVATE,,31,Drones revenue  in mn $,will add
-INNOVATE,AI,,Estimated funding raised by privately held AI companies (millions),No Update from Vibrancy but report has few countries. Have added alternate data from OWID
-INNOVATE,,,Newly Funded AI Companies (vibrancy),No Update - look for alternate source
-INNOVATE,,,AI Research and Development- score (vibrancy),No Update
-PROTECT,Preparedness,33,Cybersecurity Revenue in million USD,"Statista estimate, with the most recent update on Aug'26"
-PROTECT,,34,Number of Secure servers,"Kept the same, as data has not been updated"
-PROTECT,Preparedness,,NCSI Index Score,National Cyber Security Index (NCSI)
-PROTECT,Risk of Attack,35,Ransomware attacks 30 day average,30-day weighted average
-PROTECT,,36,Ransomware victims,Updated
-PROTECT,,37,Total number of email leaks,Updated
-CONNECT,,,Price of mobile data and voice basket (HC)  (% of GNI PC),"PPP$ price as % of monthly GNI per capita (GNI 2025, PPP); derived from the absolute series (x1200 / GNI PPP)."
-CONNECT,,,Price of mobile data and voice basket (LC)  (% of GNI PC),"PPP$ price as % of monthly GNI per capita (GNI 2025, PPP); derived from the absolute series (x1200 / GNI PPP)."
-CONNECT,,,Price of cheapest smartphone (% of GNI per capita),"PPP$ price as % of annual GNI per capita (GNI 2025, PPP); 12x the monthly basis."
-CONNECT,,,Price of fixed broadband internet (% of GNI),"PPP$ price as % of monthly GNI per capita (GNI 2025, PPP); derived from the absolute series."
-CONNECT,,,Median Mobile Download Speeds (Mbps),Carried unchanged from Absolute (Mbps).
-CONNECT,,,Median Fixed Broadband Download Speed (Mbps),Carried unchanged from Absolute (Mbps).
-CONNECT,,,Share of population using the internet,"Share of population using the internet, stored as a fraction 0-1 (population 2025)."
-CONNECT,,,Mobile Cellular Subscriptions per 100 population,Subscriptions per 100 population (population 2025).
-CONNECT,,,% of Population covered by LTE,% of population covered by LTE (population 2025).
-CONNECT,,,Share of population using smartphones,"Share of population using smartphones, stored as a fraction 0-1 (population 2025)."
-CONNECT,,,% of population using AI,% of population using AI; working-age population base per Microsoft.
-CONNECT,,,Compute capacity,Carried unchanged from Absolute (govt readiness index).
-CONNECT,,,AI Infrastructure.1,Carried unchanged from Absolute (Tortoise relative index).
+Pillar,Dataset,Sub -Pillar,#,Indicator,Remarks
+CONNECT,Absolute,,1,Price of mobile data and voice basket (HC) PPP,"2026 not released by ITU yet, but they might by the end of the year"
+CONNECT,Absolute,,2,Price of mobile data and voice basket (LC) PPP,2026 not released by ITU yet
+CONNECT,Absolute,,3,Price of cheapest smartphone in USD PPP,"2025 and 2026 raw data not published by GDIP, so we re-use SIDE 2026 data"
+CONNECT,Absolute,,4,"Fixed (broadband) internet price, USD PPP",2026 not released by ITU yet
+CONNECT,Absolute,,5,Median Mobile Download Speeds (Mbps),"Dated September 2026, can update early next year."
+CONNECT,Absolute,,6,Median Fixed Broadband Download Speeds (Mbps),"Dated September 2026, can update early next year."
+CONNECT,Absolute,,7,Number of internet users,average of the Statista 2026 count and the Findex 2024 rate applied to the UNDESA 2025 total population
+CONNECT,Absolute,,8,Mobile cellular subscriptions,2026 not released by ITU yet
+CONNECT,Absolute,,9,Population covered by LTE,2026 not released by ITU yet; we can also upgrade to 5G population cover here
+CONNECT,Absolute,,10,Number of smart phone users,"Running into a problem with the statista estimate that we combine with findex (number of smartphones, and number of users of shared smartphone) data and then scale with UNDESA 15+ population counts. The statista estimates are too high, so our method leads to >100% values in many cases"
+CONNECT,Absolute,,,Number of AI users,"Q2 2026; microsoft calculates the percentages using working-age population numbers from the world-bank, so we do the same now. The mistake in SIDE 2026 is added to the list of corrections we'll disclose later."
+CONNECT,Absolute,,,Compute capacity (Govt readiness),Oxford publishes 2026 in Jan 2027
+CONNECT,Absolute,,,AI Infrastructure (Tortoise),Published under the Observer (acquired by Tortoise media in 2025).
+HARNESS,Absolute,Apps and platforms (merge the fintech indicators here only if the public sector wage indicator doesnt work),11,Social media for work-related activities (% of social media users aged 16+),"data reportral gives relative values, 20 missing"
+HARNESS,Absolute,,13,Number of users of digital health applications (millions),"Check why the numbers are so different ?- data used for 2025 is not correctly documented, checked for 2024 numbers they fit the current statista data used for 2026"
+HARNESS,Absolute,,14,E-commerce users ( million),"Updated Oct 2026, 54 countries show a decline if we carry forward 2025 values from SIDE 2026 however on statista they show an increase (probably because values were updated for 2025 later and and they put most recent values for 2026? Eg : mexico)"
+HARNESS,Absolute,,15,Consumer Spend on Mobile Apps (thousands USD),kept the same as last year because datareportal 2027 Global Overview Report does not contain this country-level indicator
+HARNESS,Absolute,,16,Video On Demand Users ( millions),Updated Sep 2026
+HARNESS,Absolute,Data Intensity,18,Total monthly fixed broadband internet traffic (EB),53 countries available for year 2025
+HARNESS,Absolute,,19,Total monthly mobile broadband internet traffic (EB),59 countries available for year 2025
+HARNESS,Absolute,,20,Value of digital transactions in million dollars,"Updated Jun 2026, However the difference in values is quite high compared to last year data which does not match. Similar issue for this indicator occurred when data was collected for SIDE 2026 as well"
+HARNESS,Absolute,,21,Users of Digital Payments (in millions),Updated Jun 2026
+HARNESS,Absolute,Real Economy,22,"Digitally delivered services (imports, Million USD)",Updated July 2026
+HARNESS,Absolute,,23,"Digitally delivered services (exports, Million USD)","Updated July 2026, checked against dowloaded file for SIDE 2026 data, the 2025 values have been updated by WTO"
+HARNESS,Absolute,,26,Information & Communications sector employment (thousands),"The 2025 values have been updated, the values marked in orange are of 2024. This is employment in the information and communications sector (ISIC-Rev.4) not ICT - there is a significant overlap but this includes publishing and broadcasting and excludes the manufacturing and repair ones."
+HARNESS,Absolute,AI,,Open Data score,"Same as last years, no updates"
+HARNESS,Absolute,,,AI Human Capital,Tortoise has scores for human capital
+HARNESS,Absolute,,,AI Talent Pillar,Observer / Tortoise
+HARNESS,Absolute,,,Availability zones hosting high AI capability (Tier 1) GPUs,New
+HARNESS,Absolute,,,AI tech cycle trade exposure ( % of GDP),New (61/71)
+INNOVATE,Absolute,Investments and Startups,23,No. of start -ups,"No filter used. All the firms in Tracxn are used, assuming that all VC funding is towards high growth firms (i.e. startups and scaleups)"
+INNOVATE,Absolute,,24,Total Unicorn Valuation in,New alternate source found. Percent values are not too different from last years so should be fine to use.
+INNOVATE,Absolute,,25,Total funding till date of Startups,"No filter used. All the firms in Tracxn are used, assuming that all VC funding is towards high growth firms (i.e. startups and scaleups)"
+INNOVATE,Absolute,,27,AR/VR Revenues in mn $,fix the missing ones here
+INNOVATE,Absolute,,29,DeFi Revenue in mn $,"added, series changed a lot"
+INNOVATE,Absolute,,30,Robotics revenue in mn $,"added, series changed a little"
+INNOVATE,Absolute,,31,Drones revenue  in mn $,will add
+INNOVATE,Absolute,AI,,Estimated funding raised by privately held AI companies (millions),No Update from Vibrancy but report has few countries. Have added alternate data from OWID
+INNOVATE,Absolute,,,Newly Funded AI Companies (vibrancy),No Update - look for alternate source
+INNOVATE,Absolute,,,AI Research and Development- score (vibrancy),No Update
+PROTECT,Absolute,Preparedness,33,Cybersecurity Revenue in million USD,"Statista estimate, with the most recent update on Aug'26"
+PROTECT,Absolute,,34,Number of Secure servers,"Kept the same, as data has not been updated"
+PROTECT,Absolute,Preparedness,,NCSI Index Score,National Cyber Security Index (NCSI)
+PROTECT,Absolute,Risk of Attack,35,Ransomware attacks 30 day average,30-day weighted average
+PROTECT,Absolute,,36,Ransomware victims,Updated
+PROTECT,Absolute,,37,Total number of email leaks,Updated
+CONNECT,Relative,,,Price of mobile data and voice basket (HC)  (% of GNI PC),"PPP$ price as % of monthly GNI per capita (GNI 2025, PPP); derived from the absolute series (x1200 / GNI PPP)."
+CONNECT,Relative,,,Price of mobile data and voice basket (LC)  (% of GNI PC),"PPP$ price as % of monthly GNI per capita (GNI 2025, PPP); derived from the absolute series (x1200 / GNI PPP)."
+CONNECT,Relative,,,Price of cheapest smartphone (% of GNI per capita),"PPP$ price as % of annual GNI per capita (GNI 2025, PPP); 12x the monthly basis."
+CONNECT,Relative,,,Price of fixed broadband internet (% of GNI),"PPP$ price as % of monthly GNI per capita (GNI 2025, PPP); derived from the absolute series."
+CONNECT,Relative,,,Median Mobile Download Speeds (Mbps),Carried unchanged from Absolute (Mbps).
+CONNECT,Relative,,,Median Fixed Broadband Download Speed (Mbps),Carried unchanged from Absolute (Mbps).
+CONNECT,Relative,,,Share of population using the internet,"Share of population using the internet, stored as a fraction 0-1 (population 2025)."
+CONNECT,Relative,,,Mobile Cellular Subscriptions per 100 population,Subscriptions per 100 population (population 2025).
+CONNECT,Relative,,,% of Population covered by LTE,% of population covered by LTE (population 2025).
+CONNECT,Relative,,,Share of population using smartphones,"Share of population using smartphones, stored as a fraction 0-1 (population 2025)."
+CONNECT,Relative,,,% of population using AI,% of population using AI; working-age population base per Microsoft.
+CONNECT,Relative,,,Compute capacity,Carried unchanged from Absolute (govt readiness index).
+CONNECT,Relative,,,AI Infrastructure.1,Carried unchanged from Absolute (Tortoise relative index).
+HARNESS,Relative,,,% of social media users aged 16+ using social media for work-related activities,"Carried unchanged from Absolute: % of social-media users aged 16+. The base differs from 2026, which used 16-64 internet users (ADR 0012, 0014)."
+HARNESS,Relative,,,Percent of internet users using digital food delivery platforms,% of internet users: user count x 1e8 / internet users.
+HARNESS,Relative,,,Percent of internet users using digital health applications,% of internet users: user count x 1e8 / internet users.
+HARNESS,Relative,,,Percent of internet users using e-commerce users,% of internet users: user count x 1e8 / internet users.
+HARNESS,Relative,,,Consumer spend per internet user on mobile apps (USD PPP),"Stored in thousands USD in the Absolute file; x 0.001 -> millions (ADR 0012), then x 1e6 / internet users x PPP_factor_2025 (USD PPP per internet user)."
+HARNESS,Relative,,,Percent of internet users using video on demand users,% of internet users: user count x 1e8 / internet users.
+HARNESS,Relative,,,Online Services Index,Carried unchanged from Absolute (0-1 index).
+HARNESS,Relative,,,Fixed-broadband Internet traffic per subscriber (GB per year),Annual GB per fixed-broadband subscription: EB x 1e9 / fixed subscriptions. Header states the annual period.
+HARNESS,Relative,,,Mobile broadband internet traffic (GB per subscription per year),Annual GB per mobile subscription: EB x 1e9 / mobile subscriptions. Header states the annual period.
+HARNESS,Relative,,,Value of digital payment transactions (PPP$ adjusted) per internet user,x 1e6 / internet users x PPP_factor_2025 (USD PPP per internet user).
+HARNESS,Relative,,,% of internet users who made or received a digital payment,% of internet users: count x 1e8 / internet users.
+HARNESS,Relative,,,Total digitally delivered services (million USD) as percent of GDP USD,"Legacy header: the values are exports as % of GDP, not a total (ADR 0018). million USD x 1e8 / GDP."
+HARNESS,Relative,,,"Digitally delivered services (imports, million USD) as percent of GDP","% of GDP: million USD x 1e8 / GDP, derived in ADR 0014."
+HARNESS,Relative,,,ICT sector employment (% of Total Labour force),% of total labour force: thousands x 100 / labour force.
+HARNESS,Relative,,,ICT Goods imports (% of GDP),% of GDP: million USD x 1e8 / GDP. Year filled as 2025 from the Comtrade extract (period=2025).
+HARNESS,Relative,,,ICT Goods exports (% of GDP),% of GDP: million USD x 1e8 / GDP. Year filled as 2025 from the Comtrade extract (period=2025).
+HARNESS,Relative,,,Open Data Score,Carried unchanged from Absolute (0-1 index).
+HARNESS,Relative,,,Development: Open Source models score,Carried unchanged from Absolute.
+HARNESS,Relative,,,AI Talent Pillar Score,Carried unchanged from Absolute.
+HARNESS,Relative,,,AI Human Capital,Carried unchanged from Absolute (0-100 index) (ADR 0014).
+HARNESS,Relative,,,AI tech cycle trade exposure (% of GDP),Carried unchanged from Absolute (already % of GDP) (ADR 0014).

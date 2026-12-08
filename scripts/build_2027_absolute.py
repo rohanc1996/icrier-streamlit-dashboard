@@ -298,11 +298,22 @@ def main() -> None:
                     raise KeyError(f"{filename}: unknown country {src_country!r}")
                 raw = row[country_start + offset] if country_start + offset < len(row) else ""
                 parsed = parse_number(raw)
-                if parsed:
-                    data[target][country_index[country]] = parsed
+                if not parsed:
+                    continue
+                at = country_index[country]
+                # Keep the consolidated file's own representation when the value
+                # already agrees; a rebuild must not restyle published cells
+                # ("70.00" -> "70") just because the sheet stores another form.
+                existing = data[target][at]
+                if existing and parse_number(existing) == parsed:
+                    continue
+                data[target][at] = parsed
 
+    # Preserve the file's own line ending; the sheet edit must not restyle it.
+    raw = OUT.read_bytes()
+    terminator = "\r\n" if raw.count(b"\r\n") >= raw.count(b"\n") / 2 else "\n"
     with OUT.open("w", newline="", encoding="utf-8") as handle:
-        writer = csv.writer(handle)
+        writer = csv.writer(handle, lineterminator=terminator)
         writer.writerow(header)
         for idx, country in enumerate(countries):
             writer.writerow([country] + [data[name][idx] for name in header[1:]])

@@ -52,6 +52,9 @@ def load_builder():
 def pillar_metadata() -> dict[str, dict[str, str]]:
     """Canonical column -> {'year': ..., 'source': ...} from the pillar sheets."""
     builder = load_builder()
+    # The sheet's target names go through the published-header fixes and then
+    # the loader's edition aliases before they become canonical column names.
+    adjust = loader.EDITION_ADJUSTMENTS.get(YEAR, {})
     meta: dict[str, dict[str, str]] = {}
     for filename, mapping in builder.MAPPING.items():
         path = PILLAR_DIR / filename
@@ -67,9 +70,10 @@ def pillar_metadata() -> dict[str, dict[str, str]]:
             label = row[indicator_at].strip() if indicator_at < len(row) else ""
             if not label or label not in mapping:
                 continue
-            target = builder.HEADER_FIXES.get(mapping[label], mapping[label])
-            if not target:
+            if not mapping[label]:
                 continue
+            published = builder.HEADER_FIXES.get(mapping[label], mapping[label])
+            target = adjust.get(published, (published, 1.0))[0]
             meta.setdefault(
                 target,
                 {

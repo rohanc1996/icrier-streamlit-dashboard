@@ -46,7 +46,7 @@ PILLAR_LABELS = {
     "Sustain": "SUSTAINABILITY",
 }
 
-SIDECAR_HEADER = ["Pillar", "Sub -Pillar", "#", "Indicator", "Remarks"]
+SIDECAR_HEADER = ["Pillar", "Dataset", "Sub -Pillar", "#", "Indicator", "Remarks"]
 
 
 def read_sheet(path: Path) -> tuple[list[str], list[list[str]], bool]:
@@ -73,6 +73,27 @@ def write_sheet(path: Path, header: list[str], rows: list[list[str]], trailing: 
     path.write_bytes(text.encode("utf-8"))
 
 
+def existing_sidecar() -> tuple[list[list[str]], list[list[str]]]:
+    """(absolute, relative) rows already in the sidecar.
+
+    Relative rows have no pillar sheet behind them, and once the sheets are
+    stripped the absolute rows cannot be rebuilt either, so both are merged
+    with anything freshly scraped rather than overwritten.
+    """
+    if not SIDECAR.exists():
+        return [], []
+    with SIDECAR.open(newline="", encoding="utf-8-sig") as handle:
+        reader = csv.reader(handle)
+        header = next(reader, [])
+        if "Dataset" not in header:
+            return [], []
+        at = header.index("Dataset")
+        rows = list(reader)
+    absolute = [row for row in rows if at < len(row) and row[at] == "Absolute"]
+    relative = [row for row in rows if at < len(row) and row[at] == "Relative"]
+    return absolute, relative
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--dry-run", action="store_true", help="report, do not write")
@@ -96,6 +117,7 @@ def main() -> int:
             notes.append(
                 [
                     cell(row, header, "Pillar") or PILLAR_LABELS[pillar],
+                    "Absolute",
                     cell(row, header, "Sub -Pillar"),
                     cell(row, header, "#"),
                     cell(row, header, "Indicator"),
@@ -129,9 +151,19 @@ def main() -> int:
         print("Dry run: no files written")
         return 0
 
+    absolute_old, relative_rows = existing_sidecar()
+    seen = {(row[0], row[4]) for row in sidecar_rows}
+    merged = sidecar_rows + [
+        row for row in absolute_old if (row[0], row[4]) not in seen
+    ]
     with SIDECAR.open("w", newline="", encoding="utf-8") as handle:
-        csv.writer(handle, lineterminator="\r\n").writerows([SIDECAR_HEADER, *sidecar_rows])
-    print(f"Wrote {SIDECAR.relative_to(ROOT)}")
+        csv.writer(handle, lineterminator="\r\n").writerows(
+            [SIDECAR_HEADER, *merged, *relative_rows]
+        )
+    print(
+        f"Wrote {SIDECAR.relative_to(ROOT)} "
+        f"({len(merged)} absolute, {len(relative_rows)} relative)"
+    )
     return 0
 
 

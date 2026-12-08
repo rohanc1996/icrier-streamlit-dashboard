@@ -3,10 +3,10 @@ AI Infrastructure.1,CONNECT · AI,68,3,Ecuador; Guatemala; Kazakhstan,,2025,3 mi
 Compute capacity,CONNECT · AI,71,0,,,2026,carried forward from 2026
 Median Fixed Broadband Download Speed (Mbps),CONNECT · Quality,70,1,Russian Federation,,2026,1 missing
 Median Mobile Download Speeds (Mbps),CONNECT · Quality,68,3,Ethiopia; Russian Federation; Rwanda,,2026,3 missing
-Mobile Cellular Subscriptions in millions (absolute numbers),CONNECT · Access,71,0,,,not recorded,vintage not recorded
+Mobile Cellular Subscriptions in millions (absolute numbers),CONNECT · Access,71,0,,,2025,
 Number of AI users,CONNECT · AI,71,0,,,2026,
 Number of Internet Users (absolute numbers),CONNECT · Access,71,0,,,2026,
-Number of smartphone users (million),CONNECT · Access,71,0,,,not recorded,vintage not recorded
+Number of smartphone users (million),CONNECT · Access,71,0,,,2026,
 Population covered by LTE (Absolute numbers),CONNECT · Access,71,0,,,2025,
 Price of cheapest smartphone (PPP$),CONNECT · Affordability,64,7,Austria; Ethiopia; Ghana; Indonesia; Malaysia; Nigeria; Pakistan,,2024,carried forward from 2026; 7 missing
 Price of fixed broadband internet (PPP),CONNECT · Affordability,71,0,,,2025,
@@ -15,19 +15,19 @@ Price of mobile data and voice basket (LC) (PPP),CONNECT · Affordability,71,0,,
 AI Human Capital,HARNESS · AI,70,1,New Zealand,https://globalaiindex.org/rankings/,2026,1 missing
 AI Talent Pillar Score,HARNESS · AI,68,3,Ecuador; Guatemala; Kazakhstan,https://observer.co.uk/data/global-ai,2025,3 missing
 AI tech cycle trade exposure (% of GDP),HARNESS · AI,61,10,Algeria; Bangladesh; Costa Rica; Greece; Italy; New Zealand; Russian Federation; Rwanda; Singapore; Sri Lanka,"IMF WEO October 2026, Figure 1.1",2025,10 missing
-Consumer Spend on Mobile Apps (millions USD),HARNESS · Apps and platform,55,16,,,2026,carried forward from 2026; 16 missing
+Consumer Spend on Mobile Apps (millions USD),HARNESS · Apps and platform,55,16,,Data Reportal.com,2025,carried forward from 2026; 16 missing
 Development: Open Source models score,HARNESS · AI,68,3,Ecuador; Guatemala; Kazakhstan,https://observer.co.uk/data/global-ai,2025,3 missing
-Digitally delivered services (imports),HARNESS · Real Economy,71,0,,,not recorded,vintage not recorded
+Digitally delivered services (imports),HARNESS · Real Economy,71,0,,https://www.wto.org/english/res_e/statis_e/gstdh_digital_services_e.htm,2025,
 Employment: ICT sector (thousands),HARNESS · Real Economy,55,16,,ILOSTAT https://rshiny.ilo.org/dataexplorer52/?lang=en&segment=indicator&id=EMP_TEMP_ECO_OCU_NB_A&channel=ilostat,2025,16 missing
 Fixed-broadband Internet traffic (EB),HARNESS · Data Intensity,53,18,,https://datahub.itu.int/query/?i=13067&y=2024-2026,2025,18 missing
-ICT Goods exports,HARNESS · Real Economy,62,9,Algeria; Bangladesh; Ethiopia; Iraq; Qatar; Russian Federation; Ukraine; United Arab Emirates; Viet Nam,,not recorded,vintage not recorded; 9 missing
-ICT Goods imports,HARNESS · Real Economy,62,9,Algeria; Bangladesh; Ethiopia; Iraq; Qatar; Russian Federation; Ukraine; United Arab Emirates; Viet Nam,,not recorded,vintage not recorded; 9 missing
+ICT Goods exports,HARNESS · Real Economy,62,9,Algeria; Bangladesh; Ethiopia; Iraq; Qatar; Russian Federation; Ukraine; United Arab Emirates; Viet Nam,https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=X&CommodityCodes=TOTAL&Partners=0&Reporters=all&period=2025&AggregateBy=none&BreakdownMode=plus,2025,9 missing
+ICT Goods imports,HARNESS · Real Economy,62,9,Algeria; Bangladesh; Ethiopia; Iraq; Qatar; Russian Federation; Ukraine; United Arab Emirates; Viet Nam,,2025,9 missing
 Mobile broadband internet traffic (EB),HARNESS · Data Intensity,64,7,Finland; Japan; Norway; Saudi Arabia; Sweden; Türkiye; Ukraine,ITU,2025,7 missing
-Number of e-commerce users,HARNESS · Apps and platform,71,0,,,not recorded,vintage not recorded
-Number of internet users (16-64 years) using social media for work related activities,HARNESS · Apps and platform,51,20,,,not recorded,vintage not recorded; 20 missing
+Number of e-commerce users,HARNESS · Apps and platform,71,0,,Statista https://www.statista.com/outlook/emo/ecommerce/australia#users,2026,
+Number of internet users (16-64 years) using social media for work related activities,HARNESS · Apps and platform,51,20,,"Datareportal, October 2026, slide 551 https://datareportal.com/reports/digital-2027-global-overview-report",2026,20 missing
 Number of users of digital food delivery platforms (millions),HARNESS · Apps and platform,71,0,,Statista https://www.statista.com/outlook/emo/online-food-delivery/argentina/#buyers,2026,
-Number of users of digital health applications,HARNESS · Apps and platform,71,0,,,not recorded,vintage not recorded
-Number of video on demand users,HARNESS · Apps and platform,71,0,,,not recorded,vintage not recorded
+Number of users of digital health applications,HARNESS · Apps and platform,71,0,,Statista https://www.statista.com/outlook/hmo/digital-health/digital-fitness-well-being/health-wellness-coaching/australia#users,2026,
+Number of video on demand users,HARNESS · Apps and platform,71,0,,https://www.statista.com/outlook/amo/media/tv-video/ott-video/argentina#users,2026,
 Online Services Index,HARNESS · Apps and platform,71,0,,UN E-Gov Survey,2026,
 Open Data Score,HARNESS · AI,71,0,,https://odin.opendatawatch.com/,2024,carried forward from 2026
 Total digitally delivered services (million USD),HARNESS · Real Economy,71,0,,,not recorded,vintage not recorded
@@ -49,7 +49,7 @@ Total AI Private Investment in Millions,INNOVATE · AI,70,1,Algeria,"Old Source:
 Total funding till date of Startups having their Head Quarters or atleast one office location in India (Millions of USD),INNOVATE · Investments and Startups,71,0,,Traxcn,not recorded,vintage not recorded
 Valuation of Unicorns (Millions of USD),INNOVATE · Investments and Startups,70,1,Iraq,"Old source: World Population Review, New source: WIPO",not recorded,vintage not recorded; 1 missing
 Cybersecurity revenue (Mn USD),PROTECT · Preparedness,71,0,,,2026,
-NCSI Index Score,PROTECT · Preparedness,66,5,Israel; Russian Federation; Sri Lanka; Thailand; Viet Nam,,not recorded,vintage not recorded; 5 missing
+NCSI Index Score,PROTECT · Preparedness,66,5,Israel; Russian Federation; Sri Lanka; Thailand; Viet Nam,,2026,5 missing
 Number of Secure servers,PROTECT · Preparedness,71,0,,,2024,carried forward from 2026
 Public trust score,PROTECT · AI,63,8,Costa Rica; Dominican Republic; Ecuador; Guatemala; Kazakhstan; Kuwait; United States of America; Uzbekistan,,2026,"sheet year field reads ""unable to open site, 'internal error' message""; carried forward from 2026; 8 missing"
 Ransomware attacks 30 day average,PROTECT · Risk of Attack,70,1,United States of America,,2026,1 missing
