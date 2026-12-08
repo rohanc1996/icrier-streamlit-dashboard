@@ -61,7 +61,7 @@ TRANSPOSED = (
 DENOMINATORS = ROOT / "data" / "denominators.csv"
 
 INDICATOR = "Number of women needed to reach gender parity in internet use"
-YEAR_NOTE = "latest available 2020-2025, per country"
+YEAR_NOTE = "2020-2025, latest per country"
 MIN_YEAR = 2020
 ANCHOR = "Number of smart phone users"
 

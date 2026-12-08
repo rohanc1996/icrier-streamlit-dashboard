@@ -66,7 +66,7 @@ does have a real 2020–2024 series which the workbook loses.
    label; the 2026 file keeps its published header.
 
 7. **The Relative series restates the count per 1,000 internet users**
-   (`Share of women needed per 1,000 internet users` =
+   (`Share of women needed per 1,000 internet users to achieve parity` =
    `women_needed ÷ Internet_users_avg_findex24_statista26 × 1,000`), using the
    standard `iu` denominator the rest of that file uses. Per 1,000 rather than a
    fraction because a fraction reads as 0.007 / 0.147 / 0.113. The denominator

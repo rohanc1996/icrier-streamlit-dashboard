@@ -56,6 +56,7 @@ CONNECT,Relative,,,Share of population using the internet,"Share of population u
 CONNECT,Relative,,,Mobile Cellular Subscriptions per 100 population,Subscriptions per 100 population (population 2025).
 CONNECT,Relative,,,% of Population covered by LTE,% of population covered by LTE (population 2025).
 CONNECT,Relative,,,Share of population using smartphones,"Share of population using smartphones, stored as a fraction 0-1 (population 2025)."
+CONNECT,Relative,,,"Share of women needed per 1,000 internet users to achieve parity",
 CONNECT,Relative,,,% of population using AI,% of population using AI; working-age population base per Microsoft.
 CONNECT,Relative,,,Compute capacity,Carried unchanged from Absolute (govt readiness index).
 CONNECT,Relative,,,AI Infrastructure.1,Carried unchanged from Absolute (Tortoise relative index).

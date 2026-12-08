@@ -66,7 +66,11 @@ def canonical_target(builder, mapping: dict, label: str) -> str | None:
         return None
     published = builder.HEADER_FIXES.get(target, target)
     adjust = loader.EDITION_ADJUSTMENTS.get(YEAR, {})
-    return adjust.get(published, (published, 1.0))[0]
+    resolved = adjust.get(published, (published, 1.0))[0]
+    # Headers are whitespace-collapsed when the dataset is loaded, while the
+    # working sheets keep doubled spaces (``(HC)  (PPP)``), so compare on the
+    # collapsed spelling or the leaf is silently dropped.
+    return " ".join(resolved.split())
 
 
 def load_relative_raw() -> tuple[list[str], list[str], dict[str, dict[str, str]]]:
@@ -90,8 +94,15 @@ def load_relative_raw() -> tuple[list[str], list[str], dict[str, dict[str, str]]
 
 
 def raw_header_for(header: list[str], canonical: str) -> str | None:
+    """Raw relative header that the loader would rename to ``canonical``.
+
+    Uses the loader's own map rather than an exact dict lookup: several relative
+    headers carry doubled spaces (``(LC)  (% of GNI PC)``) that the loader
+    matches on the canonical key, so an exact lookup silently misses them.
+    """
+    rename = loader._relative_rename_map(header)
     for name in header:
-        if loader.RELATIVE_TO_CANONICAL.get(name, name) == canonical:
+        if rename.get(name, name) == canonical:
             return name
     return None
 

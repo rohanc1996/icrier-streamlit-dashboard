@@ -204,7 +204,7 @@ SPECS: tuple[Spec, ...] = (
     # male rate -- so the comparable form is per 1,000 internet users
     # (docs/decisions/0021).
     Spec(
-        "Share of women needed per 1,000 internet users",
+        "Share of women needed per 1,000 internet users to achieve parity",
         "Gender gap - Number of women that need to use the internet "
         "(or stop using the internet, if negative) to achieve parity in internet "
         "penetration rate",

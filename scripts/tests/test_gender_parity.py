@@ -149,7 +149,7 @@ def test_mislabeled_workbook() -> None:
 
 def test_relative_column() -> None:
     """The Relative edition carries the same count per 1,000 internet users."""
-    rel_header = "Share of women needed per 1,000 internet users"
+    rel_header = "Share of women needed per 1,000 internet users to achieve parity"
     with (ROOT / "data" / "SIDE 2027 - Relative.csv").open(
         newline="", encoding="utf-8-sig"
     ) as handle:
@@ -201,7 +201,9 @@ def test_framework_placement() -> None:
     )
     check(
         "Relative header maps to the canonical column",
-        RELATIVE_TO_CANONICAL.get("Share of women needed per 1,000 internet users")
+        RELATIVE_TO_CANONICAL.get(
+            "Share of women needed per 1,000 internet users to achieve parity"
+        )
         == canonical,
     )
     check("direction is lower-is-better", resolve_higher_is_better(canonical) is False)
