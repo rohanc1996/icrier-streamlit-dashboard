@@ -1,0 +1,1492 @@
+Country,pillar,sub_pillar,Indicator,weight_in_pillar,weight_in_chips,score,status
+Algeria,HARNESS,AI,AI Human Capital,0.04,0.01,23.3,present
+Algeria,HARNESS,AI,AI Talent Pillar (tortoise),0.04,0.01,39.5,present
+Algeria,HARNESS,AI,AI tech cycle trade exposure (% of GDP),0.04,0.01,,missing
+Algeria,HARNESS,AI,Development: Open Source models score (tortoise),0.04,0.01,40.3,present
+Algeria,HARNESS,AI,Open Data score,0.04,0.01,5.5,present
+Algeria,HARNESS,Apps and platform,Consumer Spend on Mobile Apps (millions USD),0.0286,0.0071,,missing
+Algeria,HARNESS,Apps and platform,E-commerce users,0.0286,0.0071,43.9,present
+Algeria,HARNESS,Apps and platform,Number (16-64 years) using social media for work related activities,0.0286,0.0071,,missing
+Algeria,HARNESS,Apps and platform,Number of users of digital food delivery platforms,0.0286,0.0071,43.6,present
+Algeria,HARNESS,Apps and platform,Number of users of digital health applications,0.0286,0.0071,44.0,present
+Algeria,HARNESS,Apps and platform,Online Services Index,0.0286,0.0071,5.3,present
+Algeria,HARNESS,Apps and platform,Video On Demand Users,0.0286,0.0071,45.7,present
+Algeria,HARNESS,Data Intensity,Total monthly fixed broadband internet traffic (TB),0.1,0.025,44.9,present
+Algeria,HARNESS,Data Intensity,Total monthly mobile broadband internet traffic (TB),0.1,0.025,44.5,present
+Algeria,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,43.2,present
+Algeria,HARNESS,Fintech,Value of digital transactions in billion dollars,0.1,0.025,43.3,present
+Algeria,HARNESS,Real Economy,Digitally delivered services (exports),0.04,0.01,38.1,present
+Algeria,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,36.7,present
+Algeria,HARNESS,Real Economy,ICT Goods exports,0.04,0.01,,missing
+Algeria,HARNESS,Real Economy,ICT Goods imports,0.04,0.01,,missing
+Algeria,HARNESS,Real Economy,ICT sector employment,0.04,0.01,,missing
+Argentina,HARNESS,AI,AI Human Capital,0.04,0.01,38.2,present
+Argentina,HARNESS,AI,AI Talent Pillar (tortoise),0.04,0.01,39.5,present
+Argentina,HARNESS,AI,AI tech cycle trade exposure (% of GDP),0.04,0.01,44.4,present
+Argentina,HARNESS,AI,Development: Open Source models score (tortoise),0.04,0.01,40.3,present
+Argentina,HARNESS,AI,Open Data score,0.04,0.01,35.6,present
+Argentina,HARNESS,Apps and platform,Consumer Spend on Mobile Apps (millions USD),0.0286,0.0071,42.4,present
+Argentina,HARNESS,Apps and platform,E-commerce users,0.0286,0.0071,46.6,present
+Argentina,HARNESS,Apps and platform,Number (16-64 years) using social media for work related activities,0.0286,0.0071,65.7,present
+Argentina,HARNESS,Apps and platform,Number of users of digital food delivery platforms,0.0286,0.0071,46.9,present
+Argentina,HARNESS,Apps and platform,Number of users of digital health applications,0.0286,0.0071,51.8,present
+Argentina,HARNESS,Apps and platform,Online Services Index,0.0286,0.0071,67.3,present
+Argentina,HARNESS,Apps and platform,Video On Demand Users,0.0286,0.0071,45.3,present
+Argentina,HARNESS,Data Intensity,Total monthly fixed broadband internet traffic (TB),0.1,0.025,,missing
+Argentina,HARNESS,Data Intensity,Total monthly mobile broadband internet traffic (TB),0.1,0.025,42.6,present
+Argentina,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,45.7,present
+Argentina,HARNESS,Fintech,Value of digital transactions in billion dollars,0.1,0.025,44.7,present
+Argentina,HARNESS,Real Economy,Digitally delivered services (exports),0.04,0.01,39.3,present
+Argentina,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,38.3,present
+Argentina,HARNESS,Real Economy,ICT Goods exports,0.04,0.01,41.4,present
+Argentina,HARNESS,Real Economy,ICT Goods imports,0.04,0.01,40.9,present
+Argentina,HARNESS,Real Economy,ICT sector employment,0.04,0.01,43.9,present
+Australia,HARNESS,AI,AI Human Capital,0.04,0.01,70.9,present
+Australia,HARNESS,AI,AI Talent Pillar (tortoise),0.04,0.01,49.8,present
+Australia,HARNESS,AI,AI tech cycle trade exposure (% of GDP),0.04,0.01,40.4,present
+Australia,HARNESS,AI,Development: Open Source models score (tortoise),0.04,0.01,44.7,present
+Australia,HARNESS,AI,Open Data score,0.04,0.01,67.2,present
+Australia,HARNESS,Apps and platform,Consumer Spend on Mobile Apps (millions USD),0.0286,0.0071,52.1,present
+Australia,HARNESS,Apps and platform,E-commerce users,0.0286,0.0071,45.8,present
+Australia,HARNESS,Apps and platform,Number (16-64 years) using social media for work related activities,0.0286,0.0071,34.5,present
+Australia,HARNESS,Apps and platform,Number of users of digital food delivery platforms,0.0286,0.0071,44.6,present
+Australia,HARNESS,Apps and platform,Number of users of digital health applications,0.0286,0.0071,43.9,present
+Australia,HARNESS,Apps and platform,Online Services Index,0.0286,0.0071,68.1,present
+Australia,HARNESS,Apps and platform,Video On Demand Users,0.0286,0.0071,43.2,present
+Australia,HARNESS,Data Intensity,Total monthly fixed broadband internet traffic (TB),0.1,0.025,47.4,present
+Australia,HARNESS,Data Intensity,Total monthly mobile broadband internet traffic (TB),0.1,0.025,44.0,present
+Australia,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,44.9,present
+Australia,HARNESS,Fintech,Value of digital transactions in billion dollars,0.1,0.025,49.7,present
+Australia,HARNESS,Real Economy,Digitally delivered services (exports),0.04,0.01,42.5,present
+Australia,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,46.6,present
+Australia,HARNESS,Real Economy,ICT Goods exports,0.04,0.01,42.1,present
+Australia,HARNESS,Real Economy,ICT Goods imports,0.04,0.01,45.8,present
+Australia,HARNESS,Real Economy,ICT sector employment,0.04,0.01,47.6,present
+Austria,HARNESS,AI,AI Human Capital,0.04,0.01,54.7,present
+Austria,HARNESS,AI,AI Talent Pillar (tortoise),0.04,0.01,46.3,present
+Austria,HARNESS,AI,AI tech cycle trade exposure (% of GDP),0.04,0.01,48.5,present
+Austria,HARNESS,AI,Development: Open Source models score (tortoise),0.04,0.01,44.7,present
+Austria,HARNESS,AI,Open Data score,0.04,0.01,58.7,present
+Austria,HARNESS,Apps and platform,Consumer Spend on Mobile Apps (millions USD),0.0286,0.0071,43.7,present
+Austria,HARNESS,Apps and platform,E-commerce users,0.0286,0.0071,42.9,present
+Austria,HARNESS,Apps and platform,Number (16-64 years) using social media for work related activities,0.0286,0.0071,23.5,present
+Austria,HARNESS,Apps and platform,Number of users of digital food delivery platforms,0.0286,0.0071,43.4,present
+Austria,HARNESS,Apps and platform,Number of users of digital health applications,0.0286,0.0071,37.3,present
+Austria,HARNESS,Apps and platform,Online Services Index,0.0286,0.0071,51.1,present
+Austria,HARNESS,Apps and platform,Video On Demand Users,0.0286,0.0071,41.2,present
+Austria,HARNESS,Data Intensity,Total monthly fixed broadband internet traffic (TB),0.1,0.025,43.8,present
+Austria,HARNESS,Data Intensity,Total monthly mobile broadband internet traffic (TB),0.1,0.025,44.0,present
+Austria,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,42.3,present
+Austria,HARNESS,Fintech,Value of digital transactions in billion dollars,0.1,0.025,44.9,present
+Austria,HARNESS,Real Economy,Digitally delivered services (exports),0.04,0.01,45.3,present
+Austria,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,47.1,present
+Austria,HARNESS,Real Economy,ICT Goods exports,0.04,0.01,42.8,present
+Austria,HARNESS,Real Economy,ICT Goods imports,0.04,0.01,42.0,present
+Austria,HARNESS,Real Economy,ICT sector employment,0.04,0.01,41.0,present
+Bangladesh,HARNESS,AI,AI Human Capital,0.04,0.01,27.6,present
+Bangladesh,HARNESS,AI,AI Talent Pillar (tortoise),0.04,0.01,42.9,present
+Bangladesh,HARNESS,AI,AI tech cycle trade exposure (% of GDP),0.04,0.01,,missing
+Bangladesh,HARNESS,AI,Development: Open Source models score (tortoise),0.04,0.01,40.3,present
+Bangladesh,HARNESS,AI,Open Data score,0.04,0.01,17.6,present
+Bangladesh,HARNESS,Apps and platform,Consumer Spend on Mobile Apps (millions USD),0.0286,0.0071,,missing
+Bangladesh,HARNESS,Apps and platform,E-commerce users,0.0286,0.0071,45.6,present
+Bangladesh,HARNESS,Apps and platform,Number (16-64 years) using social media for work related activities,0.0286,0.0071,,missing
+Bangladesh,HARNESS,Apps and platform,Number of users of digital food delivery platforms,0.0286,0.0071,45.2,present
+Bangladesh,HARNESS,Apps and platform,Number of users of digital health applications,0.0286,0.0071,41.0,present
+Bangladesh,HARNESS,Apps and platform,Online Services Index,0.0286,0.0071,50.9,present
+Bangladesh,HARNESS,Apps and platform,Video On Demand Users,0.0286,0.0071,48.4,present
+Bangladesh,HARNESS,Data Intensity,Total monthly fixed broadband internet traffic (TB),0.1,0.025,44.5,present
+Bangladesh,HARNESS,Data Intensity,Total monthly mobile broadband internet traffic (TB),0.1,0.025,46.0,present
+Bangladesh,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,44.8,present
+Bangladesh,HARNESS,Fintech,Value of digital transactions in billion dollars,0.1,0.025,44.5,present
+Bangladesh,HARNESS,Real Economy,Digitally delivered services (exports),0.04,0.01,38.1,present
+Bangladesh,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,36.5,present
+Bangladesh,HARNESS,Real Economy,ICT Goods exports,0.04,0.01,,missing
+Bangladesh,HARNESS,Real Economy,ICT Goods imports,0.04,0.01,,missing
+Bangladesh,HARNESS,Real Economy,ICT sector employment,0.04,0.01,42.7,present
+Belgium,HARNESS,AI,AI Human Capital,0.04,0.01,55.8,present
+Belgium,HARNESS,AI,AI Talent Pillar (tortoise),0.04,0.01,42.9,present
+Belgium,HARNESS,AI,AI tech cycle trade exposure (% of GDP),0.04,0.01,42.4,present
+Belgium,HARNESS,AI,Development: Open Source models score (tortoise),0.04,0.01,44.7,present
+Belgium,HARNESS,AI,Open Data score,0.04,0.01,27.7,present
+Belgium,HARNESS,Apps and platform,Consumer Spend on Mobile Apps (millions USD),0.0286,0.0071,43.6,present
+Belgium,HARNESS,Apps and platform,E-commerce users,0.0286,0.0071,43.6,present
+Belgium,HARNESS,Apps and platform,Number (16-64 years) using social media for work related activities,0.0286,0.0071,23.5,present
+Belgium,HARNESS,Apps and platform,Number of users of digital food delivery platforms,0.0286,0.0071,43.4,present
+Belgium,HARNESS,Apps and platform,Number of users of digital health applications,0.0286,0.0071,39.5,present
+Belgium,HARNESS,Apps and platform,Online Services Index,0.0286,0.0071,34.2,present
+Belgium,HARNESS,Apps and platform,Video On Demand Users,0.0286,0.0071,42.0,present
+Belgium,HARNESS,Data Intensity,Total monthly fixed broadband internet traffic (TB),0.1,0.025,44.7,present
+Belgium,HARNESS,Data Intensity,Total monthly mobile broadband internet traffic (TB),0.1,0.025,42.1,present
+Belgium,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,42.9,present
+Belgium,HARNESS,Fintech,Value of digital transactions in billion dollars,0.1,0.025,45.1,present
+Belgium,HARNESS,Real Economy,Digitally delivered services (exports),0.04,0.01,55.1,present
+Belgium,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,59.6,present
+Belgium,HARNESS,Real Economy,ICT Goods exports,0.04,0.01,43.0,present
+Belgium,HARNESS,Real Economy,ICT Goods imports,0.04,0.01,43.1,present
+Belgium,HARNESS,Real Economy,ICT sector employment,0.04,0.01,42.0,present
+Brazil,HARNESS,AI,AI Human Capital,0.04,0.01,49.6,present
+Brazil,HARNESS,AI,AI Talent Pillar (tortoise),0.04,0.01,46.3,present
+Brazil,HARNESS,AI,AI tech cycle trade exposure (% of GDP),0.04,0.01,40.4,present
+Brazil,HARNESS,AI,Development: Open Source models score (tortoise),0.04,0.01,41.8,present
+Brazil,HARNESS,AI,Open Data score,0.04,0.01,53.3,present
+Brazil,HARNESS,Apps and platform,Consumer Spend on Mobile Apps (millions USD),0.0286,0.0071,48.3,present
+Brazil,HARNESS,Apps and platform,E-commerce users,0.0286,0.0071,68.8,present
+Brazil,HARNESS,Apps and platform,Number (16-64 years) using social media for work related activities,0.0286,0.0071,85.3,present
+Brazil,HARNESS,Apps and platform,Number of users of digital food delivery platforms,0.0286,0.0071,62.2,present
+Brazil,HARNESS,Apps and platform,Number of users of digital health applications,0.0286,0.0071,96.4,present
+Brazil,HARNESS,Apps and platform,Online Services Index,0.0286,0.0071,74.5,present
+Brazil,HARNESS,Apps and platform,Video On Demand Users,0.0286,0.0071,66.7,present
+Brazil,HARNESS,Data Intensity,Total monthly fixed broadband internet traffic (TB),0.1,0.025,50.1,present
+Brazil,HARNESS,Data Intensity,Total monthly mobile broadband internet traffic (TB),0.1,0.025,46.2,present
+Brazil,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,66.7,present
+Brazil,HARNESS,Fintech,Value of digital transactions in billion dollars,0.1,0.025,51.8,present
+Brazil,HARNESS,Real Economy,Digitally delivered services (exports),0.04,0.01,43.4,present
+Brazil,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,47.4,present
+Brazil,HARNESS,Real Economy,ICT Goods exports,0.04,0.01,41.5,present
+Brazil,HARNESS,Real Economy,ICT Goods imports,0.04,0.01,43.8,present
+Brazil,HARNESS,Real Economy,ICT sector employment,0.04,0.01,70.9,present
+Bulgaria,HARNESS,AI,AI Human Capital,0.04,0.01,41.4,present
+Bulgaria,HARNESS,AI,AI Talent Pillar (tortoise),0.04,0.01,37.8,present
+Bulgaria,HARNESS,AI,AI tech cycle trade exposure (% of GDP),0.04,0.01,46.5,present
+Bulgaria,HARNESS,AI,Development: Open Source models score (tortoise),0.04,0.01,40.3,present
+Bulgaria,HARNESS,AI,Open Data score,0.04,0.01,60.5,present
+Bulgaria,HARNESS,Apps and platform,Consumer Spend on Mobile Apps (millions USD),0.0286,0.0071,41.9,present
+Bulgaria,HARNESS,Apps and platform,E-commerce users,0.0286,0.0071,42.4,present
+Bulgaria,HARNESS,Apps and platform,Number (16-64 years) using social media for work related activities,0.0286,0.0071,58.4,present
+Bulgaria,HARNESS,Apps and platform,Number of users of digital food delivery platforms,0.0286,0.0071,42.7,present
+Bulgaria,HARNESS,Apps and platform,Number of users of digital health applications,0.0286,0.0071,34.8,present
+Bulgaria,HARNESS,Apps and platform,Online Services Index,0.0286,0.0071,27.1,present
+Bulgaria,HARNESS,Apps and platform,Video On Demand Users,0.0286,0.0071,41.1,present
+Bulgaria,HARNESS,Data Intensity,Total monthly fixed broadband internet traffic (TB),0.1,0.025,44.1,present
+Bulgaria,HARNESS,Data Intensity,Total monthly mobile broadband internet traffic (TB),0.1,0.025,42.3,present
+Bulgaria,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,41.8,present
+Bulgaria,HARNESS,Fintech,Value of digital transactions in billion dollars,0.1,0.025,42.7,present
+Bulgaria,HARNESS,Real Economy,Digitally delivered services (exports),0.04,0.01,39.3,present
+Bulgaria,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,36.8,present
+Bulgaria,HARNESS,Real Economy,ICT Goods exports,0.04,0.01,41.7,present
+Bulgaria,HARNESS,Real Economy,ICT Goods imports,0.04,0.01,40.4,present
+Bulgaria,HARNESS,Real Economy,ICT sector employment,0.04,0.01,40.3,present
+Canada,HARNESS,AI,AI Human Capital,0.04,0.01,81.9,present
+Canada,HARNESS,AI,AI Talent Pillar (tortoise),0.04,0.01,68.2,present
+Canada,HARNESS,AI,AI tech cycle trade exposure (% of GDP),0.04,0.01,40.4,present
+Canada,HARNESS,AI,Development: Open Source models score (tortoise),0.04,0.01,71.4,present
+Canada,HARNESS,AI,Open Data score,0.04,0.01,68.8,present
+Canada,HARNESS,Apps and platform,Consumer Spend on Mobile Apps (millions USD),0.0286,0.0071,52.5,present
+Canada,HARNESS,Apps and platform,E-commerce users,0.0286,0.0071,47.7,present
+Canada,HARNESS,Apps and platform,Number (16-64 years) using social media for work related activities,0.0286,0.0071,34.1,present
+Canada,HARNESS,Apps and platform,Number of users of digital food delivery platforms,0.0286,0.0071,47.2,present
+Canada,HARNESS,Apps and platform,Number of users of digital health applications,0.0286,0.0071,46.1,present
+Canada,HARNESS,Apps and platform,Online Services Index,0.0286,0.0071,69.0,present
+Canada,HARNESS,Apps and platform,Video On Demand Users,0.0286,0.0071,46.4,present
+Canada,HARNESS,Data Intensity,Total monthly fixed broadband internet traffic (TB),0.1,0.025,51.0,present
+Canada,HARNESS,Data Intensity,Total monthly mobile broadband internet traffic (TB),0.1,0.025,43.3,present
+Canada,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,46.7,present
+Canada,HARNESS,Fintech,Value of digital transactions in billion dollars,0.1,0.025,54.7,present
+Canada,HARNESS,Real Economy,Digitally delivered services (exports),0.04,0.01,54.2,present
+Canada,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,57.9,present
+Canada,HARNESS,Real Economy,ICT Goods exports,0.04,0.01,43.0,present
+Canada,HARNESS,Real Economy,ICT Goods imports,0.04,0.01,47.8,present
+Canada,HARNESS,Real Economy,ICT sector employment,0.04,0.01,,missing
+Chile,HARNESS,AI,AI Human Capital,0.04,0.01,43.1,present
+Chile,HARNESS,AI,AI Talent Pillar (tortoise),0.04,0.01,37.8,present
+Chile,HARNESS,AI,AI tech cycle trade exposure (% of GDP),0.04,0.01,42.4,present
+Chile,HARNESS,AI,Development: Open Source models score (tortoise),0.04,0.01,40.3,present
+Chile,HARNESS,AI,Open Data score,0.04,0.01,49.7,present
+Chile,HARNESS,Apps and platform,Consumer Spend on Mobile Apps (millions USD),0.0286,0.0071,42.9,present
+Chile,HARNESS,Apps and platform,E-commerce users,0.0286,0.0071,44.1,present
+Chile,HARNESS,Apps and platform,Number (16-64 years) using social media for work related activities,0.0286,0.0071,63.9,present
+Chile,HARNESS,Apps and platform,Number of users of digital food delivery platforms,0.0286,0.0071,43.6,present
+Chile,HARNESS,Apps and platform,Number of users of digital health applications,0.0286,0.0071,37.0,present
+Chile,HARNESS,Apps and platform,Online Services Index,0.0286,0.0071,66.8,present
+Chile,HARNESS,Apps and platform,Video On Demand Users,0.0286,0.0071,43.1,present
+Chile,HARNESS,Data Intensity,Total monthly fixed broadband internet traffic (TB),0.1,0.025,46.2,present
+Chile,HARNESS,Data Intensity,Total monthly mobile broadband internet traffic (TB),0.1,0.025,44.6,present
+Chile,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,43.4,present
+Chile,HARNESS,Fintech,Value of digital transactions in billion dollars,0.1,0.025,44.3,present
+Chile,HARNESS,Real Economy,Digitally delivered services (exports),0.04,0.01,38.5,present
+Chile,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,38.3,present
+Chile,HARNESS,Real Economy,ICT Goods exports,0.04,0.01,41.4,present
+Chile,HARNESS,Real Economy,ICT Goods imports,0.04,0.01,41.1,present
+Chile,HARNESS,Real Economy,ICT sector employment,0.04,0.01,42.1,present
+China,HARNESS,AI,AI Human Capital,0.04,0.01,91.0,present
+China,HARNESS,AI,AI Talent Pillar (tortoise),0.04,0.01,95.6,present
+China,HARNESS,AI,AI tech cycle trade exposure (% of GDP),0.04,0.01,27.6,present
+China,HARNESS,AI,Development: Open Source models score (tortoise),0.04,0.01,98.7,present
+China,HARNESS,AI,Open Data score,0.04,0.01,11.4,present
+China,HARNESS,Apps and platform,Consumer Spend on Mobile Apps (millions USD),0.0286,0.0071,81.7,present
+China,HARNESS,Apps and platform,E-commerce users,0.0286,0.0071,99.9,present
+China,HARNESS,Apps and platform,Number (16-64 years) using social media for work related activities,0.0286,0.0071,72.5,present
+China,HARNESS,Apps and platform,Number of users of digital food delivery platforms,0.0286,0.0071,99.9,present
+China,HARNESS,Apps and platform,Number of users of digital health applications,0.0286,0.0071,90.9,present
+China,HARNESS,Apps and platform,Online Services Index,0.0286,0.0071,63.3,present
+China,HARNESS,Apps and platform,Video On Demand Users,0.0286,0.0071,99.9,present
+China,HARNESS,Data Intensity,Total monthly fixed broadband internet traffic (TB),0.1,0.025,99.9,present
+China,HARNESS,Data Intensity,Total monthly mobile broadband internet traffic (TB),0.1,0.025,99.8,present
+China,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,99.9,present
+China,HARNESS,Fintech,Value of digital transactions in billion dollars,0.1,0.025,99.2,present
+China,HARNESS,Real Economy,Digitally delivered services (exports),0.04,0.01,77.8,present
+China,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,74.8,present
+China,HARNESS,Real Economy,ICT Goods exports,0.04,0.01,99.9,present
+China,HARNESS,Real Economy,ICT Goods imports,0.04,0.01,99.5,present
+China,HARNESS,Real Economy,ICT sector employment,0.04,0.01,,missing
+Colombia,HARNESS,AI,AI Human Capital,0.04,0.01,36.4,present
+Colombia,HARNESS,AI,AI Talent Pillar (tortoise),0.04,0.01,37.8,present
+Colombia,HARNESS,AI,AI tech cycle trade exposure (% of GDP),0.04,0.01,44.4,present
+Colombia,HARNESS,AI,Development: Open Source models score (tortoise),0.04,0.01,40.3,present
+Colombia,HARNESS,AI,Open Data score,0.04,0.01,49.7,present
+Colombia,HARNESS,Apps and platform,Consumer Spend on Mobile Apps (millions USD),0.0286,0.0071,42.1,present
+Colombia,HARNESS,Apps and platform,E-commerce users,0.0286,0.0071,45.4,present
+Colombia,HARNESS,Apps and platform,Number (16-64 years) using social media for work related activities,0.0286,0.0071,66.8,present
+Colombia,HARNESS,Apps and platform,Number of users of digital food delivery platforms,0.0286,0.0071,45.1,present
+Colombia,HARNESS,Apps and platform,Number of users of digital health applications,0.0286,0.0071,52.5,present
+Colombia,HARNESS,Apps and platform,Online Services Index,0.0286,0.0071,46.7,present
+Colombia,HARNESS,Apps and platform,Video On Demand Users,0.0286,0.0071,46.5,present
+Colombia,HARNESS,Data Intensity,Total monthly fixed broadband internet traffic (TB),0.1,0.025,44.0,present
+Colombia,HARNESS,Data Intensity,Total monthly mobile broadband internet traffic (TB),0.1,0.025,44.3,present
+Colombia,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,44.6,present
+Colombia,HARNESS,Fintech,Value of digital transactions in billion dollars,0.1,0.025,44.0,present
+Colombia,HARNESS,Real Economy,Digitally delivered services (exports),0.04,0.01,38.8,present
+Colombia,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,37.7,present
+Colombia,HARNESS,Real Economy,ICT Goods exports,0.04,0.01,41.4,present
+Colombia,HARNESS,Real Economy,ICT Goods imports,0.04,0.01,41.0,present
+Colombia,HARNESS,Real Economy,ICT sector employment,0.04,0.01,45.5,present
+Costa Rica,HARNESS,AI,AI Human Capital,0.04,0.01,39.0,present
+Costa Rica,HARNESS,AI,AI Talent Pillar (tortoise),0.04,0.01,39.5,present
+Costa Rica,HARNESS,AI,AI tech cycle trade exposure (% of GDP),0.04,0.01,,missing
+Costa Rica,HARNESS,AI,Development: Open Source models score (tortoise),0.04,0.01,40.3,present
+Costa Rica,HARNESS,AI,Open Data score,0.04,0.01,49.7,present
+Costa Rica,HARNESS,Apps and platform,Consumer Spend on Mobile Apps (millions USD),0.0286,0.0071,,missing
+Costa Rica,HARNESS,Apps and platform,E-commerce users,0.0286,0.0071,42.3,present
+Costa Rica,HARNESS,Apps and platform,Number (16-64 years) using social media for work related activities,0.0286,0.0071,,missing
+Costa Rica,HARNESS,Apps and platform,Number of users of digital food delivery platforms,0.0286,0.0071,42.6,present
+Costa Rica,HARNESS,Apps and platform,Number of users of digital health applications,0.0286,0.0071,34.8,present
+Costa Rica,HARNESS,Apps and platform,Online Services Index,0.0286,0.0071,33.5,present
+Costa Rica,HARNESS,Apps and platform,Video On Demand Users,0.0286,0.0071,41.1,present
+Costa Rica,HARNESS,Data Intensity,Total monthly fixed broadband internet traffic (TB),0.1,0.025,,missing
+Costa Rica,HARNESS,Data Intensity,Total monthly mobile broadband internet traffic (TB),0.1,0.025,41.7,present
+Costa Rica,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,41.7,present
+Costa Rica,HARNESS,Fintech,Value of digital transactions in billion dollars,0.1,0.025,42.5,present
+Costa Rica,HARNESS,Real Economy,Digitally delivered services (exports),0.04,0.01,39.5,present
+Costa Rica,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,37.0,present
+Costa Rica,HARNESS,Real Economy,ICT Goods exports,0.04,0.01,41.4,present
+Costa Rica,HARNESS,Real Economy,ICT Goods imports,0.04,0.01,40.1,present
+Costa Rica,HARNESS,Real Economy,ICT sector employment,0.04,0.01,38.8,present
+Croatia,HARNESS,AI,AI Human Capital,0.04,0.01,44.9,present
+Croatia,HARNESS,AI,AI Talent Pillar (tortoise),0.04,0.01,39.5,present
+Croatia,HARNESS,AI,AI tech cycle trade exposure (% of GDP),0.04,0.01,42.4,present
+Croatia,HARNESS,AI,Development: Open Source models score (tortoise),0.04,0.01,40.3,present
+Croatia,HARNESS,AI,Open Data score,0.04,0.01,37.2,present
+Croatia,HARNESS,Apps and platform,Consumer Spend on Mobile Apps (millions USD),0.0286,0.0071,42.0,present
+Croatia,HARNESS,Apps and platform,E-commerce users,0.0286,0.0071,42.3,present
+Croatia,HARNESS,Apps and platform,Number (16-64 years) using social media for work related activities,0.0286,0.0071,36.1,present
+Croatia,HARNESS,Apps and platform,Number of users of digital food delivery platforms,0.0286,0.0071,42.6,present
+Croatia,HARNESS,Apps and platform,Number of users of digital health applications,0.0286,0.0071,34.7,present
+Croatia,HARNESS,Apps and platform,Online Services Index,0.0286,0.0071,54.3,present
+Croatia,HARNESS,Apps and platform,Video On Demand Users,0.0286,0.0071,40.9,present
+Croatia,HARNESS,Data Intensity,Total monthly fixed broadband internet traffic (TB),0.1,0.025,43.5,present
+Croatia,HARNESS,Data Intensity,Total monthly mobile broadband internet traffic (TB),0.1,0.025,42.2,present
+Croatia,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,41.7,present
+Croatia,HARNESS,Fintech,Value of digital transactions in billion dollars,0.1,0.025,42.4,present
+Croatia,HARNESS,Real Economy,Digitally delivered services (exports),0.04,0.01,38.8,present
+Croatia,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,37.0,present
+Croatia,HARNESS,Real Economy,ICT Goods exports,0.04,0.01,41.4,present
+Croatia,HARNESS,Real Economy,ICT Goods imports,0.04,0.01,40.2,present
+Croatia,HARNESS,Real Economy,ICT sector employment,0.04,0.01,39.3,present
+Czechia,HARNESS,AI,AI Human Capital,0.04,0.01,46.8,present
+Czechia,HARNESS,AI,AI Talent Pillar (tortoise),0.04,0.01,42.9,present
+Czechia,HARNESS,AI,AI tech cycle trade exposure (% of GDP),0.04,0.01,54.7,present
+Czechia,HARNESS,AI,Development: Open Source models score (tortoise),0.04,0.01,40.3,present
+Czechia,HARNESS,AI,Open Data score,0.04,0.01,42.5,present
+Czechia,HARNESS,Apps and platform,Consumer Spend on Mobile Apps (millions USD),0.0286,0.0071,42.7,present
+Czechia,HARNESS,Apps and platform,E-commerce users,0.0286,0.0071,43.1,present
+Czechia,HARNESS,Apps and platform,Number (16-64 years) using social media for work related activities,0.0286,0.0071,34.3,present
+Czechia,HARNESS,Apps and platform,Number of users of digital food delivery platforms,0.0286,0.0071,43.2,present
+Czechia,HARNESS,Apps and platform,Number of users of digital health applications,0.0286,0.0071,38.7,present
+Czechia,HARNESS,Apps and platform,Online Services Index,0.0286,0.0071,34.6,present
+Czechia,HARNESS,Apps and platform,Video On Demand Users,0.0286,0.0071,41.3,present
+Czechia,HARNESS,Data Intensity,Total monthly fixed broadband internet traffic (TB),0.1,0.025,44.9,present
+Czechia,HARNESS,Data Intensity,Total monthly mobile broadband internet traffic (TB),0.1,0.025,42.5,present
+Czechia,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,42.5,present
+Czechia,HARNESS,Fintech,Value of digital transactions in billion dollars,0.1,0.025,44.0,present
+Czechia,HARNESS,Real Economy,Digitally delivered services (exports),0.04,0.01,41.4,present
+Czechia,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,40.8,present
+Czechia,HARNESS,Real Economy,ICT Goods exports,0.04,0.01,50.8,present
+Czechia,HARNESS,Real Economy,ICT Goods imports,0.04,0.01,48.4,present
+Czechia,HARNESS,Real Economy,ICT sector employment,0.04,0.01,41.8,present
+Denmark,HARNESS,AI,AI Human Capital,0.04,0.01,64.9,present
+Denmark,HARNESS,AI,AI Talent Pillar (tortoise),0.04,0.01,46.3,present
+Denmark,HARNESS,AI,AI tech cycle trade exposure (% of GDP),0.04,0.01,42.4,present
+Denmark,HARNESS,AI,Development: Open Source models score (tortoise),0.04,0.01,47.6,present
+Denmark,HARNESS,AI,Open Data score,0.04,0.01,83.1,present
+Denmark,HARNESS,Apps and platform,Consumer Spend on Mobile Apps (millions USD),0.0286,0.0071,43.4,present
+Denmark,HARNESS,Apps and platform,E-commerce users,0.0286,0.0071,42.8,present
+Denmark,HARNESS,Apps and platform,Number (16-64 years) using social media for work related activities,0.0286,0.0071,23.0,present
+Denmark,HARNESS,Apps and platform,Number of users of digital food delivery platforms,0.0286,0.0071,43.1,present
+Denmark,HARNESS,Apps and platform,Number of users of digital health applications,0.0286,0.0071,36.1,present
+Denmark,HARNESS,Apps and platform,Online Services Index,0.0286,0.0071,77.4,present
+Denmark,HARNESS,Apps and platform,Video On Demand Users,0.0286,0.0071,41.2,present
+Denmark,HARNESS,Data Intensity,Total monthly fixed broadband internet traffic (TB),0.1,0.025,44.5,present
+Denmark,HARNESS,Data Intensity,Total monthly mobile broadband internet traffic (TB),0.1,0.025,43.1,present
+Denmark,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,42.2,present
+Denmark,HARNESS,Fintech,Value of digital transactions in billion dollars,0.1,0.025,43.6,present
+Denmark,HARNESS,Real Economy,Digitally delivered services (exports),0.04,0.01,45.5,present
+Denmark,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,47.9,present
+Denmark,HARNESS,Real Economy,ICT Goods exports,0.04,0.01,42.6,present
+Denmark,HARNESS,Real Economy,ICT Goods imports,0.04,0.01,42.0,present
+Denmark,HARNESS,Real Economy,ICT sector employment,0.04,0.01,40.2,present
+Dominican Republic,HARNESS,AI,AI Human Capital,0.04,0.01,30.0,present
+Dominican Republic,HARNESS,AI,AI Talent Pillar (tortoise),0.04,0.01,34.6,present
+Dominican Republic,HARNESS,AI,AI tech cycle trade exposure (% of GDP),0.04,0.01,44.4,present
+Dominican Republic,HARNESS,AI,Development: Open Source models score (tortoise),0.04,0.01,40.3,present
+Dominican Republic,HARNESS,AI,Open Data score,0.04,0.01,40.7,present
+Dominican Republic,HARNESS,Apps and platform,Consumer Spend on Mobile Apps (millions USD),0.0286,0.0071,,missing
+Dominican Republic,HARNESS,Apps and platform,E-commerce users,0.0286,0.0071,42.7,present
+Dominican Republic,HARNESS,Apps and platform,Number (16-64 years) using social media for work related activities,0.0286,0.0071,,missing
+Dominican Republic,HARNESS,Apps and platform,Number of users of digital food delivery platforms,0.0286,0.0071,42.9,present
+Dominican Republic,HARNESS,Apps and platform,Number of users of digital health applications,0.0286,0.0071,37.2,present
+Dominican Republic,HARNESS,Apps and platform,Online Services Index,0.0286,0.0071,42.9,present
+Dominican Republic,HARNESS,Apps and platform,Video On Demand Users,0.0286,0.0071,41.7,present
+Dominican Republic,HARNESS,Data Intensity,Total monthly fixed broadband internet traffic (TB),0.1,0.025,43.9,present
+Dominican Republic,HARNESS,Data Intensity,Total monthly mobile broadband internet traffic (TB),0.1,0.025,42.2,present
+Dominican Republic,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,42.0,present
+Dominican Republic,HARNESS,Fintech,Value of digital transactions in billion dollars,0.1,0.025,42.6,present
+Dominican Republic,HARNESS,Real Economy,Digitally delivered services (exports),0.04,0.01,38.0,present
+Dominican Republic,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,36.3,present
+Dominican Republic,HARNESS,Real Economy,ICT Goods exports,0.04,0.01,41.4,present
+Dominican Republic,HARNESS,Real Economy,ICT Goods imports,0.04,0.01,40.0,present
+Dominican Republic,HARNESS,Real Economy,ICT sector employment,0.04,0.01,39.0,present
+Ecuador,HARNESS,AI,AI Human Capital,0.04,0.01,30.5,present
+Ecuador,HARNESS,AI,AI Talent Pillar (tortoise),0.04,0.01,,missing
+Ecuador,HARNESS,AI,AI tech cycle trade exposure (% of GDP),0.04,0.01,44.4,present
+Ecuador,HARNESS,AI,Development: Open Source models score (tortoise),0.04,0.01,,missing
+Ecuador,HARNESS,AI,Open Data score,0.04,0.01,44.3,present
+Ecuador,HARNESS,Apps and platform,Consumer Spend on Mobile Apps (millions USD),0.0286,0.0071,,missing
+Ecuador,HARNESS,Apps and platform,E-commerce users,0.0286,0.0071,42.8,present
+Ecuador,HARNESS,Apps and platform,Number (16-64 years) using social media for work related activities,0.0286,0.0071,,missing
+Ecuador,HARNESS,Apps and platform,Number of users of digital food delivery platforms,0.0286,0.0071,42.8,present
+Ecuador,HARNESS,Apps and platform,Number of users of digital health applications,0.0286,0.0071,37.1,present
+Ecuador,HARNESS,Apps and platform,Online Services Index,0.0286,0.0071,46.9,present
+Ecuador,HARNESS,Apps and platform,Video On Demand Users,0.0286,0.0071,42.5,present
+Ecuador,HARNESS,Data Intensity,Total monthly fixed broadband internet traffic (TB),0.1,0.025,43.7,present
+Ecuador,HARNESS,Data Intensity,Total monthly mobile broadband internet traffic (TB),0.1,0.025,41.9,present
+Ecuador,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,42.1,present
+Ecuador,HARNESS,Fintech,Value of digital transactions in billion dollars,0.1,0.025,42.6,present
+Ecuador,HARNESS,Real Economy,Digitally delivered services (exports),0.04,0.01,37.9,present
+Ecuador,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,36.5,present
+Ecuador,HARNESS,Real Economy,ICT Goods exports,0.04,0.01,41.3,present
+Ecuador,HARNESS,Real Economy,ICT Goods imports,0.04,0.01,40.1,present
+Ecuador,HARNESS,Real Economy,ICT sector employment,0.04,0.01,39.2,present
+Egypt,HARNESS,AI,AI Human Capital,0.04,0.01,32.5,present
+Egypt,HARNESS,AI,AI Talent Pillar (tortoise),0.04,0.01,41.1,present
+Egypt,HARNESS,AI,AI tech cycle trade exposure (% of GDP),0.04,0.01,44.4,present
+Egypt,HARNESS,AI,Development: Open Source models score (tortoise),0.04,0.01,40.3,present
+Egypt,HARNESS,AI,Open Data score,0.04,0.01,26.3,present
+Egypt,HARNESS,Apps and platform,Consumer Spend on Mobile Apps (millions USD),0.0286,0.0071,42.1,present
+Egypt,HARNESS,Apps and platform,E-commerce users,0.0286,0.0071,47.4,present
+Egypt,HARNESS,Apps and platform,Number (16-64 years) using social media for work related activities,0.0286,0.0071,68.8,present
+Egypt,HARNESS,Apps and platform,Number of users of digital food delivery platforms,0.0286,0.0071,46.7,present
+Egypt,HARNESS,Apps and platform,Number of users of digital health applications,0.0286,0.0071,59.9,present
+Egypt,HARNESS,Apps and platform,Online Services Index,0.0286,0.0071,21.1,present
+Egypt,HARNESS,Apps and platform,Video On Demand Users,0.0286,0.0071,50.1,present
+Egypt,HARNESS,Data Intensity,Total monthly fixed broadband internet traffic (TB),0.1,0.025,45.5,present
+Egypt,HARNESS,Data Intensity,Total monthly mobile broadband internet traffic (TB),0.1,0.025,43.8,present
+Egypt,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,46.4,present
+Egypt,HARNESS,Fintech,Value of digital transactions in billion dollars,0.1,0.025,43.9,present
+Egypt,HARNESS,Real Economy,Digitally delivered services (exports),0.04,0.01,38.7,present
+Egypt,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,38.0,present
+Egypt,HARNESS,Real Economy,ICT Goods exports,0.04,0.01,41.5,present
+Egypt,HARNESS,Real Economy,ICT Goods imports,0.04,0.01,40.6,present
+Egypt,HARNESS,Real Economy,ICT sector employment,0.04,0.01,42.4,present
+Ethiopia,HARNESS,AI,AI Human Capital,0.04,0.01,16.8,present
+Ethiopia,HARNESS,AI,AI Talent Pillar (tortoise),0.04,0.01,37.8,present
+Ethiopia,HARNESS,AI,AI tech cycle trade exposure (% of GDP),0.04,0.01,36.5,present
+Ethiopia,HARNESS,AI,Development: Open Source models score (tortoise),0.04,0.01,40.3,present
+Ethiopia,HARNESS,AI,Open Data score,0.04,0.01,15.6,present
+Ethiopia,HARNESS,Apps and platform,Consumer Spend on Mobile Apps (millions USD),0.0286,0.0071,,missing
+Ethiopia,HARNESS,Apps and platform,E-commerce users,0.0286,0.0071,43.7,present
+Ethiopia,HARNESS,Apps and platform,Number (16-64 years) using social media for work related activities,0.0286,0.0071,,missing
+Ethiopia,HARNESS,Apps and platform,Number of users of digital food delivery platforms,0.0286,0.0071,44.4,present
+Ethiopia,HARNESS,Apps and platform,Number of users of digital health applications,0.0286,0.0071,41.3,present
+Ethiopia,HARNESS,Apps and platform,Online Services Index,0.0286,0.0071,19.7,present
+Ethiopia,HARNESS,Apps and platform,Video On Demand Users,0.0286,0.0071,48.6,present
+Ethiopia,HARNESS,Data Intensity,Total monthly fixed broadband internet traffic (TB),0.1,0.025,43.4,present
+Ethiopia,HARNESS,Data Intensity,Total monthly mobile broadband internet traffic (TB),0.1,0.025,42.4,present
+Ethiopia,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,43.2,present
+Ethiopia,HARNESS,Fintech,Value of digital transactions in billion dollars,0.1,0.025,42.6,present
+Ethiopia,HARNESS,Real Economy,Digitally delivered services (exports),0.04,0.01,37.8,present
+Ethiopia,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,36.3,present
+Ethiopia,HARNESS,Real Economy,ICT Goods exports,0.04,0.01,,missing
+Ethiopia,HARNESS,Real Economy,ICT Goods imports,0.04,0.01,,missing
+Ethiopia,HARNESS,Real Economy,ICT sector employment,0.04,0.01,,missing
+Finland,HARNESS,AI,AI Human Capital,0.04,0.01,69.4,present
+Finland,HARNESS,AI,AI Talent Pillar (tortoise),0.04,0.01,49.8,present
+Finland,HARNESS,AI,AI tech cycle trade exposure (% of GDP),0.04,0.01,29.2,present
+Finland,HARNESS,AI,Development: Open Source models score (tortoise),0.04,0.01,55.0,present
+Finland,HARNESS,AI,Open Data score,0.04,0.01,83.1,present
+Finland,HARNESS,Apps and platform,Consumer Spend on Mobile Apps (millions USD),0.0286,0.0071,42.5,present
+Finland,HARNESS,Apps and platform,E-commerce users,0.0286,0.0071,42.8,present
+Finland,HARNESS,Apps and platform,Number (16-64 years) using social media for work related activities,0.0286,0.0071,,missing
+Finland,HARNESS,Apps and platform,Number of users of digital food delivery platforms,0.0286,0.0071,42.8,present
+Finland,HARNESS,Apps and platform,Number of users of digital health applications,0.0286,0.0071,35.8,present
+Finland,HARNESS,Apps and platform,Online Services Index,0.0286,0.0071,68.0,present
+Finland,HARNESS,Apps and platform,Video On Demand Users,0.0286,0.0071,41.1,present
+Finland,HARNESS,Data Intensity,Total monthly fixed broadband internet traffic (TB),0.1,0.025,,missing
+Finland,HARNESS,Data Intensity,Total monthly mobile broadband internet traffic (TB),0.1,0.025,,missing
+Finland,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,42.1,present
+Finland,HARNESS,Fintech,Value of digital transactions in billion dollars,0.1,0.025,43.1,present
+Finland,HARNESS,Real Economy,Digitally delivered services (exports),0.04,0.01,43.2,present
+Finland,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,42.7,present
+Finland,HARNESS,Real Economy,ICT Goods exports,0.04,0.01,41.7,present
+Finland,HARNESS,Real Economy,ICT Goods imports,0.04,0.01,41.4,present
+Finland,HARNESS,Real Economy,ICT sector employment,0.04,0.01,40.4,present
+France,HARNESS,AI,AI Human Capital,0.04,0.01,79.3,present
+France,HARNESS,AI,AI Talent Pillar (tortoise),0.04,0.01,63.5,present
+France,HARNESS,AI,AI tech cycle trade exposure (% of GDP),0.04,0.01,44.4,present
+France,HARNESS,AI,Development: Open Source models score (tortoise),0.04,0.01,85.9,present
+France,HARNESS,AI,Open Data score,0.04,0.01,42.5,present
+France,HARNESS,Apps and platform,Consumer Spend on Mobile Apps (millions USD),0.0286,0.0071,51.4,present
+France,HARNESS,Apps and platform,E-commerce users,0.0286,0.0071,49.2,present
+France,HARNESS,Apps and platform,Number (16-64 years) using social media for work related activities,0.0286,0.0071,20.3,present
+France,HARNESS,Apps and platform,Number of users of digital food delivery platforms,0.0286,0.0071,47.9,present
+France,HARNESS,Apps and platform,Number of users of digital health applications,0.0286,0.0071,63.0,present
+France,HARNESS,Apps and platform,Online Services Index,0.0286,0.0071,52.9,present
+France,HARNESS,Apps and platform,Video On Demand Users,0.0286,0.0071,49.7,present
+France,HARNESS,Data Intensity,Total monthly fixed broadband internet traffic (TB),0.1,0.025,,missing
+France,HARNESS,Data Intensity,Total monthly mobile broadband internet traffic (TB),0.1,0.025,48.9,present
+France,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,48.2,present
+France,HARNESS,Fintech,Value of digital transactions in billion dollars,0.1,0.025,59.7,present
+France,HARNESS,Real Economy,Digitally delivered services (exports),0.04,0.01,74.6,present
+France,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,79.7,present
+France,HARNESS,Real Economy,ICT Goods exports,0.04,0.01,46.0,present
+France,HARNESS,Real Economy,ICT Goods imports,0.04,0.01,49.2,present
+France,HARNESS,Real Economy,ICT sector employment,0.04,0.01,59.2,present
+Germany,HARNESS,AI,AI Human Capital,0.04,0.01,80.7,present
+Germany,HARNESS,AI,AI Talent Pillar (tortoise),0.04,0.01,71.2,present
+Germany,HARNESS,AI,AI tech cycle trade exposure (% of GDP),0.04,0.01,44.4,present
+Germany,HARNESS,AI,Development: Open Source models score (tortoise),0.04,0.01,77.1,present
+Germany,HARNESS,AI,Open Data score,0.04,0.01,70.3,present
+Germany,HARNESS,Apps and platform,Consumer Spend on Mobile Apps (millions USD),0.0286,0.0071,57.8,present
+Germany,HARNESS,Apps and platform,E-commerce users,0.0286,0.0071,51.8,present
+Germany,HARNESS,Apps and platform,Number (16-64 years) using social media for work related activities,0.0286,0.0071,17.9,present
+Germany,HARNESS,Apps and platform,Number of users of digital food delivery platforms,0.0286,0.0071,50.8,present
+Germany,HARNESS,Apps and platform,Number of users of digital health applications,0.0286,0.0071,63.3,present
+Germany,HARNESS,Apps and platform,Online Services Index,0.0286,0.0071,66.9,present
+Germany,HARNESS,Apps and platform,Video On Demand Users,0.0286,0.0071,52.7,present
+Germany,HARNESS,Data Intensity,Total monthly fixed broadband internet traffic (TB),0.1,0.025,57.6,present
+Germany,HARNESS,Data Intensity,Total monthly mobile broadband internet traffic (TB),0.1,0.025,46.3,present
+Germany,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,51.0,present
+Germany,HARNESS,Fintech,Value of digital transactions in billion dollars,0.1,0.025,58.3,present
+Germany,HARNESS,Real Economy,Digitally delivered services (exports),0.04,0.01,85.7,present
+Germany,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,91.9,present
+Germany,HARNESS,Real Economy,ICT Goods exports,0.04,0.01,59.9,present
+Germany,HARNESS,Real Economy,ICT Goods imports,0.04,0.01,66.0,present
+Germany,HARNESS,Real Economy,ICT sector employment,0.04,0.01,69.3,present
+Ghana,HARNESS,AI,AI Human Capital,0.04,0.01,27.4,present
+Ghana,HARNESS,AI,AI Talent Pillar (tortoise),0.04,0.01,37.8,present
+Ghana,HARNESS,AI,AI tech cycle trade exposure (% of GDP),0.04,0.01,46.5,present
+Ghana,HARNESS,AI,Development: Open Source models score (tortoise),0.04,0.01,40.3,present
+Ghana,HARNESS,AI,Open Data score,0.04,0.01,27.7,present
+Ghana,HARNESS,Apps and platform,Consumer Spend on Mobile Apps (millions USD),0.0286,0.0071,41.7,present
+Ghana,HARNESS,Apps and platform,E-commerce users,0.0286,0.0071,43.6,present
+Ghana,HARNESS,Apps and platform,Number (16-64 years) using social media for work related activities,0.0286,0.0071,60.8,present
+Ghana,HARNESS,Apps and platform,Number of users of digital food delivery platforms,0.0286,0.0071,43.0,present
+Ghana,HARNESS,Apps and platform,Number of users of digital health applications,0.0286,0.0071,35.4,present
+Ghana,HARNESS,Apps and platform,Online Services Index,0.0286,0.0071,18.6,present
+Ghana,HARNESS,Apps and platform,Video On Demand Users,0.0286,0.0071,42.7,present
+Ghana,HARNESS,Data Intensity,Total monthly fixed broadband internet traffic (TB),0.1,0.025,43.2,present
+Ghana,HARNESS,Data Intensity,Total monthly mobile broadband internet traffic (TB),0.1,0.025,43.2,present
+Ghana,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,42.9,present
+Ghana,HARNESS,Fintech,Value of digital transactions in billion dollars,0.1,0.025,42.5,present
+Ghana,HARNESS,Real Economy,Digitally delivered services (exports),0.04,0.01,38.8,present
+Ghana,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,37.9,present
+Ghana,HARNESS,Real Economy,ICT Goods exports,0.04,0.01,41.3,present
+Ghana,HARNESS,Real Economy,ICT Goods imports,0.04,0.01,39.8,present
+Ghana,HARNESS,Real Economy,ICT sector employment,0.04,0.01,38.7,present
+Greece,HARNESS,AI,AI Human Capital,0.04,0.01,44.9,present
+Greece,HARNESS,AI,AI Talent Pillar (tortoise),0.04,0.01,44.6,present
+Greece,HARNESS,AI,AI tech cycle trade exposure (% of GDP),0.04,0.01,,missing
+Greece,HARNESS,AI,Development: Open Source models score (tortoise),0.04,0.01,41.8,present
+Greece,HARNESS,AI,Open Data score,0.04,0.01,23.6,present
+Greece,HARNESS,Apps and platform,Consumer Spend on Mobile Apps (millions USD),0.0286,0.0071,42.4,present
+Greece,HARNESS,Apps and platform,E-commerce users,0.0286,0.0071,42.8,present
+Greece,HARNESS,Apps and platform,Number (16-64 years) using social media for work related activities,0.0286,0.0071,66.4,present
+Greece,HARNESS,Apps and platform,Number of users of digital food delivery platforms,0.0286,0.0071,42.8,present
+Greece,HARNESS,Apps and platform,Number of users of digital health applications,0.0286,0.0071,37.8,present
+Greece,HARNESS,Apps and platform,Online Services Index,0.0286,0.0071,49.5,present
+Greece,HARNESS,Apps and platform,Video On Demand Users,0.0286,0.0071,41.4,present
+Greece,HARNESS,Data Intensity,Total monthly fixed broadband internet traffic (TB),0.1,0.025,44.3,present
+Greece,HARNESS,Data Intensity,Total monthly mobile broadband internet traffic (TB),0.1,0.025,42.6,present
+Greece,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,42.2,present
+Greece,HARNESS,Fintech,Value of digital transactions in billion dollars,0.1,0.025,43.4,present
+Greece,HARNESS,Real Economy,Digitally delivered services (exports),0.04,0.01,39.1,present
+Greece,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,37.7,present
+Greece,HARNESS,Real Economy,ICT Goods exports,0.04,0.01,41.6,present
+Greece,HARNESS,Real Economy,ICT Goods imports,0.04,0.01,40.6,present
+Greece,HARNESS,Real Economy,ICT sector employment,0.04,0.01,39.9,present
+Guatemala,HARNESS,AI,AI Human Capital,0.04,0.01,20.7,present
+Guatemala,HARNESS,AI,AI Talent Pillar (tortoise),0.04,0.01,,missing
+Guatemala,HARNESS,AI,AI tech cycle trade exposure (% of GDP),0.04,0.01,44.4,present
+Guatemala,HARNESS,AI,Development: Open Source models score (tortoise),0.04,0.01,,missing
+Guatemala,HARNESS,AI,Open Data score,0.04,0.01,29.2,present
+Guatemala,HARNESS,Apps and platform,Consumer Spend on Mobile Apps (millions USD),0.0286,0.0071,,missing
+Guatemala,HARNESS,Apps and platform,E-commerce users,0.0286,0.0071,42.7,present
+Guatemala,HARNESS,Apps and platform,Number (16-64 years) using social media for work related activities,0.0286,0.0071,,missing
+Guatemala,HARNESS,Apps and platform,Number of users of digital food delivery platforms,0.0286,0.0071,42.7,present
+Guatemala,HARNESS,Apps and platform,Number of users of digital health applications,0.0286,0.0071,35.0,present
+Guatemala,HARNESS,Apps and platform,Online Services Index,0.0286,0.0071,22.0,present
+Guatemala,HARNESS,Apps and platform,Video On Demand Users,0.0286,0.0071,42.8,present
+Guatemala,HARNESS,Data Intensity,Total monthly fixed broadband internet traffic (TB),0.1,0.025,43.8,present
+Guatemala,HARNESS,Data Intensity,Total monthly mobile broadband internet traffic (TB),0.1,0.025,42.5,present
+Guatemala,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,42.1,present
+Guatemala,HARNESS,Fintech,Value of digital transactions in billion dollars,0.1,0.025,42.6,present
+Guatemala,HARNESS,Real Economy,Digitally delivered services (exports),0.04,0.01,38.1,present
+Guatemala,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,36.4,present
+Guatemala,HARNESS,Real Economy,ICT Goods exports,0.04,0.01,41.3,present
+Guatemala,HARNESS,Real Economy,ICT Goods imports,0.04,0.01,40.2,present
+Guatemala,HARNESS,Real Economy,ICT sector employment,0.04,0.01,38.7,present
+Hungary,HARNESS,AI,AI Human Capital,0.04,0.01,46.8,present
+Hungary,HARNESS,AI,AI Talent Pillar (tortoise),0.04,0.01,44.6,present
+Hungary,HARNESS,AI,AI tech cycle trade exposure (% of GDP),0.04,0.01,52.6,present
+Hungary,HARNESS,AI,Development: Open Source models score (tortoise),0.04,0.01,41.8,present
+Hungary,HARNESS,AI,Open Data score,0.04,0.01,68.8,present
+Hungary,HARNESS,Apps and platform,Consumer Spend on Mobile Apps (millions USD),0.0286,0.0071,42.3,present
+Hungary,HARNESS,Apps and platform,E-commerce users,0.0286,0.0071,42.8,present
+Hungary,HARNESS,Apps and platform,Number (16-64 years) using social media for work related activities,0.0286,0.0071,35.7,present
+Hungary,HARNESS,Apps and platform,Number of users of digital food delivery platforms,0.0286,0.0071,42.9,present
+Hungary,HARNESS,Apps and platform,Number of users of digital health applications,0.0286,0.0071,37.5,present
+Hungary,HARNESS,Apps and platform,Online Services Index,0.0286,0.0071,37.0,present
+Hungary,HARNESS,Apps and platform,Video On Demand Users,0.0286,0.0071,41.5,present
+Hungary,HARNESS,Data Intensity,Total monthly fixed broadband internet traffic (TB),0.1,0.025,44.0,present
+Hungary,HARNESS,Data Intensity,Total monthly mobile broadband internet traffic (TB),0.1,0.025,42.4,present
+Hungary,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,94.2,present
+Hungary,HARNESS,Fintech,Value of digital transactions in billion dollars,0.1,0.025,43.3,present
+Hungary,HARNESS,Real Economy,Digitally delivered services (exports),0.04,0.01,40.7,present
+Hungary,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,39.3,present
+Hungary,HARNESS,Real Economy,ICT Goods exports,0.04,0.01,45.7,present
+Hungary,HARNESS,Real Economy,ICT Goods imports,0.04,0.01,44.0,present
+Hungary,HARNESS,Real Economy,ICT sector employment,0.04,0.01,40.9,present
+India,HARNESS,AI,AI Human Capital,0.04,0.01,86.0,present
+India,HARNESS,AI,AI Talent Pillar (tortoise),0.04,0.01,82.3,present
+India,HARNESS,AI,AI tech cycle trade exposure (% of GDP),0.04,0.01,31.0,present
+India,HARNESS,AI,Development: Open Source models score (tortoise),0.04,0.01,43.2,present
+India,HARNESS,AI,Open Data score,0.04,0.01,27.7,present
+India,HARNESS,Apps and platform,Consumer Spend on Mobile Apps (millions USD),0.0286,0.0071,44.2,present
+India,HARNESS,Apps and platform,E-commerce users,0.0286,0.0071,92.1,present
+India,HARNESS,Apps and platform,Number (16-64 years) using social media for work related activities,0.0286,0.0071,70.3,present
+India,HARNESS,Apps and platform,Number of users of digital food delivery platforms,0.0286,0.0071,93.8,present
+India,HARNESS,Apps and platform,Number of users of digital health applications,0.0286,0.0071,99.1,present
+India,HARNESS,Apps and platform,Online Services Index,0.0286,0.0071,72.9,present
+India,HARNESS,Apps and platform,Video On Demand Users,0.0286,0.0071,96.9,present
+India,HARNESS,Data Intensity,Total monthly fixed broadband internet traffic (TB),0.1,0.025,62.8,present
+India,HARNESS,Data Intensity,Total monthly mobile broadband internet traffic (TB),0.1,0.025,98.6,present
+India,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,90.8,present
+India,HARNESS,Fintech,Value of digital transactions in billion dollars,0.1,0.025,68.0,present
+India,HARNESS,Real Economy,Digitally delivered services (exports),0.04,0.01,85.7,present
+India,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,65.8,present
+India,HARNESS,Real Economy,ICT Goods exports,0.04,0.01,49.5,present
+India,HARNESS,Real Economy,ICT Goods imports,0.04,0.01,58.1,present
+India,HARNESS,Real Economy,ICT sector employment,0.04,0.01,99.1,present
+Indonesia,HARNESS,AI,AI Human Capital,0.04,0.01,37.1,present
+Indonesia,HARNESS,AI,AI Talent Pillar (tortoise),0.04,0.01,42.9,present
+Indonesia,HARNESS,AI,AI tech cycle trade exposure (% of GDP),0.04,0.01,40.4,present
+Indonesia,HARNESS,AI,Development: Open Source models score (tortoise),0.04,0.01,40.3,present
+Indonesia,HARNESS,AI,Open Data score,0.04,0.01,62.2,present
+Indonesia,HARNESS,Apps and platform,Consumer Spend on Mobile Apps (millions USD),0.0286,0.0071,44.4,present
+Indonesia,HARNESS,Apps and platform,E-commerce users,0.0286,0.0071,58.2,present
+Indonesia,HARNESS,Apps and platform,Number (16-64 years) using social media for work related activities,0.0286,0.0071,65.9,present
+Indonesia,HARNESS,Apps and platform,Number of users of digital food delivery platforms,0.0286,0.0071,62.4,present
+Indonesia,HARNESS,Apps and platform,Number of users of digital health applications,0.0286,0.0071,72.4,present
+Indonesia,HARNESS,Apps and platform,Online Services Index,0.0286,0.0071,32.2,present
+Indonesia,HARNESS,Apps and platform,Video On Demand Users,0.0286,0.0071,68.3,present
+Indonesia,HARNESS,Data Intensity,Total monthly fixed broadband internet traffic (TB),0.1,0.025,45.3,present
+Indonesia,HARNESS,Data Intensity,Total monthly mobile broadband internet traffic (TB),0.1,0.025,65.0,present
+Indonesia,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,56.4,present
+Indonesia,HARNESS,Fintech,Value of digital transactions in billion dollars,0.1,0.025,46.2,present
+Indonesia,HARNESS,Real Economy,Digitally delivered services (exports),0.04,0.01,39.8,present
+Indonesia,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,43.3,present
+Indonesia,HARNESS,Real Economy,ICT Goods exports,0.04,0.01,43.0,present
+Indonesia,HARNESS,Real Economy,ICT Goods imports,0.04,0.01,45.0,present
+Indonesia,HARNESS,Real Economy,ICT sector employment,0.04,0.01,59.5,present
+Iraq,HARNESS,AI,AI Human Capital,0.04,0.01,21.6,present
+Iraq,HARNESS,AI,AI Talent Pillar (tortoise),0.04,0.01,39.5,present
+Iraq,HARNESS,AI,AI tech cycle trade exposure (% of GDP),0.04,0.01,46.5,present
+Iraq,HARNESS,AI,Development: Open Source models score (tortoise),0.04,0.01,40.3,present
+Iraq,HARNESS,AI,Open Data score,0.04,0.01,16.6,present
+Iraq,HARNESS,Apps and platform,Consumer Spend on Mobile Apps (millions USD),0.0286,0.0071,,missing
+Iraq,HARNESS,Apps and platform,E-commerce users,0.0286,0.0071,44.4,present
+Iraq,HARNESS,Apps and platform,Number (16-64 years) using social media for work related activities,0.0286,0.0071,,missing
+Iraq,HARNESS,Apps and platform,Number of users of digital food delivery platforms,0.0286,0.0071,43.2,present
+Iraq,HARNESS,Apps and platform,Number of users of digital health applications,0.0286,0.0071,42.5,present
+Iraq,HARNESS,Apps and platform,Online Services Index,0.0286,0.0071,3.6,present
+Iraq,HARNESS,Apps and platform,Video On Demand Users,0.0286,0.0071,45.3,present
+Iraq,HARNESS,Data Intensity,Total monthly fixed broadband internet traffic (TB),0.1,0.025,46.4,present
+Iraq,HARNESS,Data Intensity,Total monthly mobile broadband internet traffic (TB),0.1,0.025,42.9,present
+Iraq,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,43.6,present
+Iraq,HARNESS,Fintech,Value of digital transactions in billion dollars,0.1,0.025,43.3,present
+Iraq,HARNESS,Real Economy,Digitally delivered services (exports),0.04,0.01,38.0,present
+Iraq,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,38.0,present
+Iraq,HARNESS,Real Economy,ICT Goods exports,0.04,0.01,,missing
+Iraq,HARNESS,Real Economy,ICT Goods imports,0.04,0.01,,missing
+Iraq,HARNESS,Real Economy,ICT sector employment,0.04,0.01,,missing
+Ireland,HARNESS,AI,AI Human Capital,0.04,0.01,64.8,present
+Ireland,HARNESS,AI,AI Talent Pillar (tortoise),0.04,0.01,49.8,present
+Ireland,HARNESS,AI,AI tech cycle trade exposure (% of GDP),0.04,0.01,46.5,present
+Ireland,HARNESS,AI,Development: Open Source models score (tortoise),0.04,0.01,43.2,present
+Ireland,HARNESS,AI,Open Data score,0.04,0.01,67.2,present
+Ireland,HARNESS,Apps and platform,Consumer Spend on Mobile Apps (millions USD),0.0286,0.0071,42.8,present
+Ireland,HARNESS,Apps and platform,E-commerce users,0.0286,0.0071,42.6,present
+Ireland,HARNESS,Apps and platform,Number (16-64 years) using social media for work related activities,0.0286,0.0071,48.3,present
+Ireland,HARNESS,Apps and platform,Number of users of digital food delivery platforms,0.0286,0.0071,42.6,present
+Ireland,HARNESS,Apps and platform,Number of users of digital health applications,0.0286,0.0071,36.5,present
+Ireland,HARNESS,Apps and platform,Online Services Index,0.0286,0.0071,64.9,present
+Ireland,HARNESS,Apps and platform,Video On Demand Users,0.0286,0.0071,41.0,present
+Ireland,HARNESS,Data Intensity,Total monthly fixed broadband internet traffic (TB),0.1,0.025,44.0,present
+Ireland,HARNESS,Data Intensity,Total monthly mobile broadband internet traffic (TB),0.1,0.025,42.4,present
+Ireland,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,42.0,present
+Ireland,HARNESS,Fintech,Value of digital transactions in billion dollars,0.1,0.025,43.3,present
+Ireland,HARNESS,Real Economy,Digitally delivered services (exports),0.04,0.01,94.4,present
+Ireland,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,98.3,present
+Ireland,HARNESS,Real Economy,ICT Goods exports,0.04,0.01,45.7,present
+Ireland,HARNESS,Real Economy,ICT Goods imports,0.04,0.01,45.0,present
+Ireland,HARNESS,Real Economy,ICT sector employment,0.04,0.01,41.2,present
+Israel,HARNESS,AI,AI Human Capital,0.04,0.01,85.5,present
+Israel,HARNESS,AI,AI Talent Pillar (tortoise),0.04,0.01,68.2,present
+Israel,HARNESS,AI,AI tech cycle trade exposure (% of GDP),0.04,0.01,52.6,present
+Israel,HARNESS,AI,Development: Open Source models score (tortoise),0.04,0.01,74.9,present
+Israel,HARNESS,AI,Open Data score,0.04,0.01,62.2,present
+Israel,HARNESS,Apps and platform,Consumer Spend on Mobile Apps (millions USD),0.0286,0.0071,43.8,present
+Israel,HARNESS,Apps and platform,E-commerce users,0.0286,0.0071,42.9,present
+Israel,HARNESS,Apps and platform,Number (16-64 years) using social media for work related activities,0.0286,0.0071,61.8,present
+Israel,HARNESS,Apps and platform,Number of users of digital food delivery platforms,0.0286,0.0071,43.0,present
+Israel,HARNESS,Apps and platform,Number of users of digital health applications,0.0286,0.0071,38.6,present
+Israel,HARNESS,Apps and platform,Online Services Index,0.0286,0.0071,70.4,present
+Israel,HARNESS,Apps and platform,Video On Demand Users,0.0286,0.0071,41.7,present
+Israel,HARNESS,Data Intensity,Total monthly fixed broadband internet traffic (TB),0.1,0.025,,missing
+Israel,HARNESS,Data Intensity,Total monthly mobile broadband internet traffic (TB),0.1,0.025,42.6,present
+Israel,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,42.3,present
+Israel,HARNESS,Fintech,Value of digital transactions in billion dollars,0.1,0.025,45.2,present
+Israel,HARNESS,Real Economy,Digitally delivered services (exports),0.04,0.01,51.4,present
+Israel,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,41.9,present
+Israel,HARNESS,Real Economy,ICT Goods exports,0.04,0.01,43.5,present
+Israel,HARNESS,Real Economy,ICT Goods imports,0.04,0.01,42.0,present
+Israel,HARNESS,Real Economy,ICT sector employment,0.04,0.01,43.2,present
+Italy,HARNESS,AI,AI Human Capital,0.04,0.01,55.2,present
+Italy,HARNESS,AI,AI Talent Pillar (tortoise),0.04,0.01,44.6,present
+Italy,HARNESS,AI,AI tech cycle trade exposure (% of GDP),0.04,0.01,,missing
+Italy,HARNESS,AI,Development: Open Source models score (tortoise),0.04,0.01,41.8,present
+Italy,HARNESS,AI,Open Data score,0.04,0.01,65.5,present
+Italy,HARNESS,Apps and platform,Consumer Spend on Mobile Apps (millions USD),0.0286,0.0071,46.4,present
+Italy,HARNESS,Apps and platform,E-commerce users,0.0286,0.0071,46.6,present
+Italy,HARNESS,Apps and platform,Number (16-64 years) using social media for work related activities,0.0286,0.0071,27.9,present
+Italy,HARNESS,Apps and platform,Number of users of digital food delivery platforms,0.0286,0.0071,47.4,present
+Italy,HARNESS,Apps and platform,Number of users of digital health applications,0.0286,0.0071,55.3,present
+Italy,HARNESS,Apps and platform,Online Services Index,0.0286,0.0071,52.2,present
+Italy,HARNESS,Apps and platform,Video On Demand Users,0.0286,0.0071,48.3,present
+Italy,HARNESS,Data Intensity,Total monthly fixed broadband internet traffic (TB),0.1,0.025,49.5,present
+Italy,HARNESS,Data Intensity,Total monthly mobile broadband internet traffic (TB),0.1,0.025,49.8,present
+Italy,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,45.7,present
+Italy,HARNESS,Fintech,Value of digital transactions in billion dollars,0.1,0.025,51.7,present
+Italy,HARNESS,Real Economy,Digitally delivered services (exports),0.04,0.01,50.4,present
+Italy,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,57.4,present
+Italy,HARNESS,Real Economy,ICT Goods exports,0.04,0.01,44.5,present
+Italy,HARNESS,Real Economy,ICT Goods imports,0.04,0.01,45.8,present
+Italy,HARNESS,Real Economy,ICT sector employment,0.04,0.01,51.4,present
+Japan,HARNESS,AI,AI Human Capital,0.04,0.01,76.8,present
+Japan,HARNESS,AI,AI Talent Pillar (tortoise),0.04,0.01,53.3,present
+Japan,HARNESS,AI,AI tech cycle trade exposure (% of GDP),0.04,0.01,52.6,present
+Japan,HARNESS,AI,Development: Open Source models score (tortoise),0.04,0.01,52.1,present
+Japan,HARNESS,AI,Open Data score,0.04,0.01,56.9,present
+Japan,HARNESS,Apps and platform,Consumer Spend on Mobile Apps (millions USD),0.0286,0.0071,89.4,present
+Japan,HARNESS,Apps and platform,E-commerce users,0.0286,0.0071,58.4,present
+Japan,HARNESS,Apps and platform,Number (16-64 years) using social media for work related activities,0.0286,0.0071,8.0,present
+Japan,HARNESS,Apps and platform,Number of users of digital food delivery platforms,0.0286,0.0071,52.8,present
+Japan,HARNESS,Apps and platform,Number of users of digital health applications,0.0286,0.0071,54.3,present
+Japan,HARNESS,Apps and platform,Online Services Index,0.0286,0.0071,65.2,present
+Japan,HARNESS,Apps and platform,Video On Demand Users,0.0286,0.0071,54.8,present
+Japan,HARNESS,Data Intensity,Total monthly fixed broadband internet traffic (TB),0.1,0.025,59.2,present
+Japan,HARNESS,Data Intensity,Total monthly mobile broadband internet traffic (TB),0.1,0.025,,missing
+Japan,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,57.0,present
+Japan,HARNESS,Fintech,Value of digital transactions in billion dollars,0.1,0.025,56.2,present
+Japan,HARNESS,Real Economy,Digitally delivered services (exports),0.04,0.01,60.5,present
+Japan,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,77.0,present
+Japan,HARNESS,Real Economy,ICT Goods exports,0.04,0.01,53.8,present
+Japan,HARNESS,Real Economy,ICT Goods imports,0.04,0.01,61.9,present
+Japan,HARNESS,Real Economy,ICT sector employment,0.04,0.01,,missing
+Kazakhstan,HARNESS,AI,AI Human Capital,0.04,0.01,34.7,present
+Kazakhstan,HARNESS,AI,AI Talent Pillar (tortoise),0.04,0.01,,missing
+Kazakhstan,HARNESS,AI,AI tech cycle trade exposure (% of GDP),0.04,0.01,42.4,present
+Kazakhstan,HARNESS,AI,Development: Open Source models score (tortoise),0.04,0.01,,missing
+Kazakhstan,HARNESS,AI,Open Data score,0.04,0.01,58.7,present
+Kazakhstan,HARNESS,Apps and platform,Consumer Spend on Mobile Apps (millions USD),0.0286,0.0071,,missing
+Kazakhstan,HARNESS,Apps and platform,E-commerce users,0.0286,0.0071,43.2,present
+Kazakhstan,HARNESS,Apps and platform,Number (16-64 years) using social media for work related activities,0.0286,0.0071,,missing
+Kazakhstan,HARNESS,Apps and platform,Number of users of digital food delivery platforms,0.0286,0.0071,42.8,present
+Kazakhstan,HARNESS,Apps and platform,Number of users of digital health applications,0.0286,0.0071,41.7,present
+Kazakhstan,HARNESS,Apps and platform,Online Services Index,0.0286,0.0071,73.4,present
+Kazakhstan,HARNESS,Apps and platform,Video On Demand Users,0.0286,0.0071,42.0,present
+Kazakhstan,HARNESS,Data Intensity,Total monthly fixed broadband internet traffic (TB),0.1,0.025,43.8,present
+Kazakhstan,HARNESS,Data Intensity,Total monthly mobile broadband internet traffic (TB),0.1,0.025,44.7,present
+Kazakhstan,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,42.5,present
+Kazakhstan,HARNESS,Fintech,Value of digital transactions in billion dollars,0.1,0.025,43.5,present
+Kazakhstan,HARNESS,Real Economy,Digitally delivered services (exports),0.04,0.01,38.4,present
+Kazakhstan,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,37.1,present
+Kazakhstan,HARNESS,Real Economy,ICT Goods exports,0.04,0.01,41.5,present
+Kazakhstan,HARNESS,Real Economy,ICT Goods imports,0.04,0.01,40.5,present
+Kazakhstan,HARNESS,Real Economy,ICT sector employment,0.04,0.01,,missing
+Kenya,HARNESS,AI,AI Human Capital,0.04,0.01,29.4,present
+Kenya,HARNESS,AI,AI Talent Pillar (tortoise),0.04,0.01,37.8,present
+Kenya,HARNESS,AI,AI tech cycle trade exposure (% of GDP),0.04,0.01,44.4,present
+Kenya,HARNESS,AI,Development: Open Source models score (tortoise),0.04,0.01,40.3,present
+Kenya,HARNESS,AI,Open Data score,0.04,0.01,39.0,present
+Kenya,HARNESS,Apps and platform,Consumer Spend on Mobile Apps (millions USD),0.0286,0.0071,41.8,present
+Kenya,HARNESS,Apps and platform,E-commerce users,0.0286,0.0071,43.3,present
+Kenya,HARNESS,Apps and platform,Number (16-64 years) using social media for work related activities,0.0286,0.0071,91.3,present
+Kenya,HARNESS,Apps and platform,Number of users of digital food delivery platforms,0.0286,0.0071,46.4,present
+Kenya,HARNESS,Apps and platform,Number of users of digital health applications,0.0286,0.0071,35.7,present
+Kenya,HARNESS,Apps and platform,Online Services Index,0.0286,0.0071,27.2,present
+Kenya,HARNESS,Apps and platform,Video On Demand Users,0.0286,0.0071,42.9,present
+Kenya,HARNESS,Data Intensity,Total monthly fixed broadband internet traffic (TB),0.1,0.025,43.6,present
+Kenya,HARNESS,Data Intensity,Total monthly mobile broadband internet traffic (TB),0.1,0.025,42.6,present
+Kenya,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,42.6,present
+Kenya,HARNESS,Fintech,Value of digital transactions in billion dollars,0.1,0.025,42.7,present
+Kenya,HARNESS,Real Economy,Digitally delivered services (exports),0.04,0.01,38.1,present
+Kenya,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,36.5,present
+Kenya,HARNESS,Real Economy,ICT Goods exports,0.04,0.01,41.3,present
+Kenya,HARNESS,Real Economy,ICT Goods imports,0.04,0.01,39.9,present
+Kenya,HARNESS,Real Economy,ICT sector employment,0.04,0.01,,missing
+Kuwait,HARNESS,AI,AI Human Capital,0.04,0.01,42.2,present
+Kuwait,HARNESS,AI,AI Talent Pillar (tortoise),0.04,0.01,39.5,present
+Kuwait,HARNESS,AI,AI tech cycle trade exposure (% of GDP),0.04,0.01,46.5,present
+Kuwait,HARNESS,AI,Development: Open Source models score (tortoise),0.04,0.01,40.3,present
+Kuwait,HARNESS,AI,Open Data score,0.04,0.01,24.9,present
+Kuwait,HARNESS,Apps and platform,Consumer Spend on Mobile Apps (millions USD),0.0286,0.0071,,missing
+Kuwait,HARNESS,Apps and platform,E-commerce users,0.0286,0.0071,42.3,present
+Kuwait,HARNESS,Apps and platform,Number (16-64 years) using social media for work related activities,0.0286,0.0071,,missing
+Kuwait,HARNESS,Apps and platform,Number of users of digital food delivery platforms,0.0286,0.0071,42.6,present
+Kuwait,HARNESS,Apps and platform,Number of users of digital health applications,0.0286,0.0071,35.5,present
+Kuwait,HARNESS,Apps and platform,Online Services Index,0.0286,0.0071,22.3,present
+Kuwait,HARNESS,Apps and platform,Video On Demand Users,0.0286,0.0071,41.1,present
+Kuwait,HARNESS,Data Intensity,Total monthly fixed broadband internet traffic (TB),0.1,0.025,43.3,present
+Kuwait,HARNESS,Data Intensity,Total monthly mobile broadband internet traffic (TB),0.1,0.025,44.4,present
+Kuwait,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,41.7,present
+Kuwait,HARNESS,Fintech,Value of digital transactions in billion dollars,0.1,0.025,42.8,present
+Kuwait,HARNESS,Real Economy,Digitally delivered services (exports),0.04,0.01,39.1,present
+Kuwait,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,37.3,present
+Kuwait,HARNESS,Real Economy,ICT Goods exports,0.04,0.01,41.4,present
+Kuwait,HARNESS,Real Economy,ICT Goods imports,0.04,0.01,40.3,present
+Kuwait,HARNESS,Real Economy,ICT sector employment,0.04,0.01,,missing
+Malaysia,HARNESS,AI,AI Human Capital,0.04,0.01,45.2,present
+Malaysia,HARNESS,AI,AI Talent Pillar (tortoise),0.04,0.01,37.8,present
+Malaysia,HARNESS,AI,AI tech cycle trade exposure (% of GDP),0.04,0.01,99.6,present
+Malaysia,HARNESS,AI,Development: Open Source models score (tortoise),0.04,0.01,40.3,present
+Malaysia,HARNESS,AI,Open Data score,0.04,0.01,84.1,present
+Malaysia,HARNESS,Apps and platform,Consumer Spend on Mobile Apps (millions USD),0.0286,0.0071,44.3,present
+Malaysia,HARNESS,Apps and platform,E-commerce users,0.0286,0.0071,44.9,present
+Malaysia,HARNESS,Apps and platform,Number (16-64 years) using social media for work related activities,0.0286,0.0071,71.5,present
+Malaysia,HARNESS,Apps and platform,Number of users of digital food delivery platforms,0.0286,0.0071,45.5,present
+Malaysia,HARNESS,Apps and platform,Number of users of digital health applications,0.0286,0.0071,44.9,present
+Malaysia,HARNESS,Apps and platform,Online Services Index,0.0286,0.0071,26.6,present
+Malaysia,HARNESS,Apps and platform,Video On Demand Users,0.0286,0.0071,44.6,present
+Malaysia,HARNESS,Data Intensity,Total monthly fixed broadband internet traffic (TB),0.1,0.025,44.4,present
+Malaysia,HARNESS,Data Intensity,Total monthly mobile broadband internet traffic (TB),0.1,0.025,49.7,present
+Malaysia,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,44.1,present
+Malaysia,HARNESS,Fintech,Value of digital transactions in billion dollars,0.1,0.025,44.0,present
+Malaysia,HARNESS,Real Economy,Digitally delivered services (exports),0.04,0.01,41.1,present
+Malaysia,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,42.4,present
+Malaysia,HARNESS,Real Economy,ICT Goods exports,0.04,0.01,80.7,present
+Malaysia,HARNESS,Real Economy,ICT Goods imports,0.04,0.01,64.6,present
+Malaysia,HARNESS,Real Economy,ICT sector employment,0.04,0.01,,missing
+Mexico,HARNESS,AI,AI Human Capital,0.04,0.01,36.2,present
+Mexico,HARNESS,AI,AI Talent Pillar (tortoise),0.04,0.01,39.5,present
+Mexico,HARNESS,AI,AI tech cycle trade exposure (% of GDP),0.04,0.01,79.3,present
+Mexico,HARNESS,AI,Development: Open Source models score (tortoise),0.04,0.01,40.3,present
+Mexico,HARNESS,AI,Open Data score,0.04,0.01,65.5,present
+Mexico,HARNESS,Apps and platform,Consumer Spend on Mobile Apps (millions USD),0.0286,0.0071,44.7,present
+Mexico,HARNESS,Apps and platform,E-commerce users,0.0286,0.0071,59.2,present
+Mexico,HARNESS,Apps and platform,Number (16-64 years) using social media for work related activities,0.0286,0.0071,58.2,present
+Mexico,HARNESS,Apps and platform,Number of users of digital food delivery platforms,0.0286,0.0071,51.5,present
+Mexico,HARNESS,Apps and platform,Number of users of digital health applications,0.0286,0.0071,70.4,present
+Mexico,HARNESS,Apps and platform,Online Services Index,0.0286,0.0071,24.5,present
+Mexico,HARNESS,Apps and platform,Video On Demand Users,0.0286,0.0071,55.8,present
+Mexico,HARNESS,Data Intensity,Total monthly fixed broadband internet traffic (TB),0.1,0.025,54.7,present
+Mexico,HARNESS,Data Intensity,Total monthly mobile broadband internet traffic (TB),0.1,0.025,45.9,present
+Mexico,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,57.5,present
+Mexico,HARNESS,Fintech,Value of digital transactions in billion dollars,0.1,0.025,46.8,present
+Mexico,HARNESS,Real Economy,Digitally delivered services (exports),0.04,0.01,41.5,present
+Mexico,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,44.6,present
+Mexico,HARNESS,Real Economy,ICT Goods exports,0.04,0.01,69.8,present
+Mexico,HARNESS,Real Economy,ICT Goods imports,0.04,0.01,70.5,present
+Mexico,HARNESS,Real Economy,ICT sector employment,0.04,0.01,47.9,present
+Morocco,HARNESS,AI,AI Human Capital,0.04,0.01,28.8,present
+Morocco,HARNESS,AI,AI Talent Pillar (tortoise),0.04,0.01,39.5,present
+Morocco,HARNESS,AI,AI tech cycle trade exposure (% of GDP),0.04,0.01,44.4,present
+Morocco,HARNESS,AI,Development: Open Source models score (tortoise),0.04,0.01,40.3,present
+Morocco,HARNESS,AI,Open Data score,0.04,0.01,67.2,present
+Morocco,HARNESS,Apps and platform,Consumer Spend on Mobile Apps (millions USD),0.0286,0.0071,41.8,present
+Morocco,HARNESS,Apps and platform,E-commerce users,0.0286,0.0071,44.0,present
+Morocco,HARNESS,Apps and platform,Number (16-64 years) using social media for work related activities,0.0286,0.0071,54.5,present
+Morocco,HARNESS,Apps and platform,Number of users of digital food delivery platforms,0.0286,0.0071,44.1,present
+Morocco,HARNESS,Apps and platform,Number of users of digital health applications,0.0286,0.0071,52.4,present
+Morocco,HARNESS,Apps and platform,Online Services Index,0.0286,0.0071,27.4,present
+Morocco,HARNESS,Apps and platform,Video On Demand Users,0.0286,0.0071,43.9,present
+Morocco,HARNESS,Data Intensity,Total monthly fixed broadband internet traffic (TB),0.1,0.025,44.5,present
+Morocco,HARNESS,Data Intensity,Total monthly mobile broadband internet traffic (TB),0.1,0.025,44.4,present
+Morocco,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,43.3,present
+Morocco,HARNESS,Fintech,Value of digital transactions in billion dollars,0.1,0.025,42.9,present
+Morocco,HARNESS,Real Economy,Digitally delivered services (exports),0.04,0.01,39.1,present
+Morocco,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,36.9,present
+Morocco,HARNESS,Real Economy,ICT Goods exports,0.04,0.01,41.7,present
+Morocco,HARNESS,Real Economy,ICT Goods imports,0.04,0.01,40.6,present
+Morocco,HARNESS,Real Economy,ICT sector employment,0.04,0.01,,missing
+Netherlands,HARNESS,AI,AI Human Capital,0.04,0.01,73.7,present
+Netherlands,HARNESS,AI,AI Talent Pillar (tortoise),0.04,0.01,56.8,present
+Netherlands,HARNESS,AI,AI tech cycle trade exposure (% of GDP),0.04,0.01,74.9,present
+Netherlands,HARNESS,AI,Development: Open Source models score (tortoise),0.04,0.01,49.1,present
+Netherlands,HARNESS,AI,Open Data score,0.04,0.01,74.7,present
+Netherlands,HARNESS,Apps and platform,Consumer Spend on Mobile Apps (millions USD),0.0286,0.0071,45.3,present
+Netherlands,HARNESS,Apps and platform,E-commerce users,0.0286,0.0071,44.6,present
+Netherlands,HARNESS,Apps and platform,Number (16-64 years) using social media for work related activities,0.0286,0.0071,35.0,present
+Netherlands,HARNESS,Apps and platform,Number of users of digital food delivery platforms,0.0286,0.0071,44.6,present
+Netherlands,HARNESS,Apps and platform,Number of users of digital health applications,0.0286,0.0071,42.8,present
+Netherlands,HARNESS,Apps and platform,Online Services Index,0.0286,0.0071,67.7,present
+Netherlands,HARNESS,Apps and platform,Video On Demand Users,0.0286,0.0071,42.3,present
+Netherlands,HARNESS,Data Intensity,Total monthly fixed broadband internet traffic (TB),0.1,0.025,,missing
+Netherlands,HARNESS,Data Intensity,Total monthly mobile broadband internet traffic (TB),0.1,0.025,42.8,present
+Netherlands,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,43.8,present
+Netherlands,HARNESS,Fintech,Value of digital transactions in billion dollars,0.1,0.025,45.5,present
+Netherlands,HARNESS,Real Economy,Digitally delivered services (exports),0.04,0.01,76.0,present
+Netherlands,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,82.2,present
+Netherlands,HARNESS,Real Economy,ICT Goods exports,0.04,0.01,54.4,present
+Netherlands,HARNESS,Real Economy,ICT Goods imports,0.04,0.01,56.3,present
+Netherlands,HARNESS,Real Economy,ICT sector employment,0.04,0.01,46.1,present
+New Zealand,HARNESS,AI,AI Human Capital,0.04,0.01,,missing
+New Zealand,HARNESS,AI,AI Talent Pillar (tortoise),0.04,0.01,41.1,present
+New Zealand,HARNESS,AI,AI tech cycle trade exposure (% of GDP),0.04,0.01,,missing
+New Zealand,HARNESS,AI,Development: Open Source models score (tortoise),0.04,0.01,41.8,present
+New Zealand,HARNESS,AI,Open Data score,0.04,0.01,65.5,present
+New Zealand,HARNESS,Apps and platform,Consumer Spend on Mobile Apps (millions USD),0.0286,0.0071,42.9,present
+New Zealand,HARNESS,Apps and platform,E-commerce users,0.0286,0.0071,42.6,present
+New Zealand,HARNESS,Apps and platform,Number (16-64 years) using social media for work related activities,0.0286,0.0071,41.6,present
+New Zealand,HARNESS,Apps and platform,Number of users of digital food delivery platforms,0.0286,0.0071,42.7,present
+New Zealand,HARNESS,Apps and platform,Number of users of digital health applications,0.0286,0.0071,36.2,present
+New Zealand,HARNESS,Apps and platform,Online Services Index,0.0286,0.0071,66.6,present
+New Zealand,HARNESS,Apps and platform,Video On Demand Users,0.0286,0.0071,41.1,present
+New Zealand,HARNESS,Data Intensity,Total monthly fixed broadband internet traffic (TB),0.1,0.025,44.2,present
+New Zealand,HARNESS,Data Intensity,Total monthly mobile broadband internet traffic (TB),0.1,0.025,41.8,present
+New Zealand,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,42.0,present
+New Zealand,HARNESS,Fintech,Value of digital transactions in billion dollars,0.1,0.025,43.2,present
+New Zealand,HARNESS,Real Economy,Digitally delivered services (exports),0.04,0.01,38.6,present
+New Zealand,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,38.4,present
+New Zealand,HARNESS,Real Economy,ICT Goods exports,0.04,0.01,41.5,present
+New Zealand,HARNESS,Real Economy,ICT Goods imports,0.04,0.01,40.5,present
+New Zealand,HARNESS,Real Economy,ICT sector employment,0.04,0.01,,missing
+Nigeria,HARNESS,AI,AI Human Capital,0.04,0.01,25.1,present
+Nigeria,HARNESS,AI,AI Talent Pillar (tortoise),0.04,0.01,39.5,present
+Nigeria,HARNESS,AI,AI tech cycle trade exposure (% of GDP),0.04,0.01,44.4,present
+Nigeria,HARNESS,AI,Development: Open Source models score (tortoise),0.04,0.01,40.3,present
+Nigeria,HARNESS,AI,Open Data score,0.04,0.01,30.7,present
+Nigeria,HARNESS,Apps and platform,Consumer Spend on Mobile Apps (millions USD),0.0286,0.0071,41.9,present
+Nigeria,HARNESS,Apps and platform,E-commerce users,0.0286,0.0071,47.2,present
+Nigeria,HARNESS,Apps and platform,Number (16-64 years) using social media for work related activities,0.0286,0.0071,89.2,present
+Nigeria,HARNESS,Apps and platform,Number of users of digital food delivery platforms,0.0286,0.0071,53.7,present
+Nigeria,HARNESS,Apps and platform,Number of users of digital health applications,0.0286,0.0071,39.5,present
+Nigeria,HARNESS,Apps and platform,Online Services Index,0.0286,0.0071,35.8,present
+Nigeria,HARNESS,Apps and platform,Video On Demand Users,0.0286,0.0071,47.6,present
+Nigeria,HARNESS,Data Intensity,Total monthly fixed broadband internet traffic (TB),0.1,0.025,,missing
+Nigeria,HARNESS,Data Intensity,Total monthly mobile broadband internet traffic (TB),0.1,0.025,47.3,present
+Nigeria,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,46.2,present
+Nigeria,HARNESS,Fintech,Value of digital transactions in billion dollars,0.1,0.025,43.2,present
+Nigeria,HARNESS,Real Economy,Digitally delivered services (exports),0.04,0.01,38.1,present
+Nigeria,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,37.3,present
+Nigeria,HARNESS,Real Economy,ICT Goods exports,0.04,0.01,41.3,present
+Nigeria,HARNESS,Real Economy,ICT Goods imports,0.04,0.01,40.0,present
+Nigeria,HARNESS,Real Economy,ICT sector employment,0.04,0.01,41.2,present
+Norway,HARNESS,AI,AI Human Capital,0.04,0.01,61.3,present
+Norway,HARNESS,AI,AI Talent Pillar (tortoise),0.04,0.01,42.9,present
+Norway,HARNESS,AI,AI tech cycle trade exposure (% of GDP),0.04,0.01,38.4,present
+Norway,HARNESS,AI,Development: Open Source models score (tortoise),0.04,0.01,44.7,present
+Norway,HARNESS,AI,Open Data score,0.04,0.01,83.1,present
+Norway,HARNESS,Apps and platform,Consumer Spend on Mobile Apps (millions USD),0.0286,0.0071,44.0,present
+Norway,HARNESS,Apps and platform,E-commerce users,0.0286,0.0071,42.9,present
+Norway,HARNESS,Apps and platform,Number (16-64 years) using social media for work related activities,0.0286,0.0071,44.5,present
+Norway,HARNESS,Apps and platform,Number of users of digital food delivery platforms,0.0286,0.0071,42.9,present
+Norway,HARNESS,Apps and platform,Number of users of digital health applications,0.0286,0.0071,35.9,present
+Norway,HARNESS,Apps and platform,Online Services Index,0.0286,0.0071,68.8,present
+Norway,HARNESS,Apps and platform,Video On Demand Users,0.0286,0.0071,41.2,present
+Norway,HARNESS,Data Intensity,Total monthly fixed broadband internet traffic (TB),0.1,0.025,,missing
+Norway,HARNESS,Data Intensity,Total monthly mobile broadband internet traffic (TB),0.1,0.025,,missing
+Norway,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,42.2,present
+Norway,HARNESS,Fintech,Value of digital transactions in billion dollars,0.1,0.025,43.4,present
+Norway,HARNESS,Real Economy,Digitally delivered services (exports),0.04,0.01,41.9,present
+Norway,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,43.2,present
+Norway,HARNESS,Real Economy,ICT Goods exports,0.04,0.01,41.8,present
+Norway,HARNESS,Real Economy,ICT Goods imports,0.04,0.01,41.6,present
+Norway,HARNESS,Real Economy,ICT sector employment,0.04,0.01,40.4,present
+Pakistan,HARNESS,AI,AI Human Capital,0.04,0.01,25.9,present
+Pakistan,HARNESS,AI,AI Talent Pillar (tortoise),0.04,0.01,41.1,present
+Pakistan,HARNESS,AI,AI tech cycle trade exposure (% of GDP),0.04,0.01,46.5,present
+Pakistan,HARNESS,AI,Development: Open Source models score (tortoise),0.04,0.01,40.3,present
+Pakistan,HARNESS,AI,Open Data score,0.04,0.01,13.8,present
+Pakistan,HARNESS,Apps and platform,Consumer Spend on Mobile Apps (millions USD),0.0286,0.0071,41.9,present
+Pakistan,HARNESS,Apps and platform,E-commerce users,0.0286,0.0071,45.6,present
+Pakistan,HARNESS,Apps and platform,Number (16-64 years) using social media for work related activities,0.0286,0.0071,,missing
+Pakistan,HARNESS,Apps and platform,Number of users of digital food delivery platforms,0.0286,0.0071,56.2,present
+Pakistan,HARNESS,Apps and platform,Number of users of digital health applications,0.0286,0.0071,53.2,present
+Pakistan,HARNESS,Apps and platform,Online Services Index,0.0286,0.0071,55.8,present
+Pakistan,HARNESS,Apps and platform,Video On Demand Users,0.0286,0.0071,55.1,present
+Pakistan,HARNESS,Data Intensity,Total monthly fixed broadband internet traffic (TB),0.1,0.025,44.4,present
+Pakistan,HARNESS,Data Intensity,Total monthly mobile broadband internet traffic (TB),0.1,0.025,48.1,present
+Pakistan,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,44.6,present
+Pakistan,HARNESS,Fintech,Value of digital transactions in billion dollars,0.1,0.025,44.1,present
+Pakistan,HARNESS,Real Economy,Digitally delivered services (exports),0.04,0.01,38.8,present
+Pakistan,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,36.7,present
+Pakistan,HARNESS,Real Economy,ICT Goods exports,0.04,0.01,41.3,present
+Pakistan,HARNESS,Real Economy,ICT Goods imports,0.04,0.01,40.5,present
+Pakistan,HARNESS,Real Economy,ICT sector employment,0.04,0.01,47.2,present
+Peru,HARNESS,AI,AI Human Capital,0.04,0.01,35.2,present
+Peru,HARNESS,AI,AI Talent Pillar (tortoise),0.04,0.01,37.8,present
+Peru,HARNESS,AI,AI tech cycle trade exposure (% of GDP),0.04,0.01,44.4,present
+Peru,HARNESS,AI,Development: Open Source models score (tortoise),0.04,0.01,40.3,present
+Peru,HARNESS,AI,Open Data score,0.04,0.01,42.5,present
+Peru,HARNESS,Apps and platform,Consumer Spend on Mobile Apps (millions USD),0.0286,0.0071,42.1,present
+Peru,HARNESS,Apps and platform,E-commerce users,0.0286,0.0071,45.4,present
+Peru,HARNESS,Apps and platform,Number (16-64 years) using social media for work related activities,0.0286,0.0071,,missing
+Peru,HARNESS,Apps and platform,Number of users of digital food delivery platforms,0.0286,0.0071,43.6,present
+Peru,HARNESS,Apps and platform,Number of users of digital health applications,0.0286,0.0071,45.2,present
+Peru,HARNESS,Apps and platform,Online Services Index,0.0286,0.0071,35.7,present
+Peru,HARNESS,Apps and platform,Video On Demand Users,0.0286,0.0071,44.3,present
+Peru,HARNESS,Data Intensity,Total monthly fixed broadband internet traffic (TB),0.1,0.025,,missing
+Peru,HARNESS,Data Intensity,Total monthly mobile broadband internet traffic (TB),0.1,0.025,45.2,present
+Peru,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,44.6,present
+Peru,HARNESS,Fintech,Value of digital transactions in billion dollars,0.1,0.025,43.6,present
+Peru,HARNESS,Real Economy,Digitally delivered services (exports),0.04,0.01,38.0,present
+Peru,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,37.5,present
+Peru,HARNESS,Real Economy,ICT Goods exports,0.04,0.01,41.4,present
+Peru,HARNESS,Real Economy,ICT Goods imports,0.04,0.01,40.7,present
+Peru,HARNESS,Real Economy,ICT sector employment,0.04,0.01,40.4,present
+Philippines,HARNESS,AI,AI Human Capital,0.04,0.01,35.8,present
+Philippines,HARNESS,AI,AI Talent Pillar (tortoise),0.04,0.01,41.1,present
+Philippines,HARNESS,AI,AI tech cycle trade exposure (% of GDP),0.04,0.01,85.3,present
+Philippines,HARNESS,AI,Development: Open Source models score (tortoise),0.04,0.01,40.3,present
+Philippines,HARNESS,AI,Open Data score,0.04,0.01,62.2,present
+Philippines,HARNESS,Apps and platform,Consumer Spend on Mobile Apps (millions USD),0.0286,0.0071,43.7,present
+Philippines,HARNESS,Apps and platform,E-commerce users,0.0286,0.0071,46.0,present
+Philippines,HARNESS,Apps and platform,Number (16-64 years) using social media for work related activities,0.0286,0.0071,74.5,present
+Philippines,HARNESS,Apps and platform,Number of users of digital food delivery platforms,0.0286,0.0071,48.4,present
+Philippines,HARNESS,Apps and platform,Number of users of digital health applications,0.0286,0.0071,51.5,present
+Philippines,HARNESS,Apps and platform,Online Services Index,0.0286,0.0071,66.9,present
+Philippines,HARNESS,Apps and platform,Video On Demand Users,0.0286,0.0071,51.7,present
+Philippines,HARNESS,Data Intensity,Total monthly fixed broadband internet traffic (TB),0.1,0.025,,missing
+Philippines,HARNESS,Data Intensity,Total monthly mobile broadband internet traffic (TB),0.1,0.025,46.8,present
+Philippines,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,45.3,present
+Philippines,HARNESS,Fintech,Value of digital transactions in billion dollars,0.1,0.025,44.0,present
+Philippines,HARNESS,Real Economy,Digitally delivered services (exports),0.04,0.01,42.0,present
+Philippines,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,39.4,present
+Philippines,HARNESS,Real Economy,ICT Goods exports,0.04,0.01,49.8,present
+Philippines,HARNESS,Real Economy,ICT Goods imports,0.04,0.01,45.6,present
+Philippines,HARNESS,Real Economy,ICT sector employment,0.04,0.01,47.1,present
+Poland,HARNESS,AI,AI Human Capital,0.04,0.01,44.4,present
+Poland,HARNESS,AI,AI Talent Pillar (tortoise),0.04,0.01,49.8,present
+Poland,HARNESS,AI,AI tech cycle trade exposure (% of GDP),0.04,0.01,32.8,present
+Poland,HARNESS,AI,Development: Open Source models score (tortoise),0.04,0.01,41.8,present
+Poland,HARNESS,AI,Open Data score,0.04,0.01,83.1,present
+Poland,HARNESS,Apps and platform,Consumer Spend on Mobile Apps (millions USD),0.0286,0.0071,44.4,present
+Poland,HARNESS,Apps and platform,E-commerce users,0.0286,0.0071,45.2,present
+Poland,HARNESS,Apps and platform,Number (16-64 years) using social media for work related activities,0.0286,0.0071,38.5,present
+Poland,HARNESS,Apps and platform,Number of users of digital food delivery platforms,0.0286,0.0071,45.2,present
+Poland,HARNESS,Apps and platform,Number of users of digital health applications,0.0286,0.0071,51.6,present
+Poland,HARNESS,Apps and platform,Online Services Index,0.0286,0.0071,63.2,present
+Poland,HARNESS,Apps and platform,Video On Demand Users,0.0286,0.0071,43.3,present
+Poland,HARNESS,Data Intensity,Total monthly fixed broadband internet traffic (TB),0.1,0.025,,missing
+Poland,HARNESS,Data Intensity,Total monthly mobile broadband internet traffic (TB),0.1,0.025,46.7,present
+Poland,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,44.3,present
+Poland,HARNESS,Fintech,Value of digital transactions in billion dollars,0.1,0.025,46.7,present
+Poland,HARNESS,Real Economy,Digitally delivered services (exports),0.04,0.01,48.4,present
+Poland,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,47.4,present
+Poland,HARNESS,Real Economy,ICT Goods exports,0.04,0.01,46.8,present
+Poland,HARNESS,Real Economy,ICT Goods imports,0.04,0.01,47.4,present
+Poland,HARNESS,Real Economy,ICT sector employment,0.04,0.01,51.0,present
+Portugal,HARNESS,AI,AI Human Capital,0.04,0.01,47.2,present
+Portugal,HARNESS,AI,AI Talent Pillar (tortoise),0.04,0.01,41.1,present
+Portugal,HARNESS,AI,AI tech cycle trade exposure (% of GDP),0.04,0.01,38.4,present
+Portugal,HARNESS,AI,Development: Open Source models score (tortoise),0.04,0.01,41.8,present
+Portugal,HARNESS,AI,Open Data score,0.04,0.01,76.0,present
+Portugal,HARNESS,Apps and platform,Consumer Spend on Mobile Apps (millions USD),0.0286,0.0071,42.5,present
+Portugal,HARNESS,Apps and platform,E-commerce users,0.0286,0.0071,42.8,present
+Portugal,HARNESS,Apps and platform,Number (16-64 years) using social media for work related activities,0.0286,0.0071,45.0,present
+Portugal,HARNESS,Apps and platform,Number of users of digital food delivery platforms,0.0286,0.0071,43.0,present
+Portugal,HARNESS,Apps and platform,Number of users of digital health applications,0.0286,0.0071,38.8,present
+Portugal,HARNESS,Apps and platform,Online Services Index,0.0286,0.0071,22.6,present
+Portugal,HARNESS,Apps and platform,Video On Demand Users,0.0286,0.0071,41.4,present
+Portugal,HARNESS,Data Intensity,Total monthly fixed broadband internet traffic (TB),0.1,0.025,44.6,present
+Portugal,HARNESS,Data Intensity,Total monthly mobile broadband internet traffic (TB),0.1,0.025,42.4,present
+Portugal,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,42.2,present
+Portugal,HARNESS,Fintech,Value of digital transactions in billion dollars,0.1,0.025,43.2,present
+Portugal,HARNESS,Real Economy,Digitally delivered services (exports),0.04,0.01,41.0,present
+Portugal,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,39.0,present
+Portugal,HARNESS,Real Economy,ICT Goods exports,0.04,0.01,42.1,present
+Portugal,HARNESS,Real Economy,ICT Goods imports,0.04,0.01,41.3,present
+Portugal,HARNESS,Real Economy,ICT sector employment,0.04,0.01,42.0,present
+Qatar,HARNESS,AI,AI Human Capital,0.04,0.01,45.4,present
+Qatar,HARNESS,AI,AI Talent Pillar (tortoise),0.04,0.01,46.3,present
+Qatar,HARNESS,AI,AI tech cycle trade exposure (% of GDP),0.04,0.01,44.4,present
+Qatar,HARNESS,AI,Development: Open Source models score (tortoise),0.04,0.01,40.3,present
+Qatar,HARNESS,AI,Open Data score,0.04,0.01,23.6,present
+Qatar,HARNESS,Apps and platform,Consumer Spend on Mobile Apps (millions USD),0.0286,0.0071,,missing
+Qatar,HARNESS,Apps and platform,E-commerce users,0.0286,0.0071,42.2,present
+Qatar,HARNESS,Apps and platform,Number (16-64 years) using social media for work related activities,0.0286,0.0071,,missing
+Qatar,HARNESS,Apps and platform,Number of users of digital food delivery platforms,0.0286,0.0071,42.6,present
+Qatar,HARNESS,Apps and platform,Number of users of digital health applications,0.0286,0.0071,35.1,present
+Qatar,HARNESS,Apps and platform,Online Services Index,0.0286,0.0071,37.6,present
+Qatar,HARNESS,Apps and platform,Video On Demand Users,0.0286,0.0071,41.0,present
+Qatar,HARNESS,Data Intensity,Total monthly fixed broadband internet traffic (TB),0.1,0.025,43.5,present
+Qatar,HARNESS,Data Intensity,Total monthly mobile broadband internet traffic (TB),0.1,0.025,41.8,present
+Qatar,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,41.6,present
+Qatar,HARNESS,Fintech,Value of digital transactions in billion dollars,0.1,0.025,43.1,present
+Qatar,HARNESS,Real Economy,Digitally delivered services (exports),0.04,0.01,38.2,present
+Qatar,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,37.2,present
+Qatar,HARNESS,Real Economy,ICT Goods exports,0.04,0.01,,missing
+Qatar,HARNESS,Real Economy,ICT Goods imports,0.04,0.01,,missing
+Qatar,HARNESS,Real Economy,ICT sector employment,0.04,0.01,38.3,present
+Republic of Korea,HARNESS,AI,AI Human Capital,0.04,0.01,81.9,present
+Republic of Korea,HARNESS,AI,AI Talent Pillar (tortoise),0.04,0.01,53.3,present
+Republic of Korea,HARNESS,AI,AI tech cycle trade exposure (% of GDP),0.04,0.01,96.2,present
+Republic of Korea,HARNESS,AI,Development: Open Source models score (tortoise),0.04,0.01,84.4,present
+Republic of Korea,HARNESS,AI,Open Data score,0.04,0.01,63.9,present
+Republic of Korea,HARNESS,Apps and platform,Consumer Spend on Mobile Apps (millions USD),0.0286,0.0071,67.2,present
+Republic of Korea,HARNESS,Apps and platform,E-commerce users,0.0286,0.0071,48.9,present
+Republic of Korea,HARNESS,Apps and platform,Number (16-64 years) using social media for work related activities,0.0286,0.0071,13.9,present
+Republic of Korea,HARNESS,Apps and platform,Number of users of digital food delivery platforms,0.0286,0.0071,48.7,present
+Republic of Korea,HARNESS,Apps and platform,Number of users of digital health applications,0.0286,0.0071,51.3,present
+Republic of Korea,HARNESS,Apps and platform,Online Services Index,0.0286,0.0071,80.5,present
+Republic of Korea,HARNESS,Apps and platform,Video On Demand Users,0.0286,0.0071,48.7,present
+Republic of Korea,HARNESS,Data Intensity,Total monthly fixed broadband internet traffic (TB),0.1,0.025,55.4,present
+Republic of Korea,HARNESS,Data Intensity,Total monthly mobile broadband internet traffic (TB),0.1,0.025,48.2,present
+Republic of Korea,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,47.9,present
+Republic of Korea,HARNESS,Fintech,Value of digital transactions in billion dollars,0.1,0.025,49.6,present
+Republic of Korea,HARNESS,Real Economy,Digitally delivered services (exports),0.04,0.01,51.1,present
+Republic of Korea,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,57.5,present
+Republic of Korea,HARNESS,Real Economy,ICT Goods exports,0.04,0.01,83.2,present
+Republic of Korea,HARNESS,Real Economy,ICT Goods imports,0.04,0.01,63.3,present
+Republic of Korea,HARNESS,Real Economy,ICT sector employment,0.04,0.01,59.7,present
+Romania,HARNESS,AI,AI Human Capital,0.04,0.01,40.7,present
+Romania,HARNESS,AI,AI Talent Pillar (tortoise),0.04,0.01,41.1,present
+Romania,HARNESS,AI,AI tech cycle trade exposure (% of GDP),0.04,0.01,40.4,present
+Romania,HARNESS,AI,Development: Open Source models score (tortoise),0.04,0.01,40.3,present
+Romania,HARNESS,AI,Open Data score,0.04,0.01,73.2,present
+Romania,HARNESS,Apps and platform,Consumer Spend on Mobile Apps (millions USD),0.0286,0.0071,42.6,present
+Romania,HARNESS,Apps and platform,E-commerce users,0.0286,0.0071,43.6,present
+Romania,HARNESS,Apps and platform,Number (16-64 years) using social media for work related activities,0.0286,0.0071,42.3,present
+Romania,HARNESS,Apps and platform,Number of users of digital food delivery platforms,0.0286,0.0071,43.4,present
+Romania,HARNESS,Apps and platform,Number of users of digital health applications,0.0286,0.0071,39.6,present
+Romania,HARNESS,Apps and platform,Online Services Index,0.0286,0.0071,31.6,present
+Romania,HARNESS,Apps and platform,Video On Demand Users,0.0286,0.0071,42.4,present
+Romania,HARNESS,Data Intensity,Total monthly fixed broadband internet traffic (TB),0.1,0.025,45.1,present
+Romania,HARNESS,Data Intensity,Total monthly mobile broadband internet traffic (TB),0.1,0.025,43.0,present
+Romania,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,42.9,present
+Romania,HARNESS,Fintech,Value of digital transactions in billion dollars,0.1,0.025,44.1,present
+Romania,HARNESS,Real Economy,Digitally delivered services (exports),0.04,0.01,42.1,present
+Romania,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,39.9,present
+Romania,HARNESS,Real Economy,ICT Goods exports,0.04,0.01,42.1,present
+Romania,HARNESS,Real Economy,ICT Goods imports,0.04,0.01,41.9,present
+Romania,HARNESS,Real Economy,ICT sector employment,0.04,0.01,41.7,present
+Russian Federation,HARNESS,AI,AI Human Capital,0.04,0.01,33.4,present
+Russian Federation,HARNESS,AI,AI Talent Pillar (tortoise),0.04,0.01,44.6,present
+Russian Federation,HARNESS,AI,AI tech cycle trade exposure (% of GDP),0.04,0.01,,missing
+Russian Federation,HARNESS,AI,Development: Open Source models score (tortoise),0.04,0.01,40.3,present
+Russian Federation,HARNESS,AI,Open Data score,0.04,0.01,40.7,present
+Russian Federation,HARNESS,Apps and platform,Consumer Spend on Mobile Apps (millions USD),0.0286,0.0071,43.0,present
+Russian Federation,HARNESS,Apps and platform,E-commerce users,0.0286,0.0071,57.4,present
+Russian Federation,HARNESS,Apps and platform,Number (16-64 years) using social media for work related activities,0.0286,0.0071,,missing
+Russian Federation,HARNESS,Apps and platform,Number of users of digital food delivery platforms,0.0286,0.0071,50.6,present
+Russian Federation,HARNESS,Apps and platform,Number of users of digital health applications,0.0286,0.0071,80.8,present
+Russian Federation,HARNESS,Apps and platform,Online Services Index,0.0286,0.0071,42.6,present
+Russian Federation,HARNESS,Apps and platform,Video On Demand Users,0.0286,0.0071,60.6,present
+Russian Federation,HARNESS,Data Intensity,Total monthly fixed broadband internet traffic (TB),0.1,0.025,56.4,present
+Russian Federation,HARNESS,Data Intensity,Total monthly mobile broadband internet traffic (TB),0.1,0.025,63.1,present
+Russian Federation,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,55.9,present
+Russian Federation,HARNESS,Fintech,Value of digital transactions in billion dollars,0.1,0.025,54.2,present
+Russian Federation,HARNESS,Real Economy,Digitally delivered services (exports),0.04,0.01,39.6,present
+Russian Federation,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,39.1,present
+Russian Federation,HARNESS,Real Economy,ICT Goods exports,0.04,0.01,,missing
+Russian Federation,HARNESS,Real Economy,ICT Goods imports,0.04,0.01,,missing
+Russian Federation,HARNESS,Real Economy,ICT sector employment,0.04,0.01,67.5,present
+Rwanda,HARNESS,AI,AI Human Capital,0.04,0.01,24.5,present
+Rwanda,HARNESS,AI,AI Talent Pillar (tortoise),0.04,0.01,36.2,present
+Rwanda,HARNESS,AI,AI tech cycle trade exposure (% of GDP),0.04,0.01,,missing
+Rwanda,HARNESS,AI,Development: Open Source models score (tortoise),0.04,0.01,40.3,present
+Rwanda,HARNESS,AI,Open Data score,0.04,0.01,37.2,present
+Rwanda,HARNESS,Apps and platform,Consumer Spend on Mobile Apps (millions USD),0.0286,0.0071,,missing
+Rwanda,HARNESS,Apps and platform,E-commerce users,0.0286,0.0071,42.3,present
+Rwanda,HARNESS,Apps and platform,Number (16-64 years) using social media for work related activities,0.0286,0.0071,,missing
+Rwanda,HARNESS,Apps and platform,Number of users of digital food delivery platforms,0.0286,0.0071,42.5,present
+Rwanda,HARNESS,Apps and platform,Number of users of digital health applications,0.0286,0.0071,34.5,present
+Rwanda,HARNESS,Apps and platform,Online Services Index,0.0286,0.0071,54.4,present
+Rwanda,HARNESS,Apps and platform,Video On Demand Users,0.0286,0.0071,41.3,present
+Rwanda,HARNESS,Data Intensity,Total monthly fixed broadband internet traffic (TB),0.1,0.025,43.2,present
+Rwanda,HARNESS,Data Intensity,Total monthly mobile broadband internet traffic (TB),0.1,0.025,41.7,present
+Rwanda,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,41.7,present
+Rwanda,HARNESS,Fintech,Value of digital transactions in billion dollars,0.1,0.025,42.1,present
+Rwanda,HARNESS,Real Economy,Digitally delivered services (exports),0.04,0.01,37.8,present
+Rwanda,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,36.0,present
+Rwanda,HARNESS,Real Economy,ICT Goods exports,0.04,0.01,41.3,present
+Rwanda,HARNESS,Real Economy,ICT Goods imports,0.04,0.01,39.8,present
+Rwanda,HARNESS,Real Economy,ICT sector employment,0.04,0.01,38.2,present
+Saudi Arabia,HARNESS,AI,AI Human Capital,0.04,0.01,53.7,present
+Saudi Arabia,HARNESS,AI,AI Talent Pillar (tortoise),0.04,0.01,39.5,present
+Saudi Arabia,HARNESS,AI,AI tech cycle trade exposure (% of GDP),0.04,0.01,42.4,present
+Saudi Arabia,HARNESS,AI,Development: Open Source models score (tortoise),0.04,0.01,40.3,present
+Saudi Arabia,HARNESS,AI,Open Data score,0.04,0.01,53.3,present
+Saudi Arabia,HARNESS,Apps and platform,Consumer Spend on Mobile Apps (millions USD),0.0286,0.0071,47.5,present
+Saudi Arabia,HARNESS,Apps and platform,E-commerce users,0.0286,0.0071,45.3,present
+Saudi Arabia,HARNESS,Apps and platform,Number (16-64 years) using social media for work related activities,0.0286,0.0071,68.6,present
+Saudi Arabia,HARNESS,Apps and platform,Number of users of digital food delivery platforms,0.0286,0.0071,46.4,present
+Saudi Arabia,HARNESS,Apps and platform,Number of users of digital health applications,0.0286,0.0071,49.6,present
+Saudi Arabia,HARNESS,Apps and platform,Online Services Index,0.0286,0.0071,80.9,present
+Saudi Arabia,HARNESS,Apps and platform,Video On Demand Users,0.0286,0.0071,44.9,present
+Saudi Arabia,HARNESS,Data Intensity,Total monthly fixed broadband internet traffic (TB),0.1,0.025,,missing
+Saudi Arabia,HARNESS,Data Intensity,Total monthly mobile broadband internet traffic (TB),0.1,0.025,,missing
+Saudi Arabia,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,44.5,present
+Saudi Arabia,HARNESS,Fintech,Value of digital transactions in billion dollars,0.1,0.025,45.5,present
+Saudi Arabia,HARNESS,Real Economy,Digitally delivered services (exports),0.04,0.01,39.4,present
+Saudi Arabia,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,43.7,present
+Saudi Arabia,HARNESS,Real Economy,ICT Goods exports,0.04,0.01,44.6,present
+Saudi Arabia,HARNESS,Real Economy,ICT Goods imports,0.04,0.01,45.0,present
+Saudi Arabia,HARNESS,Real Economy,ICT sector employment,0.04,0.01,,missing
+Serbia,HARNESS,AI,AI Human Capital,0.04,0.01,37.9,present
+Serbia,HARNESS,AI,AI Talent Pillar (tortoise),0.04,0.01,37.8,present
+Serbia,HARNESS,AI,AI tech cycle trade exposure (% of GDP),0.04,0.01,42.4,present
+Serbia,HARNESS,AI,Development: Open Source models score (tortoise),0.04,0.01,40.3,present
+Serbia,HARNESS,AI,Open Data score,0.04,0.01,58.7,present
+Serbia,HARNESS,Apps and platform,Consumer Spend on Mobile Apps (millions USD),0.0286,0.0071,41.9,present
+Serbia,HARNESS,Apps and platform,E-commerce users,0.0286,0.0071,42.4,present
+Serbia,HARNESS,Apps and platform,Number (16-64 years) using social media for work related activities,0.0286,0.0071,50.5,present
+Serbia,HARNESS,Apps and platform,Number of users of digital food delivery platforms,0.0286,0.0071,42.6,present
+Serbia,HARNESS,Apps and platform,Number of users of digital health applications,0.0286,0.0071,35.2,present
+Serbia,HARNESS,Apps and platform,Online Services Index,0.0286,0.0071,73.3,present
+Serbia,HARNESS,Apps and platform,Video On Demand Users,0.0286,0.0071,41.2,present
+Serbia,HARNESS,Data Intensity,Total monthly fixed broadband internet traffic (TB),0.1,0.025,43.5,present
+Serbia,HARNESS,Data Intensity,Total monthly mobile broadband internet traffic (TB),0.1,0.025,42.2,present
+Serbia,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,41.8,present
+Serbia,HARNESS,Fintech,Value of digital transactions in billion dollars,0.1,0.025,42.5,present
+Serbia,HARNESS,Real Economy,Digitally delivered services (exports),0.04,0.01,39.5,present
+Serbia,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,37.2,present
+Serbia,HARNESS,Real Economy,ICT Goods exports,0.04,0.01,41.5,present
+Serbia,HARNESS,Real Economy,ICT Goods imports,0.04,0.01,40.1,present
+Serbia,HARNESS,Real Economy,ICT sector employment,0.04,0.01,40.2,present
+Singapore,HARNESS,AI,AI Human Capital,0.04,0.01,82.5,present
+Singapore,HARNESS,AI,AI Talent Pillar (tortoise),0.04,0.01,88.4,present
+Singapore,HARNESS,AI,AI tech cycle trade exposure (% of GDP),0.04,0.01,,missing
+Singapore,HARNESS,AI,Development: Open Source models score (tortoise),0.04,0.01,65.0,present
+Singapore,HARNESS,AI,Open Data score,0.04,0.01,84.1,present
+Singapore,HARNESS,Apps and platform,Consumer Spend on Mobile Apps (millions USD),0.0286,0.0071,44.0,present
+Singapore,HARNESS,Apps and platform,E-commerce users,0.0286,0.0071,42.8,present
+Singapore,HARNESS,Apps and platform,Number (16-64 years) using social media for work related activities,0.0286,0.0071,51.5,present
+Singapore,HARNESS,Apps and platform,Number of users of digital food delivery platforms,0.0286,0.0071,43.0,present
+Singapore,HARNESS,Apps and platform,Number of users of digital health applications,0.0286,0.0071,36.9,present
+Singapore,HARNESS,Apps and platform,Online Services Index,0.0286,0.0071,80.9,present
+Singapore,HARNESS,Apps and platform,Video On Demand Users,0.0286,0.0071,41.3,present
+Singapore,HARNESS,Data Intensity,Total monthly fixed broadband internet traffic (TB),0.1,0.025,,missing
+Singapore,HARNESS,Data Intensity,Total monthly mobile broadband internet traffic (TB),0.1,0.025,42.0,present
+Singapore,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,42.1,present
+Singapore,HARNESS,Fintech,Value of digital transactions in billion dollars,0.1,0.025,44.3,present
+Singapore,HARNESS,Real Economy,Digitally delivered services (exports),0.04,0.01,76.7,present
+Singapore,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,81.2,present
+Singapore,HARNESS,Real Economy,ICT Goods exports,0.04,0.01,84.0,present
+Singapore,HARNESS,Real Economy,ICT Goods imports,0.04,0.01,77.3,present
+Singapore,HARNESS,Real Economy,ICT sector employment,0.04,0.01,40.3,present
+Slovakia,HARNESS,AI,AI Human Capital,0.04,0.01,43.8,present
+Slovakia,HARNESS,AI,AI Talent Pillar (tortoise),0.04,0.01,41.1,present
+Slovakia,HARNESS,AI,AI tech cycle trade exposure (% of GDP),0.04,0.01,38.4,present
+Slovakia,HARNESS,AI,Development: Open Source models score (tortoise),0.04,0.01,40.3,present
+Slovakia,HARNESS,AI,Open Data score,0.04,0.01,65.5,present
+Slovakia,HARNESS,Apps and platform,Consumer Spend on Mobile Apps (millions USD),0.0286,0.0071,,missing
+Slovakia,HARNESS,Apps and platform,E-commerce users,0.0286,0.0071,42.5,present
+Slovakia,HARNESS,Apps and platform,Number (16-64 years) using social media for work related activities,0.0286,0.0071,,missing
+Slovakia,HARNESS,Apps and platform,Number of users of digital food delivery platforms,0.0286,0.0071,42.6,present
+Slovakia,HARNESS,Apps and platform,Number of users of digital health applications,0.0286,0.0071,34.8,present
+Slovakia,HARNESS,Apps and platform,Online Services Index,0.0286,0.0071,49.8,present
+Slovakia,HARNESS,Apps and platform,Video On Demand Users,0.0286,0.0071,41.0,present
+Slovakia,HARNESS,Data Intensity,Total monthly fixed broadband internet traffic (TB),0.1,0.025,43.8,present
+Slovakia,HARNESS,Data Intensity,Total monthly mobile broadband internet traffic (TB),0.1,0.025,41.9,present
+Slovakia,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,41.8,present
+Slovakia,HARNESS,Fintech,Value of digital transactions in billion dollars,0.1,0.025,42.8,present
+Slovakia,HARNESS,Real Economy,Digitally delivered services (exports),0.04,0.01,38.9,present
+Slovakia,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,37.4,present
+Slovakia,HARNESS,Real Economy,ICT Goods exports,0.04,0.01,44.0,present
+Slovakia,HARNESS,Real Economy,ICT Goods imports,0.04,0.01,42.7,present
+Slovakia,HARNESS,Real Economy,ICT sector employment,0.04,0.01,39.8,present
+South Africa,HARNESS,AI,AI Human Capital,0.04,0.01,34.3,present
+South Africa,HARNESS,AI,AI Talent Pillar (tortoise),0.04,0.01,37.8,present
+South Africa,HARNESS,AI,AI tech cycle trade exposure (% of GDP),0.04,0.01,40.4,present
+South Africa,HARNESS,AI,Development: Open Source models score (tortoise),0.04,0.01,41.8,present
+South Africa,HARNESS,AI,Open Data score,0.04,0.01,23.6,present
+South Africa,HARNESS,Apps and platform,Consumer Spend on Mobile Apps (millions USD),0.0286,0.0071,42.8,present
+South Africa,HARNESS,Apps and platform,E-commerce users,0.0286,0.0071,45.1,present
+South Africa,HARNESS,Apps and platform,Number (16-64 years) using social media for work related activities,0.0286,0.0071,82.9,present
+South Africa,HARNESS,Apps and platform,Number of users of digital food delivery platforms,0.0286,0.0071,46.4,present
+South Africa,HARNESS,Apps and platform,Number of users of digital health applications,0.0286,0.0071,43.6,present
+South Africa,HARNESS,Apps and platform,Online Services Index,0.0286,0.0071,55.1,present
+South Africa,HARNESS,Apps and platform,Video On Demand Users,0.0286,0.0071,47.0,present
+South Africa,HARNESS,Data Intensity,Total monthly fixed broadband internet traffic (TB),0.1,0.025,43.9,present
+South Africa,HARNESS,Data Intensity,Total monthly mobile broadband internet traffic (TB),0.1,0.025,43.7,present
+South Africa,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,44.2,present
+South Africa,HARNESS,Fintech,Value of digital transactions in billion dollars,0.1,0.025,43.8,present
+South Africa,HARNESS,Real Economy,Digitally delivered services (exports),0.04,0.01,39.2,present
+South Africa,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,38.4,present
+South Africa,HARNESS,Real Economy,ICT Goods exports,0.04,0.01,41.5,present
+South Africa,HARNESS,Real Economy,ICT Goods imports,0.04,0.01,41.4,present
+South Africa,HARNESS,Real Economy,ICT sector employment,0.04,0.01,,missing
+Spain,HARNESS,AI,AI Human Capital,0.04,0.01,58.4,present
+Spain,HARNESS,AI,AI Talent Pillar (tortoise),0.04,0.01,49.8,present
+Spain,HARNESS,AI,AI tech cycle trade exposure (% of GDP),0.04,0.01,42.4,present
+Spain,HARNESS,AI,Development: Open Source models score (tortoise),0.04,0.01,43.2,present
+Spain,HARNESS,AI,Open Data score,0.04,0.01,67.2,present
+Spain,HARNESS,Apps and platform,Consumer Spend on Mobile Apps (millions USD),0.0286,0.0071,45.7,present
+Spain,HARNESS,Apps and platform,E-commerce users,0.0286,0.0071,47.4,present
+Spain,HARNESS,Apps and platform,Number (16-64 years) using social media for work related activities,0.0286,0.0071,35.0,present
+Spain,HARNESS,Apps and platform,Number of users of digital food delivery platforms,0.0286,0.0071,45.8,present
+Spain,HARNESS,Apps and platform,Number of users of digital health applications,0.0286,0.0071,56.4,present
+Spain,HARNESS,Apps and platform,Online Services Index,0.0286,0.0071,78.4,present
+Spain,HARNESS,Apps and platform,Video On Demand Users,0.0286,0.0071,47.5,present
+Spain,HARNESS,Data Intensity,Total monthly fixed broadband internet traffic (TB),0.1,0.025,50.2,present
+Spain,HARNESS,Data Intensity,Total monthly mobile broadband internet traffic (TB),0.1,0.025,45.9,present
+Spain,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,46.5,present
+Spain,HARNESS,Fintech,Value of digital transactions in billion dollars,0.1,0.025,52.9,present
+Spain,HARNESS,Real Economy,Digitally delivered services (exports),0.04,0.01,55.0,present
+Spain,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,51.9,present
+Spain,HARNESS,Real Economy,ICT Goods exports,0.04,0.01,42.9,present
+Spain,HARNESS,Real Economy,ICT Goods imports,0.04,0.01,45.3,present
+Spain,HARNESS,Real Economy,ICT sector employment,0.04,0.01,53.9,present
+Sri Lanka,HARNESS,AI,AI Human Capital,0.04,0.01,29.4,present
+Sri Lanka,HARNESS,AI,AI Talent Pillar (tortoise),0.04,0.01,37.8,present
+Sri Lanka,HARNESS,AI,AI tech cycle trade exposure (% of GDP),0.04,0.01,,missing
+Sri Lanka,HARNESS,AI,Development: Open Source models score (tortoise),0.04,0.01,40.3,present
+Sri Lanka,HARNESS,AI,Open Data score,0.04,0.01,21.0,present
+Sri Lanka,HARNESS,Apps and platform,Consumer Spend on Mobile Apps (millions USD),0.0286,0.0071,,missing
+Sri Lanka,HARNESS,Apps and platform,E-commerce users,0.0286,0.0071,42.7,present
+Sri Lanka,HARNESS,Apps and platform,Number (16-64 years) using social media for work related activities,0.0286,0.0071,,missing
+Sri Lanka,HARNESS,Apps and platform,Number of users of digital food delivery platforms,0.0286,0.0071,42.9,present
+Sri Lanka,HARNESS,Apps and platform,Number of users of digital health applications,0.0286,0.0071,35.1,present
+Sri Lanka,HARNESS,Apps and platform,Online Services Index,0.0286,0.0071,15.9,present
+Sri Lanka,HARNESS,Apps and platform,Video On Demand Users,0.0286,0.0071,42.5,present
+Sri Lanka,HARNESS,Data Intensity,Total monthly fixed broadband internet traffic (TB),0.1,0.025,43.3,present
+Sri Lanka,HARNESS,Data Intensity,Total monthly mobile broadband internet traffic (TB),0.1,0.025,42.9,present
+Sri Lanka,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,42.0,present
+Sri Lanka,HARNESS,Fintech,Value of digital transactions in billion dollars,0.1,0.025,42.5,present
+Sri Lanka,HARNESS,Real Economy,Digitally delivered services (exports),0.04,0.01,38.1,present
+Sri Lanka,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,36.3,present
+Sri Lanka,HARNESS,Real Economy,ICT Goods exports,0.04,0.01,41.3,present
+Sri Lanka,HARNESS,Real Economy,ICT Goods imports,0.04,0.01,39.9,present
+Sri Lanka,HARNESS,Real Economy,ICT sector employment,0.04,0.01,39.3,present
+Sweden,HARNESS,AI,AI Human Capital,0.04,0.01,69.0,present
+Sweden,HARNESS,AI,AI Talent Pillar (tortoise),0.04,0.01,48.1,present
+Sweden,HARNESS,AI,AI tech cycle trade exposure (% of GDP),0.04,0.01,40.4,present
+Sweden,HARNESS,AI,Development: Open Source models score (tortoise),0.04,0.01,46.2,present
+Sweden,HARNESS,AI,Open Data score,0.04,0.01,74.7,present
+Sweden,HARNESS,Apps and platform,Consumer Spend on Mobile Apps (millions USD),0.0286,0.0071,44.2,present
+Sweden,HARNESS,Apps and platform,E-commerce users,0.0286,0.0071,43.5,present
+Sweden,HARNESS,Apps and platform,Number (16-64 years) using social media for work related activities,0.0286,0.0071,30.2,present
+Sweden,HARNESS,Apps and platform,Number of users of digital food delivery platforms,0.0286,0.0071,43.5,present
+Sweden,HARNESS,Apps and platform,Number of users of digital health applications,0.0286,0.0071,38.0,present
+Sweden,HARNESS,Apps and platform,Online Services Index,0.0286,0.0071,65.0,present
+Sweden,HARNESS,Apps and platform,Video On Demand Users,0.0286,0.0071,41.7,present
+Sweden,HARNESS,Data Intensity,Total monthly fixed broadband internet traffic (TB),0.1,0.025,,missing
+Sweden,HARNESS,Data Intensity,Total monthly mobile broadband internet traffic (TB),0.1,0.025,,missing
+Sweden,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,42.8,present
+Sweden,HARNESS,Fintech,Value of digital transactions in billion dollars,0.1,0.025,44.3,present
+Sweden,HARNESS,Real Economy,Digitally delivered services (exports),0.04,0.01,53.4,present
+Sweden,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,59.5,present
+Sweden,HARNESS,Real Economy,ICT Goods exports,0.04,0.01,43.6,present
+Sweden,HARNESS,Real Economy,ICT Goods imports,0.04,0.01,43.8,present
+Sweden,HARNESS,Real Economy,ICT sector employment,0.04,0.01,43.5,present
+Switzerland,HARNESS,AI,AI Human Capital,0.04,0.01,78.8,present
+Switzerland,HARNESS,AI,AI Talent Pillar (tortoise),0.04,0.01,72.6,present
+Switzerland,HARNESS,AI,AI tech cycle trade exposure (% of GDP),0.04,0.01,44.4,present
+Switzerland,HARNESS,AI,Development: Open Source models score (tortoise),0.04,0.01,55.0,present
+Switzerland,HARNESS,AI,Open Data score,0.04,0.01,47.9,present
+Switzerland,HARNESS,Apps and platform,Consumer Spend on Mobile Apps (millions USD),0.0286,0.0071,45.1,present
+Switzerland,HARNESS,Apps and platform,E-commerce users,0.0286,0.0071,43.3,present
+Switzerland,HARNESS,Apps and platform,Number (16-64 years) using social media for work related activities,0.0286,0.0071,26.7,present
+Switzerland,HARNESS,Apps and platform,Number of users of digital food delivery platforms,0.0286,0.0071,43.0,present
+Switzerland,HARNESS,Apps and platform,Number of users of digital health applications,0.0286,0.0071,36.8,present
+Switzerland,HARNESS,Apps and platform,Online Services Index,0.0286,0.0071,46.1,present
+Switzerland,HARNESS,Apps and platform,Video On Demand Users,0.0286,0.0071,41.3,present
+Switzerland,HARNESS,Data Intensity,Total monthly fixed broadband internet traffic (TB),0.1,0.025,44.1,present
+Switzerland,HARNESS,Data Intensity,Total monthly mobile broadband internet traffic (TB),0.1,0.025,42.6,present
+Switzerland,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,42.6,present
+Switzerland,HARNESS,Fintech,Value of digital transactions in billion dollars,0.1,0.025,44.2,present
+Switzerland,HARNESS,Real Economy,Digitally delivered services (exports),0.04,0.01,61.4,present
+Switzerland,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,71.6,present
+Switzerland,HARNESS,Real Economy,ICT Goods exports,0.04,0.01,42.2,present
+Switzerland,HARNESS,Real Economy,ICT Goods imports,0.04,0.01,42.3,present
+Switzerland,HARNESS,Real Economy,ICT sector employment,0.04,0.01,41.3,present
+Thailand,HARNESS,AI,AI Human Capital,0.04,0.01,38.1,present
+Thailand,HARNESS,AI,AI Talent Pillar (tortoise),0.04,0.01,39.5,present
+Thailand,HARNESS,AI,AI tech cycle trade exposure (% of GDP),0.04,0.01,89.7,present
+Thailand,HARNESS,AI,Development: Open Source models score (tortoise),0.04,0.01,40.3,present
+Thailand,HARNESS,AI,Open Data score,0.04,0.01,44.3,present
+Thailand,HARNESS,Apps and platform,Consumer Spend on Mobile Apps (millions USD),0.0286,0.0071,46.4,present
+Thailand,HARNESS,Apps and platform,E-commerce users,0.0286,0.0071,46.1,present
+Thailand,HARNESS,Apps and platform,Number (16-64 years) using social media for work related activities,0.0286,0.0071,46.0,present
+Thailand,HARNESS,Apps and platform,Number of users of digital food delivery platforms,0.0286,0.0071,47.7,present
+Thailand,HARNESS,Apps and platform,Number of users of digital health applications,0.0286,0.0071,46.8,present
+Thailand,HARNESS,Apps and platform,Online Services Index,0.0286,0.0071,29.4,present
+Thailand,HARNESS,Apps and platform,Video On Demand Users,0.0286,0.0071,49.2,present
+Thailand,HARNESS,Data Intensity,Total monthly fixed broadband internet traffic (TB),0.1,0.025,47.1,present
+Thailand,HARNESS,Data Intensity,Total monthly mobile broadband internet traffic (TB),0.1,0.025,53.6,present
+Thailand,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,45.4,present
+Thailand,HARNESS,Fintech,Value of digital transactions in billion dollars,0.1,0.025,44.9,present
+Thailand,HARNESS,Real Economy,Digitally delivered services (exports),0.04,0.01,41.0,present
+Thailand,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,44.2,present
+Thailand,HARNESS,Real Economy,ICT Goods exports,0.04,0.01,56.8,present
+Thailand,HARNESS,Real Economy,ICT Goods imports,0.04,0.01,54.9,present
+Thailand,HARNESS,Real Economy,ICT sector employment,0.04,0.01,41.4,present
+Türkiye,HARNESS,AI,AI Human Capital,0.04,0.01,39.5,present
+Türkiye,HARNESS,AI,AI Talent Pillar (tortoise),0.04,0.01,41.1,present
+Türkiye,HARNESS,AI,AI tech cycle trade exposure (% of GDP),0.04,0.01,42.4,present
+Türkiye,HARNESS,AI,Development: Open Source models score (tortoise),0.04,0.01,41.8,present
+Türkiye,HARNESS,AI,Open Data score,0.04,0.01,44.3,present
+Türkiye,HARNESS,Apps and platform,Consumer Spend on Mobile Apps (millions USD),0.0286,0.0071,45.3,present
+Türkiye,HARNESS,Apps and platform,E-commerce users,0.0286,0.0071,48.3,present
+Türkiye,HARNESS,Apps and platform,Number (16-64 years) using social media for work related activities,0.0286,0.0071,56.5,present
+Türkiye,HARNESS,Apps and platform,Number of users of digital food delivery platforms,0.0286,0.0071,51.1,present
+Türkiye,HARNESS,Apps and platform,Number of users of digital health applications,0.0286,0.0071,70.5,present
+Türkiye,HARNESS,Apps and platform,Online Services Index,0.0286,0.0071,68.9,present
+Türkiye,HARNESS,Apps and platform,Video On Demand Users,0.0286,0.0071,51.9,present
+Türkiye,HARNESS,Data Intensity,Total monthly fixed broadband internet traffic (TB),0.1,0.025,,missing
+Türkiye,HARNESS,Data Intensity,Total monthly mobile broadband internet traffic (TB),0.1,0.025,,missing
+Türkiye,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,47.2,present
+Türkiye,HARNESS,Fintech,Value of digital transactions in billion dollars,0.1,0.025,47.4,present
+Türkiye,HARNESS,Real Economy,Digitally delivered services (exports),0.04,0.01,40.5,present
+Türkiye,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,42.3,present
+Türkiye,HARNESS,Real Economy,ICT Goods exports,0.04,0.01,41.7,present
+Türkiye,HARNESS,Real Economy,ICT Goods imports,0.04,0.01,43.0,present
+Türkiye,HARNESS,Real Economy,ICT sector employment,0.04,0.01,44.9,present
+Ukraine,HARNESS,AI,AI Human Capital,0.04,0.01,35.5,present
+Ukraine,HARNESS,AI,AI Talent Pillar (tortoise),0.04,0.01,39.5,present
+Ukraine,HARNESS,AI,AI tech cycle trade exposure (% of GDP),0.04,0.01,42.4,present
+Ukraine,HARNESS,AI,Development: Open Source models score (tortoise),0.04,0.01,40.3,present
+Ukraine,HARNESS,AI,Open Data score,0.04,0.01,44.3,present
+Ukraine,HARNESS,Apps and platform,Consumer Spend on Mobile Apps (millions USD),0.0286,0.0071,,missing
+Ukraine,HARNESS,Apps and platform,E-commerce users,0.0286,0.0071,44.5,present
+Ukraine,HARNESS,Apps and platform,Number (16-64 years) using social media for work related activities,0.0286,0.0071,,missing
+Ukraine,HARNESS,Apps and platform,Number of users of digital food delivery platforms,0.0286,0.0071,43.0,present
+Ukraine,HARNESS,Apps and platform,Number of users of digital health applications,0.0286,0.0071,46.0,present
+Ukraine,HARNESS,Apps and platform,Online Services Index,0.0286,0.0071,78.2,present
+Ukraine,HARNESS,Apps and platform,Video On Demand Users,0.0286,0.0071,43.3,present
+Ukraine,HARNESS,Data Intensity,Total monthly fixed broadband internet traffic (TB),0.1,0.025,,missing
+Ukraine,HARNESS,Data Intensity,Total monthly mobile broadband internet traffic (TB),0.1,0.025,,missing
+Ukraine,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,43.7,present
+Ukraine,HARNESS,Fintech,Value of digital transactions in billion dollars,0.1,0.025,43.0,present
+Ukraine,HARNESS,Real Economy,Digitally delivered services (exports),0.04,0.01,39.4,present
+Ukraine,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,37.3,present
+Ukraine,HARNESS,Real Economy,ICT Goods exports,0.04,0.01,,missing
+Ukraine,HARNESS,Real Economy,ICT Goods imports,0.04,0.01,,missing
+Ukraine,HARNESS,Real Economy,ICT sector employment,0.04,0.01,,missing
+United Arab Emirates,HARNESS,AI,AI Human Capital,0.04,0.01,62.6,present
+United Arab Emirates,HARNESS,AI,AI Talent Pillar (tortoise),0.04,0.01,44.6,present
+United Arab Emirates,HARNESS,AI,AI tech cycle trade exposure (% of GDP),0.04,0.01,36.5,present
+United Arab Emirates,HARNESS,AI,Development: Open Source models score (tortoise),0.04,0.01,50.6,present
+United Arab Emirates,HARNESS,AI,Open Data score,0.04,0.01,77.3,present
+United Arab Emirates,HARNESS,Apps and platform,Consumer Spend on Mobile Apps (millions USD),0.0286,0.0071,43.8,present
+United Arab Emirates,HARNESS,Apps and platform,E-commerce users,0.0286,0.0071,43.0,present
+United Arab Emirates,HARNESS,Apps and platform,Number (16-64 years) using social media for work related activities,0.0286,0.0071,80.4,present
+United Arab Emirates,HARNESS,Apps and platform,Number of users of digital food delivery platforms,0.0286,0.0071,43.2,present
+United Arab Emirates,HARNESS,Apps and platform,Number of users of digital health applications,0.0286,0.0071,39.0,present
+United Arab Emirates,HARNESS,Apps and platform,Online Services Index,0.0286,0.0071,80.6,present
+United Arab Emirates,HARNESS,Apps and platform,Video On Demand Users,0.0286,0.0071,42.0,present
+United Arab Emirates,HARNESS,Data Intensity,Total monthly fixed broadband internet traffic (TB),0.1,0.025,46.9,present
+United Arab Emirates,HARNESS,Data Intensity,Total monthly mobile broadband internet traffic (TB),0.1,0.025,44.6,present
+United Arab Emirates,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,42.4,present
+United Arab Emirates,HARNESS,Fintech,Value of digital transactions in billion dollars,0.1,0.025,44.8,present
+United Arab Emirates,HARNESS,Real Economy,Digitally delivered services (exports),0.04,0.01,43.5,present
+United Arab Emirates,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,41.2,present
+United Arab Emirates,HARNESS,Real Economy,ICT Goods exports,0.04,0.01,,missing
+United Arab Emirates,HARNESS,Real Economy,ICT Goods imports,0.04,0.01,,missing
+United Arab Emirates,HARNESS,Real Economy,ICT sector employment,0.04,0.01,42.4,present
+United Kingdom,HARNESS,AI,AI Human Capital,0.04,0.01,85.9,present
+United Kingdom,HARNESS,AI,AI Talent Pillar (tortoise),0.04,0.01,75.3,present
+United Kingdom,HARNESS,AI,AI tech cycle trade exposure (% of GDP),0.04,0.01,42.4,present
+United Kingdom,HARNESS,AI,Development: Open Source models score (tortoise),0.04,0.01,79.1,present
+United Kingdom,HARNESS,AI,Open Data score,0.04,0.01,55.1,present
+United Kingdom,HARNESS,Apps and platform,Consumer Spend on Mobile Apps (millions USD),0.0286,0.0071,60.4,present
+United Kingdom,HARNESS,Apps and platform,E-commerce users,0.0286,0.0071,51.9,present
+United Kingdom,HARNESS,Apps and platform,Number (16-64 years) using social media for work related activities,0.0286,0.0071,33.0,present
+United Kingdom,HARNESS,Apps and platform,Number of users of digital food delivery platforms,0.0286,0.0071,50.9,present
+United Kingdom,HARNESS,Apps and platform,Number of users of digital health applications,0.0286,0.0071,65.2,present
+United Kingdom,HARNESS,Apps and platform,Online Services Index,0.0286,0.0071,73.6,present
+United Kingdom,HARNESS,Apps and platform,Video On Demand Users,0.0286,0.0071,50.5,present
+United Kingdom,HARNESS,Data Intensity,Total monthly fixed broadband internet traffic (TB),0.1,0.025,,missing
+United Kingdom,HARNESS,Data Intensity,Total monthly mobile broadband internet traffic (TB),0.1,0.025,48.1,present
+United Kingdom,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,50.8,present
+United Kingdom,HARNESS,Fintech,Value of digital transactions in billion dollars,0.1,0.025,62.7,present
+United Kingdom,HARNESS,Real Economy,Digitally delivered services (exports),0.04,0.01,96.9,present
+United Kingdom,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,88.3,present
+United Kingdom,HARNESS,Real Economy,ICT Goods exports,0.04,0.01,45.8,present
+United Kingdom,HARNESS,Real Economy,ICT Goods imports,0.04,0.01,53.2,present
+United Kingdom,HARNESS,Real Economy,ICT sector employment,0.04,0.01,69.3,present
+United States of America,HARNESS,AI,AI Human Capital,0.04,0.01,97.3,present
+United States of America,HARNESS,AI,AI Talent Pillar (tortoise),0.04,0.01,99.8,present
+United States of America,HARNESS,AI,AI tech cycle trade exposure (% of GDP),0.04,0.01,34.6,present
+United States of America,HARNESS,AI,Development: Open Source models score (tortoise),0.04,0.01,99.6,present
+United States of America,HARNESS,AI,Open Data score,0.04,0.01,68.8,present
+United States of America,HARNESS,Apps and platform,Consumer Spend on Mobile Apps (millions USD),0.0286,0.0071,99.9,present
+United States of America,HARNESS,Apps and platform,E-commerce users,0.0286,0.0071,85.7,present
+United States of America,HARNESS,Apps and platform,Number (16-64 years) using social media for work related activities,0.0286,0.0071,33.9,present
+United States of America,HARNESS,Apps and platform,Number of users of digital food delivery platforms,0.0286,0.0071,83.0,present
+United States of America,HARNESS,Apps and platform,Number of users of digital health applications,0.0286,0.0071,98.2,present
+United States of America,HARNESS,Apps and platform,Online Services Index,0.0286,0.0071,71.1,present
+United States of America,HARNESS,Apps and platform,Video On Demand Users,0.0286,0.0071,79.6,present
+United States of America,HARNESS,Data Intensity,Total monthly fixed broadband internet traffic (TB),0.1,0.025,,missing
+United States of America,HARNESS,Data Intensity,Total monthly mobile broadband internet traffic (TB),0.1,0.025,87.0,present
+United States of America,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,82.7,present
+United States of America,HARNESS,Fintech,Value of digital transactions in billion dollars,0.1,0.025,99.9,present
+United States of America,HARNESS,Real Economy,Digitally delivered services (exports),0.04,0.01,99.6,present
+United States of America,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,99.1,present
+United States of America,HARNESS,Real Economy,ICT Goods exports,0.04,0.01,84.1,present
+United States of America,HARNESS,Real Economy,ICT Goods imports,0.04,0.01,99.4,present
+United States of America,HARNESS,Real Economy,ICT sector employment,0.04,0.01,99.3,present
+Uzbekistan,HARNESS,AI,AI Human Capital,0.04,0.01,27.3,present
+Uzbekistan,HARNESS,AI,AI Talent Pillar (tortoise),0.04,0.01,39.5,present
+Uzbekistan,HARNESS,AI,AI tech cycle trade exposure (% of GDP),0.04,0.01,46.5,present
+Uzbekistan,HARNESS,AI,Development: Open Source models score (tortoise),0.04,0.01,40.3,present
+Uzbekistan,HARNESS,AI,Open Data score,0.04,0.01,76.0,present
+Uzbekistan,HARNESS,Apps and platform,Consumer Spend on Mobile Apps (millions USD),0.0286,0.0071,,missing
+Uzbekistan,HARNESS,Apps and platform,E-commerce users,0.0286,0.0071,43.7,present
+Uzbekistan,HARNESS,Apps and platform,Number (16-64 years) using social media for work related activities,0.0286,0.0071,,missing
+Uzbekistan,HARNESS,Apps and platform,Number of users of digital food delivery platforms,0.0286,0.0071,43.0,present
+Uzbekistan,HARNESS,Apps and platform,Number of users of digital health applications,0.0286,0.0071,40.6,present
+Uzbekistan,HARNESS,Apps and platform,Online Services Index,0.0286,0.0071,64.3,present
+Uzbekistan,HARNESS,Apps and platform,Video On Demand Users,0.0286,0.0071,42.7,present
+Uzbekistan,HARNESS,Data Intensity,Total monthly fixed broadband internet traffic (TB),0.1,0.025,44.6,present
+Uzbekistan,HARNESS,Data Intensity,Total monthly mobile broadband internet traffic (TB),0.1,0.025,44.9,present
+Uzbekistan,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,43.0,present
+Uzbekistan,HARNESS,Fintech,Value of digital transactions in billion dollars,0.1,0.025,42.7,present
+Uzbekistan,HARNESS,Real Economy,Digitally delivered services (exports),0.04,0.01,38.0,present
+Uzbekistan,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,36.4,present
+Uzbekistan,HARNESS,Real Economy,ICT Goods exports,0.04,0.01,41.4,present
+Uzbekistan,HARNESS,Real Economy,ICT Goods imports,0.04,0.01,40.2,present
+Uzbekistan,HARNESS,Real Economy,ICT sector employment,0.04,0.01,,missing
+Viet Nam,HARNESS,AI,AI Human Capital,0.04,0.01,35.3,present
+Viet Nam,HARNESS,AI,AI Talent Pillar (tortoise),0.04,0.01,44.6,present
+Viet Nam,HARNESS,AI,AI tech cycle trade exposure (% of GDP),0.04,0.01,76.4,present
+Viet Nam,HARNESS,AI,Development: Open Source models score (tortoise),0.04,0.01,40.3,present
+Viet Nam,HARNESS,AI,Open Data score,0.04,0.01,19.8,present
+Viet Nam,HARNESS,Apps and platform,Consumer Spend on Mobile Apps (millions USD),0.0286,0.0071,43.6,present
+Viet Nam,HARNESS,Apps and platform,E-commerce users,0.0286,0.0071,47.0,present
+Viet Nam,HARNESS,Apps and platform,Number (16-64 years) using social media for work related activities,0.0286,0.0071,73.5,present
+Viet Nam,HARNESS,Apps and platform,Number of users of digital food delivery platforms,0.0286,0.0071,47.8,present
+Viet Nam,HARNESS,Apps and platform,Number of users of digital health applications,0.0286,0.0071,48.4,present
+Viet Nam,HARNESS,Apps and platform,Online Services Index,0.0286,0.0071,33.6,present
+Viet Nam,HARNESS,Apps and platform,Video On Demand Users,0.0286,0.0071,53.5,present
+Viet Nam,HARNESS,Data Intensity,Total monthly fixed broadband internet traffic (TB),0.1,0.025,55.2,present
+Viet Nam,HARNESS,Data Intensity,Total monthly mobile broadband internet traffic (TB),0.1,0.025,47.6,present
+Viet Nam,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,46.0,present
+Viet Nam,HARNESS,Fintech,Value of digital transactions in billion dollars,0.1,0.025,44.9,present
+Viet Nam,HARNESS,Real Economy,Digitally delivered services (exports),0.04,0.01,38.7,present
+Viet Nam,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,37.2,present
+Viet Nam,HARNESS,Real Economy,ICT Goods exports,0.04,0.01,,missing
+Viet Nam,HARNESS,Real Economy,ICT Goods imports,0.04,0.01,,missing
+Viet Nam,HARNESS,Real Economy,ICT sector employment,0.04,0.01,44.2,present

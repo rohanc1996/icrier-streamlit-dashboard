@@ -1,0 +1,1066 @@
+Country,pillar,sub_pillar,Indicator,weight_in_pillar,weight_in_chips,score,status
+Algeria,INNOVATE,AI,AI Innovation - Research,0.0833,0.0208,38.6,present
+Algeria,INNOVATE,AI,AI Research and Development- score,0.0833,0.0208,,missing
+Algeria,INNOVATE,AI,AI commercial,0.0556,0.0139,32.9,present
+Algeria,INNOVATE,AI,Newly Funded AI Companies per LLC company,0.0556,0.0139,,missing
+Algeria,INNOVATE,AI,Total AI Private Investment as a share of GDP,0.0556,0.0139,,missing
+Algeria,INNOVATE,Investments and Startups,No. of start-ups,0.1111,0.0278,41.9,present
+Algeria,INNOVATE,Investments and Startups,Total Unicorn Valuation in Bn $,0.1111,0.0278,45.3,present
+Algeria,INNOVATE,Investments and Startups,Total funding till date of Startups,0.1111,0.0278,45.2,present
+Algeria,INNOVATE,Other Emerging Technology,AR/VR Revenues in mn $,0.0476,0.0119,40.6,present
+Algeria,INNOVATE,Other Emerging Technology,Consumer IOT Revenues in MN USD,0.0476,0.0119,44.0,present
+Algeria,INNOVATE,Other Emerging Technology,Crypto Index Score,0.0476,0.0119,38.2,present
+Algeria,INNOVATE,Other Emerging Technology,DeFi Revenue in mn $,0.0476,0.0119,44.6,present
+Algeria,INNOVATE,Other Emerging Technology,Drones revenue (millions of USD),0.0476,0.0119,44.1,present
+Algeria,INNOVATE,Other Emerging Technology,Metaverse Revenues in bn $,0.0476,0.0119,41.4,present
+Algeria,INNOVATE,Other Emerging Technology,Robotics revenue (millions of USD),0.0476,0.0119,41.7,present
+Argentina,INNOVATE,AI,AI Innovation - Research,0.0833,0.0208,38.6,present
+Argentina,INNOVATE,AI,AI Research and Development- score,0.0833,0.0208,,missing
+Argentina,INNOVATE,AI,AI commercial,0.0556,0.0139,37.8,present
+Argentina,INNOVATE,AI,Newly Funded AI Companies per LLC company,0.0556,0.0139,,missing
+Argentina,INNOVATE,AI,Total AI Private Investment as a share of GDP,0.0556,0.0139,45.7,present
+Argentina,INNOVATE,Investments and Startups,No. of start-ups,0.1111,0.0278,43.0,present
+Argentina,INNOVATE,Investments and Startups,Total Unicorn Valuation in Bn $,0.1111,0.0278,45.6,present
+Argentina,INNOVATE,Investments and Startups,Total funding till date of Startups,0.1111,0.0278,45.6,present
+Argentina,INNOVATE,Other Emerging Technology,AR/VR Revenues in mn $,0.0476,0.0119,43.2,present
+Argentina,INNOVATE,Other Emerging Technology,Consumer IOT Revenues in MN USD,0.0476,0.0119,44.6,present
+Argentina,INNOVATE,Other Emerging Technology,Crypto Index Score,0.0476,0.0119,51.7,present
+Argentina,INNOVATE,Other Emerging Technology,DeFi Revenue in mn $,0.0476,0.0119,47.4,present
+Argentina,INNOVATE,Other Emerging Technology,Drones revenue (millions of USD),0.0476,0.0119,46.5,present
+Argentina,INNOVATE,Other Emerging Technology,Metaverse Revenues in bn $,0.0476,0.0119,45.7,present
+Argentina,INNOVATE,Other Emerging Technology,Robotics revenue (millions of USD),0.0476,0.0119,42.0,present
+Australia,INNOVATE,AI,AI Innovation - Research,0.0833,0.0208,55.9,present
+Australia,INNOVATE,AI,AI Research and Development- score,0.0833,0.0208,45.5,present
+Australia,INNOVATE,AI,AI commercial,0.0556,0.0139,52.0,present
+Australia,INNOVATE,AI,Newly Funded AI Companies per LLC company,0.0556,0.0139,45.1,present
+Australia,INNOVATE,AI,Total AI Private Investment as a share of GDP,0.0556,0.0139,46.6,present
+Australia,INNOVATE,Investments and Startups,No. of start-ups,0.1111,0.0278,55.1,present
+Australia,INNOVATE,Investments and Startups,Total Unicorn Valuation in Bn $,0.1111,0.0278,47.9,present
+Australia,INNOVATE,Investments and Startups,Total funding till date of Startups,0.1111,0.0278,49.7,present
+Australia,INNOVATE,Other Emerging Technology,AR/VR Revenues in mn $,0.0476,0.0119,57.1,present
+Australia,INNOVATE,Other Emerging Technology,Consumer IOT Revenues in MN USD,0.0476,0.0119,47.7,present
+Australia,INNOVATE,Other Emerging Technology,Crypto Index Score,0.0476,0.0119,42.4,present
+Australia,INNOVATE,Other Emerging Technology,DeFi Revenue in mn $,0.0476,0.0119,39.6,present
+Australia,INNOVATE,Other Emerging Technology,Drones revenue (millions of USD),0.0476,0.0119,53.9,present
+Australia,INNOVATE,Other Emerging Technology,Metaverse Revenues in bn $,0.0476,0.0119,49.3,present
+Australia,INNOVATE,Other Emerging Technology,Robotics revenue (millions of USD),0.0476,0.0119,48.5,present
+Austria,INNOVATE,AI,AI Innovation - Research,0.0833,0.0208,49.5,present
+Austria,INNOVATE,AI,AI Research and Development- score,0.0833,0.0208,39.5,present
+Austria,INNOVATE,AI,AI commercial,0.0556,0.0139,46.6,present
+Austria,INNOVATE,AI,Newly Funded AI Companies per LLC company,0.0556,0.0139,43.3,present
+Austria,INNOVATE,AI,Total AI Private Investment as a share of GDP,0.0556,0.0139,46.1,present
+Austria,INNOVATE,Investments and Startups,No. of start-ups,0.1111,0.0278,43.7,present
+Austria,INNOVATE,Investments and Startups,Total Unicorn Valuation in Bn $,0.1111,0.0278,45.6,present
+Austria,INNOVATE,Investments and Startups,Total funding till date of Startups,0.1111,0.0278,45.6,present
+Austria,INNOVATE,Other Emerging Technology,AR/VR Revenues in mn $,0.0476,0.0119,42.6,present
+Austria,INNOVATE,Other Emerging Technology,Consumer IOT Revenues in MN USD,0.0476,0.0119,45.7,present
+Austria,INNOVATE,Other Emerging Technology,Crypto Index Score,0.0476,0.0119,35.0,present
+Austria,INNOVATE,Other Emerging Technology,DeFi Revenue in mn $,0.0476,0.0119,,missing
+Austria,INNOVATE,Other Emerging Technology,Drones revenue (millions of USD),0.0476,0.0119,45.4,present
+Austria,INNOVATE,Other Emerging Technology,Metaverse Revenues in bn $,0.0476,0.0119,43.2,present
+Austria,INNOVATE,Other Emerging Technology,Robotics revenue (millions of USD),0.0476,0.0119,47.3,present
+Bangladesh,INNOVATE,AI,AI Innovation - Research,0.0833,0.0208,38.6,present
+Bangladesh,INNOVATE,AI,AI Research and Development- score,0.0833,0.0208,,missing
+Bangladesh,INNOVATE,AI,AI commercial,0.0556,0.0139,34.5,present
+Bangladesh,INNOVATE,AI,Newly Funded AI Companies per LLC company,0.0556,0.0139,,missing
+Bangladesh,INNOVATE,AI,Total AI Private Investment as a share of GDP,0.0556,0.0139,45.7,present
+Bangladesh,INNOVATE,Investments and Startups,No. of start-ups,0.1111,0.0278,43.2,present
+Bangladesh,INNOVATE,Investments and Startups,Total Unicorn Valuation in Bn $,0.1111,0.0278,45.4,present
+Bangladesh,INNOVATE,Investments and Startups,Total funding till date of Startups,0.1111,0.0278,45.2,present
+Bangladesh,INNOVATE,Other Emerging Technology,AR/VR Revenues in mn $,0.0476,0.0119,40.6,present
+Bangladesh,INNOVATE,Other Emerging Technology,Consumer IOT Revenues in MN USD,0.0476,0.0119,44.3,present
+Bangladesh,INNOVATE,Other Emerging Technology,Crypto Index Score,0.0476,0.0119,60.7,present
+Bangladesh,INNOVATE,Other Emerging Technology,DeFi Revenue in mn $,0.0476,0.0119,41.1,present
+Bangladesh,INNOVATE,Other Emerging Technology,Drones revenue (millions of USD),0.0476,0.0119,44.3,present
+Bangladesh,INNOVATE,Other Emerging Technology,Metaverse Revenues in bn $,0.0476,0.0119,42.6,present
+Bangladesh,INNOVATE,Other Emerging Technology,Robotics revenue (millions of USD),0.0476,0.0119,41.5,present
+Belgium,INNOVATE,AI,AI Innovation - Research,0.0833,0.0208,47.9,present
+Belgium,INNOVATE,AI,AI Research and Development- score,0.0833,0.0208,39.4,present
+Belgium,INNOVATE,AI,AI commercial,0.0556,0.0139,50.2,present
+Belgium,INNOVATE,AI,Newly Funded AI Companies per LLC company,0.0556,0.0139,43.2,present
+Belgium,INNOVATE,AI,Total AI Private Investment as a share of GDP,0.0556,0.0139,46.2,present
+Belgium,INNOVATE,Investments and Startups,No. of start-ups,0.1111,0.0278,44.6,present
+Belgium,INNOVATE,Investments and Startups,Total Unicorn Valuation in Bn $,0.1111,0.0278,45.9,present
+Belgium,INNOVATE,Investments and Startups,Total funding till date of Startups,0.1111,0.0278,46.2,present
+Belgium,INNOVATE,Other Emerging Technology,AR/VR Revenues in mn $,0.0476,0.0119,42.2,present
+Belgium,INNOVATE,Other Emerging Technology,Consumer IOT Revenues in MN USD,0.0476,0.0119,45.4,present
+Belgium,INNOVATE,Other Emerging Technology,Crypto Index Score,0.0476,0.0119,36.0,present
+Belgium,INNOVATE,Other Emerging Technology,DeFi Revenue in mn $,0.0476,0.0119,69.8,present
+Belgium,INNOVATE,Other Emerging Technology,Drones revenue (millions of USD),0.0476,0.0119,45.2,present
+Belgium,INNOVATE,Other Emerging Technology,Metaverse Revenues in bn $,0.0476,0.0119,43.3,present
+Belgium,INNOVATE,Other Emerging Technology,Robotics revenue (millions of USD),0.0476,0.0119,51.5,present
+Brazil,INNOVATE,AI,AI Innovation - Research,0.0833,0.0208,43.2,present
+Brazil,INNOVATE,AI,AI Research and Development- score,0.0833,0.0208,43.1,present
+Brazil,INNOVATE,AI,AI commercial,0.0556,0.0139,52.0,present
+Brazil,INNOVATE,AI,Newly Funded AI Companies per LLC company,0.0556,0.0139,44.3,present
+Brazil,INNOVATE,AI,Total AI Private Investment as a share of GDP,0.0556,0.0139,46.7,present
+Brazil,INNOVATE,Investments and Startups,No. of start-ups,0.1111,0.0278,47.6,present
+Brazil,INNOVATE,Investments and Startups,Total Unicorn Valuation in Bn $,0.1111,0.0278,47.1,present
+Brazil,INNOVATE,Investments and Startups,Total funding till date of Startups,0.1111,0.0278,47.7,present
+Brazil,INNOVATE,Other Emerging Technology,AR/VR Revenues in mn $,0.0476,0.0119,54.2,present
+Brazil,INNOVATE,Other Emerging Technology,Consumer IOT Revenues in MN USD,0.0476,0.0119,51.5,present
+Brazil,INNOVATE,Other Emerging Technology,Crypto Index Score,0.0476,0.0119,88.5,present
+Brazil,INNOVATE,Other Emerging Technology,DeFi Revenue in mn $,0.0476,0.0119,37.9,present
+Brazil,INNOVATE,Other Emerging Technology,Drones revenue (millions of USD),0.0476,0.0119,47.6,present
+Brazil,INNOVATE,Other Emerging Technology,Metaverse Revenues in bn $,0.0476,0.0119,51.0,present
+Brazil,INNOVATE,Other Emerging Technology,Robotics revenue (millions of USD),0.0476,0.0119,45.3,present
+Bulgaria,INNOVATE,AI,AI Innovation - Research,0.0833,0.0208,38.6,present
+Bulgaria,INNOVATE,AI,AI Research and Development- score,0.0833,0.0208,,missing
+Bulgaria,INNOVATE,AI,AI commercial,0.0556,0.0139,36.1,present
+Bulgaria,INNOVATE,AI,Newly Funded AI Companies per LLC company,0.0556,0.0139,,missing
+Bulgaria,INNOVATE,AI,Total AI Private Investment as a share of GDP,0.0556,0.0139,45.8,present
+Bulgaria,INNOVATE,Investments and Startups,No. of start-ups,0.1111,0.0278,42.5,present
+Bulgaria,INNOVATE,Investments and Startups,Total Unicorn Valuation in Bn $,0.1111,0.0278,45.3,present
+Bulgaria,INNOVATE,Investments and Startups,Total funding till date of Startups,0.1111,0.0278,45.3,present
+Bulgaria,INNOVATE,Other Emerging Technology,AR/VR Revenues in mn $,0.0476,0.0119,,missing
+Bulgaria,INNOVATE,Other Emerging Technology,Consumer IOT Revenues in MN USD,0.0476,0.0119,43.7,present
+Bulgaria,INNOVATE,Other Emerging Technology,Crypto Index Score,0.0476,0.0119,35.6,present
+Bulgaria,INNOVATE,Other Emerging Technology,DeFi Revenue in mn $,0.0476,0.0119,52.0,present
+Bulgaria,INNOVATE,Other Emerging Technology,Drones revenue (millions of USD),0.0476,0.0119,44.4,present
+Bulgaria,INNOVATE,Other Emerging Technology,Metaverse Revenues in bn $,0.0476,0.0119,,missing
+Bulgaria,INNOVATE,Other Emerging Technology,Robotics revenue (millions of USD),0.0476,0.0119,41.9,present
+Canada,INNOVATE,AI,AI Innovation - Research,0.0833,0.0208,62.0,present
+Canada,INNOVATE,AI,AI Research and Development- score,0.0833,0.0208,48.8,present
+Canada,INNOVATE,AI,AI commercial,0.0556,0.0139,72.0,present
+Canada,INNOVATE,AI,Newly Funded AI Companies per LLC company,0.0556,0.0139,48.9,present
+Canada,INNOVATE,AI,Total AI Private Investment as a share of GDP,0.0556,0.0139,52.4,present
+Canada,INNOVATE,Investments and Startups,No. of start-ups,0.1111,0.0278,62.0,present
+Canada,INNOVATE,Investments and Startups,Total Unicorn Valuation in Bn $,0.1111,0.0278,48.7,present
+Canada,INNOVATE,Investments and Startups,Total funding till date of Startups,0.1111,0.0278,54.9,present
+Canada,INNOVATE,Other Emerging Technology,AR/VR Revenues in mn $,0.0476,0.0119,51.8,present
+Canada,INNOVATE,Other Emerging Technology,Consumer IOT Revenues in MN USD,0.0476,0.0119,48.9,present
+Canada,INNOVATE,Other Emerging Technology,Crypto Index Score,0.0476,0.0119,46.8,present
+Canada,INNOVATE,Other Emerging Technology,DeFi Revenue in mn $,0.0476,0.0119,39.9,present
+Canada,INNOVATE,Other Emerging Technology,Drones revenue (millions of USD),0.0476,0.0119,47.8,present
+Canada,INNOVATE,Other Emerging Technology,Metaverse Revenues in bn $,0.0476,0.0119,51.7,present
+Canada,INNOVATE,Other Emerging Technology,Robotics revenue (millions of USD),0.0476,0.0119,56.0,present
+Chile,INNOVATE,AI,AI Innovation - Research,0.0833,0.0208,40.1,present
+Chile,INNOVATE,AI,AI Research and Development- score,0.0833,0.0208,,missing
+Chile,INNOVATE,AI,AI commercial,0.0556,0.0139,37.8,present
+Chile,INNOVATE,AI,Newly Funded AI Companies per LLC company,0.0556,0.0139,,missing
+Chile,INNOVATE,AI,Total AI Private Investment as a share of GDP,0.0556,0.0139,45.8,present
+Chile,INNOVATE,Investments and Startups,No. of start-ups,0.1111,0.0278,42.8,present
+Chile,INNOVATE,Investments and Startups,Total Unicorn Valuation in Bn $,0.1111,0.0278,45.4,present
+Chile,INNOVATE,Investments and Startups,Total funding till date of Startups,0.1111,0.0278,45.9,present
+Chile,INNOVATE,Other Emerging Technology,AR/VR Revenues in mn $,0.0476,0.0119,41.9,present
+Chile,INNOVATE,Other Emerging Technology,Consumer IOT Revenues in MN USD,0.0476,0.0119,44.3,present
+Chile,INNOVATE,Other Emerging Technology,Crypto Index Score,0.0476,0.0119,37.1,present
+Chile,INNOVATE,Other Emerging Technology,DeFi Revenue in mn $,0.0476,0.0119,,missing
+Chile,INNOVATE,Other Emerging Technology,Drones revenue (millions of USD),0.0476,0.0119,45.0,present
+Chile,INNOVATE,Other Emerging Technology,Metaverse Revenues in bn $,0.0476,0.0119,42.5,present
+Chile,INNOVATE,Other Emerging Technology,Robotics revenue (millions of USD),0.0476,0.0119,,missing
+China,INNOVATE,AI,AI Innovation - Research,0.0833,0.0208,99.0,present
+China,INNOVATE,AI,AI Research and Development- score,0.0833,0.0208,97.3,present
+China,INNOVATE,AI,AI commercial,0.0556,0.0139,92.6,present
+China,INNOVATE,AI,Newly Funded AI Companies per LLC company,0.0556,0.0139,55.4,present
+China,INNOVATE,AI,Total AI Private Investment as a share of GDP,0.0556,0.0139,57.7,present
+China,INNOVATE,Investments and Startups,No. of start-ups,0.1111,0.0278,54.1,present
+China,INNOVATE,Investments and Startups,Total Unicorn Valuation in Bn $,0.1111,0.0278,91.9,present
+China,INNOVATE,Investments and Startups,Total funding till date of Startups,0.1111,0.0278,67.1,present
+China,INNOVATE,Other Emerging Technology,AR/VR Revenues in mn $,0.0476,0.0119,98.2,present
+China,INNOVATE,Other Emerging Technology,Consumer IOT Revenues in MN USD,0.0476,0.0119,99.1,present
+China,INNOVATE,Other Emerging Technology,Crypto Index Score,0.0476,0.0119,42.6,present
+China,INNOVATE,Other Emerging Technology,DeFi Revenue in mn $,0.0476,0.0119,45.0,present
+China,INNOVATE,Other Emerging Technology,Drones revenue (millions of USD),0.0476,0.0119,99.8,present
+China,INNOVATE,Other Emerging Technology,Metaverse Revenues in bn $,0.0476,0.0119,97.6,present
+China,INNOVATE,Other Emerging Technology,Robotics revenue (millions of USD),0.0476,0.0119,99.9,present
+Colombia,INNOVATE,AI,AI Innovation - Research,0.0833,0.0208,38.6,present
+Colombia,INNOVATE,AI,AI Research and Development- score,0.0833,0.0208,,missing
+Colombia,INNOVATE,AI,AI commercial,0.0556,0.0139,39.5,present
+Colombia,INNOVATE,AI,Newly Funded AI Companies per LLC company,0.0556,0.0139,,missing
+Colombia,INNOVATE,AI,Total AI Private Investment as a share of GDP,0.0556,0.0139,45.8,present
+Colombia,INNOVATE,Investments and Startups,No. of start-ups,0.1111,0.0278,43.0,present
+Colombia,INNOVATE,Investments and Startups,Total Unicorn Valuation in Bn $,0.1111,0.0278,45.6,present
+Colombia,INNOVATE,Investments and Startups,Total funding till date of Startups,0.1111,0.0278,45.6,present
+Colombia,INNOVATE,Other Emerging Technology,AR/VR Revenues in mn $,0.0476,0.0119,41.8,present
+Colombia,INNOVATE,Other Emerging Technology,Consumer IOT Revenues in MN USD,0.0476,0.0119,44.4,present
+Colombia,INNOVATE,Other Emerging Technology,Crypto Index Score,0.0476,0.0119,46.4,present
+Colombia,INNOVATE,Other Emerging Technology,DeFi Revenue in mn $,0.0476,0.0119,37.6,present
+Colombia,INNOVATE,Other Emerging Technology,Drones revenue (millions of USD),0.0476,0.0119,44.9,present
+Colombia,INNOVATE,Other Emerging Technology,Metaverse Revenues in bn $,0.0476,0.0119,42.7,present
+Colombia,INNOVATE,Other Emerging Technology,Robotics revenue (millions of USD),0.0476,0.0119,41.5,present
+Costa Rica,INNOVATE,AI,AI Innovation - Research,0.0833,0.0208,38.6,present
+Costa Rica,INNOVATE,AI,AI Research and Development- score,0.0833,0.0208,,missing
+Costa Rica,INNOVATE,AI,AI commercial,0.0556,0.0139,36.1,present
+Costa Rica,INNOVATE,AI,Newly Funded AI Companies per LLC company,0.0556,0.0139,,missing
+Costa Rica,INNOVATE,AI,Total AI Private Investment as a share of GDP,0.0556,0.0139,45.7,present
+Costa Rica,INNOVATE,Investments and Startups,No. of start-ups,0.1111,0.0278,42.0,present
+Costa Rica,INNOVATE,Investments and Startups,Total Unicorn Valuation in Bn $,0.1111,0.0278,45.3,present
+Costa Rica,INNOVATE,Investments and Startups,Total funding till date of Startups,0.1111,0.0278,45.2,present
+Costa Rica,INNOVATE,Other Emerging Technology,AR/VR Revenues in mn $,0.0476,0.0119,,missing
+Costa Rica,INNOVATE,Other Emerging Technology,Consumer IOT Revenues in MN USD,0.0476,0.0119,43.7,present
+Costa Rica,INNOVATE,Other Emerging Technology,Crypto Index Score,0.0476,0.0119,33.5,present
+Costa Rica,INNOVATE,Other Emerging Technology,DeFi Revenue in mn $,0.0476,0.0119,37.4,present
+Costa Rica,INNOVATE,Other Emerging Technology,Drones revenue (millions of USD),0.0476,0.0119,44.1,present
+Costa Rica,INNOVATE,Other Emerging Technology,Metaverse Revenues in bn $,0.0476,0.0119,,missing
+Costa Rica,INNOVATE,Other Emerging Technology,Robotics revenue (millions of USD),0.0476,0.0119,41.5,present
+Croatia,INNOVATE,AI,AI Innovation - Research,0.0833,0.0208,41.7,present
+Croatia,INNOVATE,AI,AI Research and Development- score,0.0833,0.0208,,missing
+Croatia,INNOVATE,AI,AI commercial,0.0556,0.0139,41.3,present
+Croatia,INNOVATE,AI,Newly Funded AI Companies per LLC company,0.0556,0.0139,,missing
+Croatia,INNOVATE,AI,Total AI Private Investment as a share of GDP,0.0556,0.0139,45.7,present
+Croatia,INNOVATE,Investments and Startups,No. of start-ups,0.1111,0.0278,44.1,present
+Croatia,INNOVATE,Investments and Startups,Total Unicorn Valuation in Bn $,0.1111,0.0278,45.4,present
+Croatia,INNOVATE,Investments and Startups,Total funding till date of Startups,0.1111,0.0278,45.3,present
+Croatia,INNOVATE,Other Emerging Technology,AR/VR Revenues in mn $,0.0476,0.0119,,missing
+Croatia,INNOVATE,Other Emerging Technology,Consumer IOT Revenues in MN USD,0.0476,0.0119,43.6,present
+Croatia,INNOVATE,Other Emerging Technology,Crypto Index Score,0.0476,0.0119,33.6,present
+Croatia,INNOVATE,Other Emerging Technology,DeFi Revenue in mn $,0.0476,0.0119,39.5,present
+Croatia,INNOVATE,Other Emerging Technology,Drones revenue (millions of USD),0.0476,0.0119,44.2,present
+Croatia,INNOVATE,Other Emerging Technology,Metaverse Revenues in bn $,0.0476,0.0119,,missing
+Croatia,INNOVATE,Other Emerging Technology,Robotics revenue (millions of USD),0.0476,0.0119,41.6,present
+Czechia,INNOVATE,AI,AI Innovation - Research,0.0833,0.0208,41.7,present
+Czechia,INNOVATE,AI,AI Research and Development- score,0.0833,0.0208,,missing
+Czechia,INNOVATE,AI,AI commercial,0.0556,0.0139,43.0,present
+Czechia,INNOVATE,AI,Newly Funded AI Companies per LLC company,0.0556,0.0139,,missing
+Czechia,INNOVATE,AI,Total AI Private Investment as a share of GDP,0.0556,0.0139,46.1,present
+Czechia,INNOVATE,Investments and Startups,No. of start-ups,0.1111,0.0278,43.2,present
+Czechia,INNOVATE,Investments and Startups,Total Unicorn Valuation in Bn $,0.1111,0.0278,45.3,present
+Czechia,INNOVATE,Investments and Startups,Total funding till date of Startups,0.1111,0.0278,45.3,present
+Czechia,INNOVATE,Other Emerging Technology,AR/VR Revenues in mn $,0.0476,0.0119,,missing
+Czechia,INNOVATE,Other Emerging Technology,Consumer IOT Revenues in MN USD,0.0476,0.0119,44.3,present
+Czechia,INNOVATE,Other Emerging Technology,Crypto Index Score,0.0476,0.0119,36.3,present
+Czechia,INNOVATE,Other Emerging Technology,DeFi Revenue in mn $,0.0476,0.0119,39.1,present
+Czechia,INNOVATE,Other Emerging Technology,Drones revenue (millions of USD),0.0476,0.0119,45.2,present
+Czechia,INNOVATE,Other Emerging Technology,Metaverse Revenues in bn $,0.0476,0.0119,42.0,present
+Czechia,INNOVATE,Other Emerging Technology,Robotics revenue (millions of USD),0.0476,0.0119,50.0,present
+Denmark,INNOVATE,AI,AI Innovation - Research,0.0833,0.0208,49.5,present
+Denmark,INNOVATE,AI,AI Research and Development- score,0.0833,0.0208,39.5,present
+Denmark,INNOVATE,AI,AI commercial,0.0556,0.0139,48.4,present
+Denmark,INNOVATE,AI,Newly Funded AI Companies per LLC company,0.0556,0.0139,44.0,present
+Denmark,INNOVATE,AI,Total AI Private Investment as a share of GDP,0.0556,0.0139,46.1,present
+Denmark,INNOVATE,Investments and Startups,No. of start-ups,0.1111,0.0278,44.0,present
+Denmark,INNOVATE,Investments and Startups,Total Unicorn Valuation in Bn $,0.1111,0.0278,45.8,present
+Denmark,INNOVATE,Investments and Startups,Total funding till date of Startups,0.1111,0.0278,46.3,present
+Denmark,INNOVATE,Other Emerging Technology,AR/VR Revenues in mn $,0.0476,0.0119,,missing
+Denmark,INNOVATE,Other Emerging Technology,Consumer IOT Revenues in MN USD,0.0476,0.0119,45.0,present
+Denmark,INNOVATE,Other Emerging Technology,Crypto Index Score,0.0476,0.0119,33.7,present
+Denmark,INNOVATE,Other Emerging Technology,DeFi Revenue in mn $,0.0476,0.0119,,missing
+Denmark,INNOVATE,Other Emerging Technology,Drones revenue (millions of USD),0.0476,0.0119,46.1,present
+Denmark,INNOVATE,Other Emerging Technology,Metaverse Revenues in bn $,0.0476,0.0119,42.8,present
+Denmark,INNOVATE,Other Emerging Technology,Robotics revenue (millions of USD),0.0476,0.0119,44.8,present
+Dominican Republic,INNOVATE,AI,AI Innovation - Research,0.0833,0.0208,38.6,present
+Dominican Republic,INNOVATE,AI,AI Research and Development- score,0.0833,0.0208,,missing
+Dominican Republic,INNOVATE,AI,AI commercial,0.0556,0.0139,36.1,present
+Dominican Republic,INNOVATE,AI,Newly Funded AI Companies per LLC company,0.0556,0.0139,,missing
+Dominican Republic,INNOVATE,AI,Total AI Private Investment as a share of GDP,0.0556,0.0139,45.7,present
+Dominican Republic,INNOVATE,Investments and Startups,No. of start-ups,0.1111,0.0278,41.9,present
+Dominican Republic,INNOVATE,Investments and Startups,Total Unicorn Valuation in Bn $,0.1111,0.0278,45.3,present
+Dominican Republic,INNOVATE,Investments and Startups,Total funding till date of Startups,0.1111,0.0278,45.2,present
+Dominican Republic,INNOVATE,Other Emerging Technology,AR/VR Revenues in mn $,0.0476,0.0119,,missing
+Dominican Republic,INNOVATE,Other Emerging Technology,Consumer IOT Revenues in MN USD,0.0476,0.0119,43.8,present
+Dominican Republic,INNOVATE,Other Emerging Technology,Crypto Index Score,0.0476,0.0119,33.5,present
+Dominican Republic,INNOVATE,Other Emerging Technology,DeFi Revenue in mn $,0.0476,0.0119,38.4,present
+Dominican Republic,INNOVATE,Other Emerging Technology,Drones revenue (millions of USD),0.0476,0.0119,44.4,present
+Dominican Republic,INNOVATE,Other Emerging Technology,Metaverse Revenues in bn $,0.0476,0.0119,41.3,present
+Dominican Republic,INNOVATE,Other Emerging Technology,Robotics revenue (millions of USD),0.0476,0.0119,41.2,present
+Ecuador,INNOVATE,AI,AI Innovation - Research,0.0833,0.0208,,missing
+Ecuador,INNOVATE,AI,AI Research and Development- score,0.0833,0.0208,,missing
+Ecuador,INNOVATE,AI,AI commercial,0.0556,0.0139,,missing
+Ecuador,INNOVATE,AI,Newly Funded AI Companies per LLC company,0.0556,0.0139,,missing
+Ecuador,INNOVATE,AI,Total AI Private Investment as a share of GDP,0.0556,0.0139,45.7,present
+Ecuador,INNOVATE,Investments and Startups,No. of start-ups,0.1111,0.0278,42.0,present
+Ecuador,INNOVATE,Investments and Startups,Total Unicorn Valuation in Bn $,0.1111,0.0278,45.4,present
+Ecuador,INNOVATE,Investments and Startups,Total funding till date of Startups,0.1111,0.0278,45.2,present
+Ecuador,INNOVATE,Other Emerging Technology,AR/VR Revenues in mn $,0.0476,0.0119,,missing
+Ecuador,INNOVATE,Other Emerging Technology,Consumer IOT Revenues in MN USD,0.0476,0.0119,43.7,present
+Ecuador,INNOVATE,Other Emerging Technology,Crypto Index Score,0.0476,0.0119,38.8,present
+Ecuador,INNOVATE,Other Emerging Technology,DeFi Revenue in mn $,0.0476,0.0119,47.2,present
+Ecuador,INNOVATE,Other Emerging Technology,Drones revenue (millions of USD),0.0476,0.0119,44.1,present
+Ecuador,INNOVATE,Other Emerging Technology,Metaverse Revenues in bn $,0.0476,0.0119,,missing
+Ecuador,INNOVATE,Other Emerging Technology,Robotics revenue (millions of USD),0.0476,0.0119,41.1,present
+Egypt,INNOVATE,AI,AI Innovation - Research,0.0833,0.0208,40.1,present
+Egypt,INNOVATE,AI,AI Research and Development- score,0.0833,0.0208,,missing
+Egypt,INNOVATE,AI,AI commercial,0.0556,0.0139,37.8,present
+Egypt,INNOVATE,AI,Newly Funded AI Companies per LLC company,0.0556,0.0139,,missing
+Egypt,INNOVATE,AI,Total AI Private Investment as a share of GDP,0.0556,0.0139,45.8,present
+Egypt,INNOVATE,Investments and Startups,No. of start-ups,0.1111,0.0278,42.8,present
+Egypt,INNOVATE,Investments and Startups,Total Unicorn Valuation in Bn $,0.1111,0.0278,45.4,present
+Egypt,INNOVATE,Investments and Startups,Total funding till date of Startups,0.1111,0.0278,45.5,present
+Egypt,INNOVATE,Other Emerging Technology,AR/VR Revenues in mn $,0.0476,0.0119,,missing
+Egypt,INNOVATE,Other Emerging Technology,Consumer IOT Revenues in MN USD,0.0476,0.0119,43.9,present
+Egypt,INNOVATE,Other Emerging Technology,Crypto Index Score,0.0476,0.0119,48.3,present
+Egypt,INNOVATE,Other Emerging Technology,DeFi Revenue in mn $,0.0476,0.0119,46.8,present
+Egypt,INNOVATE,Other Emerging Technology,Drones revenue (millions of USD),0.0476,0.0119,44.1,present
+Egypt,INNOVATE,Other Emerging Technology,Metaverse Revenues in bn $,0.0476,0.0119,42.8,present
+Egypt,INNOVATE,Other Emerging Technology,Robotics revenue (millions of USD),0.0476,0.0119,42.6,present
+Ethiopia,INNOVATE,AI,AI Innovation - Research,0.0833,0.0208,37.1,present
+Ethiopia,INNOVATE,AI,AI Research and Development- score,0.0833,0.0208,,missing
+Ethiopia,INNOVATE,AI,AI commercial,0.0556,0.0139,32.9,present
+Ethiopia,INNOVATE,AI,Newly Funded AI Companies per LLC company,0.0556,0.0139,,missing
+Ethiopia,INNOVATE,AI,Total AI Private Investment as a share of GDP,0.0556,0.0139,45.7,present
+Ethiopia,INNOVATE,Investments and Startups,No. of start-ups,0.1111,0.0278,41.9,present
+Ethiopia,INNOVATE,Investments and Startups,Total Unicorn Valuation in Bn $,0.1111,0.0278,45.3,present
+Ethiopia,INNOVATE,Investments and Startups,Total funding till date of Startups,0.1111,0.0278,45.2,present
+Ethiopia,INNOVATE,Other Emerging Technology,AR/VR Revenues in mn $,0.0476,0.0119,,missing
+Ethiopia,INNOVATE,Other Emerging Technology,Consumer IOT Revenues in MN USD,0.0476,0.0119,44.2,present
+Ethiopia,INNOVATE,Other Emerging Technology,Crypto Index Score,0.0476,0.0119,61.0,present
+Ethiopia,INNOVATE,Other Emerging Technology,DeFi Revenue in mn $,0.0476,0.0119,38.5,present
+Ethiopia,INNOVATE,Other Emerging Technology,Drones revenue (millions of USD),0.0476,0.0119,44.1,present
+Ethiopia,INNOVATE,Other Emerging Technology,Metaverse Revenues in bn $,0.0476,0.0119,,missing
+Ethiopia,INNOVATE,Other Emerging Technology,Robotics revenue (millions of USD),0.0476,0.0119,40.9,present
+Finland,INNOVATE,AI,AI Innovation - Research,0.0833,0.0208,55.9,present
+Finland,INNOVATE,AI,AI Research and Development- score,0.0833,0.0208,39.9,present
+Finland,INNOVATE,AI,AI commercial,0.0556,0.0139,55.6,present
+Finland,INNOVATE,AI,Newly Funded AI Companies per LLC company,0.0556,0.0139,43.6,present
+Finland,INNOVATE,AI,Total AI Private Investment as a share of GDP,0.0556,0.0139,46.1,present
+Finland,INNOVATE,Investments and Startups,No. of start-ups,0.1111,0.0278,43.3,present
+Finland,INNOVATE,Investments and Startups,Total Unicorn Valuation in Bn $,0.1111,0.0278,46.1,present
+Finland,INNOVATE,Investments and Startups,Total funding till date of Startups,0.1111,0.0278,45.9,present
+Finland,INNOVATE,Other Emerging Technology,AR/VR Revenues in mn $,0.0476,0.0119,41.5,present
+Finland,INNOVATE,Other Emerging Technology,Consumer IOT Revenues in MN USD,0.0476,0.0119,44.4,present
+Finland,INNOVATE,Other Emerging Technology,Crypto Index Score,0.0476,0.0119,35.8,present
+Finland,INNOVATE,Other Emerging Technology,DeFi Revenue in mn $,0.0476,0.0119,56.9,present
+Finland,INNOVATE,Other Emerging Technology,Drones revenue (millions of USD),0.0476,0.0119,44.8,present
+Finland,INNOVATE,Other Emerging Technology,Metaverse Revenues in bn $,0.0476,0.0119,42.5,present
+Finland,INNOVATE,Other Emerging Technology,Robotics revenue (millions of USD),0.0476,0.0119,42.8,present
+France,INNOVATE,AI,AI Innovation - Research,0.0833,0.0208,55.9,present
+France,INNOVATE,AI,AI Research and Development- score,0.0833,0.0208,47.6,present
+France,INNOVATE,AI,AI commercial,0.0556,0.0139,62.5,present
+France,INNOVATE,AI,Newly Funded AI Companies per LLC company,0.0556,0.0139,50.0,present
+France,INNOVATE,AI,Total AI Private Investment as a share of GDP,0.0556,0.0139,49.9,present
+France,INNOVATE,Investments and Startups,No. of start-ups,0.1111,0.0278,51.6,present
+France,INNOVATE,Investments and Startups,Total Unicorn Valuation in Bn $,0.1111,0.0278,49.9,present
+France,INNOVATE,Investments and Startups,Total funding till date of Startups,0.1111,0.0278,51.5,present
+France,INNOVATE,Other Emerging Technology,AR/VR Revenues in mn $,0.0476,0.0119,59.5,present
+France,INNOVATE,Other Emerging Technology,Consumer IOT Revenues in MN USD,0.0476,0.0119,52.3,present
+France,INNOVATE,Other Emerging Technology,Crypto Index Score,0.0476,0.0119,50.3,present
+France,INNOVATE,Other Emerging Technology,DeFi Revenue in mn $,0.0476,0.0119,64.0,present
+France,INNOVATE,Other Emerging Technology,Drones revenue (millions of USD),0.0476,0.0119,60.5,present
+France,INNOVATE,Other Emerging Technology,Metaverse Revenues in bn $,0.0476,0.0119,55.1,present
+France,INNOVATE,Other Emerging Technology,Robotics revenue (millions of USD),0.0476,0.0119,59.3,present
+Germany,INNOVATE,AI,AI Innovation - Research,0.0833,0.0208,63.5,present
+Germany,INNOVATE,AI,AI Research and Development- score,0.0833,0.0208,50.9,present
+Germany,INNOVATE,AI,AI commercial,0.0556,0.0139,59.1,present
+Germany,INNOVATE,AI,Newly Funded AI Companies per LLC company,0.0556,0.0139,51.1,present
+Germany,INNOVATE,AI,Total AI Private Investment as a share of GDP,0.0556,0.0139,60.9,present
+Germany,INNOVATE,Investments and Startups,No. of start-ups,0.1111,0.0278,88.8,present
+Germany,INNOVATE,Investments and Startups,Total Unicorn Valuation in Bn $,0.1111,0.0278,50.3,present
+Germany,INNOVATE,Investments and Startups,Total funding till date of Startups,0.1111,0.0278,51.5,present
+Germany,INNOVATE,Other Emerging Technology,AR/VR Revenues in mn $,0.0476,0.0119,66.0,present
+Germany,INNOVATE,Other Emerging Technology,Consumer IOT Revenues in MN USD,0.0476,0.0119,58.6,present
+Germany,INNOVATE,Other Emerging Technology,Crypto Index Score,0.0476,0.0119,51.3,present
+Germany,INNOVATE,Other Emerging Technology,DeFi Revenue in mn $,0.0476,0.0119,,missing
+Germany,INNOVATE,Other Emerging Technology,Drones revenue (millions of USD),0.0476,0.0119,57.3,present
+Germany,INNOVATE,Other Emerging Technology,Metaverse Revenues in bn $,0.0476,0.0119,61.0,present
+Germany,INNOVATE,Other Emerging Technology,Robotics revenue (millions of USD),0.0476,0.0119,83.9,present
+Ghana,INNOVATE,AI,AI Innovation - Research,0.0833,0.0208,37.1,present
+Ghana,INNOVATE,AI,AI Research and Development- score,0.0833,0.0208,,missing
+Ghana,INNOVATE,AI,AI commercial,0.0556,0.0139,44.8,present
+Ghana,INNOVATE,AI,Newly Funded AI Companies per LLC company,0.0556,0.0139,,missing
+Ghana,INNOVATE,AI,Total AI Private Investment as a share of GDP,0.0556,0.0139,45.7,present
+Ghana,INNOVATE,Investments and Startups,No. of start-ups,0.1111,0.0278,42.4,present
+Ghana,INNOVATE,Investments and Startups,Total Unicorn Valuation in Bn $,0.1111,0.0278,45.4,present
+Ghana,INNOVATE,Investments and Startups,Total funding till date of Startups,0.1111,0.0278,45.2,present
+Ghana,INNOVATE,Other Emerging Technology,AR/VR Revenues in mn $,0.0476,0.0119,41.2,present
+Ghana,INNOVATE,Other Emerging Technology,Consumer IOT Revenues in MN USD,0.0476,0.0119,43.6,present
+Ghana,INNOVATE,Other Emerging Technology,Crypto Index Score,0.0476,0.0119,41.4,present
+Ghana,INNOVATE,Other Emerging Technology,DeFi Revenue in mn $,0.0476,0.0119,39.2,present
+Ghana,INNOVATE,Other Emerging Technology,Drones revenue (millions of USD),0.0476,0.0119,44.2,present
+Ghana,INNOVATE,Other Emerging Technology,Metaverse Revenues in bn $,0.0476,0.0119,,missing
+Ghana,INNOVATE,Other Emerging Technology,Robotics revenue (millions of USD),0.0476,0.0119,40.9,present
+Greece,INNOVATE,AI,AI Innovation - Research,0.0833,0.0208,47.9,present
+Greece,INNOVATE,AI,AI Research and Development- score,0.0833,0.0208,,missing
+Greece,INNOVATE,AI,AI commercial,0.0556,0.0139,53.8,present
+Greece,INNOVATE,AI,Newly Funded AI Companies per LLC company,0.0556,0.0139,,missing
+Greece,INNOVATE,AI,Total AI Private Investment as a share of GDP,0.0556,0.0139,45.8,present
+Greece,INNOVATE,Investments and Startups,No. of start-ups,0.1111,0.0278,43.1,present
+Greece,INNOVATE,Investments and Startups,Total Unicorn Valuation in Bn $,0.1111,0.0278,45.4,present
+Greece,INNOVATE,Investments and Startups,Total funding till date of Startups,0.1111,0.0278,45.6,present
+Greece,INNOVATE,Other Emerging Technology,AR/VR Revenues in mn $,0.0476,0.0119,41.2,present
+Greece,INNOVATE,Other Emerging Technology,Consumer IOT Revenues in MN USD,0.0476,0.0119,44.1,present
+Greece,INNOVATE,Other Emerging Technology,Crypto Index Score,0.0476,0.0119,35.5,present
+Greece,INNOVATE,Other Emerging Technology,DeFi Revenue in mn $,0.0476,0.0119,38.6,present
+Greece,INNOVATE,Other Emerging Technology,Drones revenue (millions of USD),0.0476,0.0119,44.1,present
+Greece,INNOVATE,Other Emerging Technology,Metaverse Revenues in bn $,0.0476,0.0119,41.9,present
+Greece,INNOVATE,Other Emerging Technology,Robotics revenue (millions of USD),0.0476,0.0119,42.0,present
+Guatemala,INNOVATE,AI,AI Innovation - Research,0.0833,0.0208,,missing
+Guatemala,INNOVATE,AI,AI Research and Development- score,0.0833,0.0208,,missing
+Guatemala,INNOVATE,AI,AI commercial,0.0556,0.0139,,missing
+Guatemala,INNOVATE,AI,Newly Funded AI Companies per LLC company,0.0556,0.0139,,missing
+Guatemala,INNOVATE,AI,Total AI Private Investment as a share of GDP,0.0556,0.0139,45.7,present
+Guatemala,INNOVATE,Investments and Startups,No. of start-ups,0.1111,0.0278,41.9,present
+Guatemala,INNOVATE,Investments and Startups,Total Unicorn Valuation in Bn $,0.1111,0.0278,45.3,present
+Guatemala,INNOVATE,Investments and Startups,Total funding till date of Startups,0.1111,0.0278,45.2,present
+Guatemala,INNOVATE,Other Emerging Technology,AR/VR Revenues in mn $,0.0476,0.0119,,missing
+Guatemala,INNOVATE,Other Emerging Technology,Consumer IOT Revenues in MN USD,0.0476,0.0119,43.8,present
+Guatemala,INNOVATE,Other Emerging Technology,Crypto Index Score,0.0476,0.0119,35.2,present
+Guatemala,INNOVATE,Other Emerging Technology,DeFi Revenue in mn $,0.0476,0.0119,38.9,present
+Guatemala,INNOVATE,Other Emerging Technology,Drones revenue (millions of USD),0.0476,0.0119,44.4,present
+Guatemala,INNOVATE,Other Emerging Technology,Metaverse Revenues in bn $,0.0476,0.0119,,missing
+Guatemala,INNOVATE,Other Emerging Technology,Robotics revenue (millions of USD),0.0476,0.0119,41.1,present
+Hungary,INNOVATE,AI,AI Innovation - Research,0.0833,0.0208,41.7,present
+Hungary,INNOVATE,AI,AI Research and Development- score,0.0833,0.0208,,missing
+Hungary,INNOVATE,AI,AI commercial,0.0556,0.0139,39.5,present
+Hungary,INNOVATE,AI,Newly Funded AI Companies per LLC company,0.0556,0.0139,,missing
+Hungary,INNOVATE,AI,Total AI Private Investment as a share of GDP,0.0556,0.0139,45.7,present
+Hungary,INNOVATE,Investments and Startups,No. of start-ups,0.1111,0.0278,42.7,present
+Hungary,INNOVATE,Investments and Startups,Total Unicorn Valuation in Bn $,0.1111,0.0278,45.3,present
+Hungary,INNOVATE,Investments and Startups,Total funding till date of Startups,0.1111,0.0278,45.3,present
+Hungary,INNOVATE,Other Emerging Technology,AR/VR Revenues in mn $,0.0476,0.0119,,missing
+Hungary,INNOVATE,Other Emerging Technology,Consumer IOT Revenues in MN USD,0.0476,0.0119,43.7,present
+Hungary,INNOVATE,Other Emerging Technology,Crypto Index Score,0.0476,0.0119,35.8,present
+Hungary,INNOVATE,Other Emerging Technology,DeFi Revenue in mn $,0.0476,0.0119,97.4,present
+Hungary,INNOVATE,Other Emerging Technology,Drones revenue (millions of USD),0.0476,0.0119,44.5,present
+Hungary,INNOVATE,Other Emerging Technology,Metaverse Revenues in bn $,0.0476,0.0119,41.7,present
+Hungary,INNOVATE,Other Emerging Technology,Robotics revenue (millions of USD),0.0476,0.0119,43.8,present
+India,INNOVATE,AI,AI Innovation - Research,0.0833,0.0208,52.7,present
+India,INNOVATE,AI,AI Research and Development- score,0.0833,0.0208,77.0,present
+India,INNOVATE,AI,AI commercial,0.0556,0.0139,60.8,present
+India,INNOVATE,AI,Newly Funded AI Companies per LLC company,0.0556,0.0139,52.1,present
+India,INNOVATE,AI,Total AI Private Investment as a share of GDP,0.0556,0.0139,47.8,present
+India,INNOVATE,Investments and Startups,No. of start-ups,0.1111,0.0278,91.3,present
+India,INNOVATE,Investments and Startups,Total Unicorn Valuation in Bn $,0.1111,0.0278,55.1,present
+India,INNOVATE,Investments and Startups,Total funding till date of Startups,0.1111,0.0278,58.9,present
+India,INNOVATE,Other Emerging Technology,AR/VR Revenues in mn $,0.0476,0.0119,50.9,present
+India,INNOVATE,Other Emerging Technology,Consumer IOT Revenues in MN USD,0.0476,0.0119,56.5,present
+India,INNOVATE,Other Emerging Technology,Crypto Index Score,0.0476,0.0119,99.1,present
+India,INNOVATE,Other Emerging Technology,DeFi Revenue in mn $,0.0476,0.0119,58.1,present
+India,INNOVATE,Other Emerging Technology,Drones revenue (millions of USD),0.0476,0.0119,46.9,present
+India,INNOVATE,Other Emerging Technology,Metaverse Revenues in bn $,0.0476,0.0119,57.0,present
+India,INNOVATE,Other Emerging Technology,Robotics revenue (millions of USD),0.0476,0.0119,48.9,present
+Indonesia,INNOVATE,AI,AI Innovation - Research,0.0833,0.0208,38.6,present
+Indonesia,INNOVATE,AI,AI Research and Development- score,0.0833,0.0208,,missing
+Indonesia,INNOVATE,AI,AI commercial,0.0556,0.0139,44.8,present
+Indonesia,INNOVATE,AI,Newly Funded AI Companies per LLC company,0.0556,0.0139,,missing
+Indonesia,INNOVATE,AI,Total AI Private Investment as a share of GDP,0.0556,0.0139,45.8,present
+Indonesia,INNOVATE,Investments and Startups,No. of start-ups,0.1111,0.0278,45.2,present
+Indonesia,INNOVATE,Investments and Startups,Total Unicorn Valuation in Bn $,0.1111,0.0278,45.8,present
+Indonesia,INNOVATE,Investments and Startups,Total funding till date of Startups,0.1111,0.0278,46.6,present
+Indonesia,INNOVATE,Other Emerging Technology,AR/VR Revenues in mn $,0.0476,0.0119,45.5,present
+Indonesia,INNOVATE,Other Emerging Technology,Consumer IOT Revenues in MN USD,0.0476,0.0119,45.7,present
+Indonesia,INNOVATE,Other Emerging Technology,Crypto Index Score,0.0476,0.0119,83.3,present
+Indonesia,INNOVATE,Other Emerging Technology,DeFi Revenue in mn $,0.0476,0.0119,41.2,present
+Indonesia,INNOVATE,Other Emerging Technology,Drones revenue (millions of USD),0.0476,0.0119,44.7,present
+Indonesia,INNOVATE,Other Emerging Technology,Metaverse Revenues in bn $,0.0476,0.0119,47.2,present
+Indonesia,INNOVATE,Other Emerging Technology,Robotics revenue (millions of USD),0.0476,0.0119,44.0,present
+Iraq,INNOVATE,AI,AI Innovation - Research,0.0833,0.0208,41.7,present
+Iraq,INNOVATE,AI,AI Research and Development- score,0.0833,0.0208,,missing
+Iraq,INNOVATE,AI,AI commercial,0.0556,0.0139,34.5,present
+Iraq,INNOVATE,AI,Newly Funded AI Companies per LLC company,0.0556,0.0139,,missing
+Iraq,INNOVATE,AI,Total AI Private Investment as a share of GDP,0.0556,0.0139,45.7,present
+Iraq,INNOVATE,Investments and Startups,No. of start-ups,0.1111,0.0278,41.9,present
+Iraq,INNOVATE,Investments and Startups,Total Unicorn Valuation in Bn $,0.1111,0.0278,,missing
+Iraq,INNOVATE,Investments and Startups,Total funding till date of Startups,0.1111,0.0278,45.1,present
+Iraq,INNOVATE,Other Emerging Technology,AR/VR Revenues in mn $,0.0476,0.0119,,missing
+Iraq,INNOVATE,Other Emerging Technology,Consumer IOT Revenues in MN USD,0.0476,0.0119,43.7,present
+Iraq,INNOVATE,Other Emerging Technology,Crypto Index Score,0.0476,0.0119,38.7,present
+Iraq,INNOVATE,Other Emerging Technology,DeFi Revenue in mn $,0.0476,0.0119,39.8,present
+Iraq,INNOVATE,Other Emerging Technology,Drones revenue (millions of USD),0.0476,0.0119,44.5,present
+Iraq,INNOVATE,Other Emerging Technology,Metaverse Revenues in bn $,0.0476,0.0119,,missing
+Iraq,INNOVATE,Other Emerging Technology,Robotics revenue (millions of USD),0.0476,0.0119,,missing
+Ireland,INNOVATE,AI,AI Innovation - Research,0.0833,0.0208,49.5,present
+Ireland,INNOVATE,AI,AI Research and Development- score,0.0833,0.0208,39.6,present
+Ireland,INNOVATE,AI,AI commercial,0.0556,0.0139,57.3,present
+Ireland,INNOVATE,AI,Newly Funded AI Companies per LLC company,0.0556,0.0139,43.2,present
+Ireland,INNOVATE,AI,Total AI Private Investment as a share of GDP,0.0556,0.0139,46.1,present
+Ireland,INNOVATE,Investments and Startups,No. of start-ups,0.1111,0.0278,43.7,present
+Ireland,INNOVATE,Investments and Startups,Total Unicorn Valuation in Bn $,0.1111,0.0278,46.0,present
+Ireland,INNOVATE,Investments and Startups,Total funding till date of Startups,0.1111,0.0278,47.0,present
+Ireland,INNOVATE,Other Emerging Technology,AR/VR Revenues in mn $,0.0476,0.0119,41.9,present
+Ireland,INNOVATE,Other Emerging Technology,Consumer IOT Revenues in MN USD,0.0476,0.0119,44.2,present
+Ireland,INNOVATE,Other Emerging Technology,Crypto Index Score,0.0476,0.0119,33.3,present
+Ireland,INNOVATE,Other Emerging Technology,DeFi Revenue in mn $,0.0476,0.0119,40.1,present
+Ireland,INNOVATE,Other Emerging Technology,Drones revenue (millions of USD),0.0476,0.0119,44.1,present
+Ireland,INNOVATE,Other Emerging Technology,Metaverse Revenues in bn $,0.0476,0.0119,42.3,present
+Ireland,INNOVATE,Other Emerging Technology,Robotics revenue (millions of USD),0.0476,0.0119,44.2,present
+Israel,INNOVATE,AI,AI Innovation - Research,0.0833,0.0208,71.8,present
+Israel,INNOVATE,AI,AI Research and Development- score,0.0833,0.0208,40.7,present
+Israel,INNOVATE,AI,AI commercial,0.0556,0.0139,82.1,present
+Israel,INNOVATE,AI,Newly Funded AI Companies per LLC company,0.0556,0.0139,46.9,present
+Israel,INNOVATE,AI,Total AI Private Investment as a share of GDP,0.0556,0.0139,49.0,present
+Israel,INNOVATE,Investments and Startups,No. of start-ups,0.1111,0.0278,44.2,present
+Israel,INNOVATE,Investments and Startups,Total Unicorn Valuation in Bn $,0.1111,0.0278,47.6,present
+Israel,INNOVATE,Investments and Startups,Total funding till date of Startups,0.1111,0.0278,47.1,present
+Israel,INNOVATE,Other Emerging Technology,AR/VR Revenues in mn $,0.0476,0.0119,41.6,present
+Israel,INNOVATE,Other Emerging Technology,Consumer IOT Revenues in MN USD,0.0476,0.0119,45.0,present
+Israel,INNOVATE,Other Emerging Technology,Crypto Index Score,0.0476,0.0119,35.1,present
+Israel,INNOVATE,Other Emerging Technology,DeFi Revenue in mn $,0.0476,0.0119,52.6,present
+Israel,INNOVATE,Other Emerging Technology,Drones revenue (millions of USD),0.0476,0.0119,45.1,present
+Israel,INNOVATE,Other Emerging Technology,Metaverse Revenues in bn $,0.0476,0.0119,42.7,present
+Israel,INNOVATE,Other Emerging Technology,Robotics revenue (millions of USD),0.0476,0.0119,43.1,present
+Italy,INNOVATE,AI,AI Innovation - Research,0.0833,0.0208,49.5,present
+Italy,INNOVATE,AI,AI Research and Development- score,0.0833,0.0208,43.6,present
+Italy,INNOVATE,AI,AI commercial,0.0556,0.0139,43.0,present
+Italy,INNOVATE,AI,Newly Funded AI Companies per LLC company,0.0556,0.0139,43.9,present
+Italy,INNOVATE,AI,Total AI Private Investment as a share of GDP,0.0556,0.0139,46.1,present
+Italy,INNOVATE,Investments and Startups,No. of start-ups,0.1111,0.0278,48.7,present
+Italy,INNOVATE,Investments and Startups,Total Unicorn Valuation in Bn $,0.1111,0.0278,45.5,present
+Italy,INNOVATE,Investments and Startups,Total funding till date of Startups,0.1111,0.0278,47.9,present
+Italy,INNOVATE,Other Emerging Technology,AR/VR Revenues in mn $,0.0476,0.0119,,missing
+Italy,INNOVATE,Other Emerging Technology,Consumer IOT Revenues in MN USD,0.0476,0.0119,51.2,present
+Italy,INNOVATE,Other Emerging Technology,Crypto Index Score,0.0476,0.0119,42.6,present
+Italy,INNOVATE,Other Emerging Technology,DeFi Revenue in mn $,0.0476,0.0119,58.3,present
+Italy,INNOVATE,Other Emerging Technology,Drones revenue (millions of USD),0.0476,0.0119,49.5,present
+Italy,INNOVATE,Other Emerging Technology,Metaverse Revenues in bn $,0.0476,0.0119,51.0,present
+Italy,INNOVATE,Other Emerging Technology,Robotics revenue (millions of USD),0.0476,0.0119,58.1,present
+Japan,INNOVATE,AI,AI Innovation - Research,0.0833,0.0208,54.3,present
+Japan,INNOVATE,AI,AI Research and Development- score,0.0833,0.0208,47.1,present
+Japan,INNOVATE,AI,AI commercial,0.0556,0.0139,60.8,present
+Japan,INNOVATE,AI,Newly Funded AI Companies per LLC company,0.0556,0.0139,47.7,present
+Japan,INNOVATE,AI,Total AI Private Investment as a share of GDP,0.0556,0.0139,46.7,present
+Japan,INNOVATE,Investments and Startups,No. of start-ups,0.1111,0.0278,46.6,present
+Japan,INNOVATE,Investments and Startups,Total Unicorn Valuation in Bn $,0.1111,0.0278,46.1,present
+Japan,INNOVATE,Investments and Startups,Total funding till date of Startups,0.1111,0.0278,47.4,present
+Japan,INNOVATE,Other Emerging Technology,AR/VR Revenues in mn $,0.0476,0.0119,70.6,present
+Japan,INNOVATE,Other Emerging Technology,Consumer IOT Revenues in MN USD,0.0476,0.0119,56.6,present
+Japan,INNOVATE,Other Emerging Technology,Crypto Index Score,0.0476,0.0119,53.5,present
+Japan,INNOVATE,Other Emerging Technology,DeFi Revenue in mn $,0.0476,0.0119,40.9,present
+Japan,INNOVATE,Other Emerging Technology,Drones revenue (millions of USD),0.0476,0.0119,50.2,present
+Japan,INNOVATE,Other Emerging Technology,Metaverse Revenues in bn $,0.0476,0.0119,68.1,present
+Japan,INNOVATE,Other Emerging Technology,Robotics revenue (millions of USD),0.0476,0.0119,69.4,present
+Kazakhstan,INNOVATE,AI,AI Innovation - Research,0.0833,0.0208,,missing
+Kazakhstan,INNOVATE,AI,AI Research and Development- score,0.0833,0.0208,,missing
+Kazakhstan,INNOVATE,AI,AI commercial,0.0556,0.0139,,missing
+Kazakhstan,INNOVATE,AI,Newly Funded AI Companies per LLC company,0.0556,0.0139,,missing
+Kazakhstan,INNOVATE,AI,Total AI Private Investment as a share of GDP,0.0556,0.0139,45.8,present
+Kazakhstan,INNOVATE,Investments and Startups,No. of start-ups,0.1111,0.0278,42.0,present
+Kazakhstan,INNOVATE,Investments and Startups,Total Unicorn Valuation in Bn $,0.1111,0.0278,45.3,present
+Kazakhstan,INNOVATE,Investments and Startups,Total funding till date of Startups,0.1111,0.0278,45.3,present
+Kazakhstan,INNOVATE,Other Emerging Technology,AR/VR Revenues in mn $,0.0476,0.0119,,missing
+Kazakhstan,INNOVATE,Other Emerging Technology,Consumer IOT Revenues in MN USD,0.0476,0.0119,44.2,present
+Kazakhstan,INNOVATE,Other Emerging Technology,Crypto Index Score,0.0476,0.0119,36.9,present
+Kazakhstan,INNOVATE,Other Emerging Technology,DeFi Revenue in mn $,0.0476,0.0119,41.3,present
+Kazakhstan,INNOVATE,Other Emerging Technology,Drones revenue (millions of USD),0.0476,0.0119,44.1,present
+Kazakhstan,INNOVATE,Other Emerging Technology,Metaverse Revenues in bn $,0.0476,0.0119,,missing
+Kazakhstan,INNOVATE,Other Emerging Technology,Robotics revenue (millions of USD),0.0476,0.0119,42.0,present
+Kenya,INNOVATE,AI,AI Innovation - Research,0.0833,0.0208,38.6,present
+Kenya,INNOVATE,AI,AI Research and Development- score,0.0833,0.0208,,missing
+Kenya,INNOVATE,AI,AI commercial,0.0556,0.0139,43.0,present
+Kenya,INNOVATE,AI,Newly Funded AI Companies per LLC company,0.0556,0.0139,,missing
+Kenya,INNOVATE,AI,Total AI Private Investment as a share of GDP,0.0556,0.0139,45.7,present
+Kenya,INNOVATE,Investments and Startups,No. of start-ups,0.1111,0.0278,42.9,present
+Kenya,INNOVATE,Investments and Startups,Total Unicorn Valuation in Bn $,0.1111,0.0278,45.3,present
+Kenya,INNOVATE,Investments and Startups,Total funding till date of Startups,0.1111,0.0278,45.4,present
+Kenya,INNOVATE,Other Emerging Technology,AR/VR Revenues in mn $,0.0476,0.0119,40.4,present
+Kenya,INNOVATE,Other Emerging Technology,Consumer IOT Revenues in MN USD,0.0476,0.0119,43.7,present
+Kenya,INNOVATE,Other Emerging Technology,Crypto Index Score,0.0476,0.0119,49.2,present
+Kenya,INNOVATE,Other Emerging Technology,DeFi Revenue in mn $,0.0476,0.0119,37.8,present
+Kenya,INNOVATE,Other Emerging Technology,Drones revenue (millions of USD),0.0476,0.0119,44.1,present
+Kenya,INNOVATE,Other Emerging Technology,Metaverse Revenues in bn $,0.0476,0.0119,41.6,present
+Kenya,INNOVATE,Other Emerging Technology,Robotics revenue (millions of USD),0.0476,0.0119,41.0,present
+Kuwait,INNOVATE,AI,AI Innovation - Research,0.0833,0.0208,38.6,present
+Kuwait,INNOVATE,AI,AI Research and Development- score,0.0833,0.0208,,missing
+Kuwait,INNOVATE,AI,AI commercial,0.0556,0.0139,32.9,present
+Kuwait,INNOVATE,AI,Newly Funded AI Companies per LLC company,0.0556,0.0139,,missing
+Kuwait,INNOVATE,AI,Total AI Private Investment as a share of GDP,0.0556,0.0139,45.7,present
+Kuwait,INNOVATE,Investments and Startups,No. of start-ups,0.1111,0.0278,42.0,present
+Kuwait,INNOVATE,Investments and Startups,Total Unicorn Valuation in Bn $,0.1111,0.0278,45.3,present
+Kuwait,INNOVATE,Investments and Startups,Total funding till date of Startups,0.1111,0.0278,45.6,present
+Kuwait,INNOVATE,Other Emerging Technology,AR/VR Revenues in mn $,0.0476,0.0119,,missing
+Kuwait,INNOVATE,Other Emerging Technology,Consumer IOT Revenues in MN USD,0.0476,0.0119,43.6,present
+Kuwait,INNOVATE,Other Emerging Technology,Crypto Index Score,0.0476,0.0119,32.7,present
+Kuwait,INNOVATE,Other Emerging Technology,DeFi Revenue in mn $,0.0476,0.0119,41.9,present
+Kuwait,INNOVATE,Other Emerging Technology,Drones revenue (millions of USD),0.0476,0.0119,44.1,present
+Kuwait,INNOVATE,Other Emerging Technology,Metaverse Revenues in bn $,0.0476,0.0119,,missing
+Kuwait,INNOVATE,Other Emerging Technology,Robotics revenue (millions of USD),0.0476,0.0119,41.0,present
+Malaysia,INNOVATE,AI,AI Innovation - Research,0.0833,0.0208,43.2,present
+Malaysia,INNOVATE,AI,AI Research and Development- score,0.0833,0.0208,40.8,present
+Malaysia,INNOVATE,AI,AI commercial,0.0556,0.0139,44.8,present
+Malaysia,INNOVATE,AI,Newly Funded AI Companies per LLC company,0.0556,0.0139,42.1,present
+Malaysia,INNOVATE,AI,Total AI Private Investment as a share of GDP,0.0556,0.0139,45.8,present
+Malaysia,INNOVATE,Investments and Startups,No. of start-ups,0.1111,0.0278,44.4,present
+Malaysia,INNOVATE,Investments and Startups,Total Unicorn Valuation in Bn $,0.1111,0.0278,45.4,present
+Malaysia,INNOVATE,Investments and Startups,Total funding till date of Startups,0.1111,0.0278,45.6,present
+Malaysia,INNOVATE,Other Emerging Technology,AR/VR Revenues in mn $,0.0476,0.0119,41.5,present
+Malaysia,INNOVATE,Other Emerging Technology,Consumer IOT Revenues in MN USD,0.0476,0.0119,44.8,present
+Malaysia,INNOVATE,Other Emerging Technology,Crypto Index Score,0.0476,0.0119,39.6,present
+Malaysia,INNOVATE,Other Emerging Technology,DeFi Revenue in mn $,0.0476,0.0119,50.9,present
+Malaysia,INNOVATE,Other Emerging Technology,Drones revenue (millions of USD),0.0476,0.0119,45.0,present
+Malaysia,INNOVATE,Other Emerging Technology,Metaverse Revenues in bn $,0.0476,0.0119,42.8,present
+Malaysia,INNOVATE,Other Emerging Technology,Robotics revenue (millions of USD),0.0476,0.0119,45.4,present
+Mexico,INNOVATE,AI,AI Innovation - Research,0.0833,0.0208,38.6,present
+Mexico,INNOVATE,AI,AI Research and Development- score,0.0833,0.0208,39.8,present
+Mexico,INNOVATE,AI,AI commercial,0.0556,0.0139,41.3,present
+Mexico,INNOVATE,AI,Newly Funded AI Companies per LLC company,0.0556,0.0139,42.4,present
+Mexico,INNOVATE,AI,Total AI Private Investment as a share of GDP,0.0556,0.0139,46.0,present
+Mexico,INNOVATE,Investments and Startups,No. of start-ups,0.1111,0.0278,44.1,present
+Mexico,INNOVATE,Investments and Startups,Total Unicorn Valuation in Bn $,0.1111,0.0278,45.9,present
+Mexico,INNOVATE,Investments and Startups,Total funding till date of Startups,0.1111,0.0278,46.4,present
+Mexico,INNOVATE,Other Emerging Technology,AR/VR Revenues in mn $,0.0476,0.0119,50.7,present
+Mexico,INNOVATE,Other Emerging Technology,Consumer IOT Revenues in MN USD,0.0476,0.0119,48.9,present
+Mexico,INNOVATE,Other Emerging Technology,Crypto Index Score,0.0476,0.0119,50.1,present
+Mexico,INNOVATE,Other Emerging Technology,DeFi Revenue in mn $,0.0476,0.0119,40.2,present
+Mexico,INNOVATE,Other Emerging Technology,Drones revenue (millions of USD),0.0476,0.0119,46.5,present
+Mexico,INNOVATE,Other Emerging Technology,Metaverse Revenues in bn $,0.0476,0.0119,48.0,present
+Mexico,INNOVATE,Other Emerging Technology,Robotics revenue (millions of USD),0.0476,0.0119,52.6,present
+Morocco,INNOVATE,AI,AI Innovation - Research,0.0833,0.0208,40.1,present
+Morocco,INNOVATE,AI,AI Research and Development- score,0.0833,0.0208,,missing
+Morocco,INNOVATE,AI,AI commercial,0.0556,0.0139,34.5,present
+Morocco,INNOVATE,AI,Newly Funded AI Companies per LLC company,0.0556,0.0139,,missing
+Morocco,INNOVATE,AI,Total AI Private Investment as a share of GDP,0.0556,0.0139,45.7,present
+Morocco,INNOVATE,Investments and Startups,No. of start-ups,0.1111,0.0278,42.2,present
+Morocco,INNOVATE,Investments and Startups,Total Unicorn Valuation in Bn $,0.1111,0.0278,45.3,present
+Morocco,INNOVATE,Investments and Startups,Total funding till date of Startups,0.1111,0.0278,45.2,present
+Morocco,INNOVATE,Other Emerging Technology,AR/VR Revenues in mn $,0.0476,0.0119,40.6,present
+Morocco,INNOVATE,Other Emerging Technology,Consumer IOT Revenues in MN USD,0.0476,0.0119,43.8,present
+Morocco,INNOVATE,Other Emerging Technology,Crypto Index Score,0.0476,0.0119,50.0,present
+Morocco,INNOVATE,Other Emerging Technology,DeFi Revenue in mn $,0.0476,0.0119,44.6,present
+Morocco,INNOVATE,Other Emerging Technology,Drones revenue (millions of USD),0.0476,0.0119,44.1,present
+Morocco,INNOVATE,Other Emerging Technology,Metaverse Revenues in bn $,0.0476,0.0119,41.4,present
+Morocco,INNOVATE,Other Emerging Technology,Robotics revenue (millions of USD),0.0476,0.0119,41.8,present
+Netherlands,INNOVATE,AI,AI Innovation - Research,0.0833,0.0208,51.1,present
+Netherlands,INNOVATE,AI,AI Research and Development- score,0.0833,0.0208,41.9,present
+Netherlands,INNOVATE,AI,AI commercial,0.0556,0.0139,65.9,present
+Netherlands,INNOVATE,AI,Newly Funded AI Companies per LLC company,0.0556,0.0139,45.2,present
+Netherlands,INNOVATE,AI,Total AI Private Investment as a share of GDP,0.0556,0.0139,46.7,present
+Netherlands,INNOVATE,Investments and Startups,No. of start-ups,0.1111,0.0278,49.1,present
+Netherlands,INNOVATE,Investments and Startups,Total Unicorn Valuation in Bn $,0.1111,0.0278,46.8,present
+Netherlands,INNOVATE,Investments and Startups,Total funding till date of Startups,0.1111,0.0278,48.5,present
+Netherlands,INNOVATE,Other Emerging Technology,AR/VR Revenues in mn $,0.0476,0.0119,45.6,present
+Netherlands,INNOVATE,Other Emerging Technology,Consumer IOT Revenues in MN USD,0.0476,0.0119,47.3,present
+Netherlands,INNOVATE,Other Emerging Technology,Crypto Index Score,0.0476,0.0119,42.4,present
+Netherlands,INNOVATE,Other Emerging Technology,DeFi Revenue in mn $,0.0476,0.0119,38.4,present
+Netherlands,INNOVATE,Other Emerging Technology,Drones revenue (millions of USD),0.0476,0.0119,46.9,present
+Netherlands,INNOVATE,Other Emerging Technology,Metaverse Revenues in bn $,0.0476,0.0119,45.7,present
+Netherlands,INNOVATE,Other Emerging Technology,Robotics revenue (millions of USD),0.0476,0.0119,60.4,present
+New Zealand,INNOVATE,AI,AI Innovation - Research,0.0833,0.0208,46.4,present
+New Zealand,INNOVATE,AI,AI Research and Development- score,0.0833,0.0208,39.2,present
+New Zealand,INNOVATE,AI,AI commercial,0.0556,0.0139,44.8,present
+New Zealand,INNOVATE,AI,Newly Funded AI Companies per LLC company,0.0556,0.0139,42.2,present
+New Zealand,INNOVATE,AI,Total AI Private Investment as a share of GDP,0.0556,0.0139,45.8,present
+New Zealand,INNOVATE,Investments and Startups,No. of start-ups,0.1111,0.0278,45.2,present
+New Zealand,INNOVATE,Investments and Startups,Total Unicorn Valuation in Bn $,0.1111,0.0278,45.3,present
+New Zealand,INNOVATE,Investments and Startups,Total funding till date of Startups,0.1111,0.0278,45.4,present
+New Zealand,INNOVATE,Other Emerging Technology,AR/VR Revenues in mn $,0.0476,0.0119,41.6,present
+New Zealand,INNOVATE,Other Emerging Technology,Consumer IOT Revenues in MN USD,0.0476,0.0119,44.0,present
+New Zealand,INNOVATE,Other Emerging Technology,Crypto Index Score,0.0476,0.0119,33.8,present
+New Zealand,INNOVATE,Other Emerging Technology,DeFi Revenue in mn $,0.0476,0.0119,63.2,present
+New Zealand,INNOVATE,Other Emerging Technology,Drones revenue (millions of USD),0.0476,0.0119,45.5,present
+New Zealand,INNOVATE,Other Emerging Technology,Metaverse Revenues in bn $,0.0476,0.0119,42.3,present
+New Zealand,INNOVATE,Other Emerging Technology,Robotics revenue (millions of USD),0.0476,0.0119,42.0,present
+Nigeria,INNOVATE,AI,AI Innovation - Research,0.0833,0.0208,38.6,present
+Nigeria,INNOVATE,AI,AI Research and Development- score,0.0833,0.0208,,missing
+Nigeria,INNOVATE,AI,AI commercial,0.0556,0.0139,36.1,present
+Nigeria,INNOVATE,AI,Newly Funded AI Companies per LLC company,0.0556,0.0139,,missing
+Nigeria,INNOVATE,AI,Total AI Private Investment as a share of GDP,0.0556,0.0139,45.8,present
+Nigeria,INNOVATE,Investments and Startups,No. of start-ups,0.1111,0.0278,44.3,present
+Nigeria,INNOVATE,Investments and Startups,Total Unicorn Valuation in Bn $,0.1111,0.0278,45.7,present
+Nigeria,INNOVATE,Investments and Startups,Total funding till date of Startups,0.1111,0.0278,45.9,present
+Nigeria,INNOVATE,Other Emerging Technology,AR/VR Revenues in mn $,0.0476,0.0119,41.2,present
+Nigeria,INNOVATE,Other Emerging Technology,Consumer IOT Revenues in MN USD,0.0476,0.0119,44.4,present
+Nigeria,INNOVATE,Other Emerging Technology,Crypto Index Score,0.0476,0.0119,84.7,present
+Nigeria,INNOVATE,Other Emerging Technology,DeFi Revenue in mn $,0.0476,0.0119,39.3,present
+Nigeria,INNOVATE,Other Emerging Technology,Drones revenue (millions of USD),0.0476,0.0119,45.2,present
+Nigeria,INNOVATE,Other Emerging Technology,Metaverse Revenues in bn $,0.0476,0.0119,43.2,present
+Nigeria,INNOVATE,Other Emerging Technology,Robotics revenue (millions of USD),0.0476,0.0119,42.6,present
+Norway,INNOVATE,AI,AI Innovation - Research,0.0833,0.0208,47.9,present
+Norway,INNOVATE,AI,AI Research and Development- score,0.0833,0.0208,39.7,present
+Norway,INNOVATE,AI,AI commercial,0.0556,0.0139,50.2,present
+Norway,INNOVATE,AI,Newly Funded AI Companies per LLC company,0.0556,0.0139,43.2,present
+Norway,INNOVATE,AI,Total AI Private Investment as a share of GDP,0.0556,0.0139,46.1,present
+Norway,INNOVATE,Investments and Startups,No. of start-ups,0.1111,0.0278,43.5,present
+Norway,INNOVATE,Investments and Startups,Total Unicorn Valuation in Bn $,0.1111,0.0278,45.5,present
+Norway,INNOVATE,Investments and Startups,Total funding till date of Startups,0.1111,0.0278,46.0,present
+Norway,INNOVATE,Other Emerging Technology,AR/VR Revenues in mn $,0.0476,0.0119,42.5,present
+Norway,INNOVATE,Other Emerging Technology,Consumer IOT Revenues in MN USD,0.0476,0.0119,45.4,present
+Norway,INNOVATE,Other Emerging Technology,Crypto Index Score,0.0476,0.0119,34.3,present
+Norway,INNOVATE,Other Emerging Technology,DeFi Revenue in mn $,0.0476,0.0119,80.8,present
+Norway,INNOVATE,Other Emerging Technology,Drones revenue (millions of USD),0.0476,0.0119,45.0,present
+Norway,INNOVATE,Other Emerging Technology,Metaverse Revenues in bn $,0.0476,0.0119,42.9,present
+Norway,INNOVATE,Other Emerging Technology,Robotics revenue (millions of USD),0.0476,0.0119,43.2,present
+Pakistan,INNOVATE,AI,AI Innovation - Research,0.0833,0.0208,40.1,present
+Pakistan,INNOVATE,AI,AI Research and Development- score,0.0833,0.0208,,missing
+Pakistan,INNOVATE,AI,AI commercial,0.0556,0.0139,34.5,present
+Pakistan,INNOVATE,AI,Newly Funded AI Companies per LLC company,0.0556,0.0139,,missing
+Pakistan,INNOVATE,AI,Total AI Private Investment as a share of GDP,0.0556,0.0139,45.7,present
+Pakistan,INNOVATE,Investments and Startups,No. of start-ups,0.1111,0.0278,44.3,present
+Pakistan,INNOVATE,Investments and Startups,Total Unicorn Valuation in Bn $,0.1111,0.0278,45.3,present
+Pakistan,INNOVATE,Investments and Startups,Total funding till date of Startups,0.1111,0.0278,45.2,present
+Pakistan,INNOVATE,Other Emerging Technology,AR/VR Revenues in mn $,0.0476,0.0119,40.6,present
+Pakistan,INNOVATE,Other Emerging Technology,Consumer IOT Revenues in MN USD,0.0476,0.0119,44.0,present
+Pakistan,INNOVATE,Other Emerging Technology,Crypto Index Score,0.0476,0.0119,93.3,present
+Pakistan,INNOVATE,Other Emerging Technology,DeFi Revenue in mn $,0.0476,0.0119,41.1,present
+Pakistan,INNOVATE,Other Emerging Technology,Drones revenue (millions of USD),0.0476,0.0119,44.4,present
+Pakistan,INNOVATE,Other Emerging Technology,Metaverse Revenues in bn $,0.0476,0.0119,42.5,present
+Pakistan,INNOVATE,Other Emerging Technology,Robotics revenue (millions of USD),0.0476,0.0119,41.0,present
+Peru,INNOVATE,AI,AI Innovation - Research,0.0833,0.0208,37.1,present
+Peru,INNOVATE,AI,AI Research and Development- score,0.0833,0.0208,,missing
+Peru,INNOVATE,AI,AI commercial,0.0556,0.0139,36.1,present
+Peru,INNOVATE,AI,Newly Funded AI Companies per LLC company,0.0556,0.0139,,missing
+Peru,INNOVATE,AI,Total AI Private Investment as a share of GDP,0.0556,0.0139,45.7,present
+Peru,INNOVATE,Investments and Startups,No. of start-ups,0.1111,0.0278,42.3,present
+Peru,INNOVATE,Investments and Startups,Total Unicorn Valuation in Bn $,0.1111,0.0278,45.3,present
+Peru,INNOVATE,Investments and Startups,Total funding till date of Startups,0.1111,0.0278,45.5,present
+Peru,INNOVATE,Other Emerging Technology,AR/VR Revenues in mn $,0.0476,0.0119,40.7,present
+Peru,INNOVATE,Other Emerging Technology,Consumer IOT Revenues in MN USD,0.0476,0.0119,44.2,present
+Peru,INNOVATE,Other Emerging Technology,Crypto Index Score,0.0476,0.0119,43.2,present
+Peru,INNOVATE,Other Emerging Technology,DeFi Revenue in mn $,0.0476,0.0119,45.4,present
+Peru,INNOVATE,Other Emerging Technology,Drones revenue (millions of USD),0.0476,0.0119,44.3,present
+Peru,INNOVATE,Other Emerging Technology,Metaverse Revenues in bn $,0.0476,0.0119,42.3,present
+Peru,INNOVATE,Other Emerging Technology,Robotics revenue (millions of USD),0.0476,0.0119,41.4,present
+Philippines,INNOVATE,AI,AI Innovation - Research,0.0833,0.0208,38.6,present
+Philippines,INNOVATE,AI,AI Research and Development- score,0.0833,0.0208,,missing
+Philippines,INNOVATE,AI,AI commercial,0.0556,0.0139,39.5,present
+Philippines,INNOVATE,AI,Newly Funded AI Companies per LLC company,0.0556,0.0139,,missing
+Philippines,INNOVATE,AI,Total AI Private Investment as a share of GDP,0.0556,0.0139,45.8,present
+Philippines,INNOVATE,Investments and Startups,No. of start-ups,0.1111,0.0278,43.2,present
+Philippines,INNOVATE,Investments and Startups,Total Unicorn Valuation in Bn $,0.1111,0.0278,45.5,present
+Philippines,INNOVATE,Investments and Startups,Total funding till date of Startups,0.1111,0.0278,45.7,present
+Philippines,INNOVATE,Other Emerging Technology,AR/VR Revenues in mn $,0.0476,0.0119,42.5,present
+Philippines,INNOVATE,Other Emerging Technology,Consumer IOT Revenues in MN USD,0.0476,0.0119,45.1,present
+Philippines,INNOVATE,Other Emerging Technology,Crypto Index Score,0.0476,0.0119,73.5,present
+Philippines,INNOVATE,Other Emerging Technology,DeFi Revenue in mn $,0.0476,0.0119,45.5,present
+Philippines,INNOVATE,Other Emerging Technology,Drones revenue (millions of USD),0.0476,0.0119,44.8,present
+Philippines,INNOVATE,Other Emerging Technology,Metaverse Revenues in bn $,0.0476,0.0119,43.5,present
+Philippines,INNOVATE,Other Emerging Technology,Robotics revenue (millions of USD),0.0476,0.0119,41.9,present
+Poland,INNOVATE,AI,AI Innovation - Research,0.0833,0.0208,43.2,present
+Poland,INNOVATE,AI,AI Research and Development- score,0.0833,0.0208,40.9,present
+Poland,INNOVATE,AI,AI commercial,0.0556,0.0139,41.3,present
+Poland,INNOVATE,AI,Newly Funded AI Companies per LLC company,0.0556,0.0139,42.6,present
+Poland,INNOVATE,AI,Total AI Private Investment as a share of GDP,0.0556,0.0139,46.1,present
+Poland,INNOVATE,Investments and Startups,No. of start-ups,0.1111,0.0278,44.7,present
+Poland,INNOVATE,Investments and Startups,Total Unicorn Valuation in Bn $,0.1111,0.0278,45.4,present
+Poland,INNOVATE,Investments and Startups,Total funding till date of Startups,0.1111,0.0278,45.6,present
+Poland,INNOVATE,Other Emerging Technology,AR/VR Revenues in mn $,0.0476,0.0119,42.9,present
+Poland,INNOVATE,Other Emerging Technology,Consumer IOT Revenues in MN USD,0.0476,0.0119,46.5,present
+Poland,INNOVATE,Other Emerging Technology,Crypto Index Score,0.0476,0.0119,44.6,present
+Poland,INNOVATE,Other Emerging Technology,DeFi Revenue in mn $,0.0476,0.0119,40.1,present
+Poland,INNOVATE,Other Emerging Technology,Drones revenue (millions of USD),0.0476,0.0119,46.8,present
+Poland,INNOVATE,Other Emerging Technology,Metaverse Revenues in bn $,0.0476,0.0119,43.7,present
+Poland,INNOVATE,Other Emerging Technology,Robotics revenue (millions of USD),0.0476,0.0119,52.4,present
+Portugal,INNOVATE,AI,AI Innovation - Research,0.0833,0.0208,46.4,present
+Portugal,INNOVATE,AI,AI Research and Development- score,0.0833,0.0208,39.6,present
+Portugal,INNOVATE,AI,AI commercial,0.0556,0.0139,43.0,present
+Portugal,INNOVATE,AI,Newly Funded AI Companies per LLC company,0.0556,0.0139,42.6,present
+Portugal,INNOVATE,AI,Total AI Private Investment as a share of GDP,0.0556,0.0139,46.0,present
+Portugal,INNOVATE,Investments and Startups,No. of start-ups,0.1111,0.0278,43.8,present
+Portugal,INNOVATE,Investments and Startups,Total Unicorn Valuation in Bn $,0.1111,0.0278,45.3,present
+Portugal,INNOVATE,Investments and Startups,Total funding till date of Startups,0.1111,0.0278,45.6,present
+Portugal,INNOVATE,Other Emerging Technology,AR/VR Revenues in mn $,0.0476,0.0119,41.1,present
+Portugal,INNOVATE,Other Emerging Technology,Consumer IOT Revenues in MN USD,0.0476,0.0119,44.1,present
+Portugal,INNOVATE,Other Emerging Technology,Crypto Index Score,0.0476,0.0119,38.6,present
+Portugal,INNOVATE,Other Emerging Technology,DeFi Revenue in mn $,0.0476,0.0119,,missing
+Portugal,INNOVATE,Other Emerging Technology,Drones revenue (millions of USD),0.0476,0.0119,44.6,present
+Portugal,INNOVATE,Other Emerging Technology,Metaverse Revenues in bn $,0.0476,0.0119,42.2,present
+Portugal,INNOVATE,Other Emerging Technology,Robotics revenue (millions of USD),0.0476,0.0119,42.6,present
+Qatar,INNOVATE,AI,AI Innovation - Research,0.0833,0.0208,43.2,present
+Qatar,INNOVATE,AI,AI Research and Development- score,0.0833,0.0208,,missing
+Qatar,INNOVATE,AI,AI commercial,0.0556,0.0139,34.5,present
+Qatar,INNOVATE,AI,Newly Funded AI Companies per LLC company,0.0556,0.0139,,missing
+Qatar,INNOVATE,AI,Total AI Private Investment as a share of GDP,0.0556,0.0139,45.7,present
+Qatar,INNOVATE,Investments and Startups,No. of start-ups,0.1111,0.0278,42.1,present
+Qatar,INNOVATE,Investments and Startups,Total Unicorn Valuation in Bn $,0.1111,0.0278,45.3,present
+Qatar,INNOVATE,Investments and Startups,Total funding till date of Startups,0.1111,0.0278,45.3,present
+Qatar,INNOVATE,Other Emerging Technology,AR/VR Revenues in mn $,0.0476,0.0119,40.8,present
+Qatar,INNOVATE,Other Emerging Technology,Consumer IOT Revenues in MN USD,0.0476,0.0119,44.0,present
+Qatar,INNOVATE,Other Emerging Technology,Crypto Index Score,0.0476,0.0119,31.9,present
+Qatar,INNOVATE,Other Emerging Technology,DeFi Revenue in mn $,0.0476,0.0119,69.9,present
+Qatar,INNOVATE,Other Emerging Technology,Drones revenue (millions of USD),0.0476,0.0119,44.2,present
+Qatar,INNOVATE,Other Emerging Technology,Metaverse Revenues in bn $,0.0476,0.0119,41.4,present
+Qatar,INNOVATE,Other Emerging Technology,Robotics revenue (millions of USD),0.0476,0.0119,41.2,present
+Republic of Korea,INNOVATE,AI,AI Innovation - Research,0.0833,0.0208,66.4,present
+Republic of Korea,INNOVATE,AI,AI Research and Development- score,0.0833,0.0208,49.3,present
+Republic of Korea,INNOVATE,AI,AI commercial,0.0556,0.0139,57.3,present
+Republic of Korea,INNOVATE,AI,Newly Funded AI Companies per LLC company,0.0556,0.0139,49.1,present
+Republic of Korea,INNOVATE,AI,Total AI Private Investment as a share of GDP,0.0556,0.0139,46.5,present
+Republic of Korea,INNOVATE,Investments and Startups,No. of start-ups,0.1111,0.0278,44.4,present
+Republic of Korea,INNOVATE,Investments and Startups,Total Unicorn Valuation in Bn $,0.1111,0.0278,48.2,present
+Republic of Korea,INNOVATE,Investments and Startups,Total funding till date of Startups,0.1111,0.0278,47.5,present
+Republic of Korea,INNOVATE,Other Emerging Technology,AR/VR Revenues in mn $,0.0476,0.0119,52.3,present
+Republic of Korea,INNOVATE,Other Emerging Technology,Consumer IOT Revenues in MN USD,0.0476,0.0119,48.4,present
+Republic of Korea,INNOVATE,Other Emerging Technology,Crypto Index Score,0.0476,0.0119,59.4,present
+Republic of Korea,INNOVATE,Other Emerging Technology,DeFi Revenue in mn $,0.0476,0.0119,41.6,present
+Republic of Korea,INNOVATE,Other Emerging Technology,Drones revenue (millions of USD),0.0476,0.0119,45.0,present
+Republic of Korea,INNOVATE,Other Emerging Technology,Metaverse Revenues in bn $,0.0476,0.0119,51.0,present
+Republic of Korea,INNOVATE,Other Emerging Technology,Robotics revenue (millions of USD),0.0476,0.0119,60.2,present
+Romania,INNOVATE,AI,AI Innovation - Research,0.0833,0.0208,40.1,present
+Romania,INNOVATE,AI,AI Research and Development- score,0.0833,0.0208,,missing
+Romania,INNOVATE,AI,AI commercial,0.0556,0.0139,32.9,present
+Romania,INNOVATE,AI,Newly Funded AI Companies per LLC company,0.0556,0.0139,,missing
+Romania,INNOVATE,AI,Total AI Private Investment as a share of GDP,0.0556,0.0139,45.8,present
+Romania,INNOVATE,Investments and Startups,No. of start-ups,0.1111,0.0278,43.3,present
+Romania,INNOVATE,Investments and Startups,Total Unicorn Valuation in Bn $,0.1111,0.0278,45.3,present
+Romania,INNOVATE,Investments and Startups,Total funding till date of Startups,0.1111,0.0278,45.3,present
+Romania,INNOVATE,Other Emerging Technology,AR/VR Revenues in mn $,0.0476,0.0119,41.0,present
+Romania,INNOVATE,Other Emerging Technology,Consumer IOT Revenues in MN USD,0.0476,0.0119,44.6,present
+Romania,INNOVATE,Other Emerging Technology,Crypto Index Score,0.0476,0.0119,36.6,present
+Romania,INNOVATE,Other Emerging Technology,DeFi Revenue in mn $,0.0476,0.0119,70.3,present
+Romania,INNOVATE,Other Emerging Technology,Drones revenue (millions of USD),0.0476,0.0119,45.1,present
+Romania,INNOVATE,Other Emerging Technology,Metaverse Revenues in bn $,0.0476,0.0119,42.1,present
+Romania,INNOVATE,Other Emerging Technology,Robotics revenue (millions of USD),0.0476,0.0119,44.0,present
+Russian Federation,INNOVATE,AI,AI Innovation - Research,0.0833,0.0208,41.7,present
+Russian Federation,INNOVATE,AI,AI Research and Development- score,0.0833,0.0208,41.8,present
+Russian Federation,INNOVATE,AI,AI commercial,0.0556,0.0139,52.0,present
+Russian Federation,INNOVATE,AI,Newly Funded AI Companies per LLC company,0.0556,0.0139,,missing
+Russian Federation,INNOVATE,AI,Total AI Private Investment as a share of GDP,0.0556,0.0139,45.7,present
+Russian Federation,INNOVATE,Investments and Startups,No. of start-ups,0.1111,0.0278,44.6,present
+Russian Federation,INNOVATE,Investments and Startups,Total Unicorn Valuation in Bn $,0.1111,0.0278,45.3,present
+Russian Federation,INNOVATE,Investments and Startups,Total funding till date of Startups,0.1111,0.0278,46.4,present
+Russian Federation,INNOVATE,Other Emerging Technology,AR/VR Revenues in mn $,0.0476,0.0119,47.5,present
+Russian Federation,INNOVATE,Other Emerging Technology,Consumer IOT Revenues in MN USD,0.0476,0.0119,48.4,present
+Russian Federation,INNOVATE,Other Emerging Technology,Crypto Index Score,0.0476,0.0119,73.4,present
+Russian Federation,INNOVATE,Other Emerging Technology,DeFi Revenue in mn $,0.0476,0.0119,37.8,present
+Russian Federation,INNOVATE,Other Emerging Technology,Drones revenue (millions of USD),0.0476,0.0119,46.2,present
+Russian Federation,INNOVATE,Other Emerging Technology,Metaverse Revenues in bn $,0.0476,0.0119,48.3,present
+Russian Federation,INNOVATE,Other Emerging Technology,Robotics revenue (millions of USD),0.0476,0.0119,47.7,present
+Rwanda,INNOVATE,AI,AI Innovation - Research,0.0833,0.0208,38.6,present
+Rwanda,INNOVATE,AI,AI Research and Development- score,0.0833,0.0208,,missing
+Rwanda,INNOVATE,AI,AI commercial,0.0556,0.0139,32.9,present
+Rwanda,INNOVATE,AI,Newly Funded AI Companies per LLC company,0.0556,0.0139,,missing
+Rwanda,INNOVATE,AI,Total AI Private Investment as a share of GDP,0.0556,0.0139,45.7,present
+Rwanda,INNOVATE,Investments and Startups,No. of start-ups,0.1111,0.0278,41.9,present
+Rwanda,INNOVATE,Investments and Startups,Total Unicorn Valuation in Bn $,0.1111,0.0278,45.3,present
+Rwanda,INNOVATE,Investments and Startups,Total funding till date of Startups,0.1111,0.0278,45.2,present
+Rwanda,INNOVATE,Other Emerging Technology,AR/VR Revenues in mn $,0.0476,0.0119,,missing
+Rwanda,INNOVATE,Other Emerging Technology,Consumer IOT Revenues in MN USD,0.0476,0.0119,43.4,present
+Rwanda,INNOVATE,Other Emerging Technology,Crypto Index Score,0.0476,0.0119,33.3,present
+Rwanda,INNOVATE,Other Emerging Technology,DeFi Revenue in mn $,0.0476,0.0119,45.3,present
+Rwanda,INNOVATE,Other Emerging Technology,Drones revenue (millions of USD),0.0476,0.0119,44.0,present
+Rwanda,INNOVATE,Other Emerging Technology,Metaverse Revenues in bn $,0.0476,0.0119,,missing
+Rwanda,INNOVATE,Other Emerging Technology,Robotics revenue (millions of USD),0.0476,0.0119,40.8,present
+Saudi Arabia,INNOVATE,AI,AI Innovation - Research,0.0833,0.0208,47.9,present
+Saudi Arabia,INNOVATE,AI,AI Research and Development- score,0.0833,0.0208,46.0,present
+Saudi Arabia,INNOVATE,AI,AI commercial,0.0556,0.0139,73.4,present
+Saudi Arabia,INNOVATE,AI,Newly Funded AI Companies per LLC company,0.0556,0.0139,42.4,present
+Saudi Arabia,INNOVATE,AI,Total AI Private Investment as a share of GDP,0.0556,0.0139,47.9,present
+Saudi Arabia,INNOVATE,Investments and Startups,No. of start-ups,0.1111,0.0278,43.2,present
+Saudi Arabia,INNOVATE,Investments and Startups,Total Unicorn Valuation in Bn $,0.1111,0.0278,45.5,present
+Saudi Arabia,INNOVATE,Investments and Startups,Total funding till date of Startups,0.1111,0.0278,48.0,present
+Saudi Arabia,INNOVATE,Other Emerging Technology,AR/VR Revenues in mn $,0.0476,0.0119,41.5,present
+Saudi Arabia,INNOVATE,Other Emerging Technology,Consumer IOT Revenues in MN USD,0.0476,0.0119,46.7,present
+Saudi Arabia,INNOVATE,Other Emerging Technology,Crypto Index Score,0.0476,0.0119,36.3,present
+Saudi Arabia,INNOVATE,Other Emerging Technology,DeFi Revenue in mn $,0.0476,0.0119,37.7,present
+Saudi Arabia,INNOVATE,Other Emerging Technology,Drones revenue (millions of USD),0.0476,0.0119,45.3,present
+Saudi Arabia,INNOVATE,Other Emerging Technology,Metaverse Revenues in bn $,0.0476,0.0119,43.2,present
+Saudi Arabia,INNOVATE,Other Emerging Technology,Robotics revenue (millions of USD),0.0476,0.0119,43.6,present
+Serbia,INNOVATE,AI,AI Innovation - Research,0.0833,0.0208,40.1,present
+Serbia,INNOVATE,AI,AI Research and Development- score,0.0833,0.0208,,missing
+Serbia,INNOVATE,AI,AI commercial,0.0556,0.0139,34.5,present
+Serbia,INNOVATE,AI,Newly Funded AI Companies per LLC company,0.0556,0.0139,,missing
+Serbia,INNOVATE,AI,Total AI Private Investment as a share of GDP,0.0556,0.0139,45.7,present
+Serbia,INNOVATE,Investments and Startups,No. of start-ups,0.1111,0.0278,42.3,present
+Serbia,INNOVATE,Investments and Startups,Total Unicorn Valuation in Bn $,0.1111,0.0278,45.3,present
+Serbia,INNOVATE,Investments and Startups,Total funding till date of Startups,0.1111,0.0278,45.2,present
+Serbia,INNOVATE,Other Emerging Technology,AR/VR Revenues in mn $,0.0476,0.0119,40.3,present
+Serbia,INNOVATE,Other Emerging Technology,Consumer IOT Revenues in MN USD,0.0476,0.0119,43.6,present
+Serbia,INNOVATE,Other Emerging Technology,Crypto Index Score,0.0476,0.0119,35.7,present
+Serbia,INNOVATE,Other Emerging Technology,DeFi Revenue in mn $,0.0476,0.0119,40.1,present
+Serbia,INNOVATE,Other Emerging Technology,Drones revenue (millions of USD),0.0476,0.0119,44.1,present
+Serbia,INNOVATE,Other Emerging Technology,Metaverse Revenues in bn $,0.0476,0.0119,41.2,present
+Serbia,INNOVATE,Other Emerging Technology,Robotics revenue (millions of USD),0.0476,0.0119,41.5,present
+Singapore,INNOVATE,AI,AI Innovation - Research,0.0833,0.0208,80.9,present
+Singapore,INNOVATE,AI,AI Research and Development- score,0.0833,0.0208,47.1,present
+Singapore,INNOVATE,AI,AI commercial,0.0556,0.0139,70.5,present
+Singapore,INNOVATE,AI,Newly Funded AI Companies per LLC company,0.0556,0.0139,47.3,present
+Singapore,INNOVATE,AI,Total AI Private Investment as a share of GDP,0.0556,0.0139,56.2,present
+Singapore,INNOVATE,Investments and Startups,No. of start-ups,0.1111,0.0278,46.3,present
+Singapore,INNOVATE,Investments and Startups,Total Unicorn Valuation in Bn $,0.1111,0.0278,50.6,present
+Singapore,INNOVATE,Investments and Startups,Total funding till date of Startups,0.1111,0.0278,48.6,present
+Singapore,INNOVATE,Other Emerging Technology,AR/VR Revenues in mn $,0.0476,0.0119,42.1,present
+Singapore,INNOVATE,Other Emerging Technology,Consumer IOT Revenues in MN USD,0.0476,0.0119,44.8,present
+Singapore,INNOVATE,Other Emerging Technology,Crypto Index Score,0.0476,0.0119,36.1,present
+Singapore,INNOVATE,Other Emerging Technology,DeFi Revenue in mn $,0.0476,0.0119,37.9,present
+Singapore,INNOVATE,Other Emerging Technology,Drones revenue (millions of USD),0.0476,0.0119,44.5,present
+Singapore,INNOVATE,Other Emerging Technology,Metaverse Revenues in bn $,0.0476,0.0119,42.4,present
+Singapore,INNOVATE,Other Emerging Technology,Robotics revenue (millions of USD),0.0476,0.0119,46.3,present
+Slovakia,INNOVATE,AI,AI Innovation - Research,0.0833,0.0208,41.7,present
+Slovakia,INNOVATE,AI,AI Research and Development- score,0.0833,0.0208,,missing
+Slovakia,INNOVATE,AI,AI commercial,0.0556,0.0139,37.8,present
+Slovakia,INNOVATE,AI,Newly Funded AI Companies per LLC company,0.0556,0.0139,,missing
+Slovakia,INNOVATE,AI,Total AI Private Investment as a share of GDP,0.0556,0.0139,45.8,present
+Slovakia,INNOVATE,Investments and Startups,No. of start-ups,0.1111,0.0278,42.4,present
+Slovakia,INNOVATE,Investments and Startups,Total Unicorn Valuation in Bn $,0.1111,0.0278,45.3,present
+Slovakia,INNOVATE,Investments and Startups,Total funding till date of Startups,0.1111,0.0278,45.2,present
+Slovakia,INNOVATE,Other Emerging Technology,AR/VR Revenues in mn $,0.0476,0.0119,,missing
+Slovakia,INNOVATE,Other Emerging Technology,Consumer IOT Revenues in MN USD,0.0476,0.0119,44.1,present
+Slovakia,INNOVATE,Other Emerging Technology,Crypto Index Score,0.0476,0.0119,32.2,present
+Slovakia,INNOVATE,Other Emerging Technology,DeFi Revenue in mn $,0.0476,0.0119,45.3,present
+Slovakia,INNOVATE,Other Emerging Technology,Drones revenue (millions of USD),0.0476,0.0119,44.5,present
+Slovakia,INNOVATE,Other Emerging Technology,Metaverse Revenues in bn $,0.0476,0.0119,,missing
+Slovakia,INNOVATE,Other Emerging Technology,Robotics revenue (millions of USD),0.0476,0.0119,44.1,present
+South Africa,INNOVATE,AI,AI Innovation - Research,0.0833,0.0208,38.6,present
+South Africa,INNOVATE,AI,AI Research and Development- score,0.0833,0.0208,39.4,present
+South Africa,INNOVATE,AI,AI commercial,0.0556,0.0139,44.8,present
+South Africa,INNOVATE,AI,Newly Funded AI Companies per LLC company,0.0556,0.0139,42.5,present
+South Africa,INNOVATE,AI,Total AI Private Investment as a share of GDP,0.0556,0.0139,45.9,present
+South Africa,INNOVATE,Investments and Startups,No. of start-ups,0.1111,0.0278,46.8,present
+South Africa,INNOVATE,Investments and Startups,Total Unicorn Valuation in Bn $,0.1111,0.0278,45.5,present
+South Africa,INNOVATE,Investments and Startups,Total funding till date of Startups,0.1111,0.0278,46.5,present
+South Africa,INNOVATE,Other Emerging Technology,AR/VR Revenues in mn $,0.0476,0.0119,41.4,present
+South Africa,INNOVATE,Other Emerging Technology,Consumer IOT Revenues in MN USD,0.0476,0.0119,44.8,present
+South Africa,INNOVATE,Other Emerging Technology,Crypto Index Score,0.0476,0.0119,46.5,present
+South Africa,INNOVATE,Other Emerging Technology,DeFi Revenue in mn $,0.0476,0.0119,52.0,present
+South Africa,INNOVATE,Other Emerging Technology,Drones revenue (millions of USD),0.0476,0.0119,45.0,present
+South Africa,INNOVATE,Other Emerging Technology,Metaverse Revenues in bn $,0.0476,0.0119,42.9,present
+South Africa,INNOVATE,Other Emerging Technology,Robotics revenue (millions of USD),0.0476,0.0119,42.2,present
+Spain,INNOVATE,AI,AI Innovation - Research,0.0833,0.0208,49.5,present
+Spain,INNOVATE,AI,AI Research and Development- score,0.0833,0.0208,43.2,present
+Spain,INNOVATE,AI,AI commercial,0.0556,0.0139,50.2,present
+Spain,INNOVATE,AI,Newly Funded AI Companies per LLC company,0.0556,0.0139,44.4,present
+Spain,INNOVATE,AI,Total AI Private Investment as a share of GDP,0.0556,0.0139,52.3,present
+Spain,INNOVATE,Investments and Startups,No. of start-ups,0.1111,0.0278,48.3,present
+Spain,INNOVATE,Investments and Startups,Total Unicorn Valuation in Bn $,0.1111,0.0278,45.6,present
+Spain,INNOVATE,Investments and Startups,Total funding till date of Startups,0.1111,0.0278,48.1,present
+Spain,INNOVATE,Other Emerging Technology,AR/VR Revenues in mn $,0.0476,0.0119,50.3,present
+Spain,INNOVATE,Other Emerging Technology,Consumer IOT Revenues in MN USD,0.0476,0.0119,48.1,present
+Spain,INNOVATE,Other Emerging Technology,Crypto Index Score,0.0476,0.0119,44.9,present
+Spain,INNOVATE,Other Emerging Technology,DeFi Revenue in mn $,0.0476,0.0119,38.8,present
+Spain,INNOVATE,Other Emerging Technology,Drones revenue (millions of USD),0.0476,0.0119,46.6,present
+Spain,INNOVATE,Other Emerging Technology,Metaverse Revenues in bn $,0.0476,0.0119,47.9,present
+Spain,INNOVATE,Other Emerging Technology,Robotics revenue (millions of USD),0.0476,0.0119,50.3,present
+Sri Lanka,INNOVATE,AI,AI Innovation - Research,0.0833,0.0208,38.6,present
+Sri Lanka,INNOVATE,AI,AI Research and Development- score,0.0833,0.0208,,missing
+Sri Lanka,INNOVATE,AI,AI commercial,0.0556,0.0139,39.5,present
+Sri Lanka,INNOVATE,AI,Newly Funded AI Companies per LLC company,0.0556,0.0139,,missing
+Sri Lanka,INNOVATE,AI,Total AI Private Investment as a share of GDP,0.0556,0.0139,45.7,present
+Sri Lanka,INNOVATE,Investments and Startups,No. of start-ups,0.1111,0.0278,42.7,present
+Sri Lanka,INNOVATE,Investments and Startups,Total Unicorn Valuation in Bn $,0.1111,0.0278,45.3,present
+Sri Lanka,INNOVATE,Investments and Startups,Total funding till date of Startups,0.1111,0.0278,45.2,present
+Sri Lanka,INNOVATE,Other Emerging Technology,AR/VR Revenues in mn $,0.0476,0.0119,,missing
+Sri Lanka,INNOVATE,Other Emerging Technology,Consumer IOT Revenues in MN USD,0.0476,0.0119,43.5,present
+Sri Lanka,INNOVATE,Other Emerging Technology,Crypto Index Score,0.0476,0.0119,38.0,present
+Sri Lanka,INNOVATE,Other Emerging Technology,DeFi Revenue in mn $,0.0476,0.0119,40.7,present
+Sri Lanka,INNOVATE,Other Emerging Technology,Drones revenue (millions of USD),0.0476,0.0119,44.0,present
+Sri Lanka,INNOVATE,Other Emerging Technology,Metaverse Revenues in bn $,0.0476,0.0119,,missing
+Sri Lanka,INNOVATE,Other Emerging Technology,Robotics revenue (millions of USD),0.0476,0.0119,40.9,present
+Sweden,INNOVATE,AI,AI Innovation - Research,0.0833,0.0208,52.7,present
+Sweden,INNOVATE,AI,AI Research and Development- score,0.0833,0.0208,40.5,present
+Sweden,INNOVATE,AI,AI commercial,0.0556,0.0139,69.0,present
+Sweden,INNOVATE,AI,Newly Funded AI Companies per LLC company,0.0556,0.0139,44.1,present
+Sweden,INNOVATE,AI,Total AI Private Investment as a share of GDP,0.0556,0.0139,51.6,present
+Sweden,INNOVATE,Investments and Startups,No. of start-ups,0.1111,0.0278,45.0,present
+Sweden,INNOVATE,Investments and Startups,Total Unicorn Valuation in Bn $,0.1111,0.0278,46.2,present
+Sweden,INNOVATE,Investments and Startups,Total funding till date of Startups,0.1111,0.0278,47.1,present
+Sweden,INNOVATE,Other Emerging Technology,AR/VR Revenues in mn $,0.0476,0.0119,44.4,present
+Sweden,INNOVATE,Other Emerging Technology,Consumer IOT Revenues in MN USD,0.0476,0.0119,46.8,present
+Sweden,INNOVATE,Other Emerging Technology,Crypto Index Score,0.0476,0.0119,36.8,present
+Sweden,INNOVATE,Other Emerging Technology,DeFi Revenue in mn $,0.0476,0.0119,41.3,present
+Sweden,INNOVATE,Other Emerging Technology,Drones revenue (millions of USD),0.0476,0.0119,46.1,present
+Sweden,INNOVATE,Other Emerging Technology,Metaverse Revenues in bn $,0.0476,0.0119,44.0,present
+Sweden,INNOVATE,Other Emerging Technology,Robotics revenue (millions of USD),0.0476,0.0119,46.6,present
+Switzerland,INNOVATE,AI,AI Innovation - Research,0.0833,0.0208,66.4,present
+Switzerland,INNOVATE,AI,AI Research and Development- score,0.0833,0.0208,41.4,present
+Switzerland,INNOVATE,AI,AI commercial,0.0556,0.0139,57.3,present
+Switzerland,INNOVATE,AI,Newly Funded AI Companies per LLC company,0.0556,0.0139,44.9,present
+Switzerland,INNOVATE,AI,Total AI Private Investment as a share of GDP,0.0556,0.0139,47.8,present
+Switzerland,INNOVATE,Investments and Startups,No. of start-ups,0.1111,0.0278,47.0,present
+Switzerland,INNOVATE,Investments and Startups,Total Unicorn Valuation in Bn $,0.1111,0.0278,46.4,present
+Switzerland,INNOVATE,Investments and Startups,Total funding till date of Startups,0.1111,0.0278,48.9,present
+Switzerland,INNOVATE,Other Emerging Technology,AR/VR Revenues in mn $,0.0476,0.0119,43.9,present
+Switzerland,INNOVATE,Other Emerging Technology,Consumer IOT Revenues in MN USD,0.0476,0.0119,47.5,present
+Switzerland,INNOVATE,Other Emerging Technology,Crypto Index Score,0.0476,0.0119,36.7,present
+Switzerland,INNOVATE,Other Emerging Technology,DeFi Revenue in mn $,0.0476,0.0119,43.6,present
+Switzerland,INNOVATE,Other Emerging Technology,Drones revenue (millions of USD),0.0476,0.0119,44.8,present
+Switzerland,INNOVATE,Other Emerging Technology,Metaverse Revenues in bn $,0.0476,0.0119,44.7,present
+Switzerland,INNOVATE,Other Emerging Technology,Robotics revenue (millions of USD),0.0476,0.0119,47.3,present
+Thailand,INNOVATE,AI,AI Innovation - Research,0.0833,0.0208,40.1,present
+Thailand,INNOVATE,AI,AI Research and Development- score,0.0833,0.0208,,missing
+Thailand,INNOVATE,AI,AI commercial,0.0556,0.0139,41.3,present
+Thailand,INNOVATE,AI,Newly Funded AI Companies per LLC company,0.0556,0.0139,,missing
+Thailand,INNOVATE,AI,Total AI Private Investment as a share of GDP,0.0556,0.0139,45.7,present
+Thailand,INNOVATE,Investments and Startups,No. of start-ups,0.1111,0.0278,43.2,present
+Thailand,INNOVATE,Investments and Startups,Total Unicorn Valuation in Bn $,0.1111,0.0278,45.6,present
+Thailand,INNOVATE,Investments and Startups,Total funding till date of Startups,0.1111,0.0278,45.4,present
+Thailand,INNOVATE,Other Emerging Technology,AR/VR Revenues in mn $,0.0476,0.0119,43.5,present
+Thailand,INNOVATE,Other Emerging Technology,Consumer IOT Revenues in MN USD,0.0476,0.0119,44.8,present
+Thailand,INNOVATE,Other Emerging Technology,Crypto Index Score,0.0476,0.0119,55.8,present
+Thailand,INNOVATE,Other Emerging Technology,DeFi Revenue in mn $,0.0476,0.0119,52.4,present
+Thailand,INNOVATE,Other Emerging Technology,Drones revenue (millions of USD),0.0476,0.0119,44.2,present
+Thailand,INNOVATE,Other Emerging Technology,Metaverse Revenues in bn $,0.0476,0.0119,43.5,present
+Thailand,INNOVATE,Other Emerging Technology,Robotics revenue (millions of USD),0.0476,0.0119,44.9,present
+Türkiye,INNOVATE,AI,AI Innovation - Research,0.0833,0.0208,43.2,present
+Türkiye,INNOVATE,AI,AI Research and Development- score,0.0833,0.0208,41.9,present
+Türkiye,INNOVATE,AI,AI commercial,0.0556,0.0139,39.5,present
+Türkiye,INNOVATE,AI,Newly Funded AI Companies per LLC company,0.0556,0.0139,42.6,present
+Türkiye,INNOVATE,AI,Total AI Private Investment as a share of GDP,0.0556,0.0139,45.8,present
+Türkiye,INNOVATE,Investments and Startups,No. of start-ups,0.1111,0.0278,45.1,present
+Türkiye,INNOVATE,Investments and Startups,Total Unicorn Valuation in Bn $,0.1111,0.0278,45.4,present
+Türkiye,INNOVATE,Investments and Startups,Total funding till date of Startups,0.1111,0.0278,45.7,present
+Türkiye,INNOVATE,Other Emerging Technology,AR/VR Revenues in mn $,0.0476,0.0119,43.0,present
+Türkiye,INNOVATE,Other Emerging Technology,Consumer IOT Revenues in MN USD,0.0476,0.0119,46.7,present
+Türkiye,INNOVATE,Other Emerging Technology,Crypto Index Score,0.0476,0.0119,59.7,present
+Türkiye,INNOVATE,Other Emerging Technology,DeFi Revenue in mn $,0.0476,0.0119,46.8,present
+Türkiye,INNOVATE,Other Emerging Technology,Drones revenue (millions of USD),0.0476,0.0119,45.4,present
+Türkiye,INNOVATE,Other Emerging Technology,Metaverse Revenues in bn $,0.0476,0.0119,45.8,present
+Türkiye,INNOVATE,Other Emerging Technology,Robotics revenue (millions of USD),0.0476,0.0119,47.0,present
+Ukraine,INNOVATE,AI,AI Innovation - Research,0.0833,0.0208,38.6,present
+Ukraine,INNOVATE,AI,AI Research and Development- score,0.0833,0.0208,,missing
+Ukraine,INNOVATE,AI,AI commercial,0.0556,0.0139,36.1,present
+Ukraine,INNOVATE,AI,Newly Funded AI Companies per LLC company,0.0556,0.0139,,missing
+Ukraine,INNOVATE,AI,Total AI Private Investment as a share of GDP,0.0556,0.0139,45.8,present
+Ukraine,INNOVATE,Investments and Startups,No. of start-ups,0.1111,0.0278,42.8,present
+Ukraine,INNOVATE,Investments and Startups,Total Unicorn Valuation in Bn $,0.1111,0.0278,45.3,present
+Ukraine,INNOVATE,Investments and Startups,Total funding till date of Startups,0.1111,0.0278,45.3,present
+Ukraine,INNOVATE,Other Emerging Technology,AR/VR Revenues in mn $,0.0476,0.0119,40.6,present
+Ukraine,INNOVATE,Other Emerging Technology,Consumer IOT Revenues in MN USD,0.0476,0.0119,43.9,present
+Ukraine,INNOVATE,Other Emerging Technology,Crypto Index Score,0.0476,0.0119,82.9,present
+Ukraine,INNOVATE,Other Emerging Technology,DeFi Revenue in mn $,0.0476,0.0119,42.5,present
+Ukraine,INNOVATE,Other Emerging Technology,Drones revenue (millions of USD),0.0476,0.0119,,missing
+Ukraine,INNOVATE,Other Emerging Technology,Metaverse Revenues in bn $,0.0476,0.0119,41.7,present
+Ukraine,INNOVATE,Other Emerging Technology,Robotics revenue (millions of USD),0.0476,0.0119,42.1,present
+United Arab Emirates,INNOVATE,AI,AI Innovation - Research,0.0833,0.0208,47.9,present
+United Arab Emirates,INNOVATE,AI,AI Research and Development- score,0.0833,0.0208,40.5,present
+United Arab Emirates,INNOVATE,AI,AI commercial,0.0556,0.0139,62.5,present
+United Arab Emirates,INNOVATE,AI,Newly Funded AI Companies per LLC company,0.0556,0.0139,43.0,present
+United Arab Emirates,INNOVATE,AI,Total AI Private Investment as a share of GDP,0.0556,0.0139,46.5,present
+United Arab Emirates,INNOVATE,Investments and Startups,No. of start-ups,0.1111,0.0278,47.8,present
+United Arab Emirates,INNOVATE,Investments and Startups,Total Unicorn Valuation in Bn $,0.1111,0.0278,45.9,present
+United Arab Emirates,INNOVATE,Investments and Startups,Total funding till date of Startups,0.1111,0.0278,47.3,present
+United Arab Emirates,INNOVATE,Other Emerging Technology,AR/VR Revenues in mn $,0.0476,0.0119,41.8,present
+United Arab Emirates,INNOVATE,Other Emerging Technology,Consumer IOT Revenues in MN USD,0.0476,0.0119,44.5,present
+United Arab Emirates,INNOVATE,Other Emerging Technology,Crypto Index Score,0.0476,0.0119,37.1,present
+United Arab Emirates,INNOVATE,Other Emerging Technology,DeFi Revenue in mn $,0.0476,0.0119,59.6,present
+United Arab Emirates,INNOVATE,Other Emerging Technology,Drones revenue (millions of USD),0.0476,0.0119,44.3,present
+United Arab Emirates,INNOVATE,Other Emerging Technology,Metaverse Revenues in bn $,0.0476,0.0119,42.5,present
+United Arab Emirates,INNOVATE,Other Emerging Technology,Robotics revenue (millions of USD),0.0476,0.0119,43.5,present
+United Kingdom,INNOVATE,AI,AI Innovation - Research,0.0833,0.0208,75.5,present
+United Kingdom,INNOVATE,AI,AI Research and Development- score,0.0833,0.0208,53.4,present
+United Kingdom,INNOVATE,AI,AI commercial,0.0556,0.0139,76.2,present
+United Kingdom,INNOVATE,AI,Newly Funded AI Companies per LLC company,0.0556,0.0139,57.8,present
+United Kingdom,INNOVATE,AI,Total AI Private Investment as a share of GDP,0.0556,0.0139,52.9,present
+United Kingdom,INNOVATE,Investments and Startups,No. of start-ups,0.1111,0.0278,98.0,present
+United Kingdom,INNOVATE,Investments and Startups,Total Unicorn Valuation in Bn $,0.1111,0.0278,57.6,present
+United Kingdom,INNOVATE,Investments and Startups,Total funding till date of Startups,0.1111,0.0278,61.6,present
+United Kingdom,INNOVATE,Other Emerging Technology,AR/VR Revenues in mn $,0.0476,0.0119,59.8,present
+United Kingdom,INNOVATE,Other Emerging Technology,Consumer IOT Revenues in MN USD,0.0476,0.0119,53.2,present
+United Kingdom,INNOVATE,Other Emerging Technology,Crypto Index Score,0.0476,0.0119,62.0,present
+United Kingdom,INNOVATE,Other Emerging Technology,DeFi Revenue in mn $,0.0476,0.0119,99.8,present
+United Kingdom,INNOVATE,Other Emerging Technology,Drones revenue (millions of USD),0.0476,0.0119,55.6,present
+United Kingdom,INNOVATE,Other Emerging Technology,Metaverse Revenues in bn $,0.0476,0.0119,62.7,present
+United Kingdom,INNOVATE,Other Emerging Technology,Robotics revenue (millions of USD),0.0476,0.0119,57.1,present
+United States of America,INNOVATE,AI,AI Innovation - Research,0.0833,0.0208,99.7,present
+United States of America,INNOVATE,AI,AI Research and Development- score,0.0833,0.0208,98.3,present
+United States of America,INNOVATE,AI,AI commercial,0.0556,0.0139,99.8,present
+United States of America,INNOVATE,AI,Newly Funded AI Companies per LLC company,0.0556,0.0139,99.6,present
+United States of America,INNOVATE,AI,Total AI Private Investment as a share of GDP,0.0556,0.0139,100.0,present
+United States of America,INNOVATE,Investments and Startups,No. of start-ups,0.1111,0.0278,99.8,present
+United States of America,INNOVATE,Investments and Startups,Total Unicorn Valuation in Bn $,0.1111,0.0278,100.0,present
+United States of America,INNOVATE,Investments and Startups,Total funding till date of Startups,0.1111,0.0278,100.0,present
+United States of America,INNOVATE,Other Emerging Technology,AR/VR Revenues in mn $,0.0476,0.0119,99.6,present
+United States of America,INNOVATE,Other Emerging Technology,Consumer IOT Revenues in MN USD,0.0476,0.0119,99.9,present
+United States of America,INNOVATE,Other Emerging Technology,Crypto Index Score,0.0476,0.0119,94.9,present
+United States of America,INNOVATE,Other Emerging Technology,DeFi Revenue in mn $,0.0476,0.0119,40.1,present
+United States of America,INNOVATE,Other Emerging Technology,Drones revenue (millions of USD),0.0476,0.0119,99.5,present
+United States of America,INNOVATE,Other Emerging Technology,Metaverse Revenues in bn $,0.0476,0.0119,99.8,present
+United States of America,INNOVATE,Other Emerging Technology,Robotics revenue (millions of USD),0.0476,0.0119,94.1,present
+Uzbekistan,INNOVATE,AI,AI Innovation - Research,0.0833,0.0208,37.1,present
+Uzbekistan,INNOVATE,AI,AI Research and Development- score,0.0833,0.0208,,missing
+Uzbekistan,INNOVATE,AI,AI commercial,0.0556,0.0139,34.5,present
+Uzbekistan,INNOVATE,AI,Newly Funded AI Companies per LLC company,0.0556,0.0139,,missing
+Uzbekistan,INNOVATE,AI,Total AI Private Investment as a share of GDP,0.0556,0.0139,45.7,present
+Uzbekistan,INNOVATE,Investments and Startups,No. of start-ups,0.1111,0.0278,41.9,present
+Uzbekistan,INNOVATE,Investments and Startups,Total Unicorn Valuation in Bn $,0.1111,0.0278,45.4,present
+Uzbekistan,INNOVATE,Investments and Startups,Total funding till date of Startups,0.1111,0.0278,45.2,present
+Uzbekistan,INNOVATE,Other Emerging Technology,AR/VR Revenues in mn $,0.0476,0.0119,,missing
+Uzbekistan,INNOVATE,Other Emerging Technology,Consumer IOT Revenues in MN USD,0.0476,0.0119,43.7,present
+Uzbekistan,INNOVATE,Other Emerging Technology,Crypto Index Score,0.0476,0.0119,37.3,present
+Uzbekistan,INNOVATE,Other Emerging Technology,DeFi Revenue in mn $,0.0476,0.0119,53.3,present
+Uzbekistan,INNOVATE,Other Emerging Technology,Drones revenue (millions of USD),0.0476,0.0119,44.2,present
+Uzbekistan,INNOVATE,Other Emerging Technology,Metaverse Revenues in bn $,0.0476,0.0119,,missing
+Uzbekistan,INNOVATE,Other Emerging Technology,Robotics revenue (millions of USD),0.0476,0.0119,41.3,present
+Viet Nam,INNOVATE,AI,AI Innovation - Research,0.0833,0.0208,38.6,present
+Viet Nam,INNOVATE,AI,AI Research and Development- score,0.0833,0.0208,,missing
+Viet Nam,INNOVATE,AI,AI commercial,0.0556,0.0139,39.5,present
+Viet Nam,INNOVATE,AI,Newly Funded AI Companies per LLC company,0.0556,0.0139,,missing
+Viet Nam,INNOVATE,AI,Total AI Private Investment as a share of GDP,0.0556,0.0139,45.9,present
+Viet Nam,INNOVATE,Investments and Startups,No. of start-ups,0.1111,0.0278,43.3,present
+Viet Nam,INNOVATE,Investments and Startups,Total Unicorn Valuation in Bn $,0.1111,0.0278,45.5,present
+Viet Nam,INNOVATE,Investments and Startups,Total funding till date of Startups,0.1111,0.0278,45.6,present
+Viet Nam,INNOVATE,Other Emerging Technology,AR/VR Revenues in mn $,0.0476,0.0119,41.7,present
+Viet Nam,INNOVATE,Other Emerging Technology,Consumer IOT Revenues in MN USD,0.0476,0.0119,44.8,present
+Viet Nam,INNOVATE,Other Emerging Technology,Crypto Index Score,0.0476,0.0119,89.1,present
+Viet Nam,INNOVATE,Other Emerging Technology,DeFi Revenue in mn $,0.0476,0.0119,,missing
+Viet Nam,INNOVATE,Other Emerging Technology,Drones revenue (millions of USD),0.0476,0.0119,44.4,present
+Viet Nam,INNOVATE,Other Emerging Technology,Metaverse Revenues in bn $,0.0476,0.0119,42.7,present
+Viet Nam,INNOVATE,Other Emerging Technology,Robotics revenue (millions of USD),0.0476,0.0119,46.7,present

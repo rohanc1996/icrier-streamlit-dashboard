@@ -1,0 +1,498 @@
+Country,pillar,sub_pillar,Indicator,weight_in_pillar,weight_in_chips,score,status
+Algeria,SUSTAINABILITY,Sustainability,Average Annual Loss by Climate (USD million),0.1429,0.0179,56.5,present
+Algeria,SUSTAINABILITY,Sustainability,Data-centre water-stress exposure (0-100),0.1429,0.0179,,missing
+Algeria,SUSTAINABILITY,Sustainability,E-waste generated (kg per capita),0.1429,0.0179,56.9,present
+Algeria,SUSTAINABILITY,Sustainability,Patents filed (2000-2023) in Smart Grids as a % of enabling tech patents,0.1429,0.0179,,missing
+Algeria,SUSTAINABILITY,Sustainability,Renewable energy share of electricity production (%),0.1429,0.0179,41.9,present
+Algeria,SUSTAINABILITY,Sustainability,Share of energy startups that are digital,0.1429,0.0179,,missing
+Algeria,SUSTAINABILITY,Sustainability,VC investments in AI and environmental sustainability by country (USD million),0.1429,0.0179,,missing
+Argentina,SUSTAINABILITY,Sustainability,Average Annual Loss by Climate (USD million),0.1429,0.0179,56.5,present
+Argentina,SUSTAINABILITY,Sustainability,Data-centre water-stress exposure (0-100),0.1429,0.0179,70.1,present
+Argentina,SUSTAINABILITY,Sustainability,E-waste generated (kg per capita),0.1429,0.0179,54.2,present
+Argentina,SUSTAINABILITY,Sustainability,Patents filed (2000-2023) in Smart Grids as a % of enabling tech patents,0.1429,0.0179,,missing
+Argentina,SUSTAINABILITY,Sustainability,Renewable energy share of electricity production (%),0.1429,0.0179,46.0,present
+Argentina,SUSTAINABILITY,Sustainability,Share of energy startups that are digital,0.1429,0.0179,,missing
+Argentina,SUSTAINABILITY,Sustainability,VC investments in AI and environmental sustainability by country (USD million),0.1429,0.0179,40.7,present
+Australia,SUSTAINABILITY,Sustainability,Average Annual Loss by Climate (USD million),0.1429,0.0179,50.1,present
+Australia,SUSTAINABILITY,Sustainability,Data-centre water-stress exposure (0-100),0.1429,0.0179,36.4,present
+Australia,SUSTAINABILITY,Sustainability,E-waste generated (kg per capita),0.1429,0.0179,53.3,present
+Australia,SUSTAINABILITY,Sustainability,Patents filed (2000-2023) in Smart Grids as a % of enabling tech patents,0.1429,0.0179,,missing
+Australia,SUSTAINABILITY,Sustainability,Renewable energy share of electricity production (%),0.1429,0.0179,48.2,present
+Australia,SUSTAINABILITY,Sustainability,Share of energy startups that are digital,0.1429,0.0179,,missing
+Australia,SUSTAINABILITY,Sustainability,VC investments in AI and environmental sustainability by country (USD million),0.1429,0.0179,44.9,present
+Austria,SUSTAINABILITY,Sustainability,Average Annual Loss by Climate (USD million),0.1429,0.0179,54.3,present
+Austria,SUSTAINABILITY,Sustainability,Data-centre water-stress exposure (0-100),0.1429,0.0179,77.2,present
+Austria,SUSTAINABILITY,Sustainability,E-waste generated (kg per capita),0.1429,0.0179,59.1,present
+Austria,SUSTAINABILITY,Sustainability,Patents filed (2000-2023) in Smart Grids as a % of enabling tech patents,0.1429,0.0179,,missing
+Austria,SUSTAINABILITY,Sustainability,Renewable energy share of electricity production (%),0.1429,0.0179,45.9,present
+Austria,SUSTAINABILITY,Sustainability,Share of energy startups that are digital,0.1429,0.0179,,missing
+Austria,SUSTAINABILITY,Sustainability,VC investments in AI and environmental sustainability by country (USD million),0.1429,0.0179,40.8,present
+Bangladesh,SUSTAINABILITY,Sustainability,Average Annual Loss by Climate (USD million),0.1429,0.0179,55.6,present
+Bangladesh,SUSTAINABILITY,Sustainability,Data-centre water-stress exposure (0-100),0.1429,0.0179,19.0,present
+Bangladesh,SUSTAINABILITY,Sustainability,E-waste generated (kg per capita),0.1429,0.0179,56.4,present
+Bangladesh,SUSTAINABILITY,Sustainability,Patents filed (2000-2023) in Smart Grids as a % of enabling tech patents,0.1429,0.0179,,missing
+Bangladesh,SUSTAINABILITY,Sustainability,Renewable energy share of electricity production (%),0.1429,0.0179,42.0,present
+Bangladesh,SUSTAINABILITY,Sustainability,Share of energy startups that are digital,0.1429,0.0179,,missing
+Bangladesh,SUSTAINABILITY,Sustainability,VC investments in AI and environmental sustainability by country (USD million),0.1429,0.0179,,missing
+Belgium,SUSTAINABILITY,Sustainability,Average Annual Loss by Climate (USD million),0.1429,0.0179,55.4,present
+Belgium,SUSTAINABILITY,Sustainability,Data-centre water-stress exposure (0-100),0.1429,0.0179,21.5,present
+Belgium,SUSTAINABILITY,Sustainability,E-waste generated (kg per capita),0.1429,0.0179,58.0,present
+Belgium,SUSTAINABILITY,Sustainability,Patents filed (2000-2023) in Smart Grids as a % of enabling tech patents,0.1429,0.0179,,missing
+Belgium,SUSTAINABILITY,Sustainability,Renewable energy share of electricity production (%),0.1429,0.0179,43.7,present
+Belgium,SUSTAINABILITY,Sustainability,Share of energy startups that are digital,0.1429,0.0179,,missing
+Belgium,SUSTAINABILITY,Sustainability,VC investments in AI and environmental sustainability by country (USD million),0.1429,0.0179,41.8,present
+Brazil,SUSTAINABILITY,Sustainability,Average Annual Loss by Climate (USD million),0.1429,0.0179,54.0,present
+Brazil,SUSTAINABILITY,Sustainability,Data-centre water-stress exposure (0-100),0.1429,0.0179,61.0,present
+Brazil,SUSTAINABILITY,Sustainability,E-waste generated (kg per capita),0.1429,0.0179,27.8,present
+Brazil,SUSTAINABILITY,Sustainability,Patents filed (2000-2023) in Smart Grids as a % of enabling tech patents,0.1429,0.0179,,missing
+Brazil,SUSTAINABILITY,Sustainability,Renewable energy share of electricity production (%),0.1429,0.0179,80.7,present
+Brazil,SUSTAINABILITY,Sustainability,Share of energy startups that are digital,0.1429,0.0179,,missing
+Brazil,SUSTAINABILITY,Sustainability,VC investments in AI and environmental sustainability by country (USD million),0.1429,0.0179,41.0,present
+Bulgaria,SUSTAINABILITY,Sustainability,Average Annual Loss by Climate (USD million),0.1429,0.0179,57.1,present
+Bulgaria,SUSTAINABILITY,Sustainability,Data-centre water-stress exposure (0-100),0.1429,0.0179,73.8,present
+Bulgaria,SUSTAINABILITY,Sustainability,E-waste generated (kg per capita),0.1429,0.0179,60.3,present
+Bulgaria,SUSTAINABILITY,Sustainability,Patents filed (2000-2023) in Smart Grids as a % of enabling tech patents,0.1429,0.0179,,missing
+Bulgaria,SUSTAINABILITY,Sustainability,Renewable energy share of electricity production (%),0.1429,0.0179,42.5,present
+Bulgaria,SUSTAINABILITY,Sustainability,Share of energy startups that are digital,0.1429,0.0179,,missing
+Bulgaria,SUSTAINABILITY,Sustainability,VC investments in AI and environmental sustainability by country (USD million),0.1429,0.0179,,missing
+Canada,SUSTAINABILITY,Sustainability,Average Annual Loss by Climate (USD million),0.1429,0.0179,55.6,present
+Canada,SUSTAINABILITY,Sustainability,Data-centre water-stress exposure (0-100),0.1429,0.0179,56.7,present
+Canada,SUSTAINABILITY,Sustainability,E-waste generated (kg per capita),0.1429,0.0179,50.5,present
+Canada,SUSTAINABILITY,Sustainability,Patents filed (2000-2023) in Smart Grids as a % of enabling tech patents,0.1429,0.0179,,missing
+Canada,SUSTAINABILITY,Sustainability,Renewable energy share of electricity production (%),0.1429,0.0179,69.8,present
+Canada,SUSTAINABILITY,Sustainability,Share of energy startups that are digital,0.1429,0.0179,,missing
+Canada,SUSTAINABILITY,Sustainability,VC investments in AI and environmental sustainability by country (USD million),0.1429,0.0179,46.1,present
+Chile,SUSTAINABILITY,Sustainability,Average Annual Loss by Climate (USD million),0.1429,0.0179,53.8,present
+Chile,SUSTAINABILITY,Sustainability,Data-centre water-stress exposure (0-100),0.1429,0.0179,18.5,present
+Chile,SUSTAINABILITY,Sustainability,E-waste generated (kg per capita),0.1429,0.0179,58.3,present
+Chile,SUSTAINABILITY,Sustainability,Patents filed (2000-2023) in Smart Grids as a % of enabling tech patents,0.1429,0.0179,,missing
+Chile,SUSTAINABILITY,Sustainability,Renewable energy share of electricity production (%),0.1429,0.0179,45.8,present
+Chile,SUSTAINABILITY,Sustainability,Share of energy startups that are digital,0.1429,0.0179,,missing
+Chile,SUSTAINABILITY,Sustainability,VC investments in AI and environmental sustainability by country (USD million),0.1429,0.0179,,missing
+China,SUSTAINABILITY,Sustainability,Average Annual Loss by Climate (USD million),0.1429,0.0179,16.0,present
+China,SUSTAINABILITY,Sustainability,Data-centre water-stress exposure (0-100),0.1429,0.0179,29.5,present
+China,SUSTAINABILITY,Sustainability,E-waste generated (kg per capita),0.1429,0.0179,0.1,present
+China,SUSTAINABILITY,Sustainability,Patents filed (2000-2023) in Smart Grids as a % of enabling tech patents,0.1429,0.0179,,missing
+China,SUSTAINABILITY,Sustainability,Renewable energy share of electricity production (%),0.1429,0.0179,100.0,present
+China,SUSTAINABILITY,Sustainability,Share of energy startups that are digital,0.1429,0.0179,,missing
+China,SUSTAINABILITY,Sustainability,VC investments in AI and environmental sustainability by country (USD million),0.1429,0.0179,56.8,present
+Colombia,SUSTAINABILITY,Sustainability,Average Annual Loss by Climate (USD million),0.1429,0.0179,55.7,present
+Colombia,SUSTAINABILITY,Sustainability,Data-centre water-stress exposure (0-100),0.1429,0.0179,77.9,present
+Colombia,SUSTAINABILITY,Sustainability,E-waste generated (kg per capita),0.1429,0.0179,56.1,present
+Colombia,SUSTAINABILITY,Sustainability,Patents filed (2000-2023) in Smart Grids as a % of enabling tech patents,0.1429,0.0179,,missing
+Colombia,SUSTAINABILITY,Sustainability,Renewable energy share of electricity production (%),0.1429,0.0179,46.1,present
+Colombia,SUSTAINABILITY,Sustainability,Share of energy startups that are digital,0.1429,0.0179,,missing
+Colombia,SUSTAINABILITY,Sustainability,VC investments in AI and environmental sustainability by country (USD million),0.1429,0.0179,45.4,present
+Costa Rica,SUSTAINABILITY,Sustainability,Average Annual Loss by Climate (USD million),0.1429,0.0179,56.6,present
+Costa Rica,SUSTAINABILITY,Sustainability,Data-centre water-stress exposure (0-100),0.1429,0.0179,65.4,present
+Costa Rica,SUSTAINABILITY,Sustainability,E-waste generated (kg per capita),0.1429,0.0179,60.6,present
+Costa Rica,SUSTAINABILITY,Sustainability,Patents filed (2000-2023) in Smart Grids as a % of enabling tech patents,0.1429,0.0179,,missing
+Costa Rica,SUSTAINABILITY,Sustainability,Renewable energy share of electricity production (%),0.1429,0.0179,42.6,present
+Costa Rica,SUSTAINABILITY,Sustainability,Share of energy startups that are digital,0.1429,0.0179,,missing
+Costa Rica,SUSTAINABILITY,Sustainability,VC investments in AI and environmental sustainability by country (USD million),0.1429,0.0179,,missing
+Croatia,SUSTAINABILITY,Sustainability,Average Annual Loss by Climate (USD million),0.1429,0.0179,56.8,present
+Croatia,SUSTAINABILITY,Sustainability,Data-centre water-stress exposure (0-100),0.1429,0.0179,69.9,present
+Croatia,SUSTAINABILITY,Sustainability,E-waste generated (kg per capita),0.1429,0.0179,60.8,present
+Croatia,SUSTAINABILITY,Sustainability,Patents filed (2000-2023) in Smart Grids as a % of enabling tech patents,0.1429,0.0179,,missing
+Croatia,SUSTAINABILITY,Sustainability,Renewable energy share of electricity production (%),0.1429,0.0179,42.7,present
+Croatia,SUSTAINABILITY,Sustainability,Share of energy startups that are digital,0.1429,0.0179,,missing
+Croatia,SUSTAINABILITY,Sustainability,VC investments in AI and environmental sustainability by country (USD million),0.1429,0.0179,40.7,present
+Czechia,SUSTAINABILITY,Sustainability,Average Annual Loss by Climate (USD million),0.1429,0.0179,55.8,present
+Czechia,SUSTAINABILITY,Sustainability,Data-centre water-stress exposure (0-100),0.1429,0.0179,71.5,present
+Czechia,SUSTAINABILITY,Sustainability,E-waste generated (kg per capita),0.1429,0.0179,59.2,present
+Czechia,SUSTAINABILITY,Sustainability,Patents filed (2000-2023) in Smart Grids as a % of enabling tech patents,0.1429,0.0179,,missing
+Czechia,SUSTAINABILITY,Sustainability,Renewable energy share of electricity production (%),0.1429,0.0179,42.6,present
+Czechia,SUSTAINABILITY,Sustainability,Share of energy startups that are digital,0.1429,0.0179,,missing
+Czechia,SUSTAINABILITY,Sustainability,VC investments in AI and environmental sustainability by country (USD million),0.1429,0.0179,41.9,present
+Denmark,SUSTAINABILITY,Sustainability,Average Annual Loss by Climate (USD million),0.1429,0.0179,56.9,present
+Denmark,SUSTAINABILITY,Sustainability,Data-centre water-stress exposure (0-100),0.1429,0.0179,62.5,present
+Denmark,SUSTAINABILITY,Sustainability,E-waste generated (kg per capita),0.1429,0.0179,59.7,present
+Denmark,SUSTAINABILITY,Sustainability,Patents filed (2000-2023) in Smart Grids as a % of enabling tech patents,0.1429,0.0179,,missing
+Denmark,SUSTAINABILITY,Sustainability,Renewable energy share of electricity production (%),0.1429,0.0179,43.8,present
+Denmark,SUSTAINABILITY,Sustainability,Share of energy startups that are digital,0.1429,0.0179,,missing
+Denmark,SUSTAINABILITY,Sustainability,VC investments in AI and environmental sustainability by country (USD million),0.1429,0.0179,41.0,present
+Dominican Republic,SUSTAINABILITY,Sustainability,Average Annual Loss by Climate (USD million),0.1429,0.0179,55.4,present
+Dominican Republic,SUSTAINABILITY,Sustainability,Data-centre water-stress exposure (0-100),0.1429,0.0179,57.9,present
+Dominican Republic,SUSTAINABILITY,Sustainability,E-waste generated (kg per capita),0.1429,0.0179,60.2,present
+Dominican Republic,SUSTAINABILITY,Sustainability,Patents filed (2000-2023) in Smart Grids as a % of enabling tech patents,0.1429,0.0179,,missing
+Dominican Republic,SUSTAINABILITY,Sustainability,Renewable energy share of electricity production (%),0.1429,0.0179,42.1,present
+Dominican Republic,SUSTAINABILITY,Sustainability,Share of energy startups that are digital,0.1429,0.0179,,missing
+Dominican Republic,SUSTAINABILITY,Sustainability,VC investments in AI and environmental sustainability by country (USD million),0.1429,0.0179,,missing
+Ecuador,SUSTAINABILITY,Sustainability,Average Annual Loss by Climate (USD million),0.1429,0.0179,56.7,present
+Ecuador,SUSTAINABILITY,Sustainability,Data-centre water-stress exposure (0-100),0.1429,0.0179,75.8,present
+Ecuador,SUSTAINABILITY,Sustainability,E-waste generated (kg per capita),0.1429,0.0179,60.1,present
+Ecuador,SUSTAINABILITY,Sustainability,Patents filed (2000-2023) in Smart Grids as a % of enabling tech patents,0.1429,0.0179,,missing
+Ecuador,SUSTAINABILITY,Sustainability,Renewable energy share of electricity production (%),0.1429,0.0179,43.6,present
+Ecuador,SUSTAINABILITY,Sustainability,Share of energy startups that are digital,0.1429,0.0179,,missing
+Ecuador,SUSTAINABILITY,Sustainability,VC investments in AI and environmental sustainability by country (USD million),0.1429,0.0179,,missing
+Egypt,SUSTAINABILITY,Sustainability,Average Annual Loss by Climate (USD million),0.1429,0.0179,57.0,present
+Egypt,SUSTAINABILITY,Sustainability,Data-centre water-stress exposure (0-100),0.1429,0.0179,14.8,present
+Egypt,SUSTAINABILITY,Sustainability,E-waste generated (kg per capita),0.1429,0.0179,51.7,present
+Egypt,SUSTAINABILITY,Sustainability,Patents filed (2000-2023) in Smart Grids as a % of enabling tech patents,0.1429,0.0179,,missing
+Egypt,SUSTAINABILITY,Sustainability,Renewable energy share of electricity production (%),0.1429,0.0179,43.7,present
+Egypt,SUSTAINABILITY,Sustainability,Share of energy startups that are digital,0.1429,0.0179,,missing
+Egypt,SUSTAINABILITY,Sustainability,VC investments in AI and environmental sustainability by country (USD million),0.1429,0.0179,41.0,present
+Ethiopia,SUSTAINABILITY,Sustainability,Average Annual Loss by Climate (USD million),0.1429,0.0179,57.3,present
+Ethiopia,SUSTAINABILITY,Sustainability,Data-centre water-stress exposure (0-100),0.1429,0.0179,,missing
+Ethiopia,SUSTAINABILITY,Sustainability,E-waste generated (kg per capita),0.1429,0.0179,60.3,present
+Ethiopia,SUSTAINABILITY,Sustainability,Patents filed (2000-2023) in Smart Grids as a % of enabling tech patents,0.1429,0.0179,,missing
+Ethiopia,SUSTAINABILITY,Sustainability,Renewable energy share of electricity production (%),0.1429,0.0179,43.0,present
+Ethiopia,SUSTAINABILITY,Sustainability,Share of energy startups that are digital,0.1429,0.0179,,missing
+Ethiopia,SUSTAINABILITY,Sustainability,VC investments in AI and environmental sustainability by country (USD million),0.1429,0.0179,,missing
+Finland,SUSTAINABILITY,Sustainability,Average Annual Loss by Climate (USD million),0.1429,0.0179,57.1,present
+Finland,SUSTAINABILITY,Sustainability,Data-centre water-stress exposure (0-100),0.1429,0.0179,65.6,present
+Finland,SUSTAINABILITY,Sustainability,E-waste generated (kg per capita),0.1429,0.0179,59.9,present
+Finland,SUSTAINABILITY,Sustainability,Patents filed (2000-2023) in Smart Grids as a % of enabling tech patents,0.1429,0.0179,,missing
+Finland,SUSTAINABILITY,Sustainability,Renewable energy share of electricity production (%),0.1429,0.0179,44.7,present
+Finland,SUSTAINABILITY,Sustainability,Share of energy startups that are digital,0.1429,0.0179,,missing
+Finland,SUSTAINABILITY,Sustainability,VC investments in AI and environmental sustainability by country (USD million),0.1429,0.0179,41.6,present
+France,SUSTAINABILITY,Sustainability,Average Annual Loss by Climate (USD million),0.1429,0.0179,48.6,present
+France,SUSTAINABILITY,Sustainability,Data-centre water-stress exposure (0-100),0.1429,0.0179,54.6,present
+France,SUSTAINABILITY,Sustainability,E-waste generated (kg per capita),0.1429,0.0179,40.8,present
+France,SUSTAINABILITY,Sustainability,Patents filed (2000-2023) in Smart Grids as a % of enabling tech patents,0.1429,0.0179,,missing
+France,SUSTAINABILITY,Sustainability,Renewable energy share of electricity production (%),0.1429,0.0179,51.5,present
+France,SUSTAINABILITY,Sustainability,Share of energy startups that are digital,0.1429,0.0179,,missing
+France,SUSTAINABILITY,Sustainability,VC investments in AI and environmental sustainability by country (USD million),0.1429,0.0179,45.7,present
+Germany,SUSTAINABILITY,Sustainability,Average Annual Loss by Climate (USD million),0.1429,0.0179,36.9,present
+Germany,SUSTAINABILITY,Sustainability,Data-centre water-stress exposure (0-100),0.1429,0.0179,50.0,present
+Germany,SUSTAINABILITY,Sustainability,E-waste generated (kg per capita),0.1429,0.0179,36.4,present
+Germany,SUSTAINABILITY,Sustainability,Patents filed (2000-2023) in Smart Grids as a % of enabling tech patents,0.1429,0.0179,,missing
+Germany,SUSTAINABILITY,Sustainability,Renewable energy share of electricity production (%),0.1429,0.0179,60.5,present
+Germany,SUSTAINABILITY,Sustainability,Share of energy startups that are digital,0.1429,0.0179,,missing
+Germany,SUSTAINABILITY,Sustainability,VC investments in AI and environmental sustainability by country (USD million),0.1429,0.0179,65.0,present
+Ghana,SUSTAINABILITY,Sustainability,Average Annual Loss by Climate (USD million),0.1429,0.0179,57.2,present
+Ghana,SUSTAINABILITY,Sustainability,Data-centre water-stress exposure (0-100),0.1429,0.0179,78.5,present
+Ghana,SUSTAINABILITY,Sustainability,E-waste generated (kg per capita),0.1429,0.0179,60.6,present
+Ghana,SUSTAINABILITY,Sustainability,Patents filed (2000-2023) in Smart Grids as a % of enabling tech patents,0.1429,0.0179,,missing
+Ghana,SUSTAINABILITY,Sustainability,Renewable energy share of electricity production (%),0.1429,0.0179,42.4,present
+Ghana,SUSTAINABILITY,Sustainability,Share of energy startups that are digital,0.1429,0.0179,,missing
+Ghana,SUSTAINABILITY,Sustainability,VC investments in AI and environmental sustainability by country (USD million),0.1429,0.0179,40.7,present
+Greece,SUSTAINABILITY,Sustainability,Average Annual Loss by Climate (USD million),0.1429,0.0179,55.9,present
+Greece,SUSTAINABILITY,Sustainability,Data-centre water-stress exposure (0-100),0.1429,0.0179,22.4,present
+Greece,SUSTAINABILITY,Sustainability,E-waste generated (kg per capita),0.1429,0.0179,58.9,present
+Greece,SUSTAINABILITY,Sustainability,Patents filed (2000-2023) in Smart Grids as a % of enabling tech patents,0.1429,0.0179,,missing
+Greece,SUSTAINABILITY,Sustainability,Renewable energy share of electricity production (%),0.1429,0.0179,43.5,present
+Greece,SUSTAINABILITY,Sustainability,Share of energy startups that are digital,0.1429,0.0179,,missing
+Greece,SUSTAINABILITY,Sustainability,VC investments in AI and environmental sustainability by country (USD million),0.1429,0.0179,40.7,present
+Guatemala,SUSTAINABILITY,Sustainability,Average Annual Loss by Climate (USD million),0.1429,0.0179,56.6,present
+Guatemala,SUSTAINABILITY,Sustainability,Data-centre water-stress exposure (0-100),0.1429,0.0179,72.8,present
+Guatemala,SUSTAINABILITY,Sustainability,E-waste generated (kg per capita),0.1429,0.0179,60.3,present
+Guatemala,SUSTAINABILITY,Sustainability,Patents filed (2000-2023) in Smart Grids as a % of enabling tech patents,0.1429,0.0179,,missing
+Guatemala,SUSTAINABILITY,Sustainability,Renewable energy share of electricity production (%),0.1429,0.0179,42.4,present
+Guatemala,SUSTAINABILITY,Sustainability,Share of energy startups that are digital,0.1429,0.0179,,missing
+Guatemala,SUSTAINABILITY,Sustainability,VC investments in AI and environmental sustainability by country (USD million),0.1429,0.0179,,missing
+Hungary,SUSTAINABILITY,Sustainability,Average Annual Loss by Climate (USD million),0.1429,0.0179,55.6,present
+Hungary,SUSTAINABILITY,Sustainability,Data-centre water-stress exposure (0-100),0.1429,0.0179,78.5,present
+Hungary,SUSTAINABILITY,Sustainability,E-waste generated (kg per capita),0.1429,0.0179,59.6,present
+Hungary,SUSTAINABILITY,Sustainability,Patents filed (2000-2023) in Smart Grids as a % of enabling tech patents,0.1429,0.0179,,missing
+Hungary,SUSTAINABILITY,Sustainability,Renewable energy share of electricity production (%),0.1429,0.0179,42.5,present
+Hungary,SUSTAINABILITY,Sustainability,Share of energy startups that are digital,0.1429,0.0179,,missing
+Hungary,SUSTAINABILITY,Sustainability,VC investments in AI and environmental sustainability by country (USD million),0.1429,0.0179,,missing
+India,SUSTAINABILITY,Sustainability,Average Annual Loss by Climate (USD million),0.1429,0.0179,49.3,present
+India,SUSTAINABILITY,Sustainability,Data-centre water-stress exposure (0-100),0.1429,0.0179,32.0,present
+India,SUSTAINABILITY,Sustainability,E-waste generated (kg per capita),0.1429,0.0179,12.5,present
+India,SUSTAINABILITY,Sustainability,Patents filed (2000-2023) in Smart Grids as a % of enabling tech patents,0.1429,0.0179,,missing
+India,SUSTAINABILITY,Sustainability,Renewable energy share of electricity production (%),0.1429,0.0179,66.9,present
+India,SUSTAINABILITY,Sustainability,Share of energy startups that are digital,0.1429,0.0179,,missing
+India,SUSTAINABILITY,Sustainability,VC investments in AI and environmental sustainability by country (USD million),0.1429,0.0179,48.1,present
+Indonesia,SUSTAINABILITY,Sustainability,Average Annual Loss by Climate (USD million),0.1429,0.0179,55.6,present
+Indonesia,SUSTAINABILITY,Sustainability,Data-centre water-stress exposure (0-100),0.1429,0.0179,45.5,present
+Indonesia,SUSTAINABILITY,Sustainability,E-waste generated (kg per capita),0.1429,0.0179,34.8,present
+Indonesia,SUSTAINABILITY,Sustainability,Patents filed (2000-2023) in Smart Grids as a % of enabling tech patents,0.1429,0.0179,,missing
+Indonesia,SUSTAINABILITY,Sustainability,Renewable energy share of electricity production (%),0.1429,0.0179,46.3,present
+Indonesia,SUSTAINABILITY,Sustainability,Share of energy startups that are digital,0.1429,0.0179,,missing
+Indonesia,SUSTAINABILITY,Sustainability,VC investments in AI and environmental sustainability by country (USD million),0.1429,0.0179,40.9,present
+Iraq,SUSTAINABILITY,Sustainability,Average Annual Loss by Climate (USD million),0.1429,0.0179,57.0,present
+Iraq,SUSTAINABILITY,Sustainability,Data-centre water-stress exposure (0-100),0.1429,0.0179,,missing
+Iraq,SUSTAINABILITY,Sustainability,E-waste generated (kg per capita),0.1429,0.0179,57.8,present
+Iraq,SUSTAINABILITY,Sustainability,Patents filed (2000-2023) in Smart Grids as a % of enabling tech patents,0.1429,0.0179,,missing
+Iraq,SUSTAINABILITY,Sustainability,Renewable energy share of electricity production (%),0.1429,0.0179,42.0,present
+Iraq,SUSTAINABILITY,Sustainability,Share of energy startups that are digital,0.1429,0.0179,,missing
+Iraq,SUSTAINABILITY,Sustainability,VC investments in AI and environmental sustainability by country (USD million),0.1429,0.0179,,missing
+Ireland,SUSTAINABILITY,Sustainability,Average Annual Loss by Climate (USD million),0.1429,0.0179,56.7,present
+Ireland,SUSTAINABILITY,Sustainability,Data-centre water-stress exposure (0-100),0.1429,0.0179,66.6,present
+Ireland,SUSTAINABILITY,Sustainability,E-waste generated (kg per capita),0.1429,0.0179,60.1,present
+Ireland,SUSTAINABILITY,Sustainability,Patents filed (2000-2023) in Smart Grids as a % of enabling tech patents,0.1429,0.0179,,missing
+Ireland,SUSTAINABILITY,Sustainability,Renewable energy share of electricity production (%),0.1429,0.0179,42.8,present
+Ireland,SUSTAINABILITY,Sustainability,Share of energy startups that are digital,0.1429,0.0179,,missing
+Ireland,SUSTAINABILITY,Sustainability,VC investments in AI and environmental sustainability by country (USD million),0.1429,0.0179,43.4,present
+Israel,SUSTAINABILITY,Sustainability,Average Annual Loss by Climate (USD million),0.1429,0.0179,56.8,present
+Israel,SUSTAINABILITY,Sustainability,Data-centre water-stress exposure (0-100),0.1429,0.0179,14.8,present
+Israel,SUSTAINABILITY,Sustainability,E-waste generated (kg per capita),0.1429,0.0179,59.5,present
+Israel,SUSTAINABILITY,Sustainability,Patents filed (2000-2023) in Smart Grids as a % of enabling tech patents,0.1429,0.0179,,missing
+Israel,SUSTAINABILITY,Sustainability,Renewable energy share of electricity production (%),0.1429,0.0179,42.4,present
+Israel,SUSTAINABILITY,Sustainability,Share of energy startups that are digital,0.1429,0.0179,,missing
+Israel,SUSTAINABILITY,Sustainability,VC investments in AI and environmental sustainability by country (USD million),0.1429,0.0179,42.7,present
+Italy,SUSTAINABILITY,Sustainability,Average Annual Loss by Climate (USD million),0.1429,0.0179,46.7,present
+Italy,SUSTAINABILITY,Sustainability,Data-centre water-stress exposure (0-100),0.1429,0.0179,36.4,present
+Italy,SUSTAINABILITY,Sustainability,E-waste generated (kg per capita),0.1429,0.0179,45.4,present
+Italy,SUSTAINABILITY,Sustainability,Patents filed (2000-2023) in Smart Grids as a % of enabling tech patents,0.1429,0.0179,,missing
+Italy,SUSTAINABILITY,Sustainability,Renewable energy share of electricity production (%),0.1429,0.0179,49.9,present
+Italy,SUSTAINABILITY,Sustainability,Share of energy startups that are digital,0.1429,0.0179,,missing
+Italy,SUSTAINABILITY,Sustainability,VC investments in AI and environmental sustainability by country (USD million),0.1429,0.0179,42.0,present
+Japan,SUSTAINABILITY,Sustainability,Average Annual Loss by Climate (USD million),0.1429,0.0179,0.2,present
+Japan,SUSTAINABILITY,Sustainability,Data-centre water-stress exposure (0-100),0.1429,0.0179,46.3,present
+Japan,SUSTAINABILITY,Sustainability,E-waste generated (kg per capita),0.1429,0.0179,25.6,present
+Japan,SUSTAINABILITY,Sustainability,Patents filed (2000-2023) in Smart Grids as a % of enabling tech patents,0.1429,0.0179,,missing
+Japan,SUSTAINABILITY,Sustainability,Renewable energy share of electricity production (%),0.1429,0.0179,57.5,present
+Japan,SUSTAINABILITY,Sustainability,Share of energy startups that are digital,0.1429,0.0179,,missing
+Japan,SUSTAINABILITY,Sustainability,VC investments in AI and environmental sustainability by country (USD million),0.1429,0.0179,45.1,present
+Kazakhstan,SUSTAINABILITY,Sustainability,Average Annual Loss by Climate (USD million),0.1429,0.0179,56.9,present
+Kazakhstan,SUSTAINABILITY,Sustainability,Data-centre water-stress exposure (0-100),0.1429,0.0179,75.7,present
+Kazakhstan,SUSTAINABILITY,Sustainability,E-waste generated (kg per capita),0.1429,0.0179,58.8,present
+Kazakhstan,SUSTAINABILITY,Sustainability,Patents filed (2000-2023) in Smart Grids as a % of enabling tech patents,0.1429,0.0179,,missing
+Kazakhstan,SUSTAINABILITY,Sustainability,Renewable energy share of electricity production (%),0.1429,0.0179,42.8,present
+Kazakhstan,SUSTAINABILITY,Sustainability,Share of energy startups that are digital,0.1429,0.0179,,missing
+Kazakhstan,SUSTAINABILITY,Sustainability,VC investments in AI and environmental sustainability by country (USD million),0.1429,0.0179,43.4,present
+Kenya,SUSTAINABILITY,Sustainability,Average Annual Loss by Climate (USD million),0.1429,0.0179,57.2,present
+Kenya,SUSTAINABILITY,Sustainability,Data-centre water-stress exposure (0-100),0.1429,0.0179,65.4,present
+Kenya,SUSTAINABILITY,Sustainability,E-waste generated (kg per capita),0.1429,0.0179,60.3,present
+Kenya,SUSTAINABILITY,Sustainability,Patents filed (2000-2023) in Smart Grids as a % of enabling tech patents,0.1429,0.0179,,missing
+Kenya,SUSTAINABILITY,Sustainability,Renewable energy share of electricity production (%),0.1429,0.0179,42.5,present
+Kenya,SUSTAINABILITY,Sustainability,Share of energy startups that are digital,0.1429,0.0179,,missing
+Kenya,SUSTAINABILITY,Sustainability,VC investments in AI and environmental sustainability by country (USD million),0.1429,0.0179,41.5,present
+Kuwait,SUSTAINABILITY,Sustainability,Average Annual Loss by Climate (USD million),0.1429,0.0179,57.2,present
+Kuwait,SUSTAINABILITY,Sustainability,Data-centre water-stress exposure (0-100),0.1429,0.0179,,missing
+Kuwait,SUSTAINABILITY,Sustainability,E-waste generated (kg per capita),0.1429,0.0179,60.6,present
+Kuwait,SUSTAINABILITY,Sustainability,Patents filed (2000-2023) in Smart Grids as a % of enabling tech patents,0.1429,0.0179,,missing
+Kuwait,SUSTAINABILITY,Sustainability,Renewable energy share of electricity production (%),0.1429,0.0179,41.8,present
+Kuwait,SUSTAINABILITY,Sustainability,Share of energy startups that are digital,0.1429,0.0179,,missing
+Kuwait,SUSTAINABILITY,Sustainability,VC investments in AI and environmental sustainability by country (USD million),0.1429,0.0179,,missing
+Malaysia,SUSTAINABILITY,Sustainability,Average Annual Loss by Climate (USD million),0.1429,0.0179,56.9,present
+Malaysia,SUSTAINABILITY,Sustainability,Data-centre water-stress exposure (0-100),0.1429,0.0179,77.7,present
+Malaysia,SUSTAINABILITY,Sustainability,E-waste generated (kg per capita),0.1429,0.0179,55.8,present
+Malaysia,SUSTAINABILITY,Sustainability,Patents filed (2000-2023) in Smart Grids as a % of enabling tech patents,0.1429,0.0179,,missing
+Malaysia,SUSTAINABILITY,Sustainability,Renewable energy share of electricity production (%),0.1429,0.0179,44.2,present
+Malaysia,SUSTAINABILITY,Sustainability,Share of energy startups that are digital,0.1429,0.0179,,missing
+Malaysia,SUSTAINABILITY,Sustainability,VC investments in AI and environmental sustainability by country (USD million),0.1429,0.0179,40.9,present
+Mexico,SUSTAINABILITY,Sustainability,Average Annual Loss by Climate (USD million),0.1429,0.0179,45.2,present
+Mexico,SUSTAINABILITY,Sustainability,Data-centre water-stress exposure (0-100),0.1429,0.0179,30.2,present
+Mexico,SUSTAINABILITY,Sustainability,E-waste generated (kg per capita),0.1429,0.0179,40.0,present
+Mexico,SUSTAINABILITY,Sustainability,Patents filed (2000-2023) in Smart Grids as a % of enabling tech patents,0.1429,0.0179,,missing
+Mexico,SUSTAINABILITY,Sustainability,Renewable energy share of electricity production (%),0.1429,0.0179,46.7,present
+Mexico,SUSTAINABILITY,Sustainability,Share of energy startups that are digital,0.1429,0.0179,,missing
+Mexico,SUSTAINABILITY,Sustainability,VC investments in AI and environmental sustainability by country (USD million),0.1429,0.0179,48.8,present
+Morocco,SUSTAINABILITY,Sustainability,Average Annual Loss by Climate (USD million),0.1429,0.0179,57.2,present
+Morocco,SUSTAINABILITY,Sustainability,Data-centre water-stress exposure (0-100),0.1429,0.0179,,missing
+Morocco,SUSTAINABILITY,Sustainability,E-waste generated (kg per capita),0.1429,0.0179,59.1,present
+Morocco,SUSTAINABILITY,Sustainability,Patents filed (2000-2023) in Smart Grids as a % of enabling tech patents,0.1429,0.0179,,missing
+Morocco,SUSTAINABILITY,Sustainability,Renewable energy share of electricity production (%),0.1429,0.0179,42.3,present
+Morocco,SUSTAINABILITY,Sustainability,Share of energy startups that are digital,0.1429,0.0179,,missing
+Morocco,SUSTAINABILITY,Sustainability,VC investments in AI and environmental sustainability by country (USD million),0.1429,0.0179,,missing
+Netherlands,SUSTAINABILITY,Sustainability,Average Annual Loss by Climate (USD million),0.1429,0.0179,52.8,present
+Netherlands,SUSTAINABILITY,Sustainability,Data-centre water-stress exposure (0-100),0.1429,0.0179,65.5,present
+Netherlands,SUSTAINABILITY,Sustainability,E-waste generated (kg per capita),0.1429,0.0179,56.1,present
+Netherlands,SUSTAINABILITY,Sustainability,Patents filed (2000-2023) in Smart Grids as a % of enabling tech patents,0.1429,0.0179,,missing
+Netherlands,SUSTAINABILITY,Sustainability,Renewable energy share of electricity production (%),0.1429,0.0179,45.7,present
+Netherlands,SUSTAINABILITY,Sustainability,Share of energy startups that are digital,0.1429,0.0179,,missing
+Netherlands,SUSTAINABILITY,Sustainability,VC investments in AI and environmental sustainability by country (USD million),0.1429,0.0179,55.4,present
+New Zealand,SUSTAINABILITY,Sustainability,Average Annual Loss by Climate (USD million),0.1429,0.0179,55.5,present
+New Zealand,SUSTAINABILITY,Sustainability,Data-centre water-stress exposure (0-100),0.1429,0.0179,78.4,present
+New Zealand,SUSTAINABILITY,Sustainability,E-waste generated (kg per capita),0.1429,0.0179,60.2,present
+New Zealand,SUSTAINABILITY,Sustainability,Patents filed (2000-2023) in Smart Grids as a % of enabling tech patents,0.1429,0.0179,,missing
+New Zealand,SUSTAINABILITY,Sustainability,Renewable energy share of electricity production (%),0.1429,0.0179,44.5,present
+New Zealand,SUSTAINABILITY,Sustainability,Share of energy startups that are digital,0.1429,0.0179,,missing
+New Zealand,SUSTAINABILITY,Sustainability,VC investments in AI and environmental sustainability by country (USD million),0.1429,0.0179,47.0,present
+Nigeria,SUSTAINABILITY,Sustainability,Average Annual Loss by Climate (USD million),0.1429,0.0179,56.9,present
+Nigeria,SUSTAINABILITY,Sustainability,Data-centre water-stress exposure (0-100),0.1429,0.0179,56.2,present
+Nigeria,SUSTAINABILITY,Sustainability,E-waste generated (kg per capita),0.1429,0.0179,54.5,present
+Nigeria,SUSTAINABILITY,Sustainability,Patents filed (2000-2023) in Smart Grids as a % of enabling tech patents,0.1429,0.0179,,missing
+Nigeria,SUSTAINABILITY,Sustainability,Renewable energy share of electricity production (%),0.1429,0.0179,42.5,present
+Nigeria,SUSTAINABILITY,Sustainability,Share of energy startups that are digital,0.1429,0.0179,,missing
+Nigeria,SUSTAINABILITY,Sustainability,VC investments in AI and environmental sustainability by country (USD million),0.1429,0.0179,40.7,present
+Norway,SUSTAINABILITY,Sustainability,Average Annual Loss by Climate (USD million),0.1429,0.0179,57.1,present
+Norway,SUSTAINABILITY,Sustainability,Data-centre water-stress exposure (0-100),0.1429,0.0179,71.4,present
+Norway,SUSTAINABILITY,Sustainability,E-waste generated (kg per capita),0.1429,0.0179,59.5,present
+Norway,SUSTAINABILITY,Sustainability,Patents filed (2000-2023) in Smart Grids as a % of enabling tech patents,0.1429,0.0179,,missing
+Norway,SUSTAINABILITY,Sustainability,Renewable energy share of electricity production (%),0.1429,0.0179,52.3,present
+Norway,SUSTAINABILITY,Sustainability,Share of energy startups that are digital,0.1429,0.0179,,missing
+Norway,SUSTAINABILITY,Sustainability,VC investments in AI and environmental sustainability by country (USD million),0.1429,0.0179,43.2,present
+Pakistan,SUSTAINABILITY,Sustainability,Average Annual Loss by Climate (USD million),0.1429,0.0179,56.3,present
+Pakistan,SUSTAINABILITY,Sustainability,Data-centre water-stress exposure (0-100),0.1429,0.0179,21.2,present
+Pakistan,SUSTAINABILITY,Sustainability,E-waste generated (kg per capita),0.1429,0.0179,53.6,present
+Pakistan,SUSTAINABILITY,Sustainability,Patents filed (2000-2023) in Smart Grids as a % of enabling tech patents,0.1429,0.0179,,missing
+Pakistan,SUSTAINABILITY,Sustainability,Renewable energy share of electricity production (%),0.1429,0.0179,45.0,present
+Pakistan,SUSTAINABILITY,Sustainability,Share of energy startups that are digital,0.1429,0.0179,,missing
+Pakistan,SUSTAINABILITY,Sustainability,VC investments in AI and environmental sustainability by country (USD million),0.1429,0.0179,40.7,present
+Peru,SUSTAINABILITY,Sustainability,Average Annual Loss by Climate (USD million),0.1429,0.0179,56.7,present
+Peru,SUSTAINABILITY,Sustainability,Data-centre water-stress exposure (0-100),0.1429,0.0179,14.8,present
+Peru,SUSTAINABILITY,Sustainability,E-waste generated (kg per capita),0.1429,0.0179,58.5,present
+Peru,SUSTAINABILITY,Sustainability,Patents filed (2000-2023) in Smart Grids as a % of enabling tech patents,0.1429,0.0179,,missing
+Peru,SUSTAINABILITY,Sustainability,Renewable energy share of electricity production (%),0.1429,0.0179,44.1,present
+Peru,SUSTAINABILITY,Sustainability,Share of energy startups that are digital,0.1429,0.0179,,missing
+Peru,SUSTAINABILITY,Sustainability,VC investments in AI and environmental sustainability by country (USD million),0.1429,0.0179,,missing
+Philippines,SUSTAINABILITY,Sustainability,Average Annual Loss by Climate (USD million),0.1429,0.0179,51.6,present
+Philippines,SUSTAINABILITY,Sustainability,Data-centre water-stress exposure (0-100),0.1429,0.0179,50.8,present
+Philippines,SUSTAINABILITY,Sustainability,E-waste generated (kg per capita),0.1429,0.0179,53.9,present
+Philippines,SUSTAINABILITY,Sustainability,Patents filed (2000-2023) in Smart Grids as a % of enabling tech patents,0.1429,0.0179,,missing
+Philippines,SUSTAINABILITY,Sustainability,Renewable energy share of electricity production (%),0.1429,0.0179,43.6,present
+Philippines,SUSTAINABILITY,Sustainability,Share of energy startups that are digital,0.1429,0.0179,,missing
+Philippines,SUSTAINABILITY,Sustainability,VC investments in AI and environmental sustainability by country (USD million),0.1429,0.0179,,missing
+Poland,SUSTAINABILITY,Sustainability,Average Annual Loss by Climate (USD million),0.1429,0.0179,54.9,present
+Poland,SUSTAINABILITY,Sustainability,Data-centre water-stress exposure (0-100),0.1429,0.0179,60.8,present
+Poland,SUSTAINABILITY,Sustainability,E-waste generated (kg per capita),0.1429,0.0179,54.2,present
+Poland,SUSTAINABILITY,Sustainability,Patents filed (2000-2023) in Smart Grids as a % of enabling tech patents,0.1429,0.0179,,missing
+Poland,SUSTAINABILITY,Sustainability,Renewable energy share of electricity production (%),0.1429,0.0179,45.0,present
+Poland,SUSTAINABILITY,Sustainability,Share of energy startups that are digital,0.1429,0.0179,,missing
+Poland,SUSTAINABILITY,Sustainability,VC investments in AI and environmental sustainability by country (USD million),0.1429,0.0179,40.8,present
+Portugal,SUSTAINABILITY,Sustainability,Average Annual Loss by Climate (USD million),0.1429,0.0179,56.8,present
+Portugal,SUSTAINABILITY,Sustainability,Data-centre water-stress exposure (0-100),0.1429,0.0179,20.1,present
+Portugal,SUSTAINABILITY,Sustainability,E-waste generated (kg per capita),0.1429,0.0179,59.0,present
+Portugal,SUSTAINABILITY,Sustainability,Patents filed (2000-2023) in Smart Grids as a % of enabling tech patents,0.1429,0.0179,,missing
+Portugal,SUSTAINABILITY,Sustainability,Renewable energy share of electricity production (%),0.1429,0.0179,44.2,present
+Portugal,SUSTAINABILITY,Sustainability,Share of energy startups that are digital,0.1429,0.0179,,missing
+Portugal,SUSTAINABILITY,Sustainability,VC investments in AI and environmental sustainability by country (USD million),0.1429,0.0179,72.0,present
+Qatar,SUSTAINABILITY,Sustainability,Average Annual Loss by Climate (USD million),0.1429,0.0179,57.3,present
+Qatar,SUSTAINABILITY,Sustainability,Data-centre water-stress exposure (0-100),0.1429,0.0179,14.8,present
+Qatar,SUSTAINABILITY,Sustainability,E-waste generated (kg per capita),0.1429,0.0179,61.0,present
+Qatar,SUSTAINABILITY,Sustainability,Patents filed (2000-2023) in Smart Grids as a % of enabling tech patents,0.1429,0.0179,,missing
+Qatar,SUSTAINABILITY,Sustainability,Renewable energy share of electricity production (%),0.1429,0.0179,42.0,present
+Qatar,SUSTAINABILITY,Sustainability,Share of energy startups that are digital,0.1429,0.0179,,missing
+Qatar,SUSTAINABILITY,Sustainability,VC investments in AI and environmental sustainability by country (USD million),0.1429,0.0179,40.7,present
+Republic of Korea,SUSTAINABILITY,Sustainability,Average Annual Loss by Climate (USD million),0.1429,0.0179,24.3,present
+Republic of Korea,SUSTAINABILITY,Sustainability,Data-centre water-stress exposure (0-100),0.1429,0.0179,48.1,present
+Republic of Korea,SUSTAINABILITY,Sustainability,E-waste generated (kg per capita),0.1429,0.0179,48.2,present
+Republic of Korea,SUSTAINABILITY,Sustainability,Patents filed (2000-2023) in Smart Grids as a % of enabling tech patents,0.1429,0.0179,,missing
+Republic of Korea,SUSTAINABILITY,Sustainability,Renewable energy share of electricity production (%),0.1429,0.0179,45.1,present
+Republic of Korea,SUSTAINABILITY,Sustainability,Share of energy startups that are digital,0.1429,0.0179,,missing
+Republic of Korea,SUSTAINABILITY,Sustainability,VC investments in AI and environmental sustainability by country (USD million),0.1429,0.0179,40.8,present
+Romania,SUSTAINABILITY,Sustainability,Average Annual Loss by Climate (USD million),0.1429,0.0179,56.6,present
+Romania,SUSTAINABILITY,Sustainability,Data-centre water-stress exposure (0-100),0.1429,0.0179,45.6,present
+Romania,SUSTAINABILITY,Sustainability,E-waste generated (kg per capita),0.1429,0.0179,58.1,present
+Romania,SUSTAINABILITY,Sustainability,Patents filed (2000-2023) in Smart Grids as a % of enabling tech patents,0.1429,0.0179,,missing
+Romania,SUSTAINABILITY,Sustainability,Renewable energy share of electricity production (%),0.1429,0.0179,43.8,present
+Romania,SUSTAINABILITY,Sustainability,Share of energy startups that are digital,0.1429,0.0179,,missing
+Romania,SUSTAINABILITY,Sustainability,VC investments in AI and environmental sustainability by country (USD million),0.1429,0.0179,41.2,present
+Russian Federation,SUSTAINABILITY,Sustainability,Average Annual Loss by Climate (USD million),0.1429,0.0179,54.4,present
+Russian Federation,SUSTAINABILITY,Sustainability,Data-centre water-stress exposure (0-100),0.1429,0.0179,44.9,present
+Russian Federation,SUSTAINABILITY,Sustainability,E-waste generated (kg per capita),0.1429,0.0179,34.5,present
+Russian Federation,SUSTAINABILITY,Sustainability,Patents filed (2000-2023) in Smart Grids as a % of enabling tech patents,0.1429,0.0179,,missing
+Russian Federation,SUSTAINABILITY,Sustainability,Renewable energy share of electricity production (%),0.1429,0.0179,56.6,present
+Russian Federation,SUSTAINABILITY,Sustainability,Share of energy startups that are digital,0.1429,0.0179,,missing
+Russian Federation,SUSTAINABILITY,Sustainability,VC investments in AI and environmental sustainability by country (USD million),0.1429,0.0179,,missing
+Rwanda,SUSTAINABILITY,Sustainability,Average Annual Loss by Climate (USD million),0.1429,0.0179,57.3,present
+Rwanda,SUSTAINABILITY,Sustainability,Data-centre water-stress exposure (0-100),0.1429,0.0179,78.5,present
+Rwanda,SUSTAINABILITY,Sustainability,E-waste generated (kg per capita),0.1429,0.0179,61.4,present
+Rwanda,SUSTAINABILITY,Sustainability,Patents filed (2000-2023) in Smart Grids as a % of enabling tech patents,0.1429,0.0179,,missing
+Rwanda,SUSTAINABILITY,Sustainability,Renewable energy share of electricity production (%),0.1429,0.0179,41.9,present
+Rwanda,SUSTAINABILITY,Sustainability,Share of energy startups that are digital,0.1429,0.0179,,missing
+Rwanda,SUSTAINABILITY,Sustainability,VC investments in AI and environmental sustainability by country (USD million),0.1429,0.0179,40.7,present
+Saudi Arabia,SUSTAINABILITY,Sustainability,Average Annual Loss by Climate (USD million),0.1429,0.0179,57.1,present
+Saudi Arabia,SUSTAINABILITY,Sustainability,Data-centre water-stress exposure (0-100),0.1429,0.0179,14.8,present
+Saudi Arabia,SUSTAINABILITY,Sustainability,E-waste generated (kg per capita),0.1429,0.0179,52.8,present
+Saudi Arabia,SUSTAINABILITY,Sustainability,Patents filed (2000-2023) in Smart Grids as a % of enabling tech patents,0.1429,0.0179,,missing
+Saudi Arabia,SUSTAINABILITY,Sustainability,Renewable energy share of electricity production (%),0.1429,0.0179,42.3,present
+Saudi Arabia,SUSTAINABILITY,Sustainability,Share of energy startups that are digital,0.1429,0.0179,,missing
+Saudi Arabia,SUSTAINABILITY,Sustainability,VC investments in AI and environmental sustainability by country (USD million),0.1429,0.0179,40.7,present
+Serbia,SUSTAINABILITY,Sustainability,Average Annual Loss by Climate (USD million),0.1429,0.0179,56.9,present
+Serbia,SUSTAINABILITY,Sustainability,Data-centre water-stress exposure (0-100),0.1429,0.0179,68.8,present
+Serbia,SUSTAINABILITY,Sustainability,E-waste generated (kg per capita),0.1429,0.0179,60.4,present
+Serbia,SUSTAINABILITY,Sustainability,Patents filed (2000-2023) in Smart Grids as a % of enabling tech patents,0.1429,0.0179,,missing
+Serbia,SUSTAINABILITY,Sustainability,Renewable energy share of electricity production (%),0.1429,0.0179,42.8,present
+Serbia,SUSTAINABILITY,Sustainability,Share of energy startups that are digital,0.1429,0.0179,,missing
+Serbia,SUSTAINABILITY,Sustainability,VC investments in AI and environmental sustainability by country (USD million),0.1429,0.0179,,missing
+Singapore,SUSTAINABILITY,Sustainability,Average Annual Loss by Climate (USD million),0.1429,0.0179,57.2,present
+Singapore,SUSTAINABILITY,Sustainability,Data-centre water-stress exposure (0-100),0.1429,0.0179,78.5,present
+Singapore,SUSTAINABILITY,Sustainability,E-waste generated (kg per capita),0.1429,0.0179,59.9,present
+Singapore,SUSTAINABILITY,Sustainability,Patents filed (2000-2023) in Smart Grids as a % of enabling tech patents,0.1429,0.0179,,missing
+Singapore,SUSTAINABILITY,Sustainability,Renewable energy share of electricity production (%),0.1429,0.0179,42.0,present
+Singapore,SUSTAINABILITY,Sustainability,Share of energy startups that are digital,0.1429,0.0179,,missing
+Singapore,SUSTAINABILITY,Sustainability,VC investments in AI and environmental sustainability by country (USD million),0.1429,0.0179,41.6,present
+Slovakia,SUSTAINABILITY,Sustainability,Average Annual Loss by Climate (USD million),0.1429,0.0179,56.2,present
+Slovakia,SUSTAINABILITY,Sustainability,Data-centre water-stress exposure (0-100),0.1429,0.0179,68.6,present
+Slovakia,SUSTAINABILITY,Sustainability,E-waste generated (kg per capita),0.1429,0.0179,60.4,present
+Slovakia,SUSTAINABILITY,Sustainability,Patents filed (2000-2023) in Smart Grids as a % of enabling tech patents,0.1429,0.0179,,missing
+Slovakia,SUSTAINABILITY,Sustainability,Renewable energy share of electricity production (%),0.1429,0.0179,42.3,present
+Slovakia,SUSTAINABILITY,Sustainability,Share of energy startups that are digital,0.1429,0.0179,,missing
+Slovakia,SUSTAINABILITY,Sustainability,VC investments in AI and environmental sustainability by country (USD million),0.1429,0.0179,40.8,present
+South Africa,SUSTAINABILITY,Sustainability,Average Annual Loss by Climate (USD million),0.1429,0.0179,56.5,present
+South Africa,SUSTAINABILITY,Sustainability,Data-centre water-stress exposure (0-100),0.1429,0.0179,20.1,present
+South Africa,SUSTAINABILITY,Sustainability,E-waste generated (kg per capita),0.1429,0.0179,54.1,present
+South Africa,SUSTAINABILITY,Sustainability,Patents filed (2000-2023) in Smart Grids as a % of enabling tech patents,0.1429,0.0179,,missing
+South Africa,SUSTAINABILITY,Sustainability,Renewable energy share of electricity production (%),0.1429,0.0179,43.0,present
+South Africa,SUSTAINABILITY,Sustainability,Share of energy startups that are digital,0.1429,0.0179,,missing
+South Africa,SUSTAINABILITY,Sustainability,VC investments in AI and environmental sustainability by country (USD million),0.1429,0.0179,50.5,present
+Spain,SUSTAINABILITY,Sustainability,Average Annual Loss by Climate (USD million),0.1429,0.0179,54.4,present
+Spain,SUSTAINABILITY,Sustainability,Data-centre water-stress exposure (0-100),0.1429,0.0179,20.4,present
+Spain,SUSTAINABILITY,Sustainability,E-waste generated (kg per capita),0.1429,0.0179,48.1,present
+Spain,SUSTAINABILITY,Sustainability,Patents filed (2000-2023) in Smart Grids as a % of enabling tech patents,0.1429,0.0179,,missing
+Spain,SUSTAINABILITY,Sustainability,Renewable energy share of electricity production (%),0.1429,0.0179,51.8,present
+Spain,SUSTAINABILITY,Sustainability,Share of energy startups that are digital,0.1429,0.0179,,missing
+Spain,SUSTAINABILITY,Sustainability,VC investments in AI and environmental sustainability by country (USD million),0.1429,0.0179,63.4,present
+Sri Lanka,SUSTAINABILITY,Sustainability,Average Annual Loss by Climate (USD million),0.1429,0.0179,56.5,present
+Sri Lanka,SUSTAINABILITY,Sustainability,Data-centre water-stress exposure (0-100),0.1429,0.0179,,missing
+Sri Lanka,SUSTAINABILITY,Sustainability,E-waste generated (kg per capita),0.1429,0.0179,59.1,present
+Sri Lanka,SUSTAINABILITY,Sustainability,Patents filed (2000-2023) in Smart Grids as a % of enabling tech patents,0.1429,0.0179,,missing
+Sri Lanka,SUSTAINABILITY,Sustainability,Renewable energy share of electricity production (%),0.1429,0.0179,42.4,present
+Sri Lanka,SUSTAINABILITY,Sustainability,Share of energy startups that are digital,0.1429,0.0179,,missing
+Sri Lanka,SUSTAINABILITY,Sustainability,VC investments in AI and environmental sustainability by country (USD million),0.1429,0.0179,,missing
+Sweden,SUSTAINABILITY,Sustainability,Average Annual Loss by Climate (USD million),0.1429,0.0179,56.5,present
+Sweden,SUSTAINABILITY,Sustainability,Data-centre water-stress exposure (0-100),0.1429,0.0179,58.4,present
+Sweden,SUSTAINABILITY,Sustainability,E-waste generated (kg per capita),0.1429,0.0179,58.5,present
+Sweden,SUSTAINABILITY,Sustainability,Patents filed (2000-2023) in Smart Grids as a % of enabling tech patents,0.1429,0.0179,,missing
+Sweden,SUSTAINABILITY,Sustainability,Renewable energy share of electricity production (%),0.1429,0.0179,49.8,present
+Sweden,SUSTAINABILITY,Sustainability,Share of energy startups that are digital,0.1429,0.0179,,missing
+Sweden,SUSTAINABILITY,Sustainability,VC investments in AI and environmental sustainability by country (USD million),0.1429,0.0179,81.8,present
+Switzerland,SUSTAINABILITY,Sustainability,Average Annual Loss by Climate (USD million),0.1429,0.0179,54.2,present
+Switzerland,SUSTAINABILITY,Sustainability,Data-centre water-stress exposure (0-100),0.1429,0.0179,74.1,present
+Switzerland,SUSTAINABILITY,Sustainability,E-waste generated (kg per capita),0.1429,0.0179,58.7,present
+Switzerland,SUSTAINABILITY,Sustainability,Patents filed (2000-2023) in Smart Grids as a % of enabling tech patents,0.1429,0.0179,,missing
+Switzerland,SUSTAINABILITY,Sustainability,Renewable energy share of electricity production (%),0.1429,0.0179,44.9,present
+Switzerland,SUSTAINABILITY,Sustainability,Share of energy startups that are digital,0.1429,0.0179,,missing
+Switzerland,SUSTAINABILITY,Sustainability,VC investments in AI and environmental sustainability by country (USD million),0.1429,0.0179,48.2,present
+Thailand,SUSTAINABILITY,Sustainability,Average Annual Loss by Climate (USD million),0.1429,0.0179,56.2,present
+Thailand,SUSTAINABILITY,Sustainability,Data-centre water-stress exposure (0-100),0.1429,0.0179,33.0,present
+Thailand,SUSTAINABILITY,Sustainability,E-waste generated (kg per capita),0.1429,0.0179,50.8,present
+Thailand,SUSTAINABILITY,Sustainability,Patents filed (2000-2023) in Smart Grids as a % of enabling tech patents,0.1429,0.0179,,missing
+Thailand,SUSTAINABILITY,Sustainability,Renewable energy share of electricity production (%),0.1429,0.0179,44.8,present
+Thailand,SUSTAINABILITY,Sustainability,Share of energy startups that are digital,0.1429,0.0179,,missing
+Thailand,SUSTAINABILITY,Sustainability,VC investments in AI and environmental sustainability by country (USD million),0.1429,0.0179,40.7,present
+Türkiye,SUSTAINABILITY,Sustainability,Average Annual Loss by Climate (USD million),0.1429,0.0179,56.4,present
+Türkiye,SUSTAINABILITY,Sustainability,Data-centre water-stress exposure (0-100),0.1429,0.0179,25.8,present
+Türkiye,SUSTAINABILITY,Sustainability,E-waste generated (kg per capita),0.1429,0.0179,46.1,present
+Türkiye,SUSTAINABILITY,Sustainability,Patents filed (2000-2023) in Smart Grids as a % of enabling tech patents,0.1429,0.0179,,missing
+Türkiye,SUSTAINABILITY,Sustainability,Renewable energy share of electricity production (%),0.1429,0.0179,51.5,present
+Türkiye,SUSTAINABILITY,Sustainability,Share of energy startups that are digital,0.1429,0.0179,,missing
+Türkiye,SUSTAINABILITY,Sustainability,VC investments in AI and environmental sustainability by country (USD million),0.1429,0.0179,,missing
+Ukraine,SUSTAINABILITY,Sustainability,Average Annual Loss by Climate (USD million),0.1429,0.0179,56.8,present
+Ukraine,SUSTAINABILITY,Sustainability,Data-centre water-stress exposure (0-100),0.1429,0.0179,71.4,present
+Ukraine,SUSTAINABILITY,Sustainability,E-waste generated (kg per capita),0.1429,0.0179,56.1,present
+Ukraine,SUSTAINABILITY,Sustainability,Patents filed (2000-2023) in Smart Grids as a % of enabling tech patents,0.1429,0.0179,,missing
+Ukraine,SUSTAINABILITY,Sustainability,Renewable energy share of electricity production (%),0.1429,0.0179,43.1,present
+Ukraine,SUSTAINABILITY,Sustainability,Share of energy startups that are digital,0.1429,0.0179,,missing
+Ukraine,SUSTAINABILITY,Sustainability,VC investments in AI and environmental sustainability by country (USD million),0.1429,0.0179,41.4,present
+United Arab Emirates,SUSTAINABILITY,Sustainability,Average Annual Loss by Climate (USD million),0.1429,0.0179,56.6,present
+United Arab Emirates,SUSTAINABILITY,Sustainability,Data-centre water-stress exposure (0-100),0.1429,0.0179,14.8,present
+United Arab Emirates,SUSTAINABILITY,Sustainability,E-waste generated (kg per capita),0.1429,0.0179,59.1,present
+United Arab Emirates,SUSTAINABILITY,Sustainability,Patents filed (2000-2023) in Smart Grids as a % of enabling tech patents,0.1429,0.0179,,missing
+United Arab Emirates,SUSTAINABILITY,Sustainability,Renewable energy share of electricity production (%),0.1429,0.0179,42.8,present
+United Arab Emirates,SUSTAINABILITY,Sustainability,Share of energy startups that are digital,0.1429,0.0179,,missing
+United Arab Emirates,SUSTAINABILITY,Sustainability,VC investments in AI and environmental sustainability by country (USD million),0.1429,0.0179,42.3,present
+United Kingdom,SUSTAINABILITY,Sustainability,Average Annual Loss by Climate (USD million),0.1429,0.0179,50.7,present
+United Kingdom,SUSTAINABILITY,Sustainability,Data-centre water-stress exposure (0-100),0.1429,0.0179,46.7,present
+United Kingdom,SUSTAINABILITY,Sustainability,E-waste generated (kg per capita),0.1429,0.0179,37.9,present
+United Kingdom,SUSTAINABILITY,Sustainability,Patents filed (2000-2023) in Smart Grids as a % of enabling tech patents,0.1429,0.0179,,missing
+United Kingdom,SUSTAINABILITY,Sustainability,Renewable energy share of electricity production (%),0.1429,0.0179,51.2,present
+United Kingdom,SUSTAINABILITY,Sustainability,Share of energy startups that are digital,0.1429,0.0179,,missing
+United Kingdom,SUSTAINABILITY,Sustainability,VC investments in AI and environmental sustainability by country (USD million),0.1429,0.0179,90.3,present
+United States of America,SUSTAINABILITY,Sustainability,Average Annual Loss by Climate (USD million),0.1429,0.0179,0.6,present
+United States of America,SUSTAINABILITY,Sustainability,Data-centre water-stress exposure (0-100),0.1429,0.0179,51.2,present
+United States of America,SUSTAINABILITY,Sustainability,E-waste generated (kg per capita),0.1429,0.0179,2.4,present
+United States of America,SUSTAINABILITY,Sustainability,Patents filed (2000-2023) in Smart Grids as a % of enabling tech patents,0.1429,0.0179,,missing
+United States of America,SUSTAINABILITY,Sustainability,Renewable energy share of electricity production (%),0.1429,0.0179,91.4,present
+United States of America,SUSTAINABILITY,Sustainability,Share of energy startups that are digital,0.1429,0.0179,,missing
+United States of America,SUSTAINABILITY,Sustainability,VC investments in AI and environmental sustainability by country (USD million),0.1429,0.0179,99.8,present
+Uzbekistan,SUSTAINABILITY,Sustainability,Average Annual Loss by Climate (USD million),0.1429,0.0179,57.1,present
+Uzbekistan,SUSTAINABILITY,Sustainability,Data-centre water-stress exposure (0-100),0.1429,0.0179,41.5,present
+Uzbekistan,SUSTAINABILITY,Sustainability,E-waste generated (kg per capita),0.1429,0.0179,59.8,present
+Uzbekistan,SUSTAINABILITY,Sustainability,Patents filed (2000-2023) in Smart Grids as a % of enabling tech patents,0.1429,0.0179,,missing
+Uzbekistan,SUSTAINABILITY,Sustainability,Renewable energy share of electricity production (%),0.1429,0.0179,42.4,present
+Uzbekistan,SUSTAINABILITY,Sustainability,Share of energy startups that are digital,0.1429,0.0179,,missing
+Uzbekistan,SUSTAINABILITY,Sustainability,VC investments in AI and environmental sustainability by country (USD million),0.1429,0.0179,,missing
+Viet Nam,SUSTAINABILITY,Sustainability,Average Annual Loss by Climate (USD million),0.1429,0.0179,56.4,present
+Viet Nam,SUSTAINABILITY,Sustainability,Data-centre water-stress exposure (0-100),0.1429,0.0179,58.6,present
+Viet Nam,SUSTAINABILITY,Sustainability,E-waste generated (kg per capita),0.1429,0.0179,54.2,present
+Viet Nam,SUSTAINABILITY,Sustainability,Patents filed (2000-2023) in Smart Grids as a % of enabling tech patents,0.1429,0.0179,,missing
+Viet Nam,SUSTAINABILITY,Sustainability,Renewable energy share of electricity production (%),0.1429,0.0179,50.2,present
+Viet Nam,SUSTAINABILITY,Sustainability,Share of energy startups that are digital,0.1429,0.0179,,missing
+Viet Nam,SUSTAINABILITY,Sustainability,VC investments in AI and environmental sustainability by country (USD million),0.1429,0.0179,,missing

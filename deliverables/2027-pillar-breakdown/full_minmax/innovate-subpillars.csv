@@ -1,0 +1,72 @@
+Country,INNOVATE,pillar_weight_in_chips,sub_pillars_present,Investments and Startups,Investments and Startups_weight,Investments and Startups_status,Other Emerging Technology,Other Emerging Technology_weight,Other Emerging Technology_status,AI,AI_weight,AI_status,INNOVATE_rank,chips,chips_rank
+United States of America,90.1619,0.25,3,100.0,0.3333,present,70.4857,0.3333,present,100.0,0.3333,present,1,0.6423,1
+China,43.0964,0.25,3,16.8333,0.3333,present,60.0143,0.3333,present,52.4417,0.3333,present,2,0.601,2
+United Kingdom,22.1381,0.25,3,25.6,0.3333,present,24.4143,0.3333,present,16.4,0.3333,present,3,0.3462,4
+India,17.7,0.25,3,17.0333,0.3333,present,20.4,0.3333,present,15.6667,0.3333,present,4,0.3937,3
+Germany,13.3389,0.25,3,13.6333,0.3333,present,14.7333,0.3333,present,11.65,0.3333,present,5,0.3133,6
+France,7.8794,0.25,3,3.7,0.3333,present,10.9714,0.3333,present,8.9667,0.3333,present,6,0.305,8
+Canada,7.7671,0.25,3,6.1333,0.3333,present,5.8429,0.3333,present,11.325,0.3333,present,7,0.2766,12
+Japan,7.127,0.25,3,1.4333,0.3333,present,12.0143,0.3333,present,7.9333,0.3333,present,8,0.2594,22
+Republic of Korea,6.2992,0.25,3,1.3333,0.3333,present,7.3143,0.3333,present,10.25,0.3333,present,9,0.2866,9
+Singapore,6.123,0.25,3,2.3333,0.3333,present,1.3857,0.3333,present,14.65,0.3333,present,10,0.3283,5
+Brazil,5.5905,0.25,3,1.8333,0.3333,present,10.8714,0.3333,present,4.0667,0.3333,present,11,0.306,7
+Australia,5.3429,0.25,3,3.8,0.3333,present,5.5286,0.3333,present,6.7,0.3333,present,12,0.2405,44
+Israel,5.1762,0.25,3,1.1333,0.3333,present,2.3286,0.3333,present,12.0667,0.3333,present,13,0.2478,36
+Hungary,4.5556,0.25,3,0.2,0.3333,present,10.9667,0.3333,present,2.5,0.3333,present,14,0.28,10
+Italy,4.4556,0.25,3,1.8333,0.3333,present,7.3,0.3333,present,4.2333,0.3333,present,15,0.2493,34
+Netherlands,4.3171,0.25,3,2.2333,0.3333,present,4.2429,0.3333,present,6.475,0.3333,present,16,0.269,14
+Switzerland,4.1865,0.25,3,1.8333,0.3333,present,2.6429,0.3333,present,8.0833,0.3333,present,17,0.2527,31
+Russian Federation,3.9825,0.25,3,0.7333,0.3333,present,7.1143,0.3333,present,4.1,0.3333,present,18,0.2562,27
+Spain,3.898,0.25,3,1.8333,0.3333,present,4.4857,0.3333,present,5.375,0.3333,present,19,0.2611,21
+Viet Nam,3.8861,0.25,3,0.4,0.3333,present,9.7333,0.3333,present,1.525,0.3333,present,20,0.2789,11
+Indonesia,3.7548,0.25,3,1.0,0.3333,present,8.0143,0.3333,present,2.25,0.3333,present,21,0.263,17
+Pakistan,3.7214,0.25,3,0.5,0.3333,present,9.4143,0.3333,present,1.25,0.3333,present,22,0.2321,54
+Sweden,3.5079,0.25,3,1.0667,0.3333,present,2.4571,0.3333,present,7.0,0.3333,present,23,0.2592,23
+United Arab Emirates,3.246,0.25,3,1.6,0.3333,present,3.0714,0.3333,present,5.0667,0.3333,present,24,0.2682,16
+Saudi Arabia,3.2365,0.25,3,0.7667,0.3333,present,1.4429,0.3333,present,7.5,0.3333,present,25,0.2307,56
+Norway,3.121,0.25,3,0.5,0.3333,present,5.1714,0.3333,present,3.6917,0.3333,present,26,0.2431,41
+Belgium,3.0579,0.25,3,0.8,0.3333,present,4.7571,0.3333,present,3.6167,0.3333,present,27,0.2161,63
+Ukraine,3.0389,0.25,3,0.2333,0.3333,present,7.8833,0.3333,present,1.0,0.3333,present,28,0.2507,33
+Nigeria,2.9571,0.25,3,0.7,0.3333,present,7.1714,0.3333,present,1.0,0.3333,present,29,0.2373,48
+Finland,2.9218,0.25,3,0.5667,0.3333,present,2.6571,0.3333,present,5.5417,0.3333,present,30,0.2516,32
+Türkiye,2.8226,0.25,3,0.7667,0.3333,present,5.3429,0.3333,present,2.3583,0.3333,present,31,0.2576,24
+Philippines,2.6524,0.25,3,0.4,0.3333,present,6.0571,0.3333,present,1.5,0.3333,present,32,0.2612,20
+Greece,2.5492,0.25,3,0.3333,0.3333,present,0.8143,0.3333,present,6.5,0.3333,present,33,0.2223,59
+Mexico,2.4929,0.25,3,0.7667,0.3333,present,5.4286,0.3333,present,1.2833,0.3333,present,34,0.2404,45
+Thailand,2.4611,0.25,3,0.3333,0.3333,present,4.8,0.3333,present,2.25,0.3333,present,35,0.2442,39
+Poland,2.1556,0.25,3,0.6333,0.3333,present,3.5,0.3333,present,2.3333,0.3333,present,36,0.2689,15
+Ireland,2.1214,0.25,3,0.7667,0.3333,present,1.0143,0.3333,present,4.5833,0.3333,present,37,0.257,26
+New Zealand,2.104,0.25,3,0.7,0.3333,present,2.9286,0.3333,present,2.6833,0.3333,present,38,0.2414,43
+South Africa,2.0651,0.25,3,1.2333,0.3333,present,3.4286,0.3333,present,1.5333,0.3333,present,39,0.2024,64
+Malaysia,1.979,0.25,3,0.5667,0.3333,present,2.8286,0.3333,present,2.5417,0.3333,present,40,0.2703,13
+Austria,1.9694,0.25,3,0.5,0.3333,present,1.8333,0.3333,present,3.575,0.3333,present,41,0.2553,29
+Denmark,1.96,0.25,3,0.7,0.3333,present,1.38,0.3333,present,3.8,0.3333,present,42,0.2613,19
+Argentina,1.8944,0.25,3,0.3333,0.3333,present,4.1,0.3333,present,1.25,0.3333,present,43,0.2373,48
+Egypt,1.8222,0.25,3,0.2667,0.3333,present,3.45,0.3333,present,1.75,0.3333,present,44,0.1987,66
+Romania,1.7873,0.25,3,0.3333,0.3333,present,4.0286,0.3333,present,1.0,0.3333,present,45,0.263,17
+Qatar,1.7675,0.25,3,0.0667,0.3333,present,2.9857,0.3333,present,2.25,0.3333,present,46,0.2193,60
+Czechia,1.7389,0.25,3,0.3,0.3333,present,1.8667,0.3333,present,3.05,0.3333,present,47,0.2373,48
+Bangladesh,1.5817,0.25,3,0.2667,0.3333,present,3.7286,0.3333,present,0.75,0.3333,present,48,0.2311,55
+Ethiopia,1.54,0.25,3,0.0,0.3333,present,4.62,0.3333,present,0.0,0.3333,present,49,0.1785,68
+Portugal,1.5056,0.25,3,0.4667,0.3333,present,1.3667,0.3333,present,2.6833,0.3333,present,50,0.2422,42
+Kenya,1.4159,0.25,3,0.2333,0.3333,present,2.0143,0.3333,present,2.0,0.3333,present,51,0.2352,51
+Morocco,1.3579,0.25,3,0.0667,0.3333,present,2.7571,0.3333,present,1.25,0.3333,present,52,0.1843,67
+Colombia,1.3222,0.25,3,0.3667,0.3333,present,2.1,0.3333,present,1.5,0.3333,present,53,0.2456,38
+Croatia,1.31,0.25,3,0.5,0.3333,present,0.68,0.3333,present,2.75,0.3333,present,54,0.2331,52
+Slovakia,1.2833,0.25,3,0.1,0.3333,present,1.5,0.3333,present,2.25,0.3333,present,55,0.2242,58
+Bulgaria,1.2311,0.25,3,0.1333,0.3333,present,2.56,0.3333,present,1.0,0.3333,present,56,0.2574,25
+Iraq,1.1917,0.25,3,0.0,0.3333,present,1.825,0.3333,present,1.75,0.3333,present,57,0.1464,70
+Chile,1.17,0.25,3,0.3,0.3333,present,1.46,0.3333,present,1.75,0.3333,present,58,0.2548,30
+Ghana,1.1333,0.25,3,0.1,0.3333,present,1.55,0.3333,present,1.75,0.3333,present,59,0.2183,61
+Uzbekistan,1.03,0.25,3,0.0,0.3333,present,2.84,0.3333,present,0.25,0.3333,present,60,0.2468,37
+Sri Lanka,1.0289,0.25,3,0.1667,0.3333,present,1.42,0.3333,present,1.5,0.3333,present,61,0.1512,69
+Peru,0.9651,0.25,3,0.1667,0.3333,present,2.2286,0.3333,present,0.5,0.3333,present,62,0.2401,46
+Ecuador,0.7911,0.25,3,0.0333,0.3333,present,2.34,0.3333,present,0.0,0.3333,present,63,0.2442,39
+Serbia,0.7071,0.25,3,0.1,0.3333,present,0.7714,0.3333,present,1.25,0.3333,present,64,0.2483,35
+Algeria,0.6762,0.25,3,0.0,0.3333,present,1.5286,0.3333,present,0.5,0.3333,present,65,0.1348,71
+Rwanda,0.56,0.25,3,0.0,0.3333,present,1.18,0.3333,present,0.5,0.3333,present,66,0.2173,62
+Kazakhstan,0.5222,0.25,3,0.0667,0.3333,present,1.5,0.3333,present,0.0,0.3333,present,67,0.2397,47
+Dominican Republic,0.4833,0.25,3,0.0,0.3333,present,0.45,0.3333,present,1.0,0.3333,present,68,0.2328,53
+Costa Rica,0.4711,0.25,3,0.0333,0.3333,present,0.38,0.3333,present,1.0,0.3333,present,69,0.2561,28
+Kuwait,0.4467,0.25,3,0.1,0.3333,present,0.74,0.3333,present,0.5,0.3333,present,70,0.1989,65
+Guatemala,0.28,0.25,3,0.0,0.3333,present,0.84,0.3333,present,0.0,0.3333,present,71,0.2282,57
