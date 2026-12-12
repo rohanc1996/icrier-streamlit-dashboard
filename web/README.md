@@ -167,7 +167,7 @@ npm run verify     # node scripts/verify.mjs
 ```
 
 `scripts/verify.mjs` serves `dist/` itself on a free port, drives Playwright's
-WebKit engine headless at 1400×1000, 1366×768, 390×844 and 320×800, and asserts:
+WebKit engine headless, and asserts:
 
 - `/` renders exactly 6 panes with one visible; next/prev, ←/→, Home/End and
   `?pane=` change it; the live region and counter follow.
@@ -185,11 +185,10 @@ WebKit engine headless at 1400×1000, 1366×768, 390×844 and 320×800, and asse
 - Downloads resolve to non-empty CSVs.
 - `/rankings` defaults to z-score; the movement column is labelled against the
   other method.
-- axe-core on eighteen page states; no horizontal overflow at 390px or at
-  1366×768.
+- axe-core on eighteen page states.
 
-Screenshots and `report.json` land in `.verify/` (gitignored). Violations are
-printed for triage and do not fail the run; behaviour checks do.
+`report.json` lands in `.verify/` (gitignored). Violations are printed for
+triage and do not fail the run; behaviour checks do.
 
 Playwright is pinned to **1.61.1**: on macOS 14, 1.65.x installs WebKit build
 2251 but sends `Page.overrideSetting: PushAPIEnabled`, which that build rejects,

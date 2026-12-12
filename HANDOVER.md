@@ -15,7 +15,7 @@ cd web
 npm install
 npm run dev        # http://localhost:4321
 npm run build      # static output in web/dist
-npm run verify     # headless WebKit checks + axe + screenshots
+npm run verify     # headless WebKit checks + axe
 ```
 
 `predev` and `prebuild` run `scripts/sync-data.mjs`, which copies
@@ -151,7 +151,7 @@ Chrome) headless at 1400×1000, 1366×768, 390×844 and 320×800. It checks:
 - axe-core on 18 page states;
 - no horizontal overflow on mobile or at 1366×768.
 
-Screenshots and `report.json` land in `web/.verify/` (gitignored).
+`report.json` lands in `web/.verify/` (gitignored).
 
 ## Open questions
 

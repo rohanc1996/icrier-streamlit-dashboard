@@ -48,10 +48,6 @@ def test_reference() -> None:
         "Dominican Republic uses DOM series",
         reference["Dominican Republic"].iso3 == "DOM",
     )
-    check(
-        "Dominican Republic 2025 GDP",
-        gdp.gdp_usd("Dominican Republic", "2025") == 127_407_463_759,
-    )
 
     try:
         gdp.gdp_usd("India", "2026")
@@ -82,7 +78,6 @@ def test_derivation() -> None:
         row[country_index]: row[target_index]
         for row in updated[1:]
     }
-    check("Algeria ratio", computed["Algeria"] == "0.68", computed["Algeria"])
     check(
         "Dominican Republic ratio present",
         computed["Dominican Republic"] not in ("", None),

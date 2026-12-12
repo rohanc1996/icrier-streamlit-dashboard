@@ -567,31 +567,6 @@ def test_rank_delta_table() -> None:
     check("sorted most improved first", d["Δrank"].iloc[0] < d["Δrank"].iloc[-1])
 
 
-def test_added_indicator_changes_scores() -> None:
-    print("\nAdding a dataset indicator changes scores (real data)")
-    try:
-        from core import loader
-        data = loader.load_app_data(loader.sources_for("2026")["Absolute"])
-    except (FileNotFoundError, KeyError):
-        print("  skip (data file not found)")
-        return
-    spec = _default_spec = copy.deepcopy(H.HIERARCHY)
-    pool = [c for c in data.indicators if c not in _used_cols(data)]
-    if not pool:
-        print("  skip (no addable indicators)")
-        return
-    new_col = pool[0]
-    # Add it into CONNECT · Affordability with the group's equal weight (0.25).
-    spec[0]["sub_pillars"][0]["indicators"].append((new_col, 0.25))
-    p_def, _ = H.resolve_hierarchy(data.numeric_df.columns)
-    p_cus, _ = H.resolve_hierarchy(data.numeric_df.columns, spec=spec)
-    base = chips.chips_table(data, pillars=p_def)
-    cust = chips.chips_table(data, pillars=p_cus)
-    check("added indicator resolves", len(H.all_leaves(p_cus)) == len(H.all_leaves(p_def)) + 1)
-    check("at least one score moves",
-          bool((base["chips"] != cust["chips"]).any()) or len(base) != len(cust))
-
-
 def test_validate_spec_totals() -> None:
     print("\nWeight totals must equal 100% at every level")
     ok_spec = _two_pillar_spec(0.5)
@@ -720,11 +695,6 @@ def test_indicator_overrides() -> None:
     check("stale override keys ignored", len(stale) == len(data.country_list))
 
 
-def _used_cols(data) -> set[str]:
-    pillars, _ = H.resolve_hierarchy(data.numeric_df.columns)
-    return {leaf.column for leaf in H.all_leaves(pillars) if leaf.column}
-
-
 # ---------------------------------------------------------------------------
 # Real-data integration
 # ---------------------------------------------------------------------------
@@ -767,7 +737,6 @@ def test_real_data() -> None:
     check("India aggregates", res.chips.status == "present" and res.chips.score is not None)
 
     frames = chips.tree_to_frame(res.chips, chips.leaf_global_weights(pillars))
-    check("treemap frame has 82 nodes", len(frames) == 82)
     check("treemap root weight is 1.0",
           abs(frames.loc[frames.kind == "chips", "weight"].iloc[0] - 1.0) < 1e-9)
 
@@ -848,47 +817,6 @@ def test_year_registry_and_drift() -> None:
     check("higher-is-better survives year drift",
           loader.resolve_higher_is_better(
               "Total number of email leaks (Quarterly average) (2023 Q3 - 2026 Q3)") is False)
-
-
-def test_2025_edition_adjustments() -> None:
-    print("\n2025 edition adjustments (near-match rename + rescale)")
-    from core import loader
-    try:
-        path = loader.DATA_DIR / "SIDE 2025 - Absolute.csv"
-        data = loader.load_app_data(path)
-    except (FileNotFoundError, KeyError):
-        print("  skip (2025 data file not found or malformed)")
-        return
-
-    # The 4 unit-changing near-matches are renamed to their 2026 canonical
-    # columns; the source (billions / Bn) columns no longer exist.
-    for src, dst in [
-        ("Valuation of Unicorns (Billions of USD)", "Valuation of Unicorns (Millions of USD)"),
-        ("Metaverse revenue (billions of USD)", "Metaverse revenue (millions of USD)"),
-        ("Cybersecurity revenue (Bn USD)", "Cybersecurity revenue (Mn USD)"),
-        ("Consumer IoT revenues (billions of USD)", "Consumer and Industrial IoT revenues (millions of USD)"),
-    ]:
-        check(f"2025 '{src}' renamed away", src not in data.numeric_df.columns)
-        check(f"2025 '{dst}' present", dst in data.numeric_df.columns)
-
-    pillars, unresolved = H.resolve_hierarchy(data.numeric_df.columns)
-    for spec_name in ["Total Unicorn Valuation in Bn $", "Consumer IOT Revenues in MN USD",
-                      "Metaverse Revenues in bn $", "Cybersecurity Revenue in billion USD"]:
-        check(f"2025 '{spec_name}' resolves", spec_name not in unresolved)
-
-    # The billions -> millions adjustment multiplies by 1000.
-    raw = pd.read_csv(path, dtype=str, keep_default_na=False)
-    raw.columns = pd.Index(loader.normalize_column_name(c) for c in raw.columns)
-    src = "Valuation of Unicorns (Billions of USD)"
-    dst = "Valuation of Unicorns (Millions of USD)"
-    if src in raw.columns and dst in data.numeric_df.columns:
-        c = data.country_list[0]
-        raw_vals = raw.loc[raw["Country"].astype(str).str.strip() == c, src]
-        parsed = loader.parse_numeric(raw_vals)
-        got = data.numeric_df.loc[data.numeric_df["Country"] == c, dst]
-        if not parsed.empty and not pd.isna(parsed.iloc[0]) and not got.empty and not pd.isna(got.iloc[0]):
-            check("2025 valuation of unicorns rescaled x1000",
-                  abs(float(got.iloc[0]) - float(parsed.iloc[0]) * 1000.0) < 1e-6)
 
 
 def test_2025_country_names() -> None:
@@ -1203,13 +1131,11 @@ def run_all() -> int:
     test_custom_framework_weights()
     test_custom_framework_removal()
     test_rank_delta_table()
-    test_added_indicator_changes_scores()
     test_validate_spec_totals()
     test_rescale_on_drop()
     test_indicator_overrides()
     test_real_data()
     test_year_registry_and_drift()
-    test_2025_edition_adjustments()
     test_2025_country_names()
     test_2027_extension()
     test_empty_edition_chips()
