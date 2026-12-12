@@ -4,7 +4,7 @@ from __future__ import annotations
 import streamlit as st
 
 from components import charts, country_names, ui
-from core import rankings, scaling
+from core import chips, chips_hierarchy as H, rankings, scaling
 from core.themes import HIGHLIGHT_COUNTRIES
 
 DEFAULT_INDICATOR = "Median Mobile Download Speeds (Mbps)"
@@ -33,6 +33,49 @@ COMPARISON_INDICATORS = [
     "Number of Start-ups",
     "Total AI Private Investment in Millions",
 ]
+
+
+def _map_options(data, pillars) -> list[tuple]:
+    """Selectable map levels, ordered broadest first.
+
+    Identifiers are tuples so they can never collide with a dataset column
+    name; ``format_func`` turns them into the labels the reader sees.
+    """
+    options: list[tuple] = [("chips",)]
+    options.extend(("pillar", p.name) for p in pillars)
+    options.extend(("sub", key) for key in H.sub_pillar_keys(pillars))
+    options.extend(("indicator", column) for column in data.indicators)
+    return options
+
+
+def _map_option_label(data, option: tuple) -> str:
+    kind = option[0]
+    if kind == "chips":
+        return "CHIPS composite"
+    if kind == "pillar":
+        return f"Pillar · {option[1]}"
+    if kind == "sub":
+        return f"Sub-pillar · {option[1]}"
+    column = option[1]
+    return (f"Indicator · {data.friendly_names.get(column, column)}"
+            f"  ·  {data.categories.get(column, 'Other')}")
+
+
+def _map_option_value(option: tuple) -> str:
+    """Column holding the selected level's value in the map frame."""
+    return "chips" if option[0] == "chips" else option[1]
+
+
+def _map_option_title(data, option: tuple) -> str:
+    """Colourbar / hover label for the selected level."""
+    kind = option[0]
+    if kind == "chips":
+        return "CHIPS composite"
+    if kind == "pillar":
+        return f"{option[1]} pillar"
+    if kind == "sub":
+        return f"{option[1]} sub-pillar"
+    return data.friendly_names.get(option[1], option[1])
 
 
 def _clicked_country(selection):
@@ -84,8 +127,8 @@ def render(data, method=scaling.METHOD_Z, data_file: str | None = None,
     )
     ui.explainer(
         "🧭",
-        "**🗺️ World map** — colour one indicator at a time; click a country to "
-        "jump straight to its rankings.",
+        "**🗺️ World map** — colour the map by an indicator, sub-pillar, pillar "
+        "or CHIPS; click a country to jump straight to its rankings.",
         detail=(
             "**📋 Country rankings** — pick a country (India by default) for headline "
             "metrics and its position on every indicator. **🕸️ Compare countries** — "
@@ -117,19 +160,46 @@ def render(data, method=scaling.METHOD_Z, data_file: str | None = None,
     )
 
     if section == SECTIONS[0]:
-        indicator = ui.indicator_selectbox(
-            data, "Colour the map by", key="ce_indicator", default=DEFAULT_INDICATOR
+        pillars, _ = H.resolve_hierarchy(data.numeric_df.columns)
+        scores = chips.chips_table(
+            data, pillars=pillars, method=method, include_subpillars=True
         )
-        if indicator is None:
-            return
-        map_fig = charts.choropleth(
-            data, indicator, st.session_state.get("selected_country")
+        # Keep the raw indicator columns and add the CHIPS levels alongside.
+        frame = data.numeric_df.merge(scores, on="Country", how="left")
+
+        options = _map_options(data, pillars)
+        default = ("indicator", DEFAULT_INDICATOR)
+        if default not in options:
+            default = next((o for o in options if o[0] == "indicator"), options[0])
+        choice = st.selectbox(
+            "Colour the map by",
+            options,
+            index=options.index(default),
+            format_func=lambda option: _map_option_label(data, option),
+            key="ce_map_level",
+        )
+
+        is_indicator = choice[0] == "indicator"
+        map_fig = charts.score_choropleth(
+            frame,
+            _map_option_value(choice),
+            _map_option_title(data, choice),
+            st.session_state.get("selected_country"),
+            value_format=".3g" if is_indicator else ".3f",
         )
         # A callable on_select runs before the script body, so the click can
         # update the section radio and the rankings selectbox (see above).
         st.plotly_chart(
             map_fig, key="world_map", on_select=_on_map_select, selection_mode="points"
         )
+        if is_indicator:
+            st.caption("Indicators show their raw dataset values, so the scale "
+                       "differs from one indicator to the next.")
+        else:
+            st.caption("Pillar, sub-pillar and CHIPS scores are on the 0–1 scale "
+                       "(higher is better) and use the sidebar scaling method and the "
+                       "CHIPS missing-data rules. A level that was dropped for a "
+                       "country leaves it uncoloured.")
 
     elif section == SECTIONS[1]:
         c1, c2 = st.columns([4, 1], vertical_alignment="center")

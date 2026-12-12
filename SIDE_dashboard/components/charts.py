@@ -55,27 +55,37 @@ RACE_BOX_HEIGHT = 620
 RACE_TICKS = [round(i * 0.1, 2) for i in range(11)]
 
 
-def choropleth(data, indicator: str, selected_country: str | None = None) -> go.Figure:
-    """World map coloured by one indicator. Clicking is handled by the view."""
-    df = data.numeric_df[["Country", indicator]].copy()
-    df = df.dropna(subset=[indicator]).copy()
-    df["iso3"] = df["Country"].map(country_names.COUNTRY_TO_ISO3)
-    df = df.dropna(subset=["iso3"]).copy().reset_index(drop=True)
-    values = df[indicator].astype(float)
+def _world_choropleth(
+    df: pd.DataFrame,
+    value_col: str,
+    label: str,
+    selected_country: str | None = None,
+    hover_template: str = "%{customdata[0]}<br><b>%{z:,.3g}</b><extra></extra>",
+    value_format: str = ".3g",
+) -> go.Figure:
+    """Shared world-map builder for any numeric column on a Country frame.
+
+    Rows with a missing value (or no ISO-3 match) are left uncoloured.  Clicks
+    carry the country name as ``customdata[0]``, which is what the view's
+    ``on_select`` callbacks read.
+    """
+    d = df.dropna(subset=[value_col]).copy()
+    d["iso3"] = d["Country"].map(country_names.COUNTRY_TO_ISO3)
+    d = d.dropna(subset=["iso3"]).drop_duplicates(subset=["iso3"]).reset_index(drop=True)
 
     selectedpoints = []
-    if selected_country and selected_country in df["Country"].tolist():
-        selectedpoints = df.index[df["Country"] == selected_country].tolist()
+    if selected_country and selected_country in d["Country"].tolist():
+        selectedpoints = d.index[d["Country"] == selected_country].tolist()
 
     fig = go.Figure(go.Choropleth(
         geojson=_official_world_geojson(),
         featureidkey="id",
-        locations=df["iso3"],
-        z=values,
-        customdata=df[["Country"]],
+        locations=d["iso3"],
+        z=d[value_col].astype(float),
+        customdata=d[["Country"]],
         colorscale="Blues",
-        colorbar=dict(title=data.friendly_names.get(indicator, indicator), len=0.7, tickformat=".3g"),
-        hovertemplate="%{customdata[0]}<br><b>%{z:,.3g}</b><extra></extra>",
+        colorbar=dict(title=label, len=0.7, tickformat=value_format),
+        hovertemplate=hover_template,
         marker=dict(line=dict(color="white", width=0.4)),
         selectedpoints=selectedpoints,
         selected=dict(marker=dict(opacity=1)),
@@ -87,6 +97,39 @@ def choropleth(data, indicator: str, selected_country: str | None = None) -> go.
     fig.update_layout(height=540, margin=dict(l=0, r=0, t=10, b=0),
                       geo=dict(bgcolor="rgba(0,0,0,0)"))
     return fig
+
+
+def choropleth(data, indicator: str, selected_country: str | None = None) -> go.Figure:
+    """World map coloured by one indicator. Clicking is handled by the view."""
+    df = data.numeric_df[["Country", indicator]].copy()
+    return _world_choropleth(
+        df, indicator, data.friendly_names.get(indicator, indicator),
+        selected_country,
+        hover_template="%{customdata[0]}<br><b>%{z:,.3g}</b><extra></extra>",
+        value_format=".3g",
+    )
+
+
+def score_choropleth(
+    df: pd.DataFrame,
+    value_col: str,
+    label: str,
+    selected_country: str | None = None,
+    value_format: str = ".3f",
+) -> go.Figure:
+    """World map coloured by a 0-1 CHIPS-level score (sub-pillar/pillar/CHIPS).
+
+    ``df`` is any frame with ``Country`` and ``value_col``; missing levels (a
+    dropped sub-pillar, or a country with no CHIPS score) stay uncoloured.
+    """
+    return _world_choropleth(
+        df, value_col, label, selected_country,
+        hover_template=(
+            "<b>%{customdata[0]}</b><br>" + label + " %{z:" + value_format + "}"
+            "<extra></extra>"
+        ),
+        value_format=value_format,
+    )
 
 
 def _coverage_color(row) -> str:
@@ -507,34 +550,11 @@ def _score_cell_text(score: float | None, status: str) -> str:
 
 def chips_choropleth(chips_df: pd.DataFrame, selected_country: str | None = None) -> go.Figure:
     """World map coloured by the CHIPS score. Clicking is handled by the view."""
-    df = chips_df.dropna(subset=["chips"]).copy()
-    df["iso3"] = df["Country"].map(country_names.COUNTRY_TO_ISO3)
-    df = df.dropna(subset=["iso3"]).reset_index(drop=True)
-
-    selectedpoints = []
-    if selected_country and selected_country in df["Country"].tolist():
-        selectedpoints = df.index[df["Country"] == selected_country].tolist()
-
-    fig = go.Figure(go.Choropleth(
-        geojson=_official_world_geojson(),
-        featureidkey="id",
-        locations=df["iso3"],
-        z=df["chips"].astype(float),
-        customdata=df[["Country"]],
-        colorscale="Blues",
-        colorbar=dict(title="CHIPS score", len=0.7, tickformat=".2f"),
-        hovertemplate="%{customdata[0]}<br><b>CHIPS %{z:.2f}</b><extra></extra>",
-        marker=dict(line=dict(color="white", width=0.4)),
-        selectedpoints=selectedpoints,
-        selected=dict(marker=dict(opacity=1)),
-        unselected=dict(marker=dict(opacity=0.55)),
-    ))
-    fig.update_geos(projection_type="equirectangular", showframe=False,
-                    showcountries=False, showcoastlines=True,
-                    coastlinecolor="#cccccc")
-    fig.update_layout(height=540, margin=dict(l=0, r=0, t=10, b=0),
-                      geo=dict(bgcolor="rgba(0,0,0,0)"))
-    return fig
+    return _world_choropleth(
+        chips_df, "chips", "CHIPS score", selected_country,
+        hover_template="%{customdata[0]}<br><b>CHIPS %{z:.2f}</b><extra></extra>",
+        value_format=".2f",
+    )
 
 
 def chips_treemap(rows: pd.DataFrame, combined: bool = False) -> go.Figure:

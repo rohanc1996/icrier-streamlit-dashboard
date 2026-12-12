@@ -390,6 +390,7 @@ def chips_table(
     fill_missing: float | None = None,
     indicator_overrides: dict | None = None,
     method: str = SCORE_METHOD,
+    include_subpillars: bool = False,
 ) -> pd.DataFrame:
     """One row per country: CHIPS score, rank, pillar scores and coverage.
 
@@ -397,6 +398,11 @@ def chips_table(
     keep a NaN score/rank so the page can call them out as data-insufficient.
     ``indicator_overrides`` (see ``score_matrix``) is applied before scoring,
     so it can lift a country's score and rank.
+
+    ``include_subpillars=True`` adds one column per sub-pillar, keyed
+    ``"PILLAR · SUB-PILLAR"`` exactly like ``H.sub_pillar_keys``.  It is off by
+    default so existing callers (leaderboard, blends, framework editor) keep
+    the same columns; the map's level selector opts in.
     """
     if pillars is None:
         pillars, _ = H.resolve_hierarchy(data.numeric_df.columns)
@@ -419,6 +425,9 @@ def chips_table(
         }
         for pr in res.pillars:
             row[pr.name] = pr.score
+            if include_subpillars:
+                for sp in pr.children:
+                    row[f"{pr.name} · {sp.name}"] = sp.score
         rows.append(row)
     df = pd.DataFrame(rows)
     # Coerce score columns to numeric.  When *every* country's score is None
@@ -427,6 +436,8 @@ def chips_table(
     # ``Series.round`` would then call ``round(None)`` and raise.  Numeric
     # coercion turns those into NaN, matching an ordinary missing-data year.
     score_cols = ["chips", *[p.name for p in pillars]]
+    if include_subpillars:
+        score_cols.extend(H.sub_pillar_keys(pillars))
     df[score_cols] = df[score_cols].apply(pd.to_numeric, errors="coerce")
     scored = df["chips"].notna()
     df["rank"] = np.nan

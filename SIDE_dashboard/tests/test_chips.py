@@ -1113,6 +1113,49 @@ def test_ai_investment_label_units() -> None:
           f"label={absolute.friendly_names.get(key)!r}")
 
 
+def test_subpillar_table() -> None:
+    print("\nSub-pillar columns in chips_table (map level selector)")
+    from core import loader
+    try:
+        data = loader.load_app_data(loader.sources_for("2027")["Absolute"])
+    except (FileNotFoundError, KeyError):
+        print("  skip (2027 data file not found)")
+        return
+
+    pillars, _ = H.resolve_hierarchy(data.numeric_df.columns)
+    keys = H.sub_pillar_keys(pillars)
+
+    base = chips.chips_table(data, pillars=pillars)
+    check("default chips_table adds no sub-pillar columns",
+          not any(k in base.columns for k in keys))
+
+    table = chips.chips_table(data, pillars=pillars, include_subpillars=True)
+    check("include_subpillars adds every sub-pillar column",
+          all(k in table.columns for k in keys),
+          f"missing: {[k for k in keys if k not in table.columns]}")
+    check("include_subpillars keeps one row per country",
+          len(table) == len(data.country_list))
+    for key in keys:
+        check(f"{key} column is numeric", pd.api.types.is_float_dtype(table[key]))
+        vals = table[key].dropna()
+        check(f"{key} scores in [0, 1]",
+              bool(((vals >= 0) & (vals <= 1)).all()))
+
+    # Cross-check one country against the aggregation tree so the map shows the
+    # exact same sub-pillar scores the drill-down does.
+    country = data.country_list[0]
+    res = chips.aggregate_country(data, country, pillars=pillars)
+    row = table[table["Country"] == country].iloc[0]
+    tree = {f"{pr.name} · {sp.name}": sp.score
+            for pr in res.pillars for sp in pr.children}
+    for key in keys:
+        a, b = row[key], tree[key]
+        same = (pd.isna(a) and b is None) or (
+            pd.notna(a) and b is not None and abs(float(a) - float(b)) < 1e-12)
+        check(f"{country}: {key} matches aggregation tree", same,
+              f"table={a!r} tree={b!r}")
+
+
 # ---------------------------------------------------------------------------
 # Runner
 # ---------------------------------------------------------------------------
@@ -1135,6 +1178,7 @@ def run_all() -> int:
     test_rescale_on_drop()
     test_indicator_overrides()
     test_real_data()
+    test_subpillar_table()
     test_year_registry_and_drift()
     test_2025_country_names()
     test_2027_extension()
