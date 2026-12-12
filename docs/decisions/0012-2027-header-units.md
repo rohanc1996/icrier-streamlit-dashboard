@@ -65,6 +65,10 @@ not change.
 | `Newly Funded AI Companies` | `Newly Funded AI Companies per 1,000 LLCs` | values are `count ÷ (LLC count ÷ 1,000)` |
 | `Number of Start-ups per limited liability company` | `Number of Start-ups per 1,000 LLCs` | same denominator convention; column is blank in 2027 |
 
+The AI-investment row above is clarified further in ADR 0022: the 2026 Relative
+file keeps the old `Total AI Private Investment in Millions` label but already
+holds percent of GDP, and the dashboard now shows an edition-aware unit label.
+
 ## Newly Funded AI Companies provenance
 
 - **Numerator:** Stanford HAI **2025 Global AI Vibrancy Ranking / Global AI

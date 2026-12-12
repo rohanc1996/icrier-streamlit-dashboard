@@ -1162,6 +1162,29 @@ def test_cross_dataset_pillars() -> None:
                   lc.column is None, f"column={lc.column!r}")
 
 
+def test_ai_investment_label_units() -> None:
+    print("\nAI private investment label carries the right unit per base (ADR 0022)")
+    from core import loader
+    try:
+        paths = loader.sources_for("2027")
+        if set(paths) != {"Relative", "Absolute"}:
+            print("  skip (2027 data files not found)")
+            return
+        rel = loader.load_app_data(paths["Relative"])
+        absolute = loader.load_app_data(paths["Absolute"])
+    except (FileNotFoundError, KeyError):
+        print("  skip (2027 data file not found or malformed)")
+        return
+
+    key = "Total AI Private Investment in Millions"
+    check("Relative label states % of GDP",
+          rel.friendly_names.get(key) == "AI private investment (% of GDP)",
+          f"label={rel.friendly_names.get(key)!r}")
+    check("Absolute label states USD millions",
+          absolute.friendly_names.get(key) == "AI private investment (USD millions)",
+          f"label={absolute.friendly_names.get(key)!r}")
+
+
 # ---------------------------------------------------------------------------
 # Runner
 # ---------------------------------------------------------------------------
@@ -1191,6 +1214,7 @@ def run_all() -> int:
     test_2027_extension()
     test_empty_edition_chips()
     test_cross_dataset_pillars()
+    test_ai_investment_label_units()
     print()
     if FAILURES:
         print(f"{len(FAILURES)} FAILURE(S) of {PASSED + len(FAILURES)} checks: {FAILURES}")

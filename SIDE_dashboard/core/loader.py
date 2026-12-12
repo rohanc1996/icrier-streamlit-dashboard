@@ -545,6 +545,19 @@ def load_app_data(path: Path | str = DATA_FILE) -> AppData:
     ]
 
     friendly_names = {c: resolve_friendly_name(c) for c in numeric_df.columns}
+
+    # The canonical key is shared by both bases but holds different quantities:
+    # the Absolute edition carries USD millions, while the Relative edition
+    # carries a % of GDP (ADR 0022). Give the reader-facing label the correct
+    # unit for the file actually loaded; the key and scores are untouched.
+    _ai_investment = "Total AI Private Investment in Millions"
+    if _ai_investment in friendly_names:
+        friendly_names[_ai_investment] = (
+            "AI private investment (% of GDP)"
+            if _RELATIVE_NAME_RE.match(path.name)
+            else "AI private investment (USD millions)"
+        )
+
     pillar_categories = _indicator_categories(numeric_df.columns)
     categories = {
         c: pillar_categories.get(c, NOT_IN_FRAMEWORK_LABEL) for c in indicators
