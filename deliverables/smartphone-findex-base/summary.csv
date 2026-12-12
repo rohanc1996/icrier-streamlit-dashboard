@@ -1,0 +1,25 @@
+method,comparison,level,n_countries,n_rank_changed,max_abs_rank_change,median_abs_score_change_pts,max_abs_score_change_pts,n_indicator_rounding_changed,n_users_gt_internet
+z,B: shared use + main phone / total vs A,indicator,71,39,6,0.1768,1.1732,62,9
+z,B: shared use + main phone / total vs A,access,71,20,3,0.04,0.3,0,9
+z,B: shared use + main phone / total vs A,connect,71,3,1,0.01,0.075,0,9
+z,B: shared use + main phone / total vs A,chips,71,2,1,0.0,0.02,0,9
+z,C: main phone only / 15+ vs A,indicator,71,14,3,0.0259,0.5462,28,0
+z,C: main phone only / 15+ vs A,access,71,3,1,0.0,0.125,0,0
+z,C: main phone only / 15+ vs A,connect,71,1,1,0.0,0.0312,0,0
+z,C: main phone only / 15+ vs A,chips,71,0,0,0.0,0.01,0,0
+z,D: main phone only / total vs A,indicator,71,35,3,0.1663,1.3651,65,6
+z,D: main phone only / total vs A,access,71,16,3,0.04,0.35,0,6
+z,D: main phone only / total vs A,connect,71,2,1,0.01,0.0875,0,6
+z,D: main phone only / total vs A,chips,71,3,1,0.0,0.03,0,6
+full,B: shared use + main phone / total vs A,indicator,71,41,6,0.0637,2.1166,41,9
+full,B: shared use + main phone / total vs A,access,71,12,3,0.02,0.44,0,9
+full,B: shared use + main phone / total vs A,connect,71,5,1,0.005,0.11,0,9
+full,B: shared use + main phone / total vs A,chips,71,4,1,0.0,0.03,0,9
+full,C: main phone only / 15+ vs A,indicator,71,16,3,0.0,4.5777,15,0
+full,C: main phone only / 15+ vs A,access,71,4,1,0.0,0.9,0,0
+full,C: main phone only / 15+ vs A,connect,71,1,1,0.0,0.225,0,0
+full,C: main phone only / 15+ vs A,chips,71,2,1,0.0,0.05,0,0
+full,D: main phone only / total vs A,indicator,71,35,3,0.0418,3.4545,34,6
+full,D: main phone only / total vs A,access,71,10,3,0.0,0.68,0,6
+full,D: main phone only / total vs A,connect,71,4,1,0.0,0.17,0,6
+full,D: main phone only / total vs A,chips,71,2,1,0.0,0.04,0,6

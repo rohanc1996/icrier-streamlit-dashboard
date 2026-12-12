@@ -1,0 +1,121 @@
+method,comparison,level,position,country,value_baseline,value_variant,score_baseline,score_variant,rank_baseline,rank_variant,dscore_pts,drank
+z,B: shared use + main phone / total vs A,indicator,1,Uzbekistan,19897737.0953,29030035.6748,0.4371,0.4454,39.0000,33.0000,0.8238,-6.0000
+z,B: shared use + main phone / total vs A,indicator,2,Nigeria,75803023.2479,92445780.5342,0.5200,0.5317,12.0000,9.0000,1.1732,-3.0000
+z,B: shared use + main phone / total vs A,indicator,3,Saudi Arabia,24080738.1172,27975529.3941,0.4433,0.4440,33.0000,36.0000,0.0683,3.0000
+z,B: shared use + main phone / total vs A,indicator,4,Philippines,66263212.3895,78266464.0321,0.5058,0.5124,16.0000,14.0000,0.6596,-2.0000
+z,B: shared use + main phone / total vs A,indicator,5,Iraq,25300094.7591,31493335.1158,0.4451,0.4487,32.0000,30.0000,0.3639,-2.0000
+z,B: shared use + main phone / total vs A,indicator,6,United Arab Emirates,11000000.0000,11000000.0000,0.4242,0.4212,43.0000,45.0000,-0.2952,2.0000
+z,B: shared use + main phone / total vs A,indicator,7,Canada,33717776.6608,36244362.8348,0.4575,0.4551,25.0000,27.0000,-0.2337,2.0000
+z,B: shared use + main phone / total vs A,indicator,8,Austria,7331605.7744,7858412.5452,0.4188,0.4170,52.0000,54.0000,-0.1806,2.0000
+z,B: shared use + main phone / total vs A,indicator,9,Switzerland,7319802.7783,7847905.4192,0.4188,0.4170,52.0000,54.0000,-0.1803,2.0000
+z,B: shared use + main phone / total vs A,indicator,10,Australia,23082242.7756,25236446.4058,0.4418,0.4403,35.0000,37.0000,-0.1540,2.0000
+z,B: shared use + main phone / total vs A,access,1,Kenya,,,0.4662,0.4670,29.0000,26.0000,0.0800,-3.0000
+z,B: shared use + main phone / total vs A,access,2,Canada,,,0.4668,0.4664,26.0000,28.0000,-0.0400,2.0000
+z,B: shared use + main phone / total vs A,access,3,Ethiopia,,,0.4666,0.4670,28.0000,26.0000,0.0400,-2.0000
+z,B: shared use + main phone / total vs A,access,4,Poland,,,0.4668,0.4664,26.0000,28.0000,-0.0400,2.0000
+z,B: shared use + main phone / total vs A,access,5,Serbia,,,0.4372,0.4368,60.0000,62.0000,-0.0400,2.0000
+z,B: shared use + main phone / total vs A,access,6,Bulgaria,,,0.4376,0.4374,58.0000,56.0000,-0.0200,-2.0000
+z,B: shared use + main phone / total vs A,access,7,Ghana,,,0.4367,0.4367,64.0000,62.0000,0.0000,-2.0000
+z,B: shared use + main phone / total vs A,access,8,Iraq,,,0.4572,0.4580,36.0000,35.0000,0.0800,-1.0000
+z,B: shared use + main phone / total vs A,access,9,United Arab Emirates,,,0.4452,0.4446,43.0000,44.0000,-0.0600,1.0000
+z,B: shared use + main phone / total vs A,access,10,Czechia,,,0.4418,0.4414,48.0000,49.0000,-0.0400,1.0000
+z,C: main phone only / 15+ vs A,indicator,1,Sri Lanka,5599654.3912,5026737.4685,0.4163,0.4155,57.0000,60.0000,-0.0804,3.0000
+z,C: main phone only / 15+ vs A,indicator,2,Nigeria,75803023.2479,75341350.9583,0.5200,0.5214,12.0000,10.0000,0.1491,-2.0000
+z,C: main phone only / 15+ vs A,indicator,3,Serbia,5194582.4847,5194582.4847,0.4157,0.4158,60.0000,58.0000,0.0029,-2.0000
+z,C: main phone only / 15+ vs A,indicator,4,Russian Federation,109137027.3063,109137027.3063,0.5691,0.5723,7.0000,6.0000,0.3153,-1.0000
+z,C: main phone only / 15+ vs A,indicator,5,Pakistan,109348730.6972,105563216.9146,0.5694,0.5669,6.0000,7.0000,-0.2477,1.0000
+z,C: main phone only / 15+ vs A,indicator,6,Germany,67606935.4465,67606935.4465,0.5078,0.5097,15.0000,14.0000,0.1943,-1.0000
+z,C: main phone only / 15+ vs A,indicator,7,Egypt,68130930.5645,66136193.9183,0.5086,0.5075,14.0000,15.0000,-0.1069,1.0000
+z,C: main phone only / 15+ vs A,indicator,8,Bangladesh,75946417.0404,74087225.2860,0.5202,0.5195,11.0000,12.0000,-0.0622,1.0000
+z,C: main phone only / 15+ vs A,indicator,9,Ethiopia,23711999.3871,22926153.5655,0.4427,0.4421,34.0000,35.0000,-0.0588,1.0000
+z,C: main phone only / 15+ vs A,indicator,10,Australia,23082242.7756,23082242.7756,0.4418,0.4424,35.0000,34.0000,0.0570,-1.0000
+z,C: main phone only / 15+ vs A,access,1,Chile,,,0.4478,0.4480,41.0000,40.0000,0.0200,-1.0000
+z,C: main phone only / 15+ vs A,access,2,Peru,,,0.4582,0.4582,35.0000,34.0000,0.0000,-1.0000
+z,C: main phone only / 15+ vs A,access,3,Sweden,,,0.4422,0.4422,46.0000,47.0000,0.0000,1.0000
+z,C: main phone only / 15+ vs A,access,4,United States of America,,,0.7598,0.7610,3.0000,3.0000,0.1250,0.0000
+z,C: main phone only / 15+ vs A,access,5,Philippines,,,0.5390,0.5382,9.0000,9.0000,-0.0800,0.0000
+z,C: main phone only / 15+ vs A,access,6,India,,,0.7920,0.7914,2.0000,2.0000,-0.0600,0.0000
+z,C: main phone only / 15+ vs A,access,7,Japan,,,0.5428,0.5434,8.0000,8.0000,0.0600,0.0000
+z,C: main phone only / 15+ vs A,access,8,Russian Federation,,,0.5800,0.5806,6.0000,6.0000,0.0600,0.0000
+z,C: main phone only / 15+ vs A,access,9,Brazil,,,0.5948,0.5952,5.0000,5.0000,0.0400,0.0000
+z,C: main phone only / 15+ vs A,access,10,Germany,,,0.5098,0.5102,14.0000,14.0000,0.0400,0.0000
+z,D: main phone only / total vs A,indicator,1,Nigeria,75803023.2479,91676127.9375,0.5200,0.5336,12.0000,9.0000,1.3651,-3.0000
+z,D: main phone only / total vs A,indicator,2,Uzbekistan,19897737.0953,26489191.4920,0.4371,0.4427,39.0000,36.0000,0.5522,-3.0000
+z,D: main phone only / total vs A,indicator,3,Kenya,22431728.7731,27784660.3730,0.4409,0.4445,36.0000,34.0000,0.3599,-2.0000
+z,D: main phone only / total vs A,indicator,4,Algeria,33409330.0174,39372529.7034,0.4570,0.4605,26.0000,24.0000,0.3514,-2.0000
+z,D: main phone only / total vs A,indicator,5,United Arab Emirates,11000000.0000,11000000.0000,0.4242,0.4214,43.0000,45.0000,-0.2776,2.0000
+z,D: main phone only / total vs A,indicator,6,Austria,7331605.7744,7858412.5452,0.4188,0.4171,52.0000,54.0000,-0.1736,2.0000
+z,D: main phone only / total vs A,indicator,7,Switzerland,7319802.7783,7847905.4192,0.4188,0.4171,52.0000,54.0000,-0.1733,2.0000
+z,D: main phone only / total vs A,indicator,8,Australia,23082242.7756,25236446.4058,0.4418,0.4409,35.0000,37.0000,-0.0876,2.0000
+z,D: main phone only / total vs A,indicator,9,Ecuador,6854364.1688,8020504.2230,0.4182,0.4173,55.0000,53.0000,-0.0825,-2.0000
+z,D: main phone only / total vs A,indicator,10,Peru,21106482.3140,23311480.7607,0.4389,0.4383,37.0000,39.0000,-0.0634,2.0000
+z,D: main phone only / total vs A,access,1,Kenya,,,0.4662,0.4668,29.0000,26.0000,0.0600,-3.0000
+z,D: main phone only / total vs A,access,2,Poland,,,0.4668,0.4664,26.0000,29.0000,-0.0400,3.0000
+z,D: main phone only / total vs A,access,3,Serbia,,,0.4372,0.4368,60.0000,62.0000,-0.0400,2.0000
+z,D: main phone only / total vs A,access,4,Bulgaria,,,0.4376,0.4374,58.0000,56.0000,-0.0200,-2.0000
+z,D: main phone only / total vs A,access,5,Canada,,,0.4668,0.4666,26.0000,28.0000,-0.0200,2.0000
+z,D: main phone only / total vs A,access,6,Ethiopia,,,0.4666,0.4668,28.0000,26.0000,0.0200,-2.0000
+z,D: main phone only / total vs A,access,7,Ghana,,,0.4367,0.4367,64.0000,62.0000,0.0000,-2.0000
+z,D: main phone only / total vs A,access,8,Iraq,,,0.4572,0.4580,36.0000,35.0000,0.0800,-1.0000
+z,D: main phone only / total vs A,access,9,Czechia,,,0.4418,0.4414,48.0000,49.0000,-0.0400,1.0000
+z,D: main phone only / total vs A,access,10,Saudi Arabia,,,0.4654,0.4658,31.0000,30.0000,0.0400,-1.0000
+full,B: shared use + main phone / total vs A,indicator,1,Uzbekistan,19897737.0953,29030035.6748,0.0149,0.0210,39.0000,33.0000,0.6093,-6.0000
+full,B: shared use + main phone / total vs A,indicator,2,Nigeria,75803023.2479,92445780.5342,0.0622,0.0708,12.0000,9.0000,0.8561,-3.0000
+full,B: shared use + main phone / total vs A,indicator,3,Saudi Arabia,24080738.1172,27975529.3941,0.0184,0.0201,33.0000,36.0000,0.1723,3.0000
+full,B: shared use + main phone / total vs A,indicator,4,Philippines,66263212.3895,78266464.0321,0.0541,0.0596,16.0000,14.0000,0.5503,-2.0000
+full,B: shared use + main phone / total vs A,indicator,5,Iraq,25300094.7591,31493335.1158,0.0195,0.0229,32.0000,30.0000,0.3454,-2.0000
+full,B: shared use + main phone / total vs A,indicator,6,Türkiye,68949832.7272,76844402.0599,0.0564,0.0585,13.0000,15.0000,0.2111,2.0000
+full,B: shared use + main phone / total vs A,indicator,7,Ecuador,6854364.1688,8312923.2447,0.0038,0.0047,55.0000,53.0000,0.0867,-2.0000
+full,B: shared use + main phone / total vs A,indicator,8,Israel,7314784.8511,8395096.0939,0.0042,0.0048,52.0000,50.0000,0.0542,-2.0000
+full,B: shared use + main phone / total vs A,indicator,9,United Arab Emirates,11000000.0000,11000000.0000,0.0073,0.0068,43.0000,45.0000,-0.0533,2.0000
+full,B: shared use + main phone / total vs A,indicator,10,Australia,23082242.7756,25236446.4058,0.0176,0.0180,35.0000,37.0000,0.0418,2.0000
+full,B: shared use + main phone / total vs A,access,1,Serbia,,,0.1950,0.1952,58.0000,55.0000,0.0200,-3.0000
+full,B: shared use + main phone / total vs A,access,2,United States of America,,,0.2265,0.2285,18.0000,16.0000,0.2000,-2.0000
+full,B: shared use + main phone / total vs A,access,3,Czechia,,,0.1978,0.1980,45.0000,43.0000,0.0200,-2.0000
+full,B: shared use + main phone / total vs A,access,4,France,,,0.2276,0.2276,16.0000,18.0000,0.0000,2.0000
+full,B: shared use + main phone / total vs A,access,5,Egypt,,,0.2300,0.2310,15.0000,14.0000,0.1000,-1.0000
+full,B: shared use + main phone / total vs A,access,6,Dominican Republic,,,0.1974,0.1976,48.0000,47.0000,0.0200,-1.0000
+full,B: shared use + main phone / total vs A,access,7,Chile,,,0.2016,0.2018,38.0000,37.0000,0.0200,-1.0000
+full,B: shared use + main phone / total vs A,access,8,United Kingdom,,,0.2276,0.2278,16.0000,17.0000,0.0200,1.0000
+full,B: shared use + main phone / total vs A,access,9,Denmark,,,0.1956,0.1956,53.0000,54.0000,0.0000,1.0000
+full,B: shared use + main phone / total vs A,access,10,Finland,,,0.1950,0.1950,58.0000,59.0000,0.0000,1.0000
+full,C: main phone only / 15+ vs A,indicator,1,Sri Lanka,5599654.3912,5026737.4685,0.0028,0.0023,57.0000,60.0000,-0.0485,3.0000
+full,C: main phone only / 15+ vs A,indicator,2,Nigeria,75803023.2479,75341350.9583,0.0622,0.0618,12.0000,10.0000,-0.0391,-2.0000
+full,C: main phone only / 15+ vs A,indicator,3,Pakistan,109348730.6972,105563216.9146,0.0906,0.0874,6.0000,7.0000,-0.3205,1.0000
+full,C: main phone only / 15+ vs A,indicator,4,Egypt,68130930.5645,66136193.9183,0.0557,0.0540,14.0000,15.0000,-0.1689,1.0000
+full,C: main phone only / 15+ vs A,indicator,5,Bangladesh,75946417.0404,74087225.2860,0.0623,0.0608,11.0000,12.0000,-0.1574,1.0000
+full,C: main phone only / 15+ vs A,indicator,6,Mexico,76119250.0821,74309328.9553,0.0625,0.0610,10.0000,11.0000,-0.1532,1.0000
+full,C: main phone only / 15+ vs A,indicator,7,Ethiopia,23711999.3871,22926153.5655,0.0181,0.0174,34.0000,35.0000,-0.0665,1.0000
+full,C: main phone only / 15+ vs A,indicator,8,Costa Rica,2999666.9196,2965768.7999,0.0006,0.0005,68.0000,69.0000,-0.0029,1.0000
+full,C: main phone only / 15+ vs A,indicator,9,Australia,23082242.7756,23082242.7756,0.0176,0.0176,35.0000,34.0000,0.0000,-1.0000
+full,C: main phone only / 15+ vs A,indicator,10,Chile,9833016.4012,9833016.4012,0.0064,0.0064,45.0000,44.0000,0.0000,-1.0000
+full,C: main phone only / 15+ vs A,access,1,Uzbekistan,,,0.2086,0.2082,32.0000,33.0000,-0.0400,1.0000
+full,C: main phone only / 15+ vs A,access,2,Guatemala,,,0.1998,0.1996,41.0000,42.0000,-0.0200,1.0000
+full,C: main phone only / 15+ vs A,access,3,Iraq,,,0.2084,0.2084,33.0000,32.0000,0.0000,-1.0000
+full,C: main phone only / 15+ vs A,access,4,United Arab Emirates,,,0.1998,0.1998,41.0000,40.0000,0.0000,-1.0000
+full,C: main phone only / 15+ vs A,access,5,India,,,0.6062,0.5972,2.0000,2.0000,-0.9000,0.0000
+full,C: main phone only / 15+ vs A,access,6,Indonesia,,,0.3174,0.3164,3.0000,3.0000,-0.1000,0.0000
+full,C: main phone only / 15+ vs A,access,7,Pakistan,,,0.2556,0.2548,7.0000,7.0000,-0.0800,0.0000
+full,C: main phone only / 15+ vs A,access,8,Philippines,,,0.2544,0.2538,8.0000,8.0000,-0.0600,0.0000
+full,C: main phone only / 15+ vs A,access,9,Egypt,,,0.2300,0.2296,15.0000,15.0000,-0.0400,0.0000
+full,C: main phone only / 15+ vs A,access,10,Brazil,,,0.2904,0.2902,4.0000,4.0000,-0.0200,0.0000
+full,D: main phone only / total vs A,indicator,1,Nigeria,75803023.2479,91676127.9375,0.0622,0.0702,12.0000,9.0000,0.7957,-3.0000
+full,D: main phone only / total vs A,indicator,2,Uzbekistan,19897737.0953,26489191.4920,0.0149,0.0190,39.0000,36.0000,0.4098,-3.0000
+full,D: main phone only / total vs A,indicator,3,Kenya,22431728.7731,27784660.3730,0.0170,0.0200,36.0000,34.0000,0.2970,-2.0000
+full,D: main phone only / total vs A,indicator,4,Algeria,33409330.0174,39372529.7034,0.0263,0.0291,26.0000,24.0000,0.2775,-2.0000
+full,D: main phone only / total vs A,indicator,5,Ecuador,6854364.1688,8020504.2230,0.0038,0.0045,55.0000,53.0000,0.0638,-2.0000
+full,D: main phone only / total vs A,indicator,6,Israel,7314784.8511,8395096.0939,0.0042,0.0048,52.0000,50.0000,0.0542,-2.0000
+full,D: main phone only / total vs A,indicator,7,United Arab Emirates,11000000.0000,11000000.0000,0.0073,0.0068,43.0000,45.0000,-0.0533,2.0000
+full,D: main phone only / total vs A,indicator,8,Australia,23082242.7756,25236446.4058,0.0176,0.0180,35.0000,37.0000,0.0418,2.0000
+full,D: main phone only / total vs A,indicator,9,Switzerland,7319802.7783,7847905.4192,0.0042,0.0043,52.0000,54.0000,0.0108,2.0000
+full,D: main phone only / total vs A,indicator,10,Austria,7331605.7744,7858412.5452,0.0042,0.0043,52.0000,54.0000,0.0106,2.0000
+full,D: main phone only / total vs A,access,1,Serbia,,,0.1950,0.1952,58.0000,55.0000,0.0200,-3.0000
+full,D: main phone only / total vs A,access,2,United States of America,,,0.2265,0.2285,18.0000,16.0000,0.2000,-2.0000
+full,D: main phone only / total vs A,access,3,Czechia,,,0.1978,0.1980,45.0000,43.0000,0.0200,-2.0000
+full,D: main phone only / total vs A,access,4,France,,,0.2276,0.2276,16.0000,18.0000,0.0000,2.0000
+full,D: main phone only / total vs A,access,5,Dominican Republic,,,0.1974,0.1976,48.0000,47.0000,0.0200,-1.0000
+full,D: main phone only / total vs A,access,6,Chile,,,0.2016,0.2018,38.0000,37.0000,0.0200,-1.0000
+full,D: main phone only / total vs A,access,7,United Kingdom,,,0.2276,0.2278,16.0000,17.0000,0.0200,1.0000
+full,D: main phone only / total vs A,access,8,Denmark,,,0.1956,0.1956,53.0000,54.0000,0.0000,1.0000
+full,D: main phone only / total vs A,access,9,Finland,,,0.1950,0.1950,58.0000,59.0000,0.0000,1.0000
+full,D: main phone only / total vs A,access,10,Portugal,,,0.1976,0.1976,46.0000,47.0000,0.0000,1.0000
