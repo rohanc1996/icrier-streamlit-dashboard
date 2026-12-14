@@ -53,10 +53,8 @@ PERCENT_CAN_BE_NEGATIVE = {
     "AI tech cycle trade exposure (% of GDP)",
 }
 
-# Known data-point issues, not header issues.
-KNOWN_DATA_ISSUES = {
-    "% of internet users who made or received a digital payment": "known Hungary outlier",
-}
+# Known data-point issues, not header issues (Hungary payment share fixed Dec 2026).
+KNOWN_DATA_ISSUES = {}
 
 
 def flags(header: str, values: pd.Series) -> list[str]:
