@@ -1,11 +1,11 @@
 Country,SUSTAINABILITY,pillar_weight_in_chips,sub_pillars_present,Sustainability,Sustainability_weight,Sustainability_status,SUSTAINABILITY_rank,chips,chips_rank
-Hungary,74.525,0.125,1,74.525,1.0,present,1,0.28,10
+Hungary,74.525,0.125,1,74.525,1.0,present,1,0.2696,13
 Ecuador,73.675,0.125,1,73.675,1.0,present,2,0.2442,39
 Bulgaria,72.75,0.125,1,72.75,1.0,present,3,0.2574,25
 Guatemala,72.25,0.125,1,72.25,1.0,present,4,0.2282,57
 Serbia,70.8,0.125,1,70.8,1.0,present,5,0.2483,35
 Costa Rica,69.475,0.125,1,69.475,1.0,present,6,0.2561,28
-Viet Nam,67.075,0.125,1,67.075,1.0,present,7,0.2789,11
+Viet Nam,67.075,0.125,1,67.075,1.0,present,7,0.2789,10
 Dominican Republic,66.55,0.125,1,66.55,1.0,present,8,0.2328,53
 Philippines,62.85,0.125,1,62.85,1.0,present,9,0.2612,20
 Uzbekistan,61.35,0.125,1,61.35,1.0,present,10,0.2468,37
@@ -17,7 +17,7 @@ Ghana,59.96,0.125,1,59.96,1.0,present,15,0.2183,61
 Singapore,59.96,0.125,1,59.96,1.0,present,15,0.3283,5
 Sweden,59.88,0.125,1,59.88,1.0,present,17,0.2592,23
 Austria,59.3,0.125,1,59.3,1.0,present,18,0.2553,29
-Malaysia,59.26,0.125,1,59.26,1.0,present,19,0.2703,13
+Malaysia,59.26,0.125,1,59.26,1.0,present,19,0.2703,12
 Kazakhstan,59.04,0.125,1,59.04,1.0,present,20,0.2397,47
 Switzerland,58.96,0.125,1,58.96,1.0,present,21,0.2527,31
 Norway,58.64,0.125,1,58.64,1.0,present,22,0.2431,41
@@ -31,7 +31,7 @@ Ireland,56.26,0.125,1,56.26,1.0,present,29,0.257,26
 United Kingdom,56.08,0.125,1,56.08,1.0,present,30,0.3462,4
 Finland,55.96,0.125,1,55.96,1.0,present,31,0.2516,32
 Kenya,55.74,0.125,1,55.74,1.0,present,32,0.2352,51
-Canada,55.42,0.125,1,55.42,1.0,present,33,0.2766,12
+Canada,55.42,0.125,1,55.42,1.0,present,33,0.2766,11
 Denmark,54.82,0.125,1,54.82,1.0,present,34,0.2613,19
 Türkiye,54.55,0.125,1,54.55,1.0,present,35,0.2576,24
 Brazil,54.46,0.125,1,54.46,1.0,present,36,0.306,7

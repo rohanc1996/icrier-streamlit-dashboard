@@ -13,7 +13,7 @@ Algeria,HARNESS,Apps and platform,Online Services Index,0.0286,0.0071,5.3,presen
 Algeria,HARNESS,Apps and platform,Video On Demand Users,0.0286,0.0071,45.7,present
 Algeria,HARNESS,Data Intensity,Total monthly fixed broadband internet traffic (TB),0.1,0.025,44.9,present
 Algeria,HARNESS,Data Intensity,Total monthly mobile broadband internet traffic (TB),0.1,0.025,44.5,present
-Algeria,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,43.2,present
+Algeria,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,44.0,present
 Algeria,HARNESS,Fintech,Value of digital transactions in billion dollars,0.1,0.025,43.3,present
 Algeria,HARNESS,Real Economy,Digitally delivered services (exports),0.04,0.01,38.1,present
 Algeria,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,36.7,present
@@ -34,7 +34,7 @@ Argentina,HARNESS,Apps and platform,Online Services Index,0.0286,0.0071,67.3,pre
 Argentina,HARNESS,Apps and platform,Video On Demand Users,0.0286,0.0071,45.3,present
 Argentina,HARNESS,Data Intensity,Total monthly fixed broadband internet traffic (TB),0.1,0.025,,missing
 Argentina,HARNESS,Data Intensity,Total monthly mobile broadband internet traffic (TB),0.1,0.025,42.6,present
-Argentina,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,45.7,present
+Argentina,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,46.6,present
 Argentina,HARNESS,Fintech,Value of digital transactions in billion dollars,0.1,0.025,44.7,present
 Argentina,HARNESS,Real Economy,Digitally delivered services (exports),0.04,0.01,39.3,present
 Argentina,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,38.3,present
@@ -55,7 +55,7 @@ Australia,HARNESS,Apps and platform,Online Services Index,0.0286,0.0071,68.1,pre
 Australia,HARNESS,Apps and platform,Video On Demand Users,0.0286,0.0071,43.2,present
 Australia,HARNESS,Data Intensity,Total monthly fixed broadband internet traffic (TB),0.1,0.025,47.4,present
 Australia,HARNESS,Data Intensity,Total monthly mobile broadband internet traffic (TB),0.1,0.025,44.0,present
-Australia,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,44.9,present
+Australia,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,45.8,present
 Australia,HARNESS,Fintech,Value of digital transactions in billion dollars,0.1,0.025,49.7,present
 Australia,HARNESS,Real Economy,Digitally delivered services (exports),0.04,0.01,42.5,present
 Australia,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,46.6,present
@@ -76,7 +76,7 @@ Austria,HARNESS,Apps and platform,Online Services Index,0.0286,0.0071,51.1,prese
 Austria,HARNESS,Apps and platform,Video On Demand Users,0.0286,0.0071,41.2,present
 Austria,HARNESS,Data Intensity,Total monthly fixed broadband internet traffic (TB),0.1,0.025,43.8,present
 Austria,HARNESS,Data Intensity,Total monthly mobile broadband internet traffic (TB),0.1,0.025,44.0,present
-Austria,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,42.3,present
+Austria,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,43.0,present
 Austria,HARNESS,Fintech,Value of digital transactions in billion dollars,0.1,0.025,44.9,present
 Austria,HARNESS,Real Economy,Digitally delivered services (exports),0.04,0.01,45.3,present
 Austria,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,47.1,present
@@ -97,7 +97,7 @@ Bangladesh,HARNESS,Apps and platform,Online Services Index,0.0286,0.0071,50.9,pr
 Bangladesh,HARNESS,Apps and platform,Video On Demand Users,0.0286,0.0071,48.4,present
 Bangladesh,HARNESS,Data Intensity,Total monthly fixed broadband internet traffic (TB),0.1,0.025,44.5,present
 Bangladesh,HARNESS,Data Intensity,Total monthly mobile broadband internet traffic (TB),0.1,0.025,46.0,present
-Bangladesh,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,44.8,present
+Bangladesh,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,45.7,present
 Bangladesh,HARNESS,Fintech,Value of digital transactions in billion dollars,0.1,0.025,44.5,present
 Bangladesh,HARNESS,Real Economy,Digitally delivered services (exports),0.04,0.01,38.1,present
 Bangladesh,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,36.5,present
@@ -118,7 +118,7 @@ Belgium,HARNESS,Apps and platform,Online Services Index,0.0286,0.0071,34.2,prese
 Belgium,HARNESS,Apps and platform,Video On Demand Users,0.0286,0.0071,42.0,present
 Belgium,HARNESS,Data Intensity,Total monthly fixed broadband internet traffic (TB),0.1,0.025,44.7,present
 Belgium,HARNESS,Data Intensity,Total monthly mobile broadband internet traffic (TB),0.1,0.025,42.1,present
-Belgium,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,42.9,present
+Belgium,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,43.7,present
 Belgium,HARNESS,Fintech,Value of digital transactions in billion dollars,0.1,0.025,45.1,present
 Belgium,HARNESS,Real Economy,Digitally delivered services (exports),0.04,0.01,55.1,present
 Belgium,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,59.6,present
@@ -139,7 +139,7 @@ Brazil,HARNESS,Apps and platform,Online Services Index,0.0286,0.0071,74.5,presen
 Brazil,HARNESS,Apps and platform,Video On Demand Users,0.0286,0.0071,66.7,present
 Brazil,HARNESS,Data Intensity,Total monthly fixed broadband internet traffic (TB),0.1,0.025,50.1,present
 Brazil,HARNESS,Data Intensity,Total monthly mobile broadband internet traffic (TB),0.1,0.025,46.2,present
-Brazil,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,66.7,present
+Brazil,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,68.6,present
 Brazil,HARNESS,Fintech,Value of digital transactions in billion dollars,0.1,0.025,51.8,present
 Brazil,HARNESS,Real Economy,Digitally delivered services (exports),0.04,0.01,43.4,present
 Brazil,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,47.4,present
@@ -160,7 +160,7 @@ Bulgaria,HARNESS,Apps and platform,Online Services Index,0.0286,0.0071,27.1,pres
 Bulgaria,HARNESS,Apps and platform,Video On Demand Users,0.0286,0.0071,41.1,present
 Bulgaria,HARNESS,Data Intensity,Total monthly fixed broadband internet traffic (TB),0.1,0.025,44.1,present
 Bulgaria,HARNESS,Data Intensity,Total monthly mobile broadband internet traffic (TB),0.1,0.025,42.3,present
-Bulgaria,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,41.8,present
+Bulgaria,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,42.5,present
 Bulgaria,HARNESS,Fintech,Value of digital transactions in billion dollars,0.1,0.025,42.7,present
 Bulgaria,HARNESS,Real Economy,Digitally delivered services (exports),0.04,0.01,39.3,present
 Bulgaria,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,36.8,present
@@ -181,7 +181,7 @@ Canada,HARNESS,Apps and platform,Online Services Index,0.0286,0.0071,69.0,presen
 Canada,HARNESS,Apps and platform,Video On Demand Users,0.0286,0.0071,46.4,present
 Canada,HARNESS,Data Intensity,Total monthly fixed broadband internet traffic (TB),0.1,0.025,51.0,present
 Canada,HARNESS,Data Intensity,Total monthly mobile broadband internet traffic (TB),0.1,0.025,43.3,present
-Canada,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,46.7,present
+Canada,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,47.7,present
 Canada,HARNESS,Fintech,Value of digital transactions in billion dollars,0.1,0.025,54.7,present
 Canada,HARNESS,Real Economy,Digitally delivered services (exports),0.04,0.01,54.2,present
 Canada,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,57.9,present
@@ -202,7 +202,7 @@ Chile,HARNESS,Apps and platform,Online Services Index,0.0286,0.0071,66.8,present
 Chile,HARNESS,Apps and platform,Video On Demand Users,0.0286,0.0071,43.1,present
 Chile,HARNESS,Data Intensity,Total monthly fixed broadband internet traffic (TB),0.1,0.025,46.2,present
 Chile,HARNESS,Data Intensity,Total monthly mobile broadband internet traffic (TB),0.1,0.025,44.6,present
-Chile,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,43.4,present
+Chile,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,44.2,present
 Chile,HARNESS,Fintech,Value of digital transactions in billion dollars,0.1,0.025,44.3,present
 Chile,HARNESS,Real Economy,Digitally delivered services (exports),0.04,0.01,38.5,present
 Chile,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,38.3,present
@@ -244,7 +244,7 @@ Colombia,HARNESS,Apps and platform,Online Services Index,0.0286,0.0071,46.7,pres
 Colombia,HARNESS,Apps and platform,Video On Demand Users,0.0286,0.0071,46.5,present
 Colombia,HARNESS,Data Intensity,Total monthly fixed broadband internet traffic (TB),0.1,0.025,44.0,present
 Colombia,HARNESS,Data Intensity,Total monthly mobile broadband internet traffic (TB),0.1,0.025,44.3,present
-Colombia,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,44.6,present
+Colombia,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,45.4,present
 Colombia,HARNESS,Fintech,Value of digital transactions in billion dollars,0.1,0.025,44.0,present
 Colombia,HARNESS,Real Economy,Digitally delivered services (exports),0.04,0.01,38.8,present
 Colombia,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,37.7,present
@@ -265,7 +265,7 @@ Costa Rica,HARNESS,Apps and platform,Online Services Index,0.0286,0.0071,33.5,pr
 Costa Rica,HARNESS,Apps and platform,Video On Demand Users,0.0286,0.0071,41.1,present
 Costa Rica,HARNESS,Data Intensity,Total monthly fixed broadband internet traffic (TB),0.1,0.025,,missing
 Costa Rica,HARNESS,Data Intensity,Total monthly mobile broadband internet traffic (TB),0.1,0.025,41.7,present
-Costa Rica,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,41.7,present
+Costa Rica,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,42.3,present
 Costa Rica,HARNESS,Fintech,Value of digital transactions in billion dollars,0.1,0.025,42.5,present
 Costa Rica,HARNESS,Real Economy,Digitally delivered services (exports),0.04,0.01,39.5,present
 Costa Rica,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,37.0,present
@@ -286,7 +286,7 @@ Croatia,HARNESS,Apps and platform,Online Services Index,0.0286,0.0071,54.3,prese
 Croatia,HARNESS,Apps and platform,Video On Demand Users,0.0286,0.0071,40.9,present
 Croatia,HARNESS,Data Intensity,Total monthly fixed broadband internet traffic (TB),0.1,0.025,43.5,present
 Croatia,HARNESS,Data Intensity,Total monthly mobile broadband internet traffic (TB),0.1,0.025,42.2,present
-Croatia,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,41.7,present
+Croatia,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,42.3,present
 Croatia,HARNESS,Fintech,Value of digital transactions in billion dollars,0.1,0.025,42.4,present
 Croatia,HARNESS,Real Economy,Digitally delivered services (exports),0.04,0.01,38.8,present
 Croatia,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,37.0,present
@@ -307,7 +307,7 @@ Czechia,HARNESS,Apps and platform,Online Services Index,0.0286,0.0071,34.6,prese
 Czechia,HARNESS,Apps and platform,Video On Demand Users,0.0286,0.0071,41.3,present
 Czechia,HARNESS,Data Intensity,Total monthly fixed broadband internet traffic (TB),0.1,0.025,44.9,present
 Czechia,HARNESS,Data Intensity,Total monthly mobile broadband internet traffic (TB),0.1,0.025,42.5,present
-Czechia,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,42.5,present
+Czechia,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,43.1,present
 Czechia,HARNESS,Fintech,Value of digital transactions in billion dollars,0.1,0.025,44.0,present
 Czechia,HARNESS,Real Economy,Digitally delivered services (exports),0.04,0.01,41.4,present
 Czechia,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,40.8,present
@@ -328,7 +328,7 @@ Denmark,HARNESS,Apps and platform,Online Services Index,0.0286,0.0071,77.4,prese
 Denmark,HARNESS,Apps and platform,Video On Demand Users,0.0286,0.0071,41.2,present
 Denmark,HARNESS,Data Intensity,Total monthly fixed broadband internet traffic (TB),0.1,0.025,44.5,present
 Denmark,HARNESS,Data Intensity,Total monthly mobile broadband internet traffic (TB),0.1,0.025,43.1,present
-Denmark,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,42.2,present
+Denmark,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,42.8,present
 Denmark,HARNESS,Fintech,Value of digital transactions in billion dollars,0.1,0.025,43.6,present
 Denmark,HARNESS,Real Economy,Digitally delivered services (exports),0.04,0.01,45.5,present
 Denmark,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,47.9,present
@@ -349,7 +349,7 @@ Dominican Republic,HARNESS,Apps and platform,Online Services Index,0.0286,0.0071
 Dominican Republic,HARNESS,Apps and platform,Video On Demand Users,0.0286,0.0071,41.7,present
 Dominican Republic,HARNESS,Data Intensity,Total monthly fixed broadband internet traffic (TB),0.1,0.025,43.9,present
 Dominican Republic,HARNESS,Data Intensity,Total monthly mobile broadband internet traffic (TB),0.1,0.025,42.2,present
-Dominican Republic,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,42.0,present
+Dominican Republic,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,42.7,present
 Dominican Republic,HARNESS,Fintech,Value of digital transactions in billion dollars,0.1,0.025,42.6,present
 Dominican Republic,HARNESS,Real Economy,Digitally delivered services (exports),0.04,0.01,38.0,present
 Dominican Republic,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,36.3,present
@@ -370,7 +370,7 @@ Ecuador,HARNESS,Apps and platform,Online Services Index,0.0286,0.0071,46.9,prese
 Ecuador,HARNESS,Apps and platform,Video On Demand Users,0.0286,0.0071,42.5,present
 Ecuador,HARNESS,Data Intensity,Total monthly fixed broadband internet traffic (TB),0.1,0.025,43.7,present
 Ecuador,HARNESS,Data Intensity,Total monthly mobile broadband internet traffic (TB),0.1,0.025,41.9,present
-Ecuador,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,42.1,present
+Ecuador,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,42.8,present
 Ecuador,HARNESS,Fintech,Value of digital transactions in billion dollars,0.1,0.025,42.6,present
 Ecuador,HARNESS,Real Economy,Digitally delivered services (exports),0.04,0.01,37.9,present
 Ecuador,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,36.5,present
@@ -391,7 +391,7 @@ Egypt,HARNESS,Apps and platform,Online Services Index,0.0286,0.0071,21.1,present
 Egypt,HARNESS,Apps and platform,Video On Demand Users,0.0286,0.0071,50.1,present
 Egypt,HARNESS,Data Intensity,Total monthly fixed broadband internet traffic (TB),0.1,0.025,45.5,present
 Egypt,HARNESS,Data Intensity,Total monthly mobile broadband internet traffic (TB),0.1,0.025,43.8,present
-Egypt,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,46.4,present
+Egypt,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,47.4,present
 Egypt,HARNESS,Fintech,Value of digital transactions in billion dollars,0.1,0.025,43.9,present
 Egypt,HARNESS,Real Economy,Digitally delivered services (exports),0.04,0.01,38.7,present
 Egypt,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,38.0,present
@@ -412,7 +412,7 @@ Ethiopia,HARNESS,Apps and platform,Online Services Index,0.0286,0.0071,19.7,pres
 Ethiopia,HARNESS,Apps and platform,Video On Demand Users,0.0286,0.0071,48.6,present
 Ethiopia,HARNESS,Data Intensity,Total monthly fixed broadband internet traffic (TB),0.1,0.025,43.4,present
 Ethiopia,HARNESS,Data Intensity,Total monthly mobile broadband internet traffic (TB),0.1,0.025,42.4,present
-Ethiopia,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,43.2,present
+Ethiopia,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,43.9,present
 Ethiopia,HARNESS,Fintech,Value of digital transactions in billion dollars,0.1,0.025,42.6,present
 Ethiopia,HARNESS,Real Economy,Digitally delivered services (exports),0.04,0.01,37.8,present
 Ethiopia,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,36.3,present
@@ -433,7 +433,7 @@ Finland,HARNESS,Apps and platform,Online Services Index,0.0286,0.0071,68.0,prese
 Finland,HARNESS,Apps and platform,Video On Demand Users,0.0286,0.0071,41.1,present
 Finland,HARNESS,Data Intensity,Total monthly fixed broadband internet traffic (TB),0.1,0.025,,missing
 Finland,HARNESS,Data Intensity,Total monthly mobile broadband internet traffic (TB),0.1,0.025,,missing
-Finland,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,42.1,present
+Finland,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,42.8,present
 Finland,HARNESS,Fintech,Value of digital transactions in billion dollars,0.1,0.025,43.1,present
 Finland,HARNESS,Real Economy,Digitally delivered services (exports),0.04,0.01,43.2,present
 Finland,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,42.7,present
@@ -454,7 +454,7 @@ France,HARNESS,Apps and platform,Online Services Index,0.0286,0.0071,52.9,presen
 France,HARNESS,Apps and platform,Video On Demand Users,0.0286,0.0071,49.7,present
 France,HARNESS,Data Intensity,Total monthly fixed broadband internet traffic (TB),0.1,0.025,,missing
 France,HARNESS,Data Intensity,Total monthly mobile broadband internet traffic (TB),0.1,0.025,48.9,present
-France,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,48.2,present
+France,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,49.3,present
 France,HARNESS,Fintech,Value of digital transactions in billion dollars,0.1,0.025,59.7,present
 France,HARNESS,Real Economy,Digitally delivered services (exports),0.04,0.01,74.6,present
 France,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,79.7,present
@@ -475,7 +475,7 @@ Germany,HARNESS,Apps and platform,Online Services Index,0.0286,0.0071,66.9,prese
 Germany,HARNESS,Apps and platform,Video On Demand Users,0.0286,0.0071,52.7,present
 Germany,HARNESS,Data Intensity,Total monthly fixed broadband internet traffic (TB),0.1,0.025,57.6,present
 Germany,HARNESS,Data Intensity,Total monthly mobile broadband internet traffic (TB),0.1,0.025,46.3,present
-Germany,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,51.0,present
+Germany,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,52.2,present
 Germany,HARNESS,Fintech,Value of digital transactions in billion dollars,0.1,0.025,58.3,present
 Germany,HARNESS,Real Economy,Digitally delivered services (exports),0.04,0.01,85.7,present
 Germany,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,91.9,present
@@ -496,7 +496,7 @@ Ghana,HARNESS,Apps and platform,Online Services Index,0.0286,0.0071,18.6,present
 Ghana,HARNESS,Apps and platform,Video On Demand Users,0.0286,0.0071,42.7,present
 Ghana,HARNESS,Data Intensity,Total monthly fixed broadband internet traffic (TB),0.1,0.025,43.2,present
 Ghana,HARNESS,Data Intensity,Total monthly mobile broadband internet traffic (TB),0.1,0.025,43.2,present
-Ghana,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,42.9,present
+Ghana,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,43.6,present
 Ghana,HARNESS,Fintech,Value of digital transactions in billion dollars,0.1,0.025,42.5,present
 Ghana,HARNESS,Real Economy,Digitally delivered services (exports),0.04,0.01,38.8,present
 Ghana,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,37.9,present
@@ -517,7 +517,7 @@ Greece,HARNESS,Apps and platform,Online Services Index,0.0286,0.0071,49.5,presen
 Greece,HARNESS,Apps and platform,Video On Demand Users,0.0286,0.0071,41.4,present
 Greece,HARNESS,Data Intensity,Total monthly fixed broadband internet traffic (TB),0.1,0.025,44.3,present
 Greece,HARNESS,Data Intensity,Total monthly mobile broadband internet traffic (TB),0.1,0.025,42.6,present
-Greece,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,42.2,present
+Greece,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,42.8,present
 Greece,HARNESS,Fintech,Value of digital transactions in billion dollars,0.1,0.025,43.4,present
 Greece,HARNESS,Real Economy,Digitally delivered services (exports),0.04,0.01,39.1,present
 Greece,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,37.7,present
@@ -538,7 +538,7 @@ Guatemala,HARNESS,Apps and platform,Online Services Index,0.0286,0.0071,22.0,pre
 Guatemala,HARNESS,Apps and platform,Video On Demand Users,0.0286,0.0071,42.8,present
 Guatemala,HARNESS,Data Intensity,Total monthly fixed broadband internet traffic (TB),0.1,0.025,43.8,present
 Guatemala,HARNESS,Data Intensity,Total monthly mobile broadband internet traffic (TB),0.1,0.025,42.5,present
-Guatemala,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,42.1,present
+Guatemala,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,42.8,present
 Guatemala,HARNESS,Fintech,Value of digital transactions in billion dollars,0.1,0.025,42.6,present
 Guatemala,HARNESS,Real Economy,Digitally delivered services (exports),0.04,0.01,38.1,present
 Guatemala,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,36.4,present
@@ -559,7 +559,7 @@ Hungary,HARNESS,Apps and platform,Online Services Index,0.0286,0.0071,37.0,prese
 Hungary,HARNESS,Apps and platform,Video On Demand Users,0.0286,0.0071,41.5,present
 Hungary,HARNESS,Data Intensity,Total monthly fixed broadband internet traffic (TB),0.1,0.025,44.0,present
 Hungary,HARNESS,Data Intensity,Total monthly mobile broadband internet traffic (TB),0.1,0.025,42.4,present
-Hungary,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,94.2,present
+Hungary,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,42.8,present
 Hungary,HARNESS,Fintech,Value of digital transactions in billion dollars,0.1,0.025,43.3,present
 Hungary,HARNESS,Real Economy,Digitally delivered services (exports),0.04,0.01,40.7,present
 Hungary,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,39.3,present
@@ -580,7 +580,7 @@ India,HARNESS,Apps and platform,Online Services Index,0.0286,0.0071,72.9,present
 India,HARNESS,Apps and platform,Video On Demand Users,0.0286,0.0071,96.9,present
 India,HARNESS,Data Intensity,Total monthly fixed broadband internet traffic (TB),0.1,0.025,62.8,present
 India,HARNESS,Data Intensity,Total monthly mobile broadband internet traffic (TB),0.1,0.025,98.6,present
-India,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,90.8,present
+India,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,92.2,present
 India,HARNESS,Fintech,Value of digital transactions in billion dollars,0.1,0.025,68.0,present
 India,HARNESS,Real Economy,Digitally delivered services (exports),0.04,0.01,85.7,present
 India,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,65.8,present
@@ -601,7 +601,7 @@ Indonesia,HARNESS,Apps and platform,Online Services Index,0.0286,0.0071,32.2,pre
 Indonesia,HARNESS,Apps and platform,Video On Demand Users,0.0286,0.0071,68.3,present
 Indonesia,HARNESS,Data Intensity,Total monthly fixed broadband internet traffic (TB),0.1,0.025,45.3,present
 Indonesia,HARNESS,Data Intensity,Total monthly mobile broadband internet traffic (TB),0.1,0.025,65.0,present
-Indonesia,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,56.4,present
+Indonesia,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,57.9,present
 Indonesia,HARNESS,Fintech,Value of digital transactions in billion dollars,0.1,0.025,46.2,present
 Indonesia,HARNESS,Real Economy,Digitally delivered services (exports),0.04,0.01,39.8,present
 Indonesia,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,43.3,present
@@ -622,7 +622,7 @@ Iraq,HARNESS,Apps and platform,Online Services Index,0.0286,0.0071,3.6,present
 Iraq,HARNESS,Apps and platform,Video On Demand Users,0.0286,0.0071,45.3,present
 Iraq,HARNESS,Data Intensity,Total monthly fixed broadband internet traffic (TB),0.1,0.025,46.4,present
 Iraq,HARNESS,Data Intensity,Total monthly mobile broadband internet traffic (TB),0.1,0.025,42.9,present
-Iraq,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,43.6,present
+Iraq,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,44.4,present
 Iraq,HARNESS,Fintech,Value of digital transactions in billion dollars,0.1,0.025,43.3,present
 Iraq,HARNESS,Real Economy,Digitally delivered services (exports),0.04,0.01,38.0,present
 Iraq,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,38.0,present
@@ -643,7 +643,7 @@ Ireland,HARNESS,Apps and platform,Online Services Index,0.0286,0.0071,64.9,prese
 Ireland,HARNESS,Apps and platform,Video On Demand Users,0.0286,0.0071,41.0,present
 Ireland,HARNESS,Data Intensity,Total monthly fixed broadband internet traffic (TB),0.1,0.025,44.0,present
 Ireland,HARNESS,Data Intensity,Total monthly mobile broadband internet traffic (TB),0.1,0.025,42.4,present
-Ireland,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,42.0,present
+Ireland,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,42.7,present
 Ireland,HARNESS,Fintech,Value of digital transactions in billion dollars,0.1,0.025,43.3,present
 Ireland,HARNESS,Real Economy,Digitally delivered services (exports),0.04,0.01,94.4,present
 Ireland,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,98.3,present
@@ -664,7 +664,7 @@ Israel,HARNESS,Apps and platform,Online Services Index,0.0286,0.0071,70.4,presen
 Israel,HARNESS,Apps and platform,Video On Demand Users,0.0286,0.0071,41.7,present
 Israel,HARNESS,Data Intensity,Total monthly fixed broadband internet traffic (TB),0.1,0.025,,missing
 Israel,HARNESS,Data Intensity,Total monthly mobile broadband internet traffic (TB),0.1,0.025,42.6,present
-Israel,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,42.3,present
+Israel,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,43.0,present
 Israel,HARNESS,Fintech,Value of digital transactions in billion dollars,0.1,0.025,45.2,present
 Israel,HARNESS,Real Economy,Digitally delivered services (exports),0.04,0.01,51.4,present
 Israel,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,41.9,present
@@ -685,7 +685,7 @@ Italy,HARNESS,Apps and platform,Online Services Index,0.0286,0.0071,52.2,present
 Italy,HARNESS,Apps and platform,Video On Demand Users,0.0286,0.0071,48.3,present
 Italy,HARNESS,Data Intensity,Total monthly fixed broadband internet traffic (TB),0.1,0.025,49.5,present
 Italy,HARNESS,Data Intensity,Total monthly mobile broadband internet traffic (TB),0.1,0.025,49.8,present
-Italy,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,45.7,present
+Italy,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,46.6,present
 Italy,HARNESS,Fintech,Value of digital transactions in billion dollars,0.1,0.025,51.7,present
 Italy,HARNESS,Real Economy,Digitally delivered services (exports),0.04,0.01,50.4,present
 Italy,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,57.4,present
@@ -706,7 +706,7 @@ Japan,HARNESS,Apps and platform,Online Services Index,0.0286,0.0071,65.2,present
 Japan,HARNESS,Apps and platform,Video On Demand Users,0.0286,0.0071,54.8,present
 Japan,HARNESS,Data Intensity,Total monthly fixed broadband internet traffic (TB),0.1,0.025,59.2,present
 Japan,HARNESS,Data Intensity,Total monthly mobile broadband internet traffic (TB),0.1,0.025,,missing
-Japan,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,57.0,present
+Japan,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,58.5,present
 Japan,HARNESS,Fintech,Value of digital transactions in billion dollars,0.1,0.025,56.2,present
 Japan,HARNESS,Real Economy,Digitally delivered services (exports),0.04,0.01,60.5,present
 Japan,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,77.0,present
@@ -727,7 +727,7 @@ Kazakhstan,HARNESS,Apps and platform,Online Services Index,0.0286,0.0071,73.4,pr
 Kazakhstan,HARNESS,Apps and platform,Video On Demand Users,0.0286,0.0071,42.0,present
 Kazakhstan,HARNESS,Data Intensity,Total monthly fixed broadband internet traffic (TB),0.1,0.025,43.8,present
 Kazakhstan,HARNESS,Data Intensity,Total monthly mobile broadband internet traffic (TB),0.1,0.025,44.7,present
-Kazakhstan,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,42.5,present
+Kazakhstan,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,43.2,present
 Kazakhstan,HARNESS,Fintech,Value of digital transactions in billion dollars,0.1,0.025,43.5,present
 Kazakhstan,HARNESS,Real Economy,Digitally delivered services (exports),0.04,0.01,38.4,present
 Kazakhstan,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,37.1,present
@@ -748,7 +748,7 @@ Kenya,HARNESS,Apps and platform,Online Services Index,0.0286,0.0071,27.2,present
 Kenya,HARNESS,Apps and platform,Video On Demand Users,0.0286,0.0071,42.9,present
 Kenya,HARNESS,Data Intensity,Total monthly fixed broadband internet traffic (TB),0.1,0.025,43.6,present
 Kenya,HARNESS,Data Intensity,Total monthly mobile broadband internet traffic (TB),0.1,0.025,42.6,present
-Kenya,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,42.6,present
+Kenya,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,43.3,present
 Kenya,HARNESS,Fintech,Value of digital transactions in billion dollars,0.1,0.025,42.7,present
 Kenya,HARNESS,Real Economy,Digitally delivered services (exports),0.04,0.01,38.1,present
 Kenya,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,36.5,present
@@ -769,7 +769,7 @@ Kuwait,HARNESS,Apps and platform,Online Services Index,0.0286,0.0071,22.3,presen
 Kuwait,HARNESS,Apps and platform,Video On Demand Users,0.0286,0.0071,41.1,present
 Kuwait,HARNESS,Data Intensity,Total monthly fixed broadband internet traffic (TB),0.1,0.025,43.3,present
 Kuwait,HARNESS,Data Intensity,Total monthly mobile broadband internet traffic (TB),0.1,0.025,44.4,present
-Kuwait,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,41.7,present
+Kuwait,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,42.4,present
 Kuwait,HARNESS,Fintech,Value of digital transactions in billion dollars,0.1,0.025,42.8,present
 Kuwait,HARNESS,Real Economy,Digitally delivered services (exports),0.04,0.01,39.1,present
 Kuwait,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,37.3,present
@@ -790,7 +790,7 @@ Malaysia,HARNESS,Apps and platform,Online Services Index,0.0286,0.0071,26.6,pres
 Malaysia,HARNESS,Apps and platform,Video On Demand Users,0.0286,0.0071,44.6,present
 Malaysia,HARNESS,Data Intensity,Total monthly fixed broadband internet traffic (TB),0.1,0.025,44.4,present
 Malaysia,HARNESS,Data Intensity,Total monthly mobile broadband internet traffic (TB),0.1,0.025,49.7,present
-Malaysia,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,44.1,present
+Malaysia,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,44.9,present
 Malaysia,HARNESS,Fintech,Value of digital transactions in billion dollars,0.1,0.025,44.0,present
 Malaysia,HARNESS,Real Economy,Digitally delivered services (exports),0.04,0.01,41.1,present
 Malaysia,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,42.4,present
@@ -811,7 +811,7 @@ Mexico,HARNESS,Apps and platform,Online Services Index,0.0286,0.0071,24.5,presen
 Mexico,HARNESS,Apps and platform,Video On Demand Users,0.0286,0.0071,55.8,present
 Mexico,HARNESS,Data Intensity,Total monthly fixed broadband internet traffic (TB),0.1,0.025,54.7,present
 Mexico,HARNESS,Data Intensity,Total monthly mobile broadband internet traffic (TB),0.1,0.025,45.9,present
-Mexico,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,57.5,present
+Mexico,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,59.1,present
 Mexico,HARNESS,Fintech,Value of digital transactions in billion dollars,0.1,0.025,46.8,present
 Mexico,HARNESS,Real Economy,Digitally delivered services (exports),0.04,0.01,41.5,present
 Mexico,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,44.6,present
@@ -832,7 +832,7 @@ Morocco,HARNESS,Apps and platform,Online Services Index,0.0286,0.0071,27.4,prese
 Morocco,HARNESS,Apps and platform,Video On Demand Users,0.0286,0.0071,43.9,present
 Morocco,HARNESS,Data Intensity,Total monthly fixed broadband internet traffic (TB),0.1,0.025,44.5,present
 Morocco,HARNESS,Data Intensity,Total monthly mobile broadband internet traffic (TB),0.1,0.025,44.4,present
-Morocco,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,43.3,present
+Morocco,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,44.0,present
 Morocco,HARNESS,Fintech,Value of digital transactions in billion dollars,0.1,0.025,42.9,present
 Morocco,HARNESS,Real Economy,Digitally delivered services (exports),0.04,0.01,39.1,present
 Morocco,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,36.9,present
@@ -853,7 +853,7 @@ Netherlands,HARNESS,Apps and platform,Online Services Index,0.0286,0.0071,67.7,p
 Netherlands,HARNESS,Apps and platform,Video On Demand Users,0.0286,0.0071,42.3,present
 Netherlands,HARNESS,Data Intensity,Total monthly fixed broadband internet traffic (TB),0.1,0.025,,missing
 Netherlands,HARNESS,Data Intensity,Total monthly mobile broadband internet traffic (TB),0.1,0.025,42.8,present
-Netherlands,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,43.8,present
+Netherlands,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,44.6,present
 Netherlands,HARNESS,Fintech,Value of digital transactions in billion dollars,0.1,0.025,45.5,present
 Netherlands,HARNESS,Real Economy,Digitally delivered services (exports),0.04,0.01,76.0,present
 Netherlands,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,82.2,present
@@ -874,7 +874,7 @@ New Zealand,HARNESS,Apps and platform,Online Services Index,0.0286,0.0071,66.6,p
 New Zealand,HARNESS,Apps and platform,Video On Demand Users,0.0286,0.0071,41.1,present
 New Zealand,HARNESS,Data Intensity,Total monthly fixed broadband internet traffic (TB),0.1,0.025,44.2,present
 New Zealand,HARNESS,Data Intensity,Total monthly mobile broadband internet traffic (TB),0.1,0.025,41.8,present
-New Zealand,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,42.0,present
+New Zealand,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,42.6,present
 New Zealand,HARNESS,Fintech,Value of digital transactions in billion dollars,0.1,0.025,43.2,present
 New Zealand,HARNESS,Real Economy,Digitally delivered services (exports),0.04,0.01,38.6,present
 New Zealand,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,38.4,present
@@ -895,7 +895,7 @@ Nigeria,HARNESS,Apps and platform,Online Services Index,0.0286,0.0071,35.8,prese
 Nigeria,HARNESS,Apps and platform,Video On Demand Users,0.0286,0.0071,47.6,present
 Nigeria,HARNESS,Data Intensity,Total monthly fixed broadband internet traffic (TB),0.1,0.025,,missing
 Nigeria,HARNESS,Data Intensity,Total monthly mobile broadband internet traffic (TB),0.1,0.025,47.3,present
-Nigeria,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,46.2,present
+Nigeria,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,47.1,present
 Nigeria,HARNESS,Fintech,Value of digital transactions in billion dollars,0.1,0.025,43.2,present
 Nigeria,HARNESS,Real Economy,Digitally delivered services (exports),0.04,0.01,38.1,present
 Nigeria,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,37.3,present
@@ -916,7 +916,7 @@ Norway,HARNESS,Apps and platform,Online Services Index,0.0286,0.0071,68.8,presen
 Norway,HARNESS,Apps and platform,Video On Demand Users,0.0286,0.0071,41.2,present
 Norway,HARNESS,Data Intensity,Total monthly fixed broadband internet traffic (TB),0.1,0.025,,missing
 Norway,HARNESS,Data Intensity,Total monthly mobile broadband internet traffic (TB),0.1,0.025,,missing
-Norway,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,42.2,present
+Norway,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,42.9,present
 Norway,HARNESS,Fintech,Value of digital transactions in billion dollars,0.1,0.025,43.4,present
 Norway,HARNESS,Real Economy,Digitally delivered services (exports),0.04,0.01,41.9,present
 Norway,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,43.2,present
@@ -937,7 +937,7 @@ Pakistan,HARNESS,Apps and platform,Online Services Index,0.0286,0.0071,55.8,pres
 Pakistan,HARNESS,Apps and platform,Video On Demand Users,0.0286,0.0071,55.1,present
 Pakistan,HARNESS,Data Intensity,Total monthly fixed broadband internet traffic (TB),0.1,0.025,44.4,present
 Pakistan,HARNESS,Data Intensity,Total monthly mobile broadband internet traffic (TB),0.1,0.025,48.1,present
-Pakistan,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,44.6,present
+Pakistan,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,45.4,present
 Pakistan,HARNESS,Fintech,Value of digital transactions in billion dollars,0.1,0.025,44.1,present
 Pakistan,HARNESS,Real Economy,Digitally delivered services (exports),0.04,0.01,38.8,present
 Pakistan,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,36.7,present
@@ -958,7 +958,7 @@ Peru,HARNESS,Apps and platform,Online Services Index,0.0286,0.0071,35.7,present
 Peru,HARNESS,Apps and platform,Video On Demand Users,0.0286,0.0071,44.3,present
 Peru,HARNESS,Data Intensity,Total monthly fixed broadband internet traffic (TB),0.1,0.025,,missing
 Peru,HARNESS,Data Intensity,Total monthly mobile broadband internet traffic (TB),0.1,0.025,45.2,present
-Peru,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,44.6,present
+Peru,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,45.4,present
 Peru,HARNESS,Fintech,Value of digital transactions in billion dollars,0.1,0.025,43.6,present
 Peru,HARNESS,Real Economy,Digitally delivered services (exports),0.04,0.01,38.0,present
 Peru,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,37.5,present
@@ -979,7 +979,7 @@ Philippines,HARNESS,Apps and platform,Online Services Index,0.0286,0.0071,66.9,p
 Philippines,HARNESS,Apps and platform,Video On Demand Users,0.0286,0.0071,51.7,present
 Philippines,HARNESS,Data Intensity,Total monthly fixed broadband internet traffic (TB),0.1,0.025,,missing
 Philippines,HARNESS,Data Intensity,Total monthly mobile broadband internet traffic (TB),0.1,0.025,46.8,present
-Philippines,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,45.3,present
+Philippines,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,46.1,present
 Philippines,HARNESS,Fintech,Value of digital transactions in billion dollars,0.1,0.025,44.0,present
 Philippines,HARNESS,Real Economy,Digitally delivered services (exports),0.04,0.01,42.0,present
 Philippines,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,39.4,present
@@ -1000,7 +1000,7 @@ Poland,HARNESS,Apps and platform,Online Services Index,0.0286,0.0071,63.2,presen
 Poland,HARNESS,Apps and platform,Video On Demand Users,0.0286,0.0071,43.3,present
 Poland,HARNESS,Data Intensity,Total monthly fixed broadband internet traffic (TB),0.1,0.025,,missing
 Poland,HARNESS,Data Intensity,Total monthly mobile broadband internet traffic (TB),0.1,0.025,46.7,present
-Poland,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,44.3,present
+Poland,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,45.1,present
 Poland,HARNESS,Fintech,Value of digital transactions in billion dollars,0.1,0.025,46.7,present
 Poland,HARNESS,Real Economy,Digitally delivered services (exports),0.04,0.01,48.4,present
 Poland,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,47.4,present
@@ -1021,7 +1021,7 @@ Portugal,HARNESS,Apps and platform,Online Services Index,0.0286,0.0071,22.6,pres
 Portugal,HARNESS,Apps and platform,Video On Demand Users,0.0286,0.0071,41.4,present
 Portugal,HARNESS,Data Intensity,Total monthly fixed broadband internet traffic (TB),0.1,0.025,44.6,present
 Portugal,HARNESS,Data Intensity,Total monthly mobile broadband internet traffic (TB),0.1,0.025,42.4,present
-Portugal,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,42.2,present
+Portugal,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,42.8,present
 Portugal,HARNESS,Fintech,Value of digital transactions in billion dollars,0.1,0.025,43.2,present
 Portugal,HARNESS,Real Economy,Digitally delivered services (exports),0.04,0.01,41.0,present
 Portugal,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,39.0,present
@@ -1042,7 +1042,7 @@ Qatar,HARNESS,Apps and platform,Online Services Index,0.0286,0.0071,37.6,present
 Qatar,HARNESS,Apps and platform,Video On Demand Users,0.0286,0.0071,41.0,present
 Qatar,HARNESS,Data Intensity,Total monthly fixed broadband internet traffic (TB),0.1,0.025,43.5,present
 Qatar,HARNESS,Data Intensity,Total monthly mobile broadband internet traffic (TB),0.1,0.025,41.8,present
-Qatar,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,41.6,present
+Qatar,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,42.3,present
 Qatar,HARNESS,Fintech,Value of digital transactions in billion dollars,0.1,0.025,43.1,present
 Qatar,HARNESS,Real Economy,Digitally delivered services (exports),0.04,0.01,38.2,present
 Qatar,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,37.2,present
@@ -1063,7 +1063,7 @@ Republic of Korea,HARNESS,Apps and platform,Online Services Index,0.0286,0.0071,
 Republic of Korea,HARNESS,Apps and platform,Video On Demand Users,0.0286,0.0071,48.7,present
 Republic of Korea,HARNESS,Data Intensity,Total monthly fixed broadband internet traffic (TB),0.1,0.025,55.4,present
 Republic of Korea,HARNESS,Data Intensity,Total monthly mobile broadband internet traffic (TB),0.1,0.025,48.2,present
-Republic of Korea,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,47.9,present
+Republic of Korea,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,48.9,present
 Republic of Korea,HARNESS,Fintech,Value of digital transactions in billion dollars,0.1,0.025,49.6,present
 Republic of Korea,HARNESS,Real Economy,Digitally delivered services (exports),0.04,0.01,51.1,present
 Republic of Korea,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,57.5,present
@@ -1084,7 +1084,7 @@ Romania,HARNESS,Apps and platform,Online Services Index,0.0286,0.0071,31.6,prese
 Romania,HARNESS,Apps and platform,Video On Demand Users,0.0286,0.0071,42.4,present
 Romania,HARNESS,Data Intensity,Total monthly fixed broadband internet traffic (TB),0.1,0.025,45.1,present
 Romania,HARNESS,Data Intensity,Total monthly mobile broadband internet traffic (TB),0.1,0.025,43.0,present
-Romania,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,42.9,present
+Romania,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,43.6,present
 Romania,HARNESS,Fintech,Value of digital transactions in billion dollars,0.1,0.025,44.1,present
 Romania,HARNESS,Real Economy,Digitally delivered services (exports),0.04,0.01,42.1,present
 Romania,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,39.9,present
@@ -1105,7 +1105,7 @@ Russian Federation,HARNESS,Apps and platform,Online Services Index,0.0286,0.0071
 Russian Federation,HARNESS,Apps and platform,Video On Demand Users,0.0286,0.0071,60.6,present
 Russian Federation,HARNESS,Data Intensity,Total monthly fixed broadband internet traffic (TB),0.1,0.025,56.4,present
 Russian Federation,HARNESS,Data Intensity,Total monthly mobile broadband internet traffic (TB),0.1,0.025,63.1,present
-Russian Federation,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,55.9,present
+Russian Federation,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,57.4,present
 Russian Federation,HARNESS,Fintech,Value of digital transactions in billion dollars,0.1,0.025,54.2,present
 Russian Federation,HARNESS,Real Economy,Digitally delivered services (exports),0.04,0.01,39.6,present
 Russian Federation,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,39.1,present
@@ -1126,7 +1126,7 @@ Rwanda,HARNESS,Apps and platform,Online Services Index,0.0286,0.0071,54.4,presen
 Rwanda,HARNESS,Apps and platform,Video On Demand Users,0.0286,0.0071,41.3,present
 Rwanda,HARNESS,Data Intensity,Total monthly fixed broadband internet traffic (TB),0.1,0.025,43.2,present
 Rwanda,HARNESS,Data Intensity,Total monthly mobile broadband internet traffic (TB),0.1,0.025,41.7,present
-Rwanda,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,41.7,present
+Rwanda,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,42.3,present
 Rwanda,HARNESS,Fintech,Value of digital transactions in billion dollars,0.1,0.025,42.1,present
 Rwanda,HARNESS,Real Economy,Digitally delivered services (exports),0.04,0.01,37.8,present
 Rwanda,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,36.0,present
@@ -1147,7 +1147,7 @@ Saudi Arabia,HARNESS,Apps and platform,Online Services Index,0.0286,0.0071,80.9,
 Saudi Arabia,HARNESS,Apps and platform,Video On Demand Users,0.0286,0.0071,44.9,present
 Saudi Arabia,HARNESS,Data Intensity,Total monthly fixed broadband internet traffic (TB),0.1,0.025,,missing
 Saudi Arabia,HARNESS,Data Intensity,Total monthly mobile broadband internet traffic (TB),0.1,0.025,,missing
-Saudi Arabia,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,44.5,present
+Saudi Arabia,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,45.3,present
 Saudi Arabia,HARNESS,Fintech,Value of digital transactions in billion dollars,0.1,0.025,45.5,present
 Saudi Arabia,HARNESS,Real Economy,Digitally delivered services (exports),0.04,0.01,39.4,present
 Saudi Arabia,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,43.7,present
@@ -1168,7 +1168,7 @@ Serbia,HARNESS,Apps and platform,Online Services Index,0.0286,0.0071,73.3,presen
 Serbia,HARNESS,Apps and platform,Video On Demand Users,0.0286,0.0071,41.2,present
 Serbia,HARNESS,Data Intensity,Total monthly fixed broadband internet traffic (TB),0.1,0.025,43.5,present
 Serbia,HARNESS,Data Intensity,Total monthly mobile broadband internet traffic (TB),0.1,0.025,42.2,present
-Serbia,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,41.8,present
+Serbia,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,42.5,present
 Serbia,HARNESS,Fintech,Value of digital transactions in billion dollars,0.1,0.025,42.5,present
 Serbia,HARNESS,Real Economy,Digitally delivered services (exports),0.04,0.01,39.5,present
 Serbia,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,37.2,present
@@ -1189,7 +1189,7 @@ Singapore,HARNESS,Apps and platform,Online Services Index,0.0286,0.0071,80.9,pre
 Singapore,HARNESS,Apps and platform,Video On Demand Users,0.0286,0.0071,41.3,present
 Singapore,HARNESS,Data Intensity,Total monthly fixed broadband internet traffic (TB),0.1,0.025,,missing
 Singapore,HARNESS,Data Intensity,Total monthly mobile broadband internet traffic (TB),0.1,0.025,42.0,present
-Singapore,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,42.1,present
+Singapore,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,42.8,present
 Singapore,HARNESS,Fintech,Value of digital transactions in billion dollars,0.1,0.025,44.3,present
 Singapore,HARNESS,Real Economy,Digitally delivered services (exports),0.04,0.01,76.7,present
 Singapore,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,81.2,present
@@ -1210,7 +1210,7 @@ Slovakia,HARNESS,Apps and platform,Online Services Index,0.0286,0.0071,49.8,pres
 Slovakia,HARNESS,Apps and platform,Video On Demand Users,0.0286,0.0071,41.0,present
 Slovakia,HARNESS,Data Intensity,Total monthly fixed broadband internet traffic (TB),0.1,0.025,43.8,present
 Slovakia,HARNESS,Data Intensity,Total monthly mobile broadband internet traffic (TB),0.1,0.025,41.9,present
-Slovakia,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,41.8,present
+Slovakia,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,42.5,present
 Slovakia,HARNESS,Fintech,Value of digital transactions in billion dollars,0.1,0.025,42.8,present
 Slovakia,HARNESS,Real Economy,Digitally delivered services (exports),0.04,0.01,38.9,present
 Slovakia,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,37.4,present
@@ -1231,7 +1231,7 @@ South Africa,HARNESS,Apps and platform,Online Services Index,0.0286,0.0071,55.1,
 South Africa,HARNESS,Apps and platform,Video On Demand Users,0.0286,0.0071,47.0,present
 South Africa,HARNESS,Data Intensity,Total monthly fixed broadband internet traffic (TB),0.1,0.025,43.9,present
 South Africa,HARNESS,Data Intensity,Total monthly mobile broadband internet traffic (TB),0.1,0.025,43.7,present
-South Africa,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,44.2,present
+South Africa,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,45.0,present
 South Africa,HARNESS,Fintech,Value of digital transactions in billion dollars,0.1,0.025,43.8,present
 South Africa,HARNESS,Real Economy,Digitally delivered services (exports),0.04,0.01,39.2,present
 South Africa,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,38.4,present
@@ -1252,7 +1252,7 @@ Spain,HARNESS,Apps and platform,Online Services Index,0.0286,0.0071,78.4,present
 Spain,HARNESS,Apps and platform,Video On Demand Users,0.0286,0.0071,47.5,present
 Spain,HARNESS,Data Intensity,Total monthly fixed broadband internet traffic (TB),0.1,0.025,50.2,present
 Spain,HARNESS,Data Intensity,Total monthly mobile broadband internet traffic (TB),0.1,0.025,45.9,present
-Spain,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,46.5,present
+Spain,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,47.5,present
 Spain,HARNESS,Fintech,Value of digital transactions in billion dollars,0.1,0.025,52.9,present
 Spain,HARNESS,Real Economy,Digitally delivered services (exports),0.04,0.01,55.0,present
 Spain,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,51.9,present
@@ -1273,7 +1273,7 @@ Sri Lanka,HARNESS,Apps and platform,Online Services Index,0.0286,0.0071,15.9,pre
 Sri Lanka,HARNESS,Apps and platform,Video On Demand Users,0.0286,0.0071,42.5,present
 Sri Lanka,HARNESS,Data Intensity,Total monthly fixed broadband internet traffic (TB),0.1,0.025,43.3,present
 Sri Lanka,HARNESS,Data Intensity,Total monthly mobile broadband internet traffic (TB),0.1,0.025,42.9,present
-Sri Lanka,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,42.0,present
+Sri Lanka,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,42.7,present
 Sri Lanka,HARNESS,Fintech,Value of digital transactions in billion dollars,0.1,0.025,42.5,present
 Sri Lanka,HARNESS,Real Economy,Digitally delivered services (exports),0.04,0.01,38.1,present
 Sri Lanka,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,36.3,present
@@ -1294,7 +1294,7 @@ Sweden,HARNESS,Apps and platform,Online Services Index,0.0286,0.0071,65.0,presen
 Sweden,HARNESS,Apps and platform,Video On Demand Users,0.0286,0.0071,41.7,present
 Sweden,HARNESS,Data Intensity,Total monthly fixed broadband internet traffic (TB),0.1,0.025,,missing
 Sweden,HARNESS,Data Intensity,Total monthly mobile broadband internet traffic (TB),0.1,0.025,,missing
-Sweden,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,42.8,present
+Sweden,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,43.5,present
 Sweden,HARNESS,Fintech,Value of digital transactions in billion dollars,0.1,0.025,44.3,present
 Sweden,HARNESS,Real Economy,Digitally delivered services (exports),0.04,0.01,53.4,present
 Sweden,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,59.5,present
@@ -1315,7 +1315,7 @@ Switzerland,HARNESS,Apps and platform,Online Services Index,0.0286,0.0071,46.1,p
 Switzerland,HARNESS,Apps and platform,Video On Demand Users,0.0286,0.0071,41.3,present
 Switzerland,HARNESS,Data Intensity,Total monthly fixed broadband internet traffic (TB),0.1,0.025,44.1,present
 Switzerland,HARNESS,Data Intensity,Total monthly mobile broadband internet traffic (TB),0.1,0.025,42.6,present
-Switzerland,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,42.6,present
+Switzerland,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,43.3,present
 Switzerland,HARNESS,Fintech,Value of digital transactions in billion dollars,0.1,0.025,44.2,present
 Switzerland,HARNESS,Real Economy,Digitally delivered services (exports),0.04,0.01,61.4,present
 Switzerland,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,71.6,present
@@ -1336,7 +1336,7 @@ Thailand,HARNESS,Apps and platform,Online Services Index,0.0286,0.0071,29.4,pres
 Thailand,HARNESS,Apps and platform,Video On Demand Users,0.0286,0.0071,49.2,present
 Thailand,HARNESS,Data Intensity,Total monthly fixed broadband internet traffic (TB),0.1,0.025,47.1,present
 Thailand,HARNESS,Data Intensity,Total monthly mobile broadband internet traffic (TB),0.1,0.025,53.6,present
-Thailand,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,45.4,present
+Thailand,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,46.2,present
 Thailand,HARNESS,Fintech,Value of digital transactions in billion dollars,0.1,0.025,44.9,present
 Thailand,HARNESS,Real Economy,Digitally delivered services (exports),0.04,0.01,41.0,present
 Thailand,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,44.2,present
@@ -1357,7 +1357,7 @@ Türkiye,HARNESS,Apps and platform,Online Services Index,0.0286,0.0071,68.9,pres
 Türkiye,HARNESS,Apps and platform,Video On Demand Users,0.0286,0.0071,51.9,present
 Türkiye,HARNESS,Data Intensity,Total monthly fixed broadband internet traffic (TB),0.1,0.025,,missing
 Türkiye,HARNESS,Data Intensity,Total monthly mobile broadband internet traffic (TB),0.1,0.025,,missing
-Türkiye,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,47.2,present
+Türkiye,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,48.2,present
 Türkiye,HARNESS,Fintech,Value of digital transactions in billion dollars,0.1,0.025,47.4,present
 Türkiye,HARNESS,Real Economy,Digitally delivered services (exports),0.04,0.01,40.5,present
 Türkiye,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,42.3,present
@@ -1378,7 +1378,7 @@ Ukraine,HARNESS,Apps and platform,Online Services Index,0.0286,0.0071,78.2,prese
 Ukraine,HARNESS,Apps and platform,Video On Demand Users,0.0286,0.0071,43.3,present
 Ukraine,HARNESS,Data Intensity,Total monthly fixed broadband internet traffic (TB),0.1,0.025,,missing
 Ukraine,HARNESS,Data Intensity,Total monthly mobile broadband internet traffic (TB),0.1,0.025,,missing
-Ukraine,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,43.7,present
+Ukraine,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,44.5,present
 Ukraine,HARNESS,Fintech,Value of digital transactions in billion dollars,0.1,0.025,43.0,present
 Ukraine,HARNESS,Real Economy,Digitally delivered services (exports),0.04,0.01,39.4,present
 Ukraine,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,37.3,present
@@ -1399,7 +1399,7 @@ United Arab Emirates,HARNESS,Apps and platform,Online Services Index,0.0286,0.00
 United Arab Emirates,HARNESS,Apps and platform,Video On Demand Users,0.0286,0.0071,42.0,present
 United Arab Emirates,HARNESS,Data Intensity,Total monthly fixed broadband internet traffic (TB),0.1,0.025,46.9,present
 United Arab Emirates,HARNESS,Data Intensity,Total monthly mobile broadband internet traffic (TB),0.1,0.025,44.6,present
-United Arab Emirates,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,42.4,present
+United Arab Emirates,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,43.0,present
 United Arab Emirates,HARNESS,Fintech,Value of digital transactions in billion dollars,0.1,0.025,44.8,present
 United Arab Emirates,HARNESS,Real Economy,Digitally delivered services (exports),0.04,0.01,43.5,present
 United Arab Emirates,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,41.2,present
@@ -1420,7 +1420,7 @@ United Kingdom,HARNESS,Apps and platform,Online Services Index,0.0286,0.0071,73.
 United Kingdom,HARNESS,Apps and platform,Video On Demand Users,0.0286,0.0071,50.5,present
 United Kingdom,HARNESS,Data Intensity,Total monthly fixed broadband internet traffic (TB),0.1,0.025,,missing
 United Kingdom,HARNESS,Data Intensity,Total monthly mobile broadband internet traffic (TB),0.1,0.025,48.1,present
-United Kingdom,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,50.8,present
+United Kingdom,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,52.0,present
 United Kingdom,HARNESS,Fintech,Value of digital transactions in billion dollars,0.1,0.025,62.7,present
 United Kingdom,HARNESS,Real Economy,Digitally delivered services (exports),0.04,0.01,96.9,present
 United Kingdom,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,88.3,present
@@ -1441,7 +1441,7 @@ United States of America,HARNESS,Apps and platform,Online Services Index,0.0286,
 United States of America,HARNESS,Apps and platform,Video On Demand Users,0.0286,0.0071,79.6,present
 United States of America,HARNESS,Data Intensity,Total monthly fixed broadband internet traffic (TB),0.1,0.025,,missing
 United States of America,HARNESS,Data Intensity,Total monthly mobile broadband internet traffic (TB),0.1,0.025,87.0,present
-United States of America,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,82.7,present
+United States of America,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,84.7,present
 United States of America,HARNESS,Fintech,Value of digital transactions in billion dollars,0.1,0.025,99.9,present
 United States of America,HARNESS,Real Economy,Digitally delivered services (exports),0.04,0.01,99.6,present
 United States of America,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,99.1,present
@@ -1462,7 +1462,7 @@ Uzbekistan,HARNESS,Apps and platform,Online Services Index,0.0286,0.0071,64.3,pr
 Uzbekistan,HARNESS,Apps and platform,Video On Demand Users,0.0286,0.0071,42.7,present
 Uzbekistan,HARNESS,Data Intensity,Total monthly fixed broadband internet traffic (TB),0.1,0.025,44.6,present
 Uzbekistan,HARNESS,Data Intensity,Total monthly mobile broadband internet traffic (TB),0.1,0.025,44.9,present
-Uzbekistan,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,43.0,present
+Uzbekistan,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,43.7,present
 Uzbekistan,HARNESS,Fintech,Value of digital transactions in billion dollars,0.1,0.025,42.7,present
 Uzbekistan,HARNESS,Real Economy,Digitally delivered services (exports),0.04,0.01,38.0,present
 Uzbekistan,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,36.4,present
@@ -1483,7 +1483,7 @@ Viet Nam,HARNESS,Apps and platform,Online Services Index,0.0286,0.0071,33.6,pres
 Viet Nam,HARNESS,Apps and platform,Video On Demand Users,0.0286,0.0071,53.5,present
 Viet Nam,HARNESS,Data Intensity,Total monthly fixed broadband internet traffic (TB),0.1,0.025,55.2,present
 Viet Nam,HARNESS,Data Intensity,Total monthly mobile broadband internet traffic (TB),0.1,0.025,47.6,present
-Viet Nam,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,46.0,present
+Viet Nam,HARNESS,Fintech,Users of Digital Payments (in millions),0.1,0.025,46.9,present
 Viet Nam,HARNESS,Fintech,Value of digital transactions in billion dollars,0.1,0.025,44.9,present
 Viet Nam,HARNESS,Real Economy,Digitally delivered services (exports),0.04,0.01,38.7,present
 Viet Nam,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,37.2,present
