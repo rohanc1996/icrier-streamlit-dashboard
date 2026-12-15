@@ -189,6 +189,36 @@ RELATIVE_TO_CANONICAL = {
 # Relative-file columns that are metadata or duplicate variants, never indicators.
 RELATIVE_DROP = {"BLOC"}
 
+# Reader-facing labels for Relative indicators.  The canonical keys are shared
+# with the Absolute file, so ``friendly_names`` cannot come from the canonical
+# header alone: Relative columns hold per-capita / % / PPP measures, not the
+# Absolute totals (docs/decisions/0012, 0022).  The label therefore starts from
+# the Relative file's own header; these fixes cover older editions whose source
+# headers were corrected only in 2027 (kept in the frozen files unchanged).
+RELATIVE_LABEL_FIXES = {
+    "Robotics revenue (millions of USD)":
+        "Robotics revenue (PPP$ adjusted) per internet user",
+    "Drones revenue (millions of USD)": "Drones revenue per capita (USD)",
+    "Total number of email leaks (Quarterly average) (2022 Q3 - 2025 Q3)":
+        "Total number of email leaks per 1,000 internet users (Quarterly average) (2022 Q3 - 2025 Q3)",
+    "Total number of email leaks per 1000 internet users (Quarterly average) (2022 Q3 - 2025 Q3)":
+        "Total number of email leaks per 1,000 internet users (Quarterly average) (2022 Q3 - 2025 Q3)",
+    "Number of AI users": "% of population using AI",
+    "Total AI Private Investment in Millions": "AI private investment (% of GDP)",
+    "Newly Funded AI Companies": "Newly Funded AI Companies per 1,000 LLCs",
+    "Consumer Spend per internet user on Mobile Apps (millions USD)  PPP per internet user":
+        "Consumer spend per internet user on mobile apps (USD PPP)",
+    "Percent of internet users using e-commerce users":
+        "Percent of internet users using e-commerce",
+    "Percent of internet users using video on demand users":
+        "Percent of internet users using video on demand",
+}
+
+
+def _relative_display_label(header: str) -> str:
+    """Friendly display label for a Relative column from its own header."""
+    return RELATIVE_LABEL_FIXES.get(header, header)
+
 # --------------------------------------------------------------------------
 # Edition-specific column adjustments (rename + rescale) for base files.
 # Some editions express an indicator in different units than the 2026 CHIPS
@@ -483,10 +513,17 @@ def load_app_data(path: Path | str = DATA_FILE) -> AppData:
     # % measures; translate them back to the canonical headers the rest of the
     # app (hierarchy, friendly names, higher-is-better) is keyed on.  Detected by
     # filename so future years are covered without touching this module.
+    relative_labels: dict[str, str] = {}
     if _RELATIVE_NAME_RE.match(path.name):
-        raw = raw.rename(columns=_relative_rename_map(raw.columns))
+        relative_labels = {col: _relative_display_label(col) for col in raw.columns}
+        rename_map = _relative_rename_map(raw.columns)
+        renamed_labels = {
+            rename_map.get(col, col): relative_labels[col] for col in raw.columns
+        }
+        raw = raw.rename(columns=rename_map)
         raw = raw.loc[:, ~raw.columns.isin(RELATIVE_DROP)]
         raw.columns = _dedupe_columns(raw.columns)
+        relative_labels = renamed_labels
 
     # Edition-specific column adjustments (rename + rescale) for this year's
     # base file, e.g. 2025's "billions of USD" columns expressed in the 2026
@@ -508,6 +545,9 @@ def load_app_data(path: Path | str = DATA_FILE) -> AppData:
             src: spec for src, spec in edition_adjustments.items() if src in raw.columns
         }
         if applied_adjustments:
+            for src, (dst, _m) in applied_adjustments.items():
+                if src in relative_labels:
+                    relative_labels[dst] = relative_labels[src]
             raw = raw.rename(
                 columns={src: dst for src, (dst, _m) in applied_adjustments.items()}
             )
@@ -547,16 +587,16 @@ def load_app_data(path: Path | str = DATA_FILE) -> AppData:
     friendly_names = {c: resolve_friendly_name(c) for c in numeric_df.columns}
 
     # The canonical key is shared by both bases but holds different quantities:
-    # the Absolute edition carries USD millions, while the Relative edition
-    # carries a % of GDP (ADR 0022). Give the reader-facing label the correct
-    # unit for the file actually loaded; the key and scores are untouched.
+    # the Absolute edition carries totals, while the Relative edition carries
+    # per-capita / % / PPP measures.  Give the reader-facing labels the units
+    # and bases of the file actually loaded; keys and scores are untouched.
+    if relative_labels:
+        for col in friendly_names:
+            if col in relative_labels:
+                friendly_names[col] = relative_labels[col]
     _ai_investment = "Total AI Private Investment in Millions"
-    if _ai_investment in friendly_names:
-        friendly_names[_ai_investment] = (
-            "AI private investment (% of GDP)"
-            if _RELATIVE_NAME_RE.match(path.name)
-            else "AI private investment (USD millions)"
-        )
+    if _ai_investment in friendly_names and not relative_labels:
+        friendly_names[_ai_investment] = "AI private investment (USD millions)"
 
     pillar_categories = _indicator_categories(numeric_df.columns)
     categories = {

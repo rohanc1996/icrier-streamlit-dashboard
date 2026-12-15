@@ -1113,6 +1113,46 @@ def test_ai_investment_label_units() -> None:
           f"label={absolute.friendly_names.get(key)!r}")
 
 
+def test_relative_friendly_labels() -> None:
+    print("\nRelative labels describe the Relative measure, not the Absolute total")
+    from core import loader
+    try:
+        paths = loader.sources_for("2027")
+        if set(paths) != {"Relative", "Absolute"}:
+            print("  skip (2027 data files not found)")
+            return
+        rel = loader.load_app_data(paths["Relative"])
+        absolute = loader.load_app_data(paths["Absolute"])
+    except (FileNotFoundError, KeyError):
+        print("  skip (2027 data file not found or malformed)")
+        return
+
+    expected_relative = {
+        "Number of Internet Users (absolute numbers)":
+            "Share of population using the internet",
+        "Number of users of digital food delivery platforms (millions)":
+            "Percent of internet users using digital food delivery platforms",
+        "Valuation of Unicorns (Millions of USD)":
+            "Valuation of Unicorns as a percent of GDP",
+        "Total renewable energy production (GWh)":
+            "Renewable energy share of electricity production (%)",
+        "E-waste generated (million kg)":
+            "E-waste generated (kg per capita) - directly from source",
+        "Number of Secure servers": "Number of Secure servers per internet user",
+    }
+    for key, label in expected_relative.items():
+        check(f"Relative label: {label}",
+              rel.friendly_names.get(key) == label,
+              f"label={rel.friendly_names.get(key)!r}")
+
+    check("Absolute internet users label unchanged",
+          absolute.friendly_names.get("Number of Internet Users (absolute numbers)")
+          == "Internet users")
+    check("Relative and Absolute labels differ for internet users",
+          rel.friendly_names.get("Number of Internet Users (absolute numbers)")
+          != absolute.friendly_names.get("Number of Internet Users (absolute numbers)"))
+
+
 def test_subpillar_table() -> None:
     print("\nSub-pillar columns in chips_table (map level selector)")
     from core import loader
@@ -1185,6 +1225,7 @@ def run_all() -> int:
     test_empty_edition_chips()
     test_cross_dataset_pillars()
     test_ai_investment_label_units()
+    test_relative_friendly_labels()
     print()
     if FAILURES:
         print(f"{len(FAILURES)} FAILURE(S) of {PASSED + len(FAILURES)} checks: {FAILURES}")

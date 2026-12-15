@@ -302,12 +302,12 @@ def threat_lines(results: dict[str, dict]) -> list[str]:
     vc = abs_rows.get("VC investments in AI and environmental sustainability by country (USD million)")
     if vc:
         threats.append(
-            f"**VC investment** scores only {vc['present']}/71 (vintage {vc['vintage']}) "
-            "and the largest VC markets, including the United States and China, are "
-            "absent. ADR 0013 records that the 2026 edition carries 2024/2025 data, so "
-            "the 0.01x-292x ratio on overlapping countries mixes a real year-on-year move "
-            "with a change in coverage. The source definition still needs confirming "
-            "before publication."
+            f"**VC investment** scores {vc['present']}/71 (vintage {vc['vintage']}); "
+            f"the remaining {71 - vc['present']} countries have no value, so their "
+            "SUSTAINABILITY score is built on a reweighted subset. ADR 0013 records "
+            "that the 2026 edition carries 2024/2025 data, so cross-edition ratios mix "
+            "a real year-on-year move with a change in vintage and coverage. The source "
+            "definition still needs confirming before publication."
         )
 
     sparse = sorted(

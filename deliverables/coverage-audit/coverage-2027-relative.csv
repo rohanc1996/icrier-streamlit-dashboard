@@ -1,6 +1,7 @@
 Indicator,Pillar · Sub-pillar,Countries present,Missing,Missing countries,Source,Latest vintage,Notes
 AI Infrastructure.1,CONNECT · AI,68,3,Ecuador; Guatemala; Kazakhstan,,2025,3 missing
 Compute capacity,CONNECT · AI,71,0,,,2026,carried forward from 2026
+"Gender gap - Number of women that need to use the internet (or stop using the internet, if negative) to achieve parity in internet penetration rate",CONNECT · Access,63,8,Algeria; Australia; Ghana; New Zealand; Nigeria; Rwanda; South Africa; United States of America,,2020,8 missing
 Median Fixed Broadband Download Speed (Mbps),CONNECT · Quality,70,1,Russian Federation,,2026,1 missing
 Median Mobile Download Speeds (Mbps),CONNECT · Quality,68,3,Ethiopia; Russian Federation; Rwanda,,2026,3 missing
 Mobile Cellular Subscriptions in millions (absolute numbers),CONNECT · Access,71,0,,,2025,
@@ -63,7 +64,7 @@ E-waste generated (million kg),SUSTAINABILITY · Sustainability,71,0,,,2026,carr
 Number of energy and digital startups,SUSTAINABILITY · Sustainability,0,71,,,not recorded,vintage not recorded; no values
 Patents filed (2000-2024) in Smart Grids,SUSTAINABILITY · Sustainability,0,71,,,not recorded,vintage not recorded; no values
 Total renewable energy production (GWh),SUSTAINABILITY · Sustainability,71,0,,,2026,carried forward from 2026
-VC investments in AI and environmental sustainability by country (USD million),SUSTAINABILITY · Sustainability,35,36,,,2026,36 missing
+VC investments in AI and environmental sustainability by country (USD million),SUSTAINABILITY · Sustainability,50,21,,,2026,carried forward from 2026; 21 missing
 AI Infrastructure,not in framework,0,71,,,not recorded,vintage not recorded; no values; outside the CHIPS framework
 Apps and Platforms,not in framework,0,71,,,not recorded,vintage not recorded; no values; outside the CHIPS framework
 Availability zones hosting high AI capability (Tier 1) GPUs,not in framework,38,33,,https://oecd.ai/en/data?selectedArea=ai-compute&selectedVisualization=gpu-availability-by-country-and-ai-capability,2027,33 missing; outside the CHIPS framework
