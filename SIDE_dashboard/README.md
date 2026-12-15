@@ -56,10 +56,11 @@ Your browser opens at `http://localhost:8501`.
 
 The CHIPS Index Explorer aggregates **58 indicators** into **5 pillars**
 (CONNECT · HARNESS · INNOVATE · PROTECT · SUSTAINABILITY). The 2027 edition
-adds four more indicators (NCSI under PROTECT · Preparedness; digitally
-delivered services imports, AI Human Capital and AI tech-cycle trade exposure
-under HARNESS), applied only when the 2027 dataset is loaded, for **62
-indicators**. The three CHI pillars
+adds nine indicators and retires one (AI Skilled population), applied only when
+the 2027 dataset is loaded, for **66 indicators**. Under HARNESS · AI the new
+leaves are Availability zones hosting high AI capability (Tier 1) GPUs and AI
+tech-cycle trade exposure; AI Human Capital was dropped as a repetition of AI
+Talent (ADR 0023). The three CHI pillars
 (CONNECT, HARNESS, INNOVATE) each carry **25%** of the index and the two PS
 pillars (PROTECT, SUSTAINABILITY) **12.5%** each; inside a pillar, sub-pillars
 and indicators are weighted per the spec. The spec lives in

@@ -306,9 +306,12 @@ HIERARCHY = [
 #   - HARNESS · Apps and platform -> Online Services Index (group becomes equal)
 #   - HARNESS · Real Economy  -> digitally delivered services (imports),
 #                                ICT Goods imports, ICT Goods exports
-#   - HARNESS · AI            -> AI Human Capital + AI tech-cycle trade exposure
+#   - HARNESS · AI            -> Availability zones hosting high AI capability
+#                                (Tier 1) GPUs + AI tech-cycle trade exposure
 #   - HARNESS · AI            -> retires "AI Skilled population (vibrancy)",
-#                                which has no 2027 data (2026 still scores it)
+#                                which has no 2027 data (2026 still scores it);
+#                                AI Human Capital was added then dropped as
+#                                repetition of AI Talent (ADR 0023)
 #   - SUSTAINABILITY          -> Data-centre water-stress exposure (0-100)
 EDITION_2027_SENTINELS = {
     "NCSI Index Score",
@@ -316,7 +319,7 @@ EDITION_2027_SENTINELS = {
     "Digitally delivered services (imports)",
     "ICT Goods imports",
     "ICT Goods exports",
-    "AI Human Capital",
+    "Availability zones hosting high AI capability (Tier 1) GPUs",
     "AI tech cycle trade exposure (% of GDP)",
     "Data-centre water-stress exposure (0-100)",
 }
@@ -375,9 +378,12 @@ def _extend_2027(spec: list[dict]) -> list[dict]:
         for name, _ in harness_ai["indicators"]
         if name != "AI Skilled population (vibrancy)"
     ]
+    # AI Human Capital is not in the 2027 spec: it repeats AI Talent (ADR 0023).
+    # Availability zones are already in both 2027 edition files (count in
+    # Absolute, OECD share in Relative) and become a scored leaf for 2027 only.
     harness_ai["indicators"].extend(
         [
-            ("AI Human Capital", None),
+            ("Availability zones hosting high AI capability (Tier 1) GPUs", None),
             ("AI tech cycle trade exposure (% of GDP)", None),
         ]
     )

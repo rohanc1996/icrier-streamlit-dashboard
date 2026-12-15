@@ -2,8 +2,8 @@
 """Add the OECD "GPU availability by AI capability" indicator to the 2027 SIDE
 base files.
 
-Indicator (CONNECT, not yet part of the scored CHIPS hierarchy)
----------------------------------------------------------------
+Indicator (HARNESS · AI leaf for 2027 only, ADR 0023)
+------------------------------------------------------
 The indicator is the count of availability zones hosting high (Tier 1) AI
 capability GPUs, which the two-dataset design expresses in its two variants:
 

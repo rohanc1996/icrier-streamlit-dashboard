@@ -13,9 +13,9 @@ Price of cheapest smartphone (PPP$),CONNECT · Affordability,64,7,Austria; Ethio
 Price of fixed broadband internet (PPP),CONNECT · Affordability,71,0,,,2025,
 Price of mobile data and voice basket (HC) (PPP),CONNECT · Affordability,71,0,,,not recorded,vintage not recorded
 Price of mobile data and voice basket (LC) (PPP),CONNECT · Affordability,71,0,,,2025,
-AI Human Capital,HARNESS · AI,70,1,New Zealand,https://globalaiindex.org/rankings/,2026,1 missing
 AI Talent Pillar Score,HARNESS · AI,68,3,Ecuador; Guatemala; Kazakhstan,https://observer.co.uk/data/global-ai,2025,3 missing
 AI tech cycle trade exposure (% of GDP),HARNESS · AI,61,10,Algeria; Bangladesh; Costa Rica; Greece; Italy; New Zealand; Russian Federation; Rwanda; Singapore; Sri Lanka,"IMF WEO October 2026, Figure 1.1",2025,10 missing
+Availability zones hosting high AI capability (Tier 1) GPUs,HARNESS · AI,38,33,,https://oecd.ai/en/data?selectedArea=ai-compute&selectedVisualization=gpu-availability-by-country-and-ai-capability,2027,33 missing
 Consumer Spend on Mobile Apps (millions USD),HARNESS · Apps and platform,55,16,,Data Reportal.com,2025,carried forward from 2026; 16 missing
 Development: Open Source models score,HARNESS · AI,68,3,Ecuador; Guatemala; Kazakhstan,https://observer.co.uk/data/global-ai,2025,3 missing
 Digitally delivered services (imports),HARNESS · Real Economy,71,0,,https://www.wto.org/english/res_e/statis_e/gstdh_digital_services_e.htm,2025,
@@ -67,7 +67,6 @@ Total renewable energy production (GWh),SUSTAINABILITY · Sustainability,71,0,,,
 VC investments in AI and environmental sustainability by country (USD million),SUSTAINABILITY · Sustainability,50,21,,,2026,carried forward from 2026; 21 missing
 AI Infrastructure,not in framework,0,71,,,not recorded,vintage not recorded; no values; outside the CHIPS framework
 Apps and Platforms,not in framework,0,71,,,not recorded,vintage not recorded; no values; outside the CHIPS framework
-Availability zones hosting high AI capability (Tier 1) GPUs,not in framework,38,33,,https://oecd.ai/en/data?selectedArea=ai-compute&selectedVisualization=gpu-availability-by-country-and-ai-capability,2027,33 missing; outside the CHIPS framework
 Compute Capacity (Rmax) in Millions,not in framework,0,71,,,not recorded,vintage not recorded; no values; outside the CHIPS framework
 E-waste generated (kg per internet user) - calculated as total divided by internet users,not in framework,71,0,,,not recorded,vintage not recorded; outside the CHIPS framework
 Patents filed (2000-2024) in Information/Communication Technologies for Electromobility,not in framework,0,71,,,not recorded,vintage not recorded; no values; outside the CHIPS framework

@@ -1,7 +1,7 @@
 # 0019 — Relative Harness pillar sheet, and the Harness corrections
 
 - **Date:** 2026-12-08
-- **Status:** accepted
+- **Status:** accepted; AI Human Capital / Availability zones rows superseded by ADR 0023
 - **Scope:** `data/2027 pillar-wise/SIDE 2027 Relative - Harness.csv` (new),
   `scripts/build_relative_pillar.py` (new),
   `data/2027 pillar-wise/SIDE 2027 Absolute - Harness.csv` (two `Year` cells),
@@ -84,13 +84,15 @@ corrections were scattered across ADR 0009 (framework), 0012 (headers and units)
 - Row 13 keeps the legacy "Total digitally delivered services" label but carries
   **exports** (ADR 0018); row 12 is the new imports derivation (ADR 0014).
 - AI Human Capital and tech-cycle exposure are copies of already-normalised
-  Absolute series (ADR 0014).
+  Absolute series (ADR 0014). AI Human Capital was later dropped and
+  Availability zones added as a leaf (ADR 0023); the relative sheet now carries
+  the OECD share variant for Availability zones.
 
 ## Exclusions and open questions
 
-- `Availability zones hosting high AI capability (Tier 1) GPUs` is a Harness
-  input but **not a CHIPS leaf**, so it is not in either relative sheet; it
-  remains in the absolute sheet and the Relative edition file.
+- `Availability zones hosting high AI capability (Tier 1) GPUs` was a Harness
+  input but **not a CHIPS leaf**; ADR 0023 makes it a scored 2027-only leaf
+  (count in Absolute, OECD share in Relative) and adds it to the relative sheet.
 - The remarks file carries an unresolved framework question: whether the
   Fintech indicators should move into Apps and platforms "only if the public
   sector wage indicator doesn't work". Not acted on here.

@@ -26,9 +26,8 @@ HARNESS,Absolute,Real Economy,22,"Digitally delivered services (imports, Million
 HARNESS,Absolute,,23,"Digitally delivered services (exports, Million USD)","Updated July 2026, checked against dowloaded file for SIDE 2026 data, the 2025 values have been updated by WTO"
 HARNESS,Absolute,,26,Information & Communications sector employment (thousands),"The 2025 values have been updated, the values marked in orange are of 2024. This is employment in the information and communications sector (ISIC-Rev.4) not ICT - there is a significant overlap but this includes publishing and broadcasting and excludes the manufacturing and repair ones."
 HARNESS,Absolute,AI,,Open Data score,"Same as last years, no updates"
-HARNESS,Absolute,,,AI Human Capital,Tortoise has scores for human capital
 HARNESS,Absolute,,,AI Talent Pillar,Observer / Tortoise
-HARNESS,Absolute,,,Availability zones hosting high AI capability (Tier 1) GPUs,New
+HARNESS,Absolute,,,Availability zones hosting high AI capability (Tier 1) GPUs,New HARNESS - AI leaf for 2027 only (count; ADR 0023)
 HARNESS,Absolute,,,AI tech cycle trade exposure ( % of GDP),New (61/71)
 INNOVATE,Absolute,Investments and Startups,23,No. of start -ups,"No filter used. All the firms in Tracxn are used, assuming that all VC funding is towards high growth firms (i.e. startups and scaleups)"
 INNOVATE,Absolute,,24,Total Unicorn Valuation in,New alternate source found. Percent values are not too different from last years so should be fine to use.
@@ -79,5 +78,5 @@ HARNESS,Relative,,,ICT Goods exports (% of GDP),% of GDP: million USD x 1e8 / GD
 HARNESS,Relative,,,Open Data Score,Carried unchanged from Absolute (0-1 index).
 HARNESS,Relative,,,Development: Open Source models score,Carried unchanged from Absolute.
 HARNESS,Relative,,,AI Talent Pillar Score,Carried unchanged from Absolute.
-HARNESS,Relative,,,AI Human Capital,Carried unchanged from Absolute (0-100 index) (ADR 0014).
 HARNESS,Relative,,,AI tech cycle trade exposure (% of GDP),Carried unchanged from Absolute (already % of GDP) (ADR 0014).
+HARNESS,Relative,,,% of availability zones hosting high AI capability (Tier 1) GPUs,New HARNESS - AI leaf for 2027 only; OECD share of total availability zones (ADR 0023).

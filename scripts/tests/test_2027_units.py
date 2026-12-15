@@ -87,9 +87,14 @@ def main() -> int:
         "relative imports is percent of GDP",
         r["Digitally delivered services (imports)"].dropna().between(0, 100).all(),
     )
+    az_col = "Availability zones hosting high AI capability (Tier 1) GPUs"
     check(
-        "relative AI human capital is a 0-100 index",
-        r["AI Human Capital"].dropna().between(0, 100).all(),
+        "absolute availability zones is a non-negative count",
+        a[az_col].dropna().between(0, 100).all(),
+    )
+    check(
+        "relative availability zones is a 0-100 share",
+        r[az_col].dropna().between(0, 100).all(),
     )
     check(
         "relative tech cycle exposure is a percent of GDP",

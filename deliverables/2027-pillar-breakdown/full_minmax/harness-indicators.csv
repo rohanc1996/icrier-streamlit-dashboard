@@ -1,7 +1,7 @@
 Country,pillar,sub_pillar,Indicator,weight_in_pillar,weight_in_chips,score,status
-Algeria,HARNESS,AI,AI Human Capital,0.04,0.01,7.9,present
 Algeria,HARNESS,AI,AI Talent Pillar (tortoise),0.04,0.01,3.0,present
 Algeria,HARNESS,AI,AI tech cycle trade exposure (% of GDP),0.04,0.01,,missing
+Algeria,HARNESS,AI,Availability zones hosting high AI capability (Tier 1) GPUs,0.04,0.01,,missing
 Algeria,HARNESS,AI,Development: Open Source models score (tortoise),0.04,0.01,0.0,present
 Algeria,HARNESS,AI,Open Data score,0.04,0.01,0.0,present
 Algeria,HARNESS,Apps and platform,Consumer Spend on Mobile Apps (millions USD),0.0286,0.0071,,missing
@@ -20,9 +20,9 @@ Algeria,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,0.
 Algeria,HARNESS,Real Economy,ICT Goods exports,0.04,0.01,,missing
 Algeria,HARNESS,Real Economy,ICT Goods imports,0.04,0.01,,missing
 Algeria,HARNESS,Real Economy,ICT sector employment,0.04,0.01,,missing
-Argentina,HARNESS,AI,AI Human Capital,0.04,0.01,21.6,present
 Argentina,HARNESS,AI,AI Talent Pillar (tortoise),0.04,0.01,3.0,present
 Argentina,HARNESS,AI,AI tech cycle trade exposure (% of GDP),0.04,0.01,11.4,present
+Argentina,HARNESS,AI,Availability zones hosting high AI capability (Tier 1) GPUs,0.04,0.01,,missing
 Argentina,HARNESS,AI,Development: Open Source models score (tortoise),0.04,0.01,0.0,present
 Argentina,HARNESS,AI,Open Data score,0.04,0.01,50.0,present
 Argentina,HARNESS,Apps and platform,Consumer Spend on Mobile Apps (millions USD),0.0286,0.0071,0.4,present
@@ -41,9 +41,9 @@ Argentina,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,
 Argentina,HARNESS,Real Economy,ICT Goods exports,0.04,0.01,0.0,present
 Argentina,HARNESS,Real Economy,ICT Goods imports,0.04,0.01,0.8,present
 Argentina,HARNESS,Real Economy,ICT sector employment,0.04,0.01,4.4,present
-Australia,HARNESS,AI,AI Human Capital,0.04,0.01,48.2,present
 Australia,HARNESS,AI,AI Talent Pillar (tortoise),0.04,0.01,9.1,present
 Australia,HARNESS,AI,AI tech cycle trade exposure (% of GDP),0.04,0.01,8.9,present
+Australia,HARNESS,AI,Availability zones hosting high AI capability (Tier 1) GPUs,0.04,0.01,14.7,present
 Australia,HARNESS,AI,Development: Open Source models score (tortoise),0.04,0.01,3.0,present
 Australia,HARNESS,AI,Open Data score,0.04,0.01,79.0,present
 Australia,HARNESS,Apps and platform,Consumer Spend on Mobile Apps (millions USD),0.0286,0.0071,6.0,present
@@ -62,9 +62,9 @@ Australia,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,
 Australia,HARNESS,Real Economy,ICT Goods exports,0.04,0.01,0.5,present
 Australia,HARNESS,Real Economy,ICT Goods imports,0.04,0.01,4.4,present
 Australia,HARNESS,Real Economy,ICT sector employment,0.04,0.01,7.2,present
-Austria,HARNESS,AI,AI Human Capital,0.04,0.01,34.6,present
 Austria,HARNESS,AI,AI Talent Pillar (tortoise),0.04,0.01,7.1,present
 Austria,HARNESS,AI,AI tech cycle trade exposure (% of GDP),0.04,0.01,13.9,present
+Austria,HARNESS,AI,Availability zones hosting high AI capability (Tier 1) GPUs,0.04,0.01,0.0,present
 Austria,HARNESS,AI,Development: Open Source models score (tortoise),0.04,0.01,3.0,present
 Austria,HARNESS,AI,Open Data score,0.04,0.01,71.0,present
 Austria,HARNESS,Apps and platform,Consumer Spend on Mobile Apps (millions USD),0.0286,0.0071,1.1,present
@@ -83,9 +83,9 @@ Austria,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,8.
 Austria,HARNESS,Real Economy,ICT Goods exports,0.04,0.01,0.8,present
 Austria,HARNESS,Real Economy,ICT Goods imports,0.04,0.01,1.6,present
 Austria,HARNESS,Real Economy,ICT sector employment,0.04,0.01,2.2,present
-Bangladesh,HARNESS,AI,AI Human Capital,0.04,0.01,12.2,present
 Bangladesh,HARNESS,AI,AI Talent Pillar (tortoise),0.04,0.01,5.1,present
 Bangladesh,HARNESS,AI,AI tech cycle trade exposure (% of GDP),0.04,0.01,,missing
+Bangladesh,HARNESS,AI,Availability zones hosting high AI capability (Tier 1) GPUs,0.04,0.01,,missing
 Bangladesh,HARNESS,AI,Development: Open Source models score (tortoise),0.04,0.01,0.0,present
 Bangladesh,HARNESS,AI,Open Data score,0.04,0.01,29.0,present
 Bangladesh,HARNESS,Apps and platform,Consumer Spend on Mobile Apps (millions USD),0.0286,0.0071,,missing
@@ -104,9 +104,9 @@ Bangladesh,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01
 Bangladesh,HARNESS,Real Economy,ICT Goods exports,0.04,0.01,,missing
 Bangladesh,HARNESS,Real Economy,ICT Goods imports,0.04,0.01,,missing
 Bangladesh,HARNESS,Real Economy,ICT sector employment,0.04,0.01,3.5,present
-Belgium,HARNESS,AI,AI Human Capital,0.04,0.01,35.5,present
 Belgium,HARNESS,AI,AI Talent Pillar (tortoise),0.04,0.01,5.1,present
 Belgium,HARNESS,AI,AI tech cycle trade exposure (% of GDP),0.04,0.01,10.1,present
+Belgium,HARNESS,AI,Availability zones hosting high AI capability (Tier 1) GPUs,0.04,0.01,4.0,present
 Belgium,HARNESS,AI,Development: Open Source models score (tortoise),0.04,0.01,3.0,present
 Belgium,HARNESS,AI,Open Data score,0.04,0.01,41.9,present
 Belgium,HARNESS,Apps and platform,Consumer Spend on Mobile Apps (millions USD),0.0286,0.0071,1.1,present
@@ -125,9 +125,9 @@ Belgium,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,18
 Belgium,HARNESS,Real Economy,ICT Goods exports,0.04,0.01,0.9,present
 Belgium,HARNESS,Real Economy,ICT Goods imports,0.04,0.01,2.4,present
 Belgium,HARNESS,Real Economy,ICT sector employment,0.04,0.01,2.9,present
-Brazil,HARNESS,AI,AI Human Capital,0.04,0.01,30.6,present
 Brazil,HARNESS,AI,AI Talent Pillar (tortoise),0.04,0.01,7.1,present
 Brazil,HARNESS,AI,AI tech cycle trade exposure (% of GDP),0.04,0.01,8.9,present
+Brazil,HARNESS,AI,Availability zones hosting high AI capability (Tier 1) GPUs,0.04,0.01,6.7,present
 Brazil,HARNESS,AI,Development: Open Source models score (tortoise),0.04,0.01,1.0,present
 Brazil,HARNESS,AI,Open Data score,0.04,0.01,66.1,present
 Brazil,HARNESS,Apps and platform,Consumer Spend on Mobile Apps (millions USD),0.0286,0.0071,3.8,present
@@ -146,9 +146,9 @@ Brazil,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,8.9
 Brazil,HARNESS,Real Economy,ICT Goods exports,0.04,0.01,0.1,present
 Brazil,HARNESS,Real Economy,ICT Goods imports,0.04,0.01,2.9,present
 Brazil,HARNESS,Real Economy,ICT sector employment,0.04,0.01,25.5,present
-Bulgaria,HARNESS,AI,AI Human Capital,0.04,0.01,24.1,present
 Bulgaria,HARNESS,AI,AI Talent Pillar (tortoise),0.04,0.01,2.0,present
 Bulgaria,HARNESS,AI,AI tech cycle trade exposure (% of GDP),0.04,0.01,12.7,present
+Bulgaria,HARNESS,AI,Availability zones hosting high AI capability (Tier 1) GPUs,0.04,0.01,0.0,present
 Bulgaria,HARNESS,AI,Development: Open Source models score (tortoise),0.04,0.01,0.0,present
 Bulgaria,HARNESS,AI,Open Data score,0.04,0.01,72.6,present
 Bulgaria,HARNESS,Apps and platform,Consumer Spend on Mobile Apps (millions USD),0.0286,0.0071,0.1,present
@@ -167,9 +167,9 @@ Bulgaria,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,0
 Bulgaria,HARNESS,Real Economy,ICT Goods exports,0.04,0.01,0.2,present
 Bulgaria,HARNESS,Real Economy,ICT Goods imports,0.04,0.01,0.4,present
 Bulgaria,HARNESS,Real Economy,ICT sector employment,0.04,0.01,1.6,present
-Canada,HARNESS,AI,AI Human Capital,0.04,0.01,60.1,present
 Canada,HARNESS,AI,AI Talent Pillar (tortoise),0.04,0.01,20.2,present
 Canada,HARNESS,AI,AI tech cycle trade exposure (% of GDP),0.04,0.01,8.9,present
+Canada,HARNESS,AI,Availability zones hosting high AI capability (Tier 1) GPUs,0.04,0.01,6.7,present
 Canada,HARNESS,AI,Development: Open Source models score (tortoise),0.04,0.01,22.0,present
 Canada,HARNESS,AI,Open Data score,0.04,0.01,80.6,present
 Canada,HARNESS,Apps and platform,Consumer Spend on Mobile Apps (millions USD),0.0286,0.0071,6.2,present
@@ -188,9 +188,9 @@ Canada,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,16.
 Canada,HARNESS,Real Economy,ICT Goods exports,0.04,0.01,1.0,present
 Canada,HARNESS,Real Economy,ICT Goods imports,0.04,0.01,5.8,present
 Canada,HARNESS,Real Economy,ICT sector employment,0.04,0.01,,missing
-Chile,HARNESS,AI,AI Human Capital,0.04,0.01,25.5,present
 Chile,HARNESS,AI,AI Talent Pillar (tortoise),0.04,0.01,2.0,present
 Chile,HARNESS,AI,AI tech cycle trade exposure (% of GDP),0.04,0.01,10.1,present
+Chile,HARNESS,AI,Availability zones hosting high AI capability (Tier 1) GPUs,0.04,0.01,1.3,present
 Chile,HARNESS,AI,Development: Open Source models score (tortoise),0.04,0.01,0.0,present
 Chile,HARNESS,AI,Open Data score,0.04,0.01,62.9,present
 Chile,HARNESS,Apps and platform,Consumer Spend on Mobile Apps (millions USD),0.0286,0.0071,0.7,present
@@ -209,9 +209,9 @@ Chile,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,1.8,
 Chile,HARNESS,Real Economy,ICT Goods exports,0.04,0.01,0.0,present
 Chile,HARNESS,Real Economy,ICT Goods imports,0.04,0.01,0.9,present
 Chile,HARNESS,Real Economy,ICT sector employment,0.04,0.01,3.0,present
-China,HARNESS,AI,AI Human Capital,0.04,0.01,75.6,present
 China,HARNESS,AI,AI Talent Pillar (tortoise),0.04,0.01,53.5,present
 China,HARNESS,AI,AI tech cycle trade exposure (% of GDP),0.04,0.01,0.0,present
+China,HARNESS,AI,Availability zones hosting high AI capability (Tier 1) GPUs,0.04,0.01,100.0,present
 China,HARNESS,AI,Development: Open Source models score (tortoise),0.04,0.01,79.0,present
 China,HARNESS,AI,Open Data score,0.04,0.01,17.7,present
 China,HARNESS,Apps and platform,Consumer Spend on Mobile Apps (millions USD),0.0286,0.0071,26.3,present
@@ -230,9 +230,9 @@ China,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,31.2
 China,HARNESS,Real Economy,ICT Goods exports,0.04,0.01,100.0,present
 China,HARNESS,Real Economy,ICT Goods imports,0.04,0.01,100.0,present
 China,HARNESS,Real Economy,ICT sector employment,0.04,0.01,,missing
-Colombia,HARNESS,AI,AI Human Capital,0.04,0.01,20.1,present
 Colombia,HARNESS,AI,AI Talent Pillar (tortoise),0.04,0.01,2.0,present
 Colombia,HARNESS,AI,AI tech cycle trade exposure (% of GDP),0.04,0.01,11.4,present
+Colombia,HARNESS,AI,Availability zones hosting high AI capability (Tier 1) GPUs,0.04,0.01,,missing
 Colombia,HARNESS,AI,Development: Open Source models score (tortoise),0.04,0.01,0.0,present
 Colombia,HARNESS,AI,Open Data score,0.04,0.01,62.9,present
 Colombia,HARNESS,Apps and platform,Consumer Spend on Mobile Apps (millions USD),0.0286,0.0071,0.2,present
@@ -251,9 +251,9 @@ Colombia,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,1
 Colombia,HARNESS,Real Economy,ICT Goods exports,0.04,0.01,0.0,present
 Colombia,HARNESS,Real Economy,ICT Goods imports,0.04,0.01,0.9,present
 Colombia,HARNESS,Real Economy,ICT sector employment,0.04,0.01,5.6,present
-Costa Rica,HARNESS,AI,AI Human Capital,0.04,0.01,22.2,present
 Costa Rica,HARNESS,AI,AI Talent Pillar (tortoise),0.04,0.01,3.0,present
 Costa Rica,HARNESS,AI,AI tech cycle trade exposure (% of GDP),0.04,0.01,,missing
+Costa Rica,HARNESS,AI,Availability zones hosting high AI capability (Tier 1) GPUs,0.04,0.01,,missing
 Costa Rica,HARNESS,AI,Development: Open Source models score (tortoise),0.04,0.01,0.0,present
 Costa Rica,HARNESS,AI,Open Data score,0.04,0.01,62.9,present
 Costa Rica,HARNESS,Apps and platform,Consumer Spend on Mobile Apps (millions USD),0.0286,0.0071,,missing
@@ -272,9 +272,9 @@ Costa Rica,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01
 Costa Rica,HARNESS,Real Economy,ICT Goods exports,0.04,0.01,0.0,present
 Costa Rica,HARNESS,Real Economy,ICT Goods imports,0.04,0.01,0.2,present
 Costa Rica,HARNESS,Real Economy,ICT sector employment,0.04,0.01,0.5,present
-Croatia,HARNESS,AI,AI Human Capital,0.04,0.01,26.9,present
 Croatia,HARNESS,AI,AI Talent Pillar (tortoise),0.04,0.01,3.0,present
 Croatia,HARNESS,AI,AI tech cycle trade exposure (% of GDP),0.04,0.01,10.1,present
+Croatia,HARNESS,AI,Availability zones hosting high AI capability (Tier 1) GPUs,0.04,0.01,1.3,present
 Croatia,HARNESS,AI,Development: Open Source models score (tortoise),0.04,0.01,0.0,present
 Croatia,HARNESS,AI,Open Data score,0.04,0.01,51.6,present
 Croatia,HARNESS,Apps and platform,Consumer Spend on Mobile Apps (millions USD),0.0286,0.0071,0.1,present
@@ -293,9 +293,9 @@ Croatia,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,0.
 Croatia,HARNESS,Real Economy,ICT Goods exports,0.04,0.01,0.1,present
 Croatia,HARNESS,Real Economy,ICT Goods imports,0.04,0.01,0.3,present
 Croatia,HARNESS,Real Economy,ICT sector employment,0.04,0.01,0.8,present
-Czechia,HARNESS,AI,AI Human Capital,0.04,0.01,28.5,present
 Czechia,HARNESS,AI,AI Talent Pillar (tortoise),0.04,0.01,5.1,present
 Czechia,HARNESS,AI,AI tech cycle trade exposure (% of GDP),0.04,0.01,17.7,present
+Czechia,HARNESS,AI,Availability zones hosting high AI capability (Tier 1) GPUs,0.04,0.01,,missing
 Czechia,HARNESS,AI,Development: Open Source models score (tortoise),0.04,0.01,0.0,present
 Czechia,HARNESS,AI,Open Data score,0.04,0.01,56.5,present
 Czechia,HARNESS,Apps and platform,Consumer Spend on Mobile Apps (millions USD),0.0286,0.0071,0.6,present
@@ -314,9 +314,9 @@ Czechia,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,3.
 Czechia,HARNESS,Real Economy,ICT Goods exports,0.04,0.01,5.3,present
 Czechia,HARNESS,Real Economy,ICT Goods imports,0.04,0.01,6.2,present
 Czechia,HARNESS,Real Economy,ICT sector employment,0.04,0.01,2.8,present
-Denmark,HARNESS,AI,AI Human Capital,0.04,0.01,42.8,present
 Denmark,HARNESS,AI,AI Talent Pillar (tortoise),0.04,0.01,7.1,present
 Denmark,HARNESS,AI,AI tech cycle trade exposure (% of GDP),0.04,0.01,10.1,present
+Denmark,HARNESS,AI,Availability zones hosting high AI capability (Tier 1) GPUs,0.04,0.01,0.0,present
 Denmark,HARNESS,AI,Development: Open Source models score (tortoise),0.04,0.01,5.0,present
 Denmark,HARNESS,AI,Open Data score,0.04,0.01,98.4,present
 Denmark,HARNESS,Apps and platform,Consumer Spend on Mobile Apps (millions USD),0.0286,0.0071,1.0,present
@@ -335,9 +335,9 @@ Denmark,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,9.
 Denmark,HARNESS,Real Economy,ICT Goods exports,0.04,0.01,0.7,present
 Denmark,HARNESS,Real Economy,ICT Goods imports,0.04,0.01,1.6,present
 Denmark,HARNESS,Real Economy,ICT sector employment,0.04,0.01,1.6,present
-Dominican Republic,HARNESS,AI,AI Human Capital,0.04,0.01,14.5,present
 Dominican Republic,HARNESS,AI,AI Talent Pillar (tortoise),0.04,0.01,0.0,present
 Dominican Republic,HARNESS,AI,AI tech cycle trade exposure (% of GDP),0.04,0.01,11.4,present
+Dominican Republic,HARNESS,AI,Availability zones hosting high AI capability (Tier 1) GPUs,0.04,0.01,,missing
 Dominican Republic,HARNESS,AI,Development: Open Source models score (tortoise),0.04,0.01,0.0,present
 Dominican Republic,HARNESS,AI,Open Data score,0.04,0.01,54.8,present
 Dominican Republic,HARNESS,Apps and platform,Consumer Spend on Mobile Apps (millions USD),0.0286,0.0071,,missing
@@ -356,9 +356,9 @@ Dominican Republic,HARNESS,Real Economy,Digitally delivered services (imports),0
 Dominican Republic,HARNESS,Real Economy,ICT Goods exports,0.04,0.01,0.0,present
 Dominican Republic,HARNESS,Real Economy,ICT Goods imports,0.04,0.01,0.1,present
 Dominican Republic,HARNESS,Real Economy,ICT sector employment,0.04,0.01,0.7,present
-Ecuador,HARNESS,AI,AI Human Capital,0.04,0.01,15.0,present
 Ecuador,HARNESS,AI,AI Talent Pillar (tortoise),0.04,0.01,,missing
 Ecuador,HARNESS,AI,AI tech cycle trade exposure (% of GDP),0.04,0.01,11.4,present
+Ecuador,HARNESS,AI,Availability zones hosting high AI capability (Tier 1) GPUs,0.04,0.01,,missing
 Ecuador,HARNESS,AI,Development: Open Source models score (tortoise),0.04,0.01,,missing
 Ecuador,HARNESS,AI,Open Data score,0.04,0.01,58.1,present
 Ecuador,HARNESS,Apps and platform,Consumer Spend on Mobile Apps (millions USD),0.0286,0.0071,,missing
@@ -377,9 +377,9 @@ Ecuador,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,0.
 Ecuador,HARNESS,Real Economy,ICT Goods exports,0.04,0.01,0.0,present
 Ecuador,HARNESS,Real Economy,ICT Goods imports,0.04,0.01,0.2,present
 Ecuador,HARNESS,Real Economy,ICT sector employment,0.04,0.01,0.8,present
-Egypt,HARNESS,AI,AI Human Capital,0.04,0.01,16.8,present
 Egypt,HARNESS,AI,AI Talent Pillar (tortoise),0.04,0.01,4.0,present
 Egypt,HARNESS,AI,AI tech cycle trade exposure (% of GDP),0.04,0.01,11.4,present
+Egypt,HARNESS,AI,Availability zones hosting high AI capability (Tier 1) GPUs,0.04,0.01,,missing
 Egypt,HARNESS,AI,Development: Open Source models score (tortoise),0.04,0.01,0.0,present
 Egypt,HARNESS,AI,Open Data score,0.04,0.01,40.3,present
 Egypt,HARNESS,Apps and platform,Consumer Spend on Mobile Apps (millions USD),0.0286,0.0071,0.2,present
@@ -398,9 +398,9 @@ Egypt,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,1.6,
 Egypt,HARNESS,Real Economy,ICT Goods exports,0.04,0.01,0.1,present
 Egypt,HARNESS,Real Economy,ICT Goods imports,0.04,0.01,0.6,present
 Egypt,HARNESS,Real Economy,ICT sector employment,0.04,0.01,3.3,present
-Ethiopia,HARNESS,AI,AI Human Capital,0.04,0.01,0.0,present
 Ethiopia,HARNESS,AI,AI Talent Pillar (tortoise),0.04,0.01,2.0,present
 Ethiopia,HARNESS,AI,AI tech cycle trade exposure (% of GDP),0.04,0.01,6.3,present
+Ethiopia,HARNESS,AI,Availability zones hosting high AI capability (Tier 1) GPUs,0.04,0.01,,missing
 Ethiopia,HARNESS,AI,Development: Open Source models score (tortoise),0.04,0.01,0.0,present
 Ethiopia,HARNESS,AI,Open Data score,0.04,0.01,25.8,present
 Ethiopia,HARNESS,Apps and platform,Consumer Spend on Mobile Apps (millions USD),0.0286,0.0071,,missing
@@ -419,9 +419,9 @@ Ethiopia,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,0
 Ethiopia,HARNESS,Real Economy,ICT Goods exports,0.04,0.01,,missing
 Ethiopia,HARNESS,Real Economy,ICT Goods imports,0.04,0.01,,missing
 Ethiopia,HARNESS,Real Economy,ICT sector employment,0.04,0.01,,missing
-Finland,HARNESS,AI,AI Human Capital,0.04,0.01,46.8,present
 Finland,HARNESS,AI,AI Talent Pillar (tortoise),0.04,0.01,9.1,present
 Finland,HARNESS,AI,AI tech cycle trade exposure (% of GDP),0.04,0.01,1.3,present
+Finland,HARNESS,AI,Availability zones hosting high AI capability (Tier 1) GPUs,0.04,0.01,4.0,present
 Finland,HARNESS,AI,Development: Open Source models score (tortoise),0.04,0.01,10.0,present
 Finland,HARNESS,AI,Open Data score,0.04,0.01,98.4,present
 Finland,HARNESS,Apps and platform,Consumer Spend on Mobile Apps (millions USD),0.0286,0.0071,0.5,present
@@ -440,9 +440,9 @@ Finland,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,5.
 Finland,HARNESS,Real Economy,ICT Goods exports,0.04,0.01,0.2,present
 Finland,HARNESS,Real Economy,ICT Goods imports,0.04,0.01,1.2,present
 Finland,HARNESS,Real Economy,ICT sector employment,0.04,0.01,1.7,present
-France,HARNESS,AI,AI Human Capital,0.04,0.01,56.9,present
 France,HARNESS,AI,AI Talent Pillar (tortoise),0.04,0.01,17.2,present
 France,HARNESS,AI,AI tech cycle trade exposure (% of GDP),0.04,0.01,11.4,present
+France,HARNESS,AI,Availability zones hosting high AI capability (Tier 1) GPUs,0.04,0.01,1.3,present
 France,HARNESS,AI,Development: Open Source models score (tortoise),0.04,0.01,37.0,present
 France,HARNESS,AI,Open Data score,0.04,0.01,56.5,present
 France,HARNESS,Apps and platform,Consumer Spend on Mobile Apps (millions USD),0.0286,0.0071,5.6,present
@@ -461,9 +461,9 @@ France,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,36.
 France,HARNESS,Real Economy,ICT Goods exports,0.04,0.01,2.6,present
 France,HARNESS,Real Economy,ICT Goods imports,0.04,0.01,6.8,present
 France,HARNESS,Real Economy,ICT sector employment,0.04,0.01,15.9,present
-Germany,HARNESS,AI,AI Human Capital,0.04,0.01,58.6,present
 Germany,HARNESS,AI,AI Talent Pillar (tortoise),0.04,0.01,22.2,present
 Germany,HARNESS,AI,AI tech cycle trade exposure (% of GDP),0.04,0.01,11.4,present
+Germany,HARNESS,AI,Availability zones hosting high AI capability (Tier 1) GPUs,0.04,0.01,12.0,present
 Germany,HARNESS,AI,Development: Open Source models score (tortoise),0.04,0.01,27.0,present
 Germany,HARNESS,AI,Open Data score,0.04,0.01,82.3,present
 Germany,HARNESS,Apps and platform,Consumer Spend on Mobile Apps (millions USD),0.0286,0.0071,9.3,present
@@ -482,9 +482,9 @@ Germany,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,56
 Germany,HARNESS,Real Economy,ICT Goods exports,0.04,0.01,10.5,present
 Germany,HARNESS,Real Economy,ICT Goods imports,0.04,0.01,19.2,present
 Germany,HARNESS,Real Economy,ICT sector employment,0.04,0.01,24.1,present
-Ghana,HARNESS,AI,AI Human Capital,0.04,0.01,12.1,present
 Ghana,HARNESS,AI,AI Talent Pillar (tortoise),0.04,0.01,2.0,present
 Ghana,HARNESS,AI,AI tech cycle trade exposure (% of GDP),0.04,0.01,12.7,present
+Ghana,HARNESS,AI,Availability zones hosting high AI capability (Tier 1) GPUs,0.04,0.01,,missing
 Ghana,HARNESS,AI,Development: Open Source models score (tortoise),0.04,0.01,0.0,present
 Ghana,HARNESS,AI,Open Data score,0.04,0.01,41.9,present
 Ghana,HARNESS,Apps and platform,Consumer Spend on Mobile Apps (millions USD),0.0286,0.0071,0.0,present
@@ -503,9 +503,9 @@ Ghana,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,1.5,
 Ghana,HARNESS,Real Economy,ICT Goods exports,0.04,0.01,0.0,present
 Ghana,HARNESS,Real Economy,ICT Goods imports,0.04,0.01,0.0,present
 Ghana,HARNESS,Real Economy,ICT sector employment,0.04,0.01,0.4,present
-Greece,HARNESS,AI,AI Human Capital,0.04,0.01,26.9,present
 Greece,HARNESS,AI,AI Talent Pillar (tortoise),0.04,0.01,6.1,present
 Greece,HARNESS,AI,AI tech cycle trade exposure (% of GDP),0.04,0.01,,missing
+Greece,HARNESS,AI,Availability zones hosting high AI capability (Tier 1) GPUs,0.04,0.01,,missing
 Greece,HARNESS,AI,Development: Open Source models score (tortoise),0.04,0.01,1.0,present
 Greece,HARNESS,AI,Open Data score,0.04,0.01,37.1,present
 Greece,HARNESS,Apps and platform,Consumer Spend on Mobile Apps (millions USD),0.0286,0.0071,0.4,present
@@ -524,9 +524,9 @@ Greece,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,1.4
 Greece,HARNESS,Real Economy,ICT Goods exports,0.04,0.01,0.1,present
 Greece,HARNESS,Real Economy,ICT Goods imports,0.04,0.01,0.6,present
 Greece,HARNESS,Real Economy,ICT sector employment,0.04,0.01,1.4,present
-Guatemala,HARNESS,AI,AI Human Capital,0.04,0.01,5.0,present
 Guatemala,HARNESS,AI,AI Talent Pillar (tortoise),0.04,0.01,,missing
 Guatemala,HARNESS,AI,AI tech cycle trade exposure (% of GDP),0.04,0.01,11.4,present
+Guatemala,HARNESS,AI,Availability zones hosting high AI capability (Tier 1) GPUs,0.04,0.01,,missing
 Guatemala,HARNESS,AI,Development: Open Source models score (tortoise),0.04,0.01,,missing
 Guatemala,HARNESS,AI,Open Data score,0.04,0.01,43.5,present
 Guatemala,HARNESS,Apps and platform,Consumer Spend on Mobile Apps (millions USD),0.0286,0.0071,,missing
@@ -545,9 +545,9 @@ Guatemala,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,
 Guatemala,HARNESS,Real Economy,ICT Goods exports,0.04,0.01,0.0,present
 Guatemala,HARNESS,Real Economy,ICT Goods imports,0.04,0.01,0.3,present
 Guatemala,HARNESS,Real Economy,ICT sector employment,0.04,0.01,0.4,present
-Hungary,HARNESS,AI,AI Human Capital,0.04,0.01,28.5,present
 Hungary,HARNESS,AI,AI Talent Pillar (tortoise),0.04,0.01,6.1,present
 Hungary,HARNESS,AI,AI tech cycle trade exposure (% of GDP),0.04,0.01,16.5,present
+Hungary,HARNESS,AI,Availability zones hosting high AI capability (Tier 1) GPUs,0.04,0.01,,missing
 Hungary,HARNESS,AI,Development: Open Source models score (tortoise),0.04,0.01,1.0,present
 Hungary,HARNESS,AI,Open Data score,0.04,0.01,80.6,present
 Hungary,HARNESS,Apps and platform,Consumer Spend on Mobile Apps (millions USD),0.0286,0.0071,0.3,present
@@ -566,9 +566,9 @@ Hungary,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,2.
 Hungary,HARNESS,Real Economy,ICT Goods exports,0.04,0.01,2.5,present
 Hungary,HARNESS,Real Economy,ICT Goods imports,0.04,0.01,3.0,present
 Hungary,HARNESS,Real Economy,ICT sector employment,0.04,0.01,2.1,present
-India,HARNESS,AI,AI Human Capital,0.04,0.01,66.1,present
 India,HARNESS,AI,AI Talent Pillar (tortoise),0.04,0.01,31.3,present
 India,HARNESS,AI,AI tech cycle trade exposure (% of GDP),0.04,0.01,2.5,present
+India,HARNESS,AI,Availability zones hosting high AI capability (Tier 1) GPUs,0.04,0.01,9.3,present
 India,HARNESS,AI,Development: Open Source models score (tortoise),0.04,0.01,2.0,present
 India,HARNESS,AI,Open Data score,0.04,0.01,41.9,present
 India,HARNESS,Apps and platform,Consumer Spend on Mobile Apps (millions USD),0.0286,0.0071,1.5,present
@@ -587,9 +587,9 @@ India,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,23.1
 India,HARNESS,Real Economy,ICT Goods exports,0.04,0.01,4.6,present
 India,HARNESS,Real Economy,ICT Goods imports,0.04,0.01,13.2,present
 India,HARNESS,Real Economy,ICT sector employment,0.04,0.01,97.3,present
-Indonesia,HARNESS,AI,AI Human Capital,0.04,0.01,20.7,present
 Indonesia,HARNESS,AI,AI Talent Pillar (tortoise),0.04,0.01,5.1,present
 Indonesia,HARNESS,AI,AI tech cycle trade exposure (% of GDP),0.04,0.01,8.9,present
+Indonesia,HARNESS,AI,Availability zones hosting high AI capability (Tier 1) GPUs,0.04,0.01,10.7,present
 Indonesia,HARNESS,AI,Development: Open Source models score (tortoise),0.04,0.01,0.0,present
 Indonesia,HARNESS,AI,Open Data score,0.04,0.01,74.2,present
 Indonesia,HARNESS,Apps and platform,Consumer Spend on Mobile Apps (millions USD),0.0286,0.0071,1.6,present
@@ -608,9 +608,9 @@ Indonesia,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,
 Indonesia,HARNESS,Real Economy,ICT Goods exports,0.04,0.01,1.0,present
 Indonesia,HARNESS,Real Economy,ICT Goods imports,0.04,0.01,3.8,present
 Indonesia,HARNESS,Real Economy,ICT sector employment,0.04,0.01,16.1,present
-Iraq,HARNESS,AI,AI Human Capital,0.04,0.01,6.0,present
 Iraq,HARNESS,AI,AI Talent Pillar (tortoise),0.04,0.01,3.0,present
 Iraq,HARNESS,AI,AI tech cycle trade exposure (% of GDP),0.04,0.01,12.7,present
+Iraq,HARNESS,AI,Availability zones hosting high AI capability (Tier 1) GPUs,0.04,0.01,,missing
 Iraq,HARNESS,AI,Development: Open Source models score (tortoise),0.04,0.01,0.0,present
 Iraq,HARNESS,AI,Open Data score,0.04,0.01,27.4,present
 Iraq,HARNESS,Apps and platform,Consumer Spend on Mobile Apps (millions USD),0.0286,0.0071,,missing
@@ -629,9 +629,9 @@ Iraq,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,1.6,p
 Iraq,HARNESS,Real Economy,ICT Goods exports,0.04,0.01,,missing
 Iraq,HARNESS,Real Economy,ICT Goods imports,0.04,0.01,,missing
 Iraq,HARNESS,Real Economy,ICT sector employment,0.04,0.01,,missing
-Ireland,HARNESS,AI,AI Human Capital,0.04,0.01,42.7,present
 Ireland,HARNESS,AI,AI Talent Pillar (tortoise),0.04,0.01,9.1,present
 Ireland,HARNESS,AI,AI tech cycle trade exposure (% of GDP),0.04,0.01,12.7,present
+Ireland,HARNESS,AI,Availability zones hosting high AI capability (Tier 1) GPUs,0.04,0.01,6.7,present
 Ireland,HARNESS,AI,Development: Open Source models score (tortoise),0.04,0.01,2.0,present
 Ireland,HARNESS,AI,Open Data score,0.04,0.01,79.0,present
 Ireland,HARNESS,Apps and platform,Consumer Spend on Mobile Apps (millions USD),0.0286,0.0071,0.6,present
@@ -650,9 +650,9 @@ Ireland,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,87
 Ireland,HARNESS,Real Economy,ICT Goods exports,0.04,0.01,2.5,present
 Ireland,HARNESS,Real Economy,ICT Goods imports,0.04,0.01,3.7,present
 Ireland,HARNESS,Real Economy,ICT sector employment,0.04,0.01,2.3,present
-Israel,HARNESS,AI,AI Human Capital,0.04,0.01,65.3,present
 Israel,HARNESS,AI,AI Talent Pillar (tortoise),0.04,0.01,20.2,present
 Israel,HARNESS,AI,AI tech cycle trade exposure (% of GDP),0.04,0.01,16.5,present
+Israel,HARNESS,AI,Availability zones hosting high AI capability (Tier 1) GPUs,0.04,0.01,6.7,present
 Israel,HARNESS,AI,Development: Open Source models score (tortoise),0.04,0.01,25.0,present
 Israel,HARNESS,AI,Open Data score,0.04,0.01,74.2,present
 Israel,HARNESS,Apps and platform,Consumer Spend on Mobile Apps (millions USD),0.0286,0.0071,1.2,present
@@ -671,9 +671,9 @@ Israel,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,4.7
 Israel,HARNESS,Real Economy,ICT Goods exports,0.04,0.01,1.3,present
 Israel,HARNESS,Real Economy,ICT Goods imports,0.04,0.01,1.6,present
 Israel,HARNESS,Real Economy,ICT sector employment,0.04,0.01,3.8,present
-Italy,HARNESS,AI,AI Human Capital,0.04,0.01,34.9,present
 Italy,HARNESS,AI,AI Talent Pillar (tortoise),0.04,0.01,6.1,present
 Italy,HARNESS,AI,AI tech cycle trade exposure (% of GDP),0.04,0.01,,missing
+Italy,HARNESS,AI,Availability zones hosting high AI capability (Tier 1) GPUs,0.04,0.01,1.3,present
 Italy,HARNESS,AI,Development: Open Source models score (tortoise),0.04,0.01,1.0,present
 Italy,HARNESS,AI,Open Data score,0.04,0.01,77.4,present
 Italy,HARNESS,Apps and platform,Consumer Spend on Mobile Apps (millions USD),0.0286,0.0071,2.7,present
@@ -692,9 +692,9 @@ Italy,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,16.4
 Italy,HARNESS,Real Economy,ICT Goods exports,0.04,0.01,1.8,present
 Italy,HARNESS,Real Economy,ICT Goods imports,0.04,0.01,4.4,present
 Italy,HARNESS,Real Economy,ICT sector employment,0.04,0.01,10.0,present
-Japan,HARNESS,AI,AI Human Capital,0.04,0.01,54.1,present
 Japan,HARNESS,AI,AI Talent Pillar (tortoise),0.04,0.01,11.1,present
 Japan,HARNESS,AI,AI tech cycle trade exposure (% of GDP),0.04,0.01,16.5,present
+Japan,HARNESS,AI,Availability zones hosting high AI capability (Tier 1) GPUs,0.04,0.01,16.0,present
 Japan,HARNESS,AI,Development: Open Source models score (tortoise),0.04,0.01,8.0,present
 Japan,HARNESS,AI,Open Data score,0.04,0.01,69.4,present
 Japan,HARNESS,Apps and platform,Consumer Spend on Mobile Apps (millions USD),0.0286,0.0071,35.4,present
@@ -713,9 +713,9 @@ Japan,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,33.5
 Japan,HARNESS,Real Economy,ICT Goods exports,0.04,0.01,7.1,present
 Japan,HARNESS,Real Economy,ICT Goods imports,0.04,0.01,16.0,present
 Japan,HARNESS,Real Economy,ICT sector employment,0.04,0.01,,missing
-Kazakhstan,HARNESS,AI,AI Human Capital,0.04,0.01,18.7,present
 Kazakhstan,HARNESS,AI,AI Talent Pillar (tortoise),0.04,0.01,,missing
 Kazakhstan,HARNESS,AI,AI tech cycle trade exposure (% of GDP),0.04,0.01,10.1,present
+Kazakhstan,HARNESS,AI,Availability zones hosting high AI capability (Tier 1) GPUs,0.04,0.01,,missing
 Kazakhstan,HARNESS,AI,Development: Open Source models score (tortoise),0.04,0.01,,missing
 Kazakhstan,HARNESS,AI,Open Data score,0.04,0.01,71.0,present
 Kazakhstan,HARNESS,Apps and platform,Consumer Spend on Mobile Apps (millions USD),0.0286,0.0071,,missing
@@ -734,9 +734,9 @@ Kazakhstan,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01
 Kazakhstan,HARNESS,Real Economy,ICT Goods exports,0.04,0.01,0.1,present
 Kazakhstan,HARNESS,Real Economy,ICT Goods imports,0.04,0.01,0.5,present
 Kazakhstan,HARNESS,Real Economy,ICT sector employment,0.04,0.01,,missing
-Kenya,HARNESS,AI,AI Human Capital,0.04,0.01,14.0,present
 Kenya,HARNESS,AI,AI Talent Pillar (tortoise),0.04,0.01,2.0,present
 Kenya,HARNESS,AI,AI tech cycle trade exposure (% of GDP),0.04,0.01,11.4,present
+Kenya,HARNESS,AI,Availability zones hosting high AI capability (Tier 1) GPUs,0.04,0.01,,missing
 Kenya,HARNESS,AI,Development: Open Source models score (tortoise),0.04,0.01,0.0,present
 Kenya,HARNESS,AI,Open Data score,0.04,0.01,53.2,present
 Kenya,HARNESS,Apps and platform,Consumer Spend on Mobile Apps (millions USD),0.0286,0.0071,0.0,present
@@ -755,9 +755,9 @@ Kenya,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,0.4,
 Kenya,HARNESS,Real Economy,ICT Goods exports,0.04,0.01,0.0,present
 Kenya,HARNESS,Real Economy,ICT Goods imports,0.04,0.01,0.1,present
 Kenya,HARNESS,Real Economy,ICT sector employment,0.04,0.01,,missing
-Kuwait,HARNESS,AI,AI Human Capital,0.04,0.01,24.8,present
 Kuwait,HARNESS,AI,AI Talent Pillar (tortoise),0.04,0.01,3.0,present
 Kuwait,HARNESS,AI,AI tech cycle trade exposure (% of GDP),0.04,0.01,12.7,present
+Kuwait,HARNESS,AI,Availability zones hosting high AI capability (Tier 1) GPUs,0.04,0.01,,missing
 Kuwait,HARNESS,AI,Development: Open Source models score (tortoise),0.04,0.01,0.0,present
 Kuwait,HARNESS,AI,Open Data score,0.04,0.01,38.7,present
 Kuwait,HARNESS,Apps and platform,Consumer Spend on Mobile Apps (millions USD),0.0286,0.0071,,missing
@@ -776,9 +776,9 @@ Kuwait,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,1.0
 Kuwait,HARNESS,Real Economy,ICT Goods exports,0.04,0.01,0.0,present
 Kuwait,HARNESS,Real Economy,ICT Goods imports,0.04,0.01,0.4,present
 Kuwait,HARNESS,Real Economy,ICT sector employment,0.04,0.01,,missing
-Malaysia,HARNESS,AI,AI Human Capital,0.04,0.01,27.2,present
 Malaysia,HARNESS,AI,AI Talent Pillar (tortoise),0.04,0.01,2.0,present
 Malaysia,HARNESS,AI,AI tech cycle trade exposure (% of GDP),0.04,0.01,100.0,present
+Malaysia,HARNESS,AI,Availability zones hosting high AI capability (Tier 1) GPUs,0.04,0.01,4.0,present
 Malaysia,HARNESS,AI,Development: Open Source models score (tortoise),0.04,0.01,0.0,present
 Malaysia,HARNESS,AI,Open Data score,0.04,0.01,100.0,present
 Malaysia,HARNESS,Apps and platform,Consumer Spend on Mobile Apps (millions USD),0.0286,0.0071,1.5,present
@@ -797,9 +797,9 @@ Malaysia,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,5
 Malaysia,HARNESS,Real Economy,ICT Goods exports,0.04,0.01,24.9,present
 Malaysia,HARNESS,Real Economy,ICT Goods imports,0.04,0.01,18.0,present
 Malaysia,HARNESS,Real Economy,ICT sector employment,0.04,0.01,,missing
-Mexico,HARNESS,AI,AI Human Capital,0.04,0.01,19.9,present
 Mexico,HARNESS,AI,AI Talent Pillar (tortoise),0.04,0.01,3.0,present
 Mexico,HARNESS,AI,AI tech cycle trade exposure (% of GDP),0.04,0.01,35.4,present
+Mexico,HARNESS,AI,Availability zones hosting high AI capability (Tier 1) GPUs,0.04,0.01,0.0,present
 Mexico,HARNESS,AI,Development: Open Source models score (tortoise),0.04,0.01,0.0,present
 Mexico,HARNESS,AI,Open Data score,0.04,0.01,77.4,present
 Mexico,HARNESS,Apps and platform,Consumer Spend on Mobile Apps (millions USD),0.0286,0.0071,1.7,present
@@ -818,9 +818,9 @@ Mexico,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,6.7
 Mexico,HARNESS,Real Economy,ICT Goods exports,0.04,0.01,16.6,present
 Mexico,HARNESS,Real Economy,ICT Goods imports,0.04,0.01,22.8,present
 Mexico,HARNESS,Real Economy,ICT sector employment,0.04,0.01,7.4,present
-Morocco,HARNESS,AI,AI Human Capital,0.04,0.01,13.3,present
 Morocco,HARNESS,AI,AI Talent Pillar (tortoise),0.04,0.01,3.0,present
 Morocco,HARNESS,AI,AI tech cycle trade exposure (% of GDP),0.04,0.01,11.4,present
+Morocco,HARNESS,AI,Availability zones hosting high AI capability (Tier 1) GPUs,0.04,0.01,,missing
 Morocco,HARNESS,AI,Development: Open Source models score (tortoise),0.04,0.01,0.0,present
 Morocco,HARNESS,AI,Open Data score,0.04,0.01,79.0,present
 Morocco,HARNESS,Apps and platform,Consumer Spend on Mobile Apps (millions USD),0.0286,0.0071,0.0,present
@@ -839,9 +839,9 @@ Morocco,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,0.
 Morocco,HARNESS,Real Economy,ICT Goods exports,0.04,0.01,0.2,present
 Morocco,HARNESS,Real Economy,ICT Goods imports,0.04,0.01,0.6,present
 Morocco,HARNESS,Real Economy,ICT sector employment,0.04,0.01,,missing
-Netherlands,HARNESS,AI,AI Human Capital,0.04,0.01,50.8,present
 Netherlands,HARNESS,AI,AI Talent Pillar (tortoise),0.04,0.01,13.1,present
 Netherlands,HARNESS,AI,AI tech cycle trade exposure (% of GDP),0.04,0.01,31.6,present
+Netherlands,HARNESS,AI,Availability zones hosting high AI capability (Tier 1) GPUs,0.04,0.01,6.7,present
 Netherlands,HARNESS,AI,Development: Open Source models score (tortoise),0.04,0.01,6.0,present
 Netherlands,HARNESS,AI,Open Data score,0.04,0.01,87.1,present
 Netherlands,HARNESS,Apps and platform,Consumer Spend on Mobile Apps (millions USD),0.0286,0.0071,2.1,present
@@ -860,9 +860,9 @@ Netherlands,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.0
 Netherlands,HARNESS,Real Economy,ICT Goods exports,0.04,0.01,7.4,present
 Netherlands,HARNESS,Real Economy,ICT Goods imports,0.04,0.01,11.8,present
 Netherlands,HARNESS,Real Economy,ICT sector employment,0.04,0.01,6.1,present
-New Zealand,HARNESS,AI,AI Human Capital,0.04,0.01,,missing
 New Zealand,HARNESS,AI,AI Talent Pillar (tortoise),0.04,0.01,4.0,present
 New Zealand,HARNESS,AI,AI tech cycle trade exposure (% of GDP),0.04,0.01,,missing
+New Zealand,HARNESS,AI,Availability zones hosting high AI capability (Tier 1) GPUs,0.04,0.01,0.0,present
 New Zealand,HARNESS,AI,Development: Open Source models score (tortoise),0.04,0.01,1.0,present
 New Zealand,HARNESS,AI,Open Data score,0.04,0.01,77.4,present
 New Zealand,HARNESS,Apps and platform,Consumer Spend on Mobile Apps (millions USD),0.0286,0.0071,0.7,present
@@ -881,9 +881,9 @@ New Zealand,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.0
 New Zealand,HARNESS,Real Economy,ICT Goods exports,0.04,0.01,0.1,present
 New Zealand,HARNESS,Real Economy,ICT Goods imports,0.04,0.01,0.5,present
 New Zealand,HARNESS,Real Economy,ICT sector employment,0.04,0.01,,missing
-Nigeria,HARNESS,AI,AI Human Capital,0.04,0.01,9.8,present
 Nigeria,HARNESS,AI,AI Talent Pillar (tortoise),0.04,0.01,3.0,present
 Nigeria,HARNESS,AI,AI tech cycle trade exposure (% of GDP),0.04,0.01,11.4,present
+Nigeria,HARNESS,AI,Availability zones hosting high AI capability (Tier 1) GPUs,0.04,0.01,,missing
 Nigeria,HARNESS,AI,Development: Open Source models score (tortoise),0.04,0.01,0.0,present
 Nigeria,HARNESS,AI,Open Data score,0.04,0.01,45.2,present
 Nigeria,HARNESS,Apps and platform,Consumer Spend on Mobile Apps (millions USD),0.0286,0.0071,0.1,present
@@ -902,9 +902,9 @@ Nigeria,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,1.
 Nigeria,HARNESS,Real Economy,ICT Goods exports,0.04,0.01,0.0,present
 Nigeria,HARNESS,Real Economy,ICT Goods imports,0.04,0.01,0.2,present
 Nigeria,HARNESS,Real Economy,ICT sector employment,0.04,0.01,2.3,present
-Norway,HARNESS,AI,AI Human Capital,0.04,0.01,39.8,present
 Norway,HARNESS,AI,AI Talent Pillar (tortoise),0.04,0.01,5.1,present
 Norway,HARNESS,AI,AI tech cycle trade exposure (% of GDP),0.04,0.01,7.6,present
+Norway,HARNESS,AI,Availability zones hosting high AI capability (Tier 1) GPUs,0.04,0.01,0.0,present
 Norway,HARNESS,AI,Development: Open Source models score (tortoise),0.04,0.01,3.0,present
 Norway,HARNESS,AI,Open Data score,0.04,0.01,98.4,present
 Norway,HARNESS,Apps and platform,Consumer Spend on Mobile Apps (millions USD),0.0286,0.0071,1.3,present
@@ -923,9 +923,9 @@ Norway,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,5.7
 Norway,HARNESS,Real Economy,ICT Goods exports,0.04,0.01,0.2,present
 Norway,HARNESS,Real Economy,ICT Goods imports,0.04,0.01,1.3,present
 Norway,HARNESS,Real Economy,ICT sector employment,0.04,0.01,1.7,present
-Pakistan,HARNESS,AI,AI Human Capital,0.04,0.01,10.5,present
 Pakistan,HARNESS,AI,AI Talent Pillar (tortoise),0.04,0.01,4.0,present
 Pakistan,HARNESS,AI,AI tech cycle trade exposure (% of GDP),0.04,0.01,12.7,present
+Pakistan,HARNESS,AI,Availability zones hosting high AI capability (Tier 1) GPUs,0.04,0.01,,missing
 Pakistan,HARNESS,AI,Development: Open Source models score (tortoise),0.04,0.01,0.0,present
 Pakistan,HARNESS,AI,Open Data score,0.04,0.01,22.6,present
 Pakistan,HARNESS,Apps and platform,Consumer Spend on Mobile Apps (millions USD),0.0286,0.0071,0.1,present
@@ -944,9 +944,9 @@ Pakistan,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,0
 Pakistan,HARNESS,Real Economy,ICT Goods exports,0.04,0.01,0.0,present
 Pakistan,HARNESS,Real Economy,ICT Goods imports,0.04,0.01,0.5,present
 Pakistan,HARNESS,Real Economy,ICT sector employment,0.04,0.01,6.9,present
-Peru,HARNESS,AI,AI Human Capital,0.04,0.01,19.1,present
 Peru,HARNESS,AI,AI Talent Pillar (tortoise),0.04,0.01,2.0,present
 Peru,HARNESS,AI,AI tech cycle trade exposure (% of GDP),0.04,0.01,11.4,present
+Peru,HARNESS,AI,Availability zones hosting high AI capability (Tier 1) GPUs,0.04,0.01,,missing
 Peru,HARNESS,AI,Development: Open Source models score (tortoise),0.04,0.01,0.0,present
 Peru,HARNESS,AI,Open Data score,0.04,0.01,56.5,present
 Peru,HARNESS,Apps and platform,Consumer Spend on Mobile Apps (millions USD),0.0286,0.0071,0.2,present
@@ -965,9 +965,9 @@ Peru,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,1.2,p
 Peru,HARNESS,Real Economy,ICT Goods exports,0.04,0.01,0.0,present
 Peru,HARNESS,Real Economy,ICT Goods imports,0.04,0.01,0.6,present
 Peru,HARNESS,Real Economy,ICT sector employment,0.04,0.01,1.7,present
-Philippines,HARNESS,AI,AI Human Capital,0.04,0.01,19.6,present
 Philippines,HARNESS,AI,AI Talent Pillar (tortoise),0.04,0.01,4.0,present
 Philippines,HARNESS,AI,AI tech cycle trade exposure (% of GDP),0.04,0.01,41.8,present
+Philippines,HARNESS,AI,Availability zones hosting high AI capability (Tier 1) GPUs,0.04,0.01,2.7,present
 Philippines,HARNESS,AI,Development: Open Source models score (tortoise),0.04,0.01,0.0,present
 Philippines,HARNESS,AI,Open Data score,0.04,0.01,74.2,present
 Philippines,HARNESS,Apps and platform,Consumer Spend on Mobile Apps (millions USD),0.0286,0.0071,1.2,present
@@ -986,9 +986,9 @@ Philippines,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.0
 Philippines,HARNESS,Real Economy,ICT Goods exports,0.04,0.01,4.8,present
 Philippines,HARNESS,Real Economy,ICT Goods imports,0.04,0.01,4.2,present
 Philippines,HARNESS,Real Economy,ICT sector employment,0.04,0.01,6.8,present
-Poland,HARNESS,AI,AI Human Capital,0.04,0.01,26.6,present
 Poland,HARNESS,AI,AI Talent Pillar (tortoise),0.04,0.01,9.1,present
 Poland,HARNESS,AI,AI tech cycle trade exposure (% of GDP),0.04,0.01,3.8,present
+Poland,HARNESS,AI,Availability zones hosting high AI capability (Tier 1) GPUs,0.04,0.01,0.0,present
 Poland,HARNESS,AI,Development: Open Source models score (tortoise),0.04,0.01,1.0,present
 Poland,HARNESS,AI,Open Data score,0.04,0.01,98.4,present
 Poland,HARNESS,Apps and platform,Consumer Spend on Mobile Apps (millions USD),0.0286,0.0071,1.5,present
@@ -1007,9 +1007,9 @@ Poland,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,8.8
 Poland,HARNESS,Real Economy,ICT Goods exports,0.04,0.01,3.1,present
 Poland,HARNESS,Real Economy,ICT Goods imports,0.04,0.01,5.5,present
 Poland,HARNESS,Real Economy,ICT sector employment,0.04,0.01,9.7,present
-Portugal,HARNESS,AI,AI Human Capital,0.04,0.01,28.7,present
 Portugal,HARNESS,AI,AI Talent Pillar (tortoise),0.04,0.01,4.0,present
 Portugal,HARNESS,AI,AI tech cycle trade exposure (% of GDP),0.04,0.01,7.6,present
+Portugal,HARNESS,AI,Availability zones hosting high AI capability (Tier 1) GPUs,0.04,0.01,,missing
 Portugal,HARNESS,AI,Development: Open Source models score (tortoise),0.04,0.01,1.0,present
 Portugal,HARNESS,AI,Open Data score,0.04,0.01,88.7,present
 Portugal,HARNESS,Apps and platform,Consumer Spend on Mobile Apps (millions USD),0.0286,0.0071,0.4,present
@@ -1028,9 +1028,9 @@ Portugal,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,2
 Portugal,HARNESS,Real Economy,ICT Goods exports,0.04,0.01,0.4,present
 Portugal,HARNESS,Real Economy,ICT Goods imports,0.04,0.01,1.1,present
 Portugal,HARNESS,Real Economy,ICT sector employment,0.04,0.01,3.0,present
-Qatar,HARNESS,AI,AI Human Capital,0.04,0.01,27.3,present
 Qatar,HARNESS,AI,AI Talent Pillar (tortoise),0.04,0.01,7.1,present
 Qatar,HARNESS,AI,AI tech cycle trade exposure (% of GDP),0.04,0.01,11.4,present
+Qatar,HARNESS,AI,Availability zones hosting high AI capability (Tier 1) GPUs,0.04,0.01,0.0,present
 Qatar,HARNESS,AI,Development: Open Source models score (tortoise),0.04,0.01,0.0,present
 Qatar,HARNESS,AI,Open Data score,0.04,0.01,37.1,present
 Qatar,HARNESS,Apps and platform,Consumer Spend on Mobile Apps (millions USD),0.0286,0.0071,,missing
@@ -1049,9 +1049,9 @@ Qatar,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,0.9,
 Qatar,HARNESS,Real Economy,ICT Goods exports,0.04,0.01,,missing
 Qatar,HARNESS,Real Economy,ICT Goods imports,0.04,0.01,,missing
 Qatar,HARNESS,Real Economy,ICT sector employment,0.04,0.01,0.1,present
-Republic of Korea,HARNESS,AI,AI Human Capital,0.04,0.01,60.1,present
 Republic of Korea,HARNESS,AI,AI Talent Pillar (tortoise),0.04,0.01,11.1,present
 Republic of Korea,HARNESS,AI,AI tech cycle trade exposure (% of GDP),0.04,0.01,64.6,present
+Republic of Korea,HARNESS,AI,Availability zones hosting high AI capability (Tier 1) GPUs,0.04,0.01,12.0,present
 Republic of Korea,HARNESS,AI,Development: Open Source models score (tortoise),0.04,0.01,35.0,present
 Republic of Korea,HARNESS,AI,Open Data score,0.04,0.01,75.8,present
 Republic of Korea,HARNESS,Apps and platform,Consumer Spend on Mobile Apps (millions USD),0.0286,0.0071,15.1,present
@@ -1070,9 +1070,9 @@ Republic of Korea,HARNESS,Real Economy,Digitally delivered services (imports),0.
 Republic of Korea,HARNESS,Real Economy,ICT Goods exports,0.04,0.01,27.3,present
 Republic of Korea,HARNESS,Real Economy,ICT Goods imports,0.04,0.01,17.0,present
 Republic of Korea,HARNESS,Real Economy,ICT sector employment,0.04,0.01,16.2,present
-Romania,HARNESS,AI,AI Human Capital,0.04,0.01,23.6,present
 Romania,HARNESS,AI,AI Talent Pillar (tortoise),0.04,0.01,4.0,present
 Romania,HARNESS,AI,AI tech cycle trade exposure (% of GDP),0.04,0.01,8.9,present
+Romania,HARNESS,AI,Availability zones hosting high AI capability (Tier 1) GPUs,0.04,0.01,,missing
 Romania,HARNESS,AI,Development: Open Source models score (tortoise),0.04,0.01,0.0,present
 Romania,HARNESS,AI,Open Data score,0.04,0.01,85.5,present
 Romania,HARNESS,Apps and platform,Consumer Spend on Mobile Apps (millions USD),0.0286,0.0071,0.5,present
@@ -1091,9 +1091,9 @@ Romania,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,3.
 Romania,HARNESS,Real Economy,ICT Goods exports,0.04,0.01,0.4,present
 Romania,HARNESS,Real Economy,ICT Goods imports,0.04,0.01,1.5,present
 Romania,HARNESS,Real Economy,ICT sector employment,0.04,0.01,2.7,present
-Russian Federation,HARNESS,AI,AI Human Capital,0.04,0.01,17.5,present
 Russian Federation,HARNESS,AI,AI Talent Pillar (tortoise),0.04,0.01,6.1,present
 Russian Federation,HARNESS,AI,AI tech cycle trade exposure (% of GDP),0.04,0.01,,missing
+Russian Federation,HARNESS,AI,Availability zones hosting high AI capability (Tier 1) GPUs,0.04,0.01,,missing
 Russian Federation,HARNESS,AI,Development: Open Source models score (tortoise),0.04,0.01,0.0,present
 Russian Federation,HARNESS,AI,Open Data score,0.04,0.01,54.8,present
 Russian Federation,HARNESS,Apps and platform,Consumer Spend on Mobile Apps (millions USD),0.0286,0.0071,0.8,present
@@ -1112,9 +1112,9 @@ Russian Federation,HARNESS,Real Economy,Digitally delivered services (imports),0
 Russian Federation,HARNESS,Real Economy,ICT Goods exports,0.04,0.01,,missing
 Russian Federation,HARNESS,Real Economy,ICT Goods imports,0.04,0.01,,missing
 Russian Federation,HARNESS,Real Economy,ICT sector employment,0.04,0.01,22.6,present
-Rwanda,HARNESS,AI,AI Human Capital,0.04,0.01,9.1,present
 Rwanda,HARNESS,AI,AI Talent Pillar (tortoise),0.04,0.01,1.0,present
 Rwanda,HARNESS,AI,AI tech cycle trade exposure (% of GDP),0.04,0.01,,missing
+Rwanda,HARNESS,AI,Availability zones hosting high AI capability (Tier 1) GPUs,0.04,0.01,,missing
 Rwanda,HARNESS,AI,Development: Open Source models score (tortoise),0.04,0.01,0.0,present
 Rwanda,HARNESS,AI,Open Data score,0.04,0.01,51.6,present
 Rwanda,HARNESS,Apps and platform,Consumer Spend on Mobile Apps (millions USD),0.0286,0.0071,,missing
@@ -1133,9 +1133,9 @@ Rwanda,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,0.0
 Rwanda,HARNESS,Real Economy,ICT Goods exports,0.04,0.01,0.0,present
 Rwanda,HARNESS,Real Economy,ICT Goods imports,0.04,0.01,0.0,present
 Rwanda,HARNESS,Real Economy,ICT sector employment,0.04,0.01,0.0,present
-Saudi Arabia,HARNESS,AI,AI Human Capital,0.04,0.01,33.8,present
 Saudi Arabia,HARNESS,AI,AI Talent Pillar (tortoise),0.04,0.01,3.0,present
 Saudi Arabia,HARNESS,AI,AI tech cycle trade exposure (% of GDP),0.04,0.01,10.1,present
+Saudi Arabia,HARNESS,AI,Availability zones hosting high AI capability (Tier 1) GPUs,0.04,0.01,2.7,present
 Saudi Arabia,HARNESS,AI,Development: Open Source models score (tortoise),0.04,0.01,0.0,present
 Saudi Arabia,HARNESS,AI,Open Data score,0.04,0.01,66.1,present
 Saudi Arabia,HARNESS,Apps and platform,Consumer Spend on Mobile Apps (millions USD),0.0286,0.0071,3.4,present
@@ -1154,9 +1154,9 @@ Saudi Arabia,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.
 Saudi Arabia,HARNESS,Real Economy,ICT Goods exports,0.04,0.01,1.8,present
 Saudi Arabia,HARNESS,Real Economy,ICT Goods imports,0.04,0.01,3.7,present
 Saudi Arabia,HARNESS,Real Economy,ICT sector employment,0.04,0.01,,missing
-Serbia,HARNESS,AI,AI Human Capital,0.04,0.01,21.3,present
 Serbia,HARNESS,AI,AI Talent Pillar (tortoise),0.04,0.01,2.0,present
 Serbia,HARNESS,AI,AI tech cycle trade exposure (% of GDP),0.04,0.01,10.1,present
+Serbia,HARNESS,AI,Availability zones hosting high AI capability (Tier 1) GPUs,0.04,0.01,,missing
 Serbia,HARNESS,AI,Development: Open Source models score (tortoise),0.04,0.01,0.0,present
 Serbia,HARNESS,AI,Open Data score,0.04,0.01,71.0,present
 Serbia,HARNESS,Apps and platform,Consumer Spend on Mobile Apps (millions USD),0.0286,0.0071,0.1,present
@@ -1175,9 +1175,9 @@ Serbia,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,0.9
 Serbia,HARNESS,Real Economy,ICT Goods exports,0.04,0.01,0.1,present
 Serbia,HARNESS,Real Economy,ICT Goods imports,0.04,0.01,0.2,present
 Serbia,HARNESS,Real Economy,ICT sector employment,0.04,0.01,1.6,present
-Singapore,HARNESS,AI,AI Human Capital,0.04,0.01,60.9,present
 Singapore,HARNESS,AI,AI Talent Pillar (tortoise),0.04,0.01,38.4,present
 Singapore,HARNESS,AI,AI tech cycle trade exposure (% of GDP),0.04,0.01,,missing
+Singapore,HARNESS,AI,Availability zones hosting high AI capability (Tier 1) GPUs,0.04,0.01,16.0,present
 Singapore,HARNESS,AI,Development: Open Source models score (tortoise),0.04,0.01,17.0,present
 Singapore,HARNESS,AI,Open Data score,0.04,0.01,100.0,present
 Singapore,HARNESS,Apps and platform,Consumer Spend on Mobile Apps (millions USD),0.0286,0.0071,1.3,present
@@ -1196,9 +1196,9 @@ Singapore,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,
 Singapore,HARNESS,Real Economy,ICT Goods exports,0.04,0.01,28.1,present
 Singapore,HARNESS,Real Economy,ICT Goods imports,0.04,0.01,29.1,present
 Singapore,HARNESS,Real Economy,ICT sector employment,0.04,0.01,1.6,present
-Slovakia,HARNESS,AI,AI Human Capital,0.04,0.01,26.0,present
 Slovakia,HARNESS,AI,AI Talent Pillar (tortoise),0.04,0.01,4.0,present
 Slovakia,HARNESS,AI,AI tech cycle trade exposure (% of GDP),0.04,0.01,7.6,present
+Slovakia,HARNESS,AI,Availability zones hosting high AI capability (Tier 1) GPUs,0.04,0.01,,missing
 Slovakia,HARNESS,AI,Development: Open Source models score (tortoise),0.04,0.01,0.0,present
 Slovakia,HARNESS,AI,Open Data score,0.04,0.01,77.4,present
 Slovakia,HARNESS,Apps and platform,Consumer Spend on Mobile Apps (millions USD),0.0286,0.0071,,missing
@@ -1217,9 +1217,9 @@ Slovakia,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,1
 Slovakia,HARNESS,Real Economy,ICT Goods exports,0.04,0.01,1.5,present
 Slovakia,HARNESS,Real Economy,ICT Goods imports,0.04,0.01,2.1,present
 Slovakia,HARNESS,Real Economy,ICT sector employment,0.04,0.01,1.3,present
-South Africa,HARNESS,AI,AI Human Capital,0.04,0.01,18.3,present
 South Africa,HARNESS,AI,AI Talent Pillar (tortoise),0.04,0.01,2.0,present
 South Africa,HARNESS,AI,AI tech cycle trade exposure (% of GDP),0.04,0.01,8.9,present
+South Africa,HARNESS,AI,Availability zones hosting high AI capability (Tier 1) GPUs,0.04,0.01,0.0,present
 South Africa,HARNESS,AI,Development: Open Source models score (tortoise),0.04,0.01,1.0,present
 South Africa,HARNESS,AI,Open Data score,0.04,0.01,37.1,present
 South Africa,HARNESS,Apps and platform,Consumer Spend on Mobile Apps (millions USD),0.0286,0.0071,0.6,present
@@ -1238,9 +1238,9 @@ South Africa,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.
 South Africa,HARNESS,Real Economy,ICT Goods exports,0.04,0.01,0.1,present
 South Africa,HARNESS,Real Economy,ICT Goods imports,0.04,0.01,1.2,present
 South Africa,HARNESS,Real Economy,ICT sector employment,0.04,0.01,,missing
-Spain,HARNESS,AI,AI Human Capital,0.04,0.01,37.5,present
 Spain,HARNESS,AI,AI Talent Pillar (tortoise),0.04,0.01,9.1,present
 Spain,HARNESS,AI,AI tech cycle trade exposure (% of GDP),0.04,0.01,10.1,present
+Spain,HARNESS,AI,Availability zones hosting high AI capability (Tier 1) GPUs,0.04,0.01,4.0,present
 Spain,HARNESS,AI,Development: Open Source models score (tortoise),0.04,0.01,2.0,present
 Spain,HARNESS,AI,Open Data score,0.04,0.01,79.0,present
 Spain,HARNESS,Apps and platform,Consumer Spend on Mobile Apps (millions USD),0.0286,0.0071,2.3,present
@@ -1259,9 +1259,9 @@ Spain,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,12.2
 Spain,HARNESS,Real Economy,ICT Goods exports,0.04,0.01,0.9,present
 Spain,HARNESS,Real Economy,ICT Goods imports,0.04,0.01,4.0,present
 Spain,HARNESS,Real Economy,ICT sector employment,0.04,0.01,11.9,present
-Sri Lanka,HARNESS,AI,AI Human Capital,0.04,0.01,14.0,present
 Sri Lanka,HARNESS,AI,AI Talent Pillar (tortoise),0.04,0.01,2.0,present
 Sri Lanka,HARNESS,AI,AI tech cycle trade exposure (% of GDP),0.04,0.01,,missing
+Sri Lanka,HARNESS,AI,Availability zones hosting high AI capability (Tier 1) GPUs,0.04,0.01,,missing
 Sri Lanka,HARNESS,AI,Development: Open Source models score (tortoise),0.04,0.01,0.0,present
 Sri Lanka,HARNESS,AI,Open Data score,0.04,0.01,33.9,present
 Sri Lanka,HARNESS,Apps and platform,Consumer Spend on Mobile Apps (millions USD),0.0286,0.0071,,missing
@@ -1280,9 +1280,9 @@ Sri Lanka,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,
 Sri Lanka,HARNESS,Real Economy,ICT Goods exports,0.04,0.01,0.0,present
 Sri Lanka,HARNESS,Real Economy,ICT Goods imports,0.04,0.01,0.1,present
 Sri Lanka,HARNESS,Real Economy,ICT sector employment,0.04,0.01,0.9,present
-Sweden,HARNESS,AI,AI Human Capital,0.04,0.01,46.4,present
 Sweden,HARNESS,AI,AI Talent Pillar (tortoise),0.04,0.01,8.1,present
 Sweden,HARNESS,AI,AI tech cycle trade exposure (% of GDP),0.04,0.01,8.9,present
+Sweden,HARNESS,AI,Availability zones hosting high AI capability (Tier 1) GPUs,0.04,0.01,4.0,present
 Sweden,HARNESS,AI,Development: Open Source models score (tortoise),0.04,0.01,4.0,present
 Sweden,HARNESS,AI,Open Data score,0.04,0.01,87.1,present
 Sweden,HARNESS,Apps and platform,Consumer Spend on Mobile Apps (millions USD),0.0286,0.0071,1.5,present
@@ -1301,9 +1301,9 @@ Sweden,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,18.
 Sweden,HARNESS,Real Economy,ICT Goods exports,0.04,0.01,1.3,present
 Sweden,HARNESS,Real Economy,ICT Goods imports,0.04,0.01,2.9,present
 Sweden,HARNESS,Real Economy,ICT sector employment,0.04,0.01,4.1,present
-Switzerland,HARNESS,AI,AI Human Capital,0.04,0.01,56.3,present
 Switzerland,HARNESS,AI,AI Talent Pillar (tortoise),0.04,0.01,23.2,present
 Switzerland,HARNESS,AI,AI tech cycle trade exposure (% of GDP),0.04,0.01,11.4,present
+Switzerland,HARNESS,AI,Availability zones hosting high AI capability (Tier 1) GPUs,0.04,0.01,1.3,present
 Switzerland,HARNESS,AI,Development: Open Source models score (tortoise),0.04,0.01,10.0,present
 Switzerland,HARNESS,AI,Open Data score,0.04,0.01,61.3,present
 Switzerland,HARNESS,Apps and platform,Consumer Spend on Mobile Apps (millions USD),0.0286,0.0071,2.0,present
@@ -1322,9 +1322,9 @@ Switzerland,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.0
 Switzerland,HARNESS,Real Economy,ICT Goods exports,0.04,0.01,0.5,present
 Switzerland,HARNESS,Real Economy,ICT Goods imports,0.04,0.01,1.8,present
 Switzerland,HARNESS,Real Economy,ICT sector employment,0.04,0.01,2.4,present
-Thailand,HARNESS,AI,AI Human Capital,0.04,0.01,21.5,present
 Thailand,HARNESS,AI,AI Talent Pillar (tortoise),0.04,0.01,3.0,present
 Thailand,HARNESS,AI,AI tech cycle trade exposure (% of GDP),0.04,0.01,48.1,present
+Thailand,HARNESS,AI,Availability zones hosting high AI capability (Tier 1) GPUs,0.04,0.01,2.7,present
 Thailand,HARNESS,AI,Development: Open Source models score (tortoise),0.04,0.01,0.0,present
 Thailand,HARNESS,AI,Open Data score,0.04,0.01,58.1,present
 Thailand,HARNESS,Apps and platform,Consumer Spend on Mobile Apps (millions USD),0.0286,0.0071,2.7,present
@@ -1343,9 +1343,9 @@ Thailand,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,6
 Thailand,HARNESS,Real Economy,ICT Goods exports,0.04,0.01,8.7,present
 Thailand,HARNESS,Real Economy,ICT Goods imports,0.04,0.01,10.8,present
 Thailand,HARNESS,Real Economy,ICT sector employment,0.04,0.01,2.5,present
-Türkiye,HARNESS,AI,AI Human Capital,0.04,0.01,22.6,present
 Türkiye,HARNESS,AI,AI Talent Pillar (tortoise),0.04,0.01,4.0,present
 Türkiye,HARNESS,AI,AI tech cycle trade exposure (% of GDP),0.04,0.01,10.1,present
+Türkiye,HARNESS,AI,Availability zones hosting high AI capability (Tier 1) GPUs,0.04,0.01,,missing
 Türkiye,HARNESS,AI,Development: Open Source models score (tortoise),0.04,0.01,1.0,present
 Türkiye,HARNESS,AI,Open Data score,0.04,0.01,58.1,present
 Türkiye,HARNESS,Apps and platform,Consumer Spend on Mobile Apps (millions USD),0.0286,0.0071,2.1,present
@@ -1364,9 +1364,9 @@ Türkiye,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,5
 Türkiye,HARNESS,Real Economy,ICT Goods exports,0.04,0.01,0.2,present
 Türkiye,HARNESS,Real Economy,ICT Goods imports,0.04,0.01,2.3,present
 Türkiye,HARNESS,Real Economy,ICT sector employment,0.04,0.01,5.2,present
-Ukraine,HARNESS,AI,AI Human Capital,0.04,0.01,19.3,present
 Ukraine,HARNESS,AI,AI Talent Pillar (tortoise),0.04,0.01,3.0,present
 Ukraine,HARNESS,AI,AI tech cycle trade exposure (% of GDP),0.04,0.01,10.1,present
+Ukraine,HARNESS,AI,Availability zones hosting high AI capability (Tier 1) GPUs,0.04,0.01,,missing
 Ukraine,HARNESS,AI,Development: Open Source models score (tortoise),0.04,0.01,0.0,present
 Ukraine,HARNESS,AI,Open Data score,0.04,0.01,58.1,present
 Ukraine,HARNESS,Apps and platform,Consumer Spend on Mobile Apps (millions USD),0.0286,0.0071,,missing
@@ -1385,9 +1385,9 @@ Ukraine,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01,1.
 Ukraine,HARNESS,Real Economy,ICT Goods exports,0.04,0.01,,missing
 Ukraine,HARNESS,Real Economy,ICT Goods imports,0.04,0.01,,missing
 Ukraine,HARNESS,Real Economy,ICT sector employment,0.04,0.01,,missing
-United Arab Emirates,HARNESS,AI,AI Human Capital,0.04,0.01,40.9,present
 United Arab Emirates,HARNESS,AI,AI Talent Pillar (tortoise),0.04,0.01,6.1,present
 United Arab Emirates,HARNESS,AI,AI tech cycle trade exposure (% of GDP),0.04,0.01,6.3,present
+United Arab Emirates,HARNESS,AI,Availability zones hosting high AI capability (Tier 1) GPUs,0.04,0.01,2.7,present
 United Arab Emirates,HARNESS,AI,Development: Open Source models score (tortoise),0.04,0.01,7.0,present
 United Arab Emirates,HARNESS,AI,Open Data score,0.04,0.01,90.3,present
 United Arab Emirates,HARNESS,Apps and platform,Consumer Spend on Mobile Apps (millions USD),0.0286,0.0071,1.2,present
@@ -1406,9 +1406,9 @@ United Arab Emirates,HARNESS,Real Economy,Digitally delivered services (imports)
 United Arab Emirates,HARNESS,Real Economy,ICT Goods exports,0.04,0.01,,missing
 United Arab Emirates,HARNESS,Real Economy,ICT Goods imports,0.04,0.01,,missing
 United Arab Emirates,HARNESS,Real Economy,ICT sector employment,0.04,0.01,3.3,present
-United Kingdom,HARNESS,AI,AI Human Capital,0.04,0.01,65.8,present
 United Kingdom,HARNESS,AI,AI Talent Pillar (tortoise),0.04,0.01,25.3,present
 United Kingdom,HARNESS,AI,AI tech cycle trade exposure (% of GDP),0.04,0.01,10.1,present
+United Kingdom,HARNESS,AI,Availability zones hosting high AI capability (Tier 1) GPUs,0.04,0.01,14.7,present
 United Kingdom,HARNESS,AI,Development: Open Source models score (tortoise),0.04,0.01,29.0,present
 United Kingdom,HARNESS,AI,Open Data score,0.04,0.01,67.7,present
 United Kingdom,HARNESS,Apps and platform,Consumer Spend on Mobile Apps (millions USD),0.0286,0.0071,10.9,present
@@ -1427,9 +1427,9 @@ United Kingdom,HARNESS,Real Economy,Digitally delivered services (imports),0.04,
 United Kingdom,HARNESS,Real Economy,ICT Goods exports,0.04,0.01,2.5,present
 United Kingdom,HARNESS,Real Economy,ICT Goods imports,0.04,0.01,9.6,present
 United Kingdom,HARNESS,Real Economy,ICT sector employment,0.04,0.01,24.1,present
-United States of America,HARNESS,AI,AI Human Capital,0.04,0.01,100.0,present
 United States of America,HARNESS,AI,AI Talent Pillar (tortoise),0.04,0.01,100.0,present
 United States of America,HARNESS,AI,AI tech cycle trade exposure (% of GDP),0.04,0.01,5.1,present
+United States of America,HARNESS,AI,Availability zones hosting high AI capability (Tier 1) GPUs,0.04,0.01,78.7,present
 United States of America,HARNESS,AI,Development: Open Source models score (tortoise),0.04,0.01,100.0,present
 United States of America,HARNESS,AI,Open Data score,0.04,0.01,80.6,present
 United States of America,HARNESS,Apps and platform,Consumer Spend on Mobile Apps (millions USD),0.0286,0.0071,100.0,present
@@ -1448,9 +1448,9 @@ United States of America,HARNESS,Real Economy,Digitally delivered services (impo
 United States of America,HARNESS,Real Economy,ICT Goods exports,0.04,0.01,28.2,present
 United States of America,HARNESS,Real Economy,ICT Goods imports,0.04,0.01,97.5,present
 United States of America,HARNESS,Real Economy,ICT sector employment,0.04,0.01,100.0,present
-Uzbekistan,HARNESS,AI,AI Human Capital,0.04,0.01,11.9,present
 Uzbekistan,HARNESS,AI,AI Talent Pillar (tortoise),0.04,0.01,3.0,present
 Uzbekistan,HARNESS,AI,AI tech cycle trade exposure (% of GDP),0.04,0.01,12.7,present
+Uzbekistan,HARNESS,AI,Availability zones hosting high AI capability (Tier 1) GPUs,0.04,0.01,,missing
 Uzbekistan,HARNESS,AI,Development: Open Source models score (tortoise),0.04,0.01,0.0,present
 Uzbekistan,HARNESS,AI,Open Data score,0.04,0.01,88.7,present
 Uzbekistan,HARNESS,Apps and platform,Consumer Spend on Mobile Apps (millions USD),0.0286,0.0071,,missing
@@ -1469,9 +1469,9 @@ Uzbekistan,HARNESS,Real Economy,Digitally delivered services (imports),0.04,0.01
 Uzbekistan,HARNESS,Real Economy,ICT Goods exports,0.04,0.01,0.0,present
 Uzbekistan,HARNESS,Real Economy,ICT Goods imports,0.04,0.01,0.2,present
 Uzbekistan,HARNESS,Real Economy,ICT sector employment,0.04,0.01,,missing
-Viet Nam,HARNESS,AI,AI Human Capital,0.04,0.01,19.2,present
 Viet Nam,HARNESS,AI,AI Talent Pillar (tortoise),0.04,0.01,6.1,present
 Viet Nam,HARNESS,AI,AI tech cycle trade exposure (% of GDP),0.04,0.01,32.9,present
+Viet Nam,HARNESS,AI,Availability zones hosting high AI capability (Tier 1) GPUs,0.04,0.01,,missing
 Viet Nam,HARNESS,AI,Development: Open Source models score (tortoise),0.04,0.01,0.0,present
 Viet Nam,HARNESS,AI,Open Data score,0.04,0.01,32.3,present
 Viet Nam,HARNESS,Apps and platform,Consumer Spend on Mobile Apps (millions USD),0.0286,0.0071,1.1,present

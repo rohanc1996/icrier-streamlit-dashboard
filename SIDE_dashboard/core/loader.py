@@ -366,7 +366,6 @@ FRIENDLY_NAMES = {
     "ICT Goods imports": "ICT goods imports (USD millions)",
     "ICT Goods exports": "ICT goods exports (USD millions)",
     "Digitally delivered services (exports)": "Digitally delivered services exports (USD millions)",
-    "AI Human Capital": "AI human capital score",
     "AI tech cycle trade exposure (% of GDP)": "AI tech-cycle trade exposure (% of GDP)",
 }
 # Indicator categories are derived at load time from the CHIPS hierarchy

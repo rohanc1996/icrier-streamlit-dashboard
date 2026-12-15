@@ -908,7 +908,10 @@ def test_2027_extension() -> None:
 
     ai = sub("HARNESS", "AI")
     ai_names = [leaf.name for leaf in ai.leaves]
-    check("AI Human Capital is in HARNESS · AI", "AI Human Capital" in ai_names)
+    check("AI Human Capital is not in HARNESS · AI",
+          "AI Human Capital" not in ai_names)
+    check("Availability zones is in HARNESS · AI",
+          "Availability zones hosting high AI capability (Tier 1) GPUs" in ai_names)
     check("AI tech-cycle exposure is in HARNESS · AI",
           "AI tech cycle trade exposure (% of GDP)" in ai_names)
     check("vibrancy skill penetration retired for 2027",

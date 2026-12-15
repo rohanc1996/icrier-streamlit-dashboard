@@ -1,7 +1,7 @@
 # 0009 — Harness changes for the 2027 edition
 
 - **Date:** 2026-12-03
-- **Status:** accepted
+- **Status:** accepted; AI Human Capital leaf superseded by ADR 0023 (2026-12-15)
 
 ## Context
 

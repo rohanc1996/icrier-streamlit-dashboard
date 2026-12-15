@@ -27,10 +27,11 @@ per-internet-user base, matching the other technology-revenue columns. Those
 two headers are renamed here; the 2026 file keeps its smartphone denominator
 (docs/decisions/0011).
 
-Five columns added after the first 2027 build closed the leaves the Relative
+Four columns added after the first 2027 build closed the leaves the Relative
 file had left empty or missing (docs/decisions/0014): digitally delivered
-services imports as % of GDP, AI Human Capital, AI tech-cycle trade exposure,
-drones revenue per capita and the social-media-for-work share.  Drones is a
+services imports as % of GDP, AI tech-cycle trade exposure, drones revenue per
+capita and the social-media-for-work share.  AI Human Capital was added there
+too, then dropped from 2027 as repetition of AI Talent (ADR 0023).  Drones is a
 documented proxy marked ``proxy=True``: its 2026 denominator is not
 reproducible from the files we hold, so the back-test reports a rank
 correlation rather than a level error.  Social media is carried as published
@@ -409,10 +410,9 @@ SPECS: tuple[Spec, ...] = (
         copy=True,
     ),
     Spec("AI Talent Pillar Score", "AI Talent Pillar Score", copy=True),
-    # Both are already normalised in the Absolute file: a 0-100 index and a
-    # percent-of-GDP share, so the Relative run carries them unchanged, like
-    # NCSI and the Online Services Index (docs/decisions/0014).
-    Spec("AI Human Capital", "AI Human Capital", copy=True),
+    # Already normalised in the Absolute file as a percent-of-GDP share, so the
+    # Relative run carries it unchanged, like NCSI and the Online Services
+    # Index (docs/decisions/0014).
     Spec(
         "AI tech cycle trade exposure (% of GDP)",
         "AI tech cycle trade exposure (% of GDP)",
@@ -616,7 +616,7 @@ def main() -> int:
     denominators = build_denominators(den)
     ppp = den["PPP_factor_2025"].astype(float)
 
-    assert len(SPECS) == 56, f"expected 56 columns to write, got {len(SPECS)}"
+    assert len(SPECS) == 55, f"expected 55 columns to write, got {len(SPECS)}"
     for spec in SPECS:
         assert spec.absolute_column in absolute.columns, (
             f"Absolute column missing: {spec.absolute_column!r}"

@@ -125,8 +125,6 @@ MAPPING: dict[str, dict[str, str | None]] = {
             "Open Data Score",
         "Development":
             "Development: Open Source models score",
-        "AI Human Capital":
-            "AI Human Capital",
         "AI Talent Pillar":
             "AI Talent Pillar Score",
         "Availability zones hosting high AI capability (Tier 1) GPUs":
