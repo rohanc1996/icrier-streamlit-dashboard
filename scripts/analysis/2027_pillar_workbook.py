@@ -516,6 +516,12 @@ CURATED = {
          "ADR 0002"),
     ],
     "PROTECT": [
+        ("2026-12-16", "Both", "data corrected", "Preparedness", "Cybersecurity revenue",
+         "Chile value corrected by a factor of 10 — Absolute 3011.66 → 301.66 Mn USD; "
+         "Relative 348.134 → 34.8705 per internet user",
+         "The 2027 Absolute and Relative files and the Protect pillar CSV were corrected "
+         "together; the CHIPS engine recomputes Chile's PROTECT score and rank.",
+         "2027 data correction (2026-12-16)"),
         ("2026-12-03", "Both", "added", "Preparedness", "NCSI Index Score",
          "Added as the 3rd equal leaf; Preparedness moves from 2 to 3 at 1/3 each",
          "eGA National Cyber Security Index, 66/71 coverage.",

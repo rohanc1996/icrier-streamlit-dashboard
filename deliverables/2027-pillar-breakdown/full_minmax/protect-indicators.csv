@@ -83,7 +83,7 @@ Canada,PROTECT,Risk of Attack,Total number of email leaks,0.1111,0.0139,96.0,pre
 Chile,PROTECT,AI,Public trust score,0.1111,0.0139,38.8,present
 Chile,PROTECT,AI,Responsible AI - Conference Submissions on RAI Topics (Total),0.1111,0.0139,,missing
 Chile,PROTECT,AI,Safety and security,0.1111,0.0139,41.0,present
-Chile,PROTECT,Preparedness,Cybersecurity Revenue in billion USD,0.1111,0.0139,3.2,present
+Chile,PROTECT,Preparedness,Cybersecurity Revenue in billion USD,0.1111,0.0139,0.3,present
 Chile,PROTECT,Preparedness,NCSI Index Score,0.1111,0.0139,85.9,present
 Chile,PROTECT,Preparedness,Number of Secure servers,0.1111,0.0139,0.0,present
 Chile,PROTECT,Risk of Attack,Ransomware attacks 30 day average,0.1111,0.0139,99.6,present
