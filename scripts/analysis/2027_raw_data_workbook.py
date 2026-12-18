@@ -17,6 +17,7 @@ Run:
 """
 from __future__ import annotations
 
+import csv
 import sys
 from datetime import date
 from pathlib import Path
@@ -34,6 +35,7 @@ from core import chips, chips_hierarchy as H, loader  # noqa: E402
 YEAR = "2027"
 OUT = (ROOT / "deliverables" / "2027-raw-data-workbook"
        / "SIDE 2027 data (pre-normalization).xlsx")
+SOURCES = ROOT / "data" / "reference" / "2027 - indicator sources and vintages.csv"
 DATASETS = (("Absolute", "abs"), ("Relative", "rel"))
 
 FONT = "Arial"
@@ -93,6 +95,19 @@ def leaf_columns(data, leaves: list[dict]) -> list[str]:
     return cols
 
 
+def load_source_metadata() -> dict[tuple[str, str], dict]:
+    """Curated source/vintage rows keyed by (Dataset, Indicator)."""
+    with SOURCES.open(newline="", encoding="utf-8") as handle:
+        rows = list(csv.DictReader(handle))
+    out = {}
+    for row in rows:
+        key = (row["Dataset"].strip(), row["Indicator"].strip())
+        if key in out:
+            raise SystemExit(f"duplicate source metadata row for {key}")
+        out[key] = row
+    return out
+
+
 def write_read_me(ws, counts: dict[str, int], leaf_count: int) -> None:
     ws.sheet_view.showGridLines = False
     lines = [
@@ -107,7 +122,18 @@ def write_read_me(ws, counts: dict[str, int], leaf_count: int) -> None:
         ("SHEETS", "h2"),
         (f"Absolute — {counts['Absolute']} countries × {leaf_count} indicators in the CHIPS framework.", ""),
         (f"Relative — {counts['Relative']} countries × {leaf_count} indicators in the CHIPS framework.", ""),
-        ("Column catalogue — every indicator's pillar, sub-pillar, weights and column labels.", ""),
+        ("Column catalogue — every indicator's pillar, sub-pillar, weights, column labels, data source and vintage.", ""),
+        ("", ""),
+        ("SOURCES AND VINTAGES", "h2"),
+        ("The Column catalogue records a data source and vintage for every Absolute and Relative indicator.",
+         ""),
+        ("'Mixed years' is Yes where a column combines more than one data year (for example a 2024 numerator with a "
+         "2025 denominator), No where one year applies throughout, and Unknown where the repository does not record "
+         "a vintage. The note gives the per-country or denominator detail.", ""),
+        ("Relative rows describe both numerator and denominator, because the Relative series is derived from the "
+         "Absolute values using population, GDP, internet users, subscriptions, labour force and PPP factors.", ""),
+        ("Where the repository does not document a source or vintage, the cell reads 'Not recorded in repository' "
+         "rather than guessing.", ""),
         ("", ""),
         ("WHAT IS IN THIS FILE", "h2"),
         ("Values are the pre-normalization data that feed the CHIPS engine: source quantities after loading, "
@@ -252,9 +278,10 @@ def write_data_sheet(ws, data, leaves: list[dict], cols: list[str]) -> None:
     ws.print_title_rows = "1:3"
 
 
-def write_catalogue(ws, leaves: list[dict], datasets: dict) -> None:
+def write_catalogue(ws, leaves: list[dict], datasets: dict, metadata: dict) -> None:
     headers = ["Pillar", "Sub-pillar", "Indicator", "Dataset", "Sheet header",
-               "Dataset column", "Weight in pillar", "Weight in CHIPS", "Sub-pillar weight"]
+               "Dataset column", "Weight in pillar", "Weight in CHIPS", "Sub-pillar weight",
+               "Data source", "Vintage", "Mixed years", "Vintage / source note"]
     for c, name in enumerate(headers, start=1):
         cell = ws.cell(row=1, column=c, value=name)
         cell.font = HEADER_FONT
@@ -271,12 +298,16 @@ def write_catalogue(ws, leaves: list[dict], datasets: dict) -> None:
             leaf = entry["leaf"]
             sp = entry["sub_pillar"]
             pillar_name = entry["pillar"].name
+            meta = metadata.get((dataset, leaf.name))
+            if meta is None:
+                raise SystemExit(f"missing source metadata for {dataset}: {leaf.name}")
             values = [
                 pillar_name, sp.name, leaf.name, dataset,
                 data.friendly_names[leaf.column], leaf.column,
                 round(entry["weight_in_pillar"], 6),
                 round(global_weights.get(leaf.name, 0.0), 6),
                 round(sp.weight, 6),
+                meta["Data source"], meta["Vintage"], meta["Mixed years"], meta["Note"] or None,
             ]
             for c, value in enumerate(values, start=1):
                 cell = ws.cell(row=row, column=c, value=value)
@@ -284,11 +315,14 @@ def write_catalogue(ws, leaves: list[dict], datasets: dict) -> None:
                 cell.border = BORDER
                 if c in (7, 8, 9):
                     cell.number_format = "0.0000"
+                if c >= 10:
+                    cell.alignment = Alignment(wrap_text=True, vertical="top")
             row += 1
 
     ws.freeze_panes = "A2"
-    ws.auto_filter.ref = f"A1:I{row - 1}"
-    for col, width in zip("ABCDEFGHI", (16, 24, 44, 10, 48, 52, 14, 14, 14)):
+    ws.auto_filter.ref = f"A1:M{row - 1}"
+    for col, width in zip("ABCDEFGHIJKLM",
+                          (16, 24, 44, 10, 48, 52, 14, 14, 14, 52, 34, 12, 72)):
         ws.column_dimensions[col].width = width
     ws.row_dimensions[1].height = 30
     ws.sheet_properties.tabColor = "808080"
@@ -299,7 +333,7 @@ def write_catalogue(ws, leaves: list[dict], datasets: dict) -> None:
     ws.print_title_rows = "1:1"
 
 
-def verify(path: Path, leaves: list[dict], datasets: dict) -> None:
+def verify(path: Path, leaves: list[dict], datasets: dict, metadata: dict) -> None:
     wb = load_workbook(path, data_only=True)
     expected_sheets = ["Read me", "Absolute", "Relative", "Column catalogue"]
     if wb.sheetnames != expected_sheets:
@@ -336,8 +370,37 @@ def verify(path: Path, leaves: list[dict], datasets: dict) -> None:
         raise AssertionError(
             f"catalogue has {cat.max_row - 1} rows, expected {expected_catalogue}"
         )
+    catalogue_headers = [cat.cell(row=1, column=c).value for c in range(1, 14)]
+    for required in ("Data source", "Vintage", "Mixed years", "Vintage / source note"):
+        if required not in catalogue_headers:
+            raise AssertionError(f"catalogue missing column {required}")
+    ds_col = catalogue_headers.index("Dataset") + 1
+    ind_col = catalogue_headers.index("Indicator") + 1
+    seen = set()
+    for r in range(2, cat.max_row + 1):
+        dataset = cat.cell(row=r, column=ds_col).value
+        indicator = cat.cell(row=r, column=ind_col).value
+        key = (dataset, indicator)
+        seen.add(key)
+        meta = metadata.get(key)
+        if meta is None:
+            raise AssertionError(f"catalogue row without source metadata: {key}")
+        if not (meta["Data source"] or "").strip() or not (meta["Vintage"] or "").strip():
+            raise AssertionError(f"{key}: blank source or vintage")
+        if meta["Mixed years"] not in ("Yes", "No", "Unknown"):
+            raise AssertionError(f"{key}: invalid Mixed years {meta['Mixed years']!r}")
+        for header, meta_key in (("Data source", "Data source"), ("Vintage", "Vintage"),
+                                 ("Mixed years", "Mixed years"),
+                                 ("Vintage / source note", "Note")):
+            got = cat.cell(row=r, column=catalogue_headers.index(header) + 1).value
+            want = meta[meta_key] or None
+            if got != want:
+                raise AssertionError(f"{key} {header}: {got!r} != {want!r}")
+    if seen != set(metadata):
+        raise AssertionError("catalogue rows do not match source metadata keys")
     print("verified: Absolute/Relative data sheets match the loader for all "
-          f"{len(datasets['Absolute'][1])} CHIPS indicators; catalogue has {cat.max_row - 1} rows")
+          f"{len(datasets['Absolute'][1])} CHIPS indicators; catalogue has {cat.max_row - 1} rows "
+          "with source and vintage metadata")
 
 
 def main() -> None:
@@ -346,6 +409,7 @@ def main() -> None:
     if names[0] != names[1]:
         raise SystemExit("Absolute and Relative framework leaves differ in order or name")
     leaves = datasets["Absolute"][1]
+    metadata = load_source_metadata()
 
     wb = Workbook()
     wb.remove(wb.active)
@@ -356,12 +420,12 @@ def main() -> None:
         data, ds_leaves = datasets[dataset]
         write_data_sheet(ws, data, ds_leaves, leaf_columns(data, ds_leaves))
         ws.sheet_properties.tabColor = "2F5597" if dataset == "Absolute" else "548235"
-    write_catalogue(wb.create_sheet("Column catalogue"), leaves, datasets)
+    write_catalogue(wb.create_sheet("Column catalogue"), leaves, datasets, metadata)
 
     OUT.parent.mkdir(parents=True, exist_ok=True)
     wb.save(OUT)
     print(f"wrote {OUT.relative_to(ROOT)} — {len(wb.sheetnames)} sheets")
-    verify(OUT, leaves, datasets)
+    verify(OUT, leaves, datasets, metadata)
 
 
 if __name__ == "__main__":
