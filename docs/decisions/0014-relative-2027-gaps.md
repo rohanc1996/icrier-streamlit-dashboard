@@ -57,7 +57,9 @@ not all reproducible:
 5. **Number of Start-ups per 1,000 LLCs stays empty in 2027.** The registered-
    company denominator is not in the repo. The column remains, blank, so the
    missing leaf is visible rather than silently dropped; finding a company
-   count is a separate decision.
+   count is a separate decision. *(Superseded by ADR 0027: the WB LLC workbook
+   is now in the repo and the column is built from its latest year per
+   country.)*
 6. The two renamed headers are mapped back to their canonical names in
    `core/loader.py::RELATIVE_TO_CANONICAL`, so the framework keys are
    unchanged. `scripts/build_relative_2027.py` marks the drones spec

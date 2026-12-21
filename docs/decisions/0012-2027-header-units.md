@@ -86,9 +86,12 @@ holds percent of GDP, and the dashboard now shows an edition-aware unit label.
   `LLC = start-ups ÷ start-ups per LLC` reproduces the published relative value;
   the maximum difference is 0.005 and 97% are within 0.005.
 - **2027 provenance:** carried forward from 2026 because the Vibrancy Index has
-  no 2027 update (`data/reference/2027 - carried forward.csv`). The 2027
-  `Number of LLCs` column in `to get unicorns from - relative.csv` is not the
-  denominator used; the carried value uses the 2026 LLC series.
+  no 2027 update (`data/reference/2027 - carried forward.csv`). The carried
+  value uses the 2026 LLC series (latest available WB LLC year). Since ADR 0027
+  that is the same convention as the 2027 `Number of Start-ups per 1,000 LLCs`
+  denominator; the `Number of LLCs` column in
+  `to get unicorns from - relative.csv` was corrected from its earliest-year
+  values to the latest-year values.
 
 ## Pillar source-label fixes
 

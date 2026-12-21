@@ -70,7 +70,13 @@ def flags(header: str, values: pd.Series) -> list[str]:
         out.append("million magnitude high")
     if "billion" in header.lower() and hi > 1e7:
         out.append("billion magnitude high")
-    if "per 1,000 llcs" in header.lower() and hi > 10:
+    # Newly funded AI companies per 1,000 LLCs is a small rate (0-1); the
+    # start-ups per 1,000 LLCs denominator can legitimately exceed 1,000.
+    if (
+        "per 1,000 llcs" in header.lower()
+        and "newly funded" in header.lower()
+        and hi > 10
+    ):
         out.append("per-1,000-LLC magnitude high")
     if header in KNOWN_DEFERRED:
         out.append("deferred: known corrupted series")

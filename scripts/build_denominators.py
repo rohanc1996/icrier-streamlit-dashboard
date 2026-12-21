@@ -118,6 +118,11 @@ Sources
   mobile-subscription columns
 - ``data/2027 individual indicators/annual-scholarly-publications-on-artificial-intelligence.filtered/annual-scholarly-publications-on-artificial-intelligence.csv``
   (OWID/CSET AI scholarly publications, 2024)
+- ``data/reference/WB number of llcs by country.xlsx`` (World Bank "Total
+  Number of Limited Liability Companies", latest available year per country;
+  see ADR 0027). Unlike the other denominators, this one is deliberately not
+  pinned to 2025: the workbook's latest year is 2024 for most countries and
+  earlier for 19, so ``LLC_source_year`` records the actual year of each value.
 
 Known gaps (2025 coverage)
 --------------------------
@@ -194,6 +199,25 @@ AI_PUBLICATIONS_PATH = (
     / "annual-scholarly-publications-on-artificial-intelligence.filtered"
     / "annual-scholarly-publications-on-artificial-intelligence.csv"
 )
+LLC_PATH = REFERENCE / "WB number of llcs by country.xlsx"
+
+# The WB LLC workbook uses WDI spellings and footnoted names for a handful of
+# SIDE countries. Trailing asterisks are stripped before this lookup.
+LLC_ALIASES = {
+    "Egypt": "Egypt, Arab Rep.",
+    "Republic of Korea": "Korea, Rep.",
+    "Slovakia": "Slovak Republic",
+}
+LLC_MISSING = {
+    "Argentina",
+    "Dominican Republic",
+    "Kenya",
+    "Kuwait",
+    "Qatar",
+    "South Africa",
+    "United States of America",
+    "Viet Nam",
+}
 
 GNI_YEAR = "2025"
 LISTED_YEAR = "2025"
@@ -258,6 +282,8 @@ FIELDS = [
     "Total_electricity_generation_GWh",
     "Electricity_generation_source_year",
     "AI_publications_2024",
+    "LLC_count",
+    "LLC_source_year",
 ]
 
 INTERNET_USERS_COLUMN = "Number of Internet Users (absolute numbers)"
@@ -421,6 +447,50 @@ def load_ai_publications(countries: list[str]) -> dict[str, str]:
     return result
 
 
+def load_llc_counts(countries: list[str]) -> dict[str, tuple[float, str]]:
+    """Return ``{SIDE country: (LLC count, source year)}`` from the WB workbook.
+
+    The workbook is long by economy-year. We take the **latest available year**
+    per economy — the same vintage convention that reproduces the published
+    2026 Relative ``Number of Start-ups per limited liability company`` series
+    (median error 0.67%, ADR 0027) — not the earliest row, which is what the
+    2027 source sheet's ``Number of LLCs`` column mistakenly carried.
+    """
+    import openpyxl
+
+    workbook = openpyxl.load_workbook(LLC_PATH, data_only=True, read_only=True)
+    rows = list(workbook.active.iter_rows(values_only=True))
+    header = [str(cell).strip() if cell is not None else "" for cell in rows[0]]
+    economy_at = header.index("Economy")
+    year_at = header.index("Year")
+    value_at = header.index("Total Number of\nLimited Liability Companies")
+
+    latest: dict[str, tuple[int, float]] = {}
+    for row in rows[1:]:
+        if not row or row[economy_at] in (None, ""):
+            continue
+        if row[year_at] in (None, "") or row[value_at] in (None, ""):
+            continue
+        economy = str(row[economy_at]).strip().rstrip("*").strip()
+        year = int(row[year_at])
+        value = float(row[value_at])
+        if economy not in latest or year > latest[economy][0]:
+            latest[economy] = (year, value)
+
+    result: dict[str, tuple[float, str]] = {}
+    for country in countries:
+        economy = LLC_ALIASES.get(country, country)
+        if economy not in latest:
+            assert country in LLC_MISSING, (
+                f"no LLC count for {country} (WB name {economy!r})"
+            )
+            continue
+        year, value = latest[economy]
+        result[country] = (value, str(year))
+    assert len(result) == 63, f"expected 63 LLC counts, got {len(result)}"
+    return result
+
+
 def load_wdi_wide(path: Path) -> tuple[list[str], dict[str, list[str]]]:
     """Return (years, rows keyed by WDI country name) for a WDI wide extract."""
     with path.open(newline="", encoding="utf-8-sig") as handle:
@@ -536,6 +606,7 @@ def main() -> int:
     aal_exposed = load_aal_exposed()
     ember_generation = load_ember_generation()
     ai_publications = load_ai_publications(countries)
+    llc_counts = load_llc_counts(countries)
 
     records: list[dict[str, str]] = []
     gni_carried_back: list[tuple[str, str, float]] = []
@@ -617,6 +688,12 @@ def main() -> int:
                 "Total_electricity_generation_GWh": generation,
                 "Electricity_generation_source_year": generation_year,
                 "AI_publications_2024": ai_publications[country],
+                "LLC_count": (
+                    as_int(llc_counts[country][0]) if country in llc_counts else ""
+                ),
+                "LLC_source_year": (
+                    llc_counts[country][1] if country in llc_counts else ""
+                ),
             }
         )
 
@@ -674,6 +751,13 @@ def main() -> int:
     for country, year in generation_carried_back:
         print(f"    carried back: {country} -> {year}")
     print(f"  AI publications 2024 (OWID/CSET): {len(records)}/71")
+    print(f"  LLC counts (latest WB year): {len(llc_counts)}/71")
+    for row in records:
+        if row["LLC_source_year"] and row["LLC_source_year"] != "2024":
+            print(
+                f"    FLAG older than 2024: {row['Country']} "
+                f"({row['LLC_source_year']}) = {row['LLC_count']}"
+            )
     return 0
 
 
@@ -846,6 +930,28 @@ def _validate(
             assert not row["Listed_companies"], f"{row['Country']} missing but has a value"
         else:
             assert row["Listed_companies"], f"no listed-company value for {row['Country']}"
+
+    llc_missing = [row["Country"] for row in records if not row["LLC_count"]]
+    assert set(llc_missing) == LLC_MISSING, (
+        f"unexpected LLC gaps: {sorted(set(llc_missing) ^ LLC_MISSING)}"
+    )
+    assert len([row for row in records if row["LLC_count"]]) == 63
+    for row in records:
+        if not row["LLC_count"]:
+            assert not row["LLC_source_year"]
+            continue
+        llc = float(row["LLC_count"])
+        year = int(row["LLC_source_year"])
+        assert llc > 0, f"non-positive LLC count for {row['Country']}"
+        assert 2006 <= year <= 2024, (
+            f"unexpected LLC source year for {row['Country']}: {year}"
+        )
+    older = sorted(
+        (row["LLC_source_year"], row["Country"])
+        for row in records
+        if row["LLC_count"] and row["LLC_source_year"] != "2024"
+    )
+    assert len(older) == 19, f"expected 19 pre-2024 LLC counts, got {len(older)}"
 
 
 if __name__ == "__main__":

@@ -36,8 +36,10 @@ documented proxy marked ``proxy=True``: its 2026 denominator is not
 reproducible from the files we hold, so the back-test reports a rank
 correlation rather than a level error.  Social media is carried as published
 because the 2027 source already states a share, on a different base from 2026.
-Start-ups per 1,000 LLCs stays empty — the registered-company denominator is
-not in the repo.
+Start-ups per 1,000 LLCs is built from the World Bank LLC workbook's latest
+available year per country (ADR 0027), replacing the earliest-year column that
+had sat in the source sheet and reversing ADR 0014's decision to leave it
+blank.
 
 RAI conference submissions is expressed per 1,000 AI scholarly publications
 using the 2024 OWID/CSET denominator (ADR 0024), replacing the raw total carried
@@ -329,6 +331,15 @@ SPECS: tuple[Spec, ...] = (
         copy=True,
     ),
     # INNOVATE · Investments and startups
+    # Per 1,000 LLCs from the World Bank LLC workbook, latest available year
+    # per country (ADR 0027). The 2026 column reproduces with the same latest-
+    # year denominator (median error 0.67%), so the back-test stays on.
+    Spec(
+        "Number of Start-ups per limited liability company",
+        "Number of Start-ups",
+        "llc",
+        1000,
+    ),
     Spec(
         "Total funding till date of Startups having their Head Quarters or atleast one office location in India per startup (Millions of USD)",
         "Total funding till date of Startups having their Head Quarters or atleast one office location in India (Millions of USD)",
@@ -501,6 +512,7 @@ DENOMINATOR_COLUMNS = {
     "smartphone": ("Smartphone_users_avg_findex24_statista26", 1.0),
     "labour": ("Labour_force_2025", 1.0),
     "startups": ("Startups_tracxn", 1.0),
+    "llc": ("LLC_count", 1.0),
     "gdp": ("GDP_2025_USD", 1.0),
     "gni_usd": ("GNI_pc_USD", 1.0),
     "fixed_subs": ("Fixed_broadband_subscriptions", 1.0),
@@ -633,7 +645,7 @@ def main() -> int:
     denominators = build_denominators(den)
     ppp = den["PPP_factor_2025"].astype(float)
 
-    assert len(SPECS) == 54, f"expected 54 columns to write, got {len(SPECS)}"
+    assert len(SPECS) == 55, f"expected 55 columns to write, got {len(SPECS)}"
     for spec in SPECS:
         assert spec.absolute_column in absolute.columns, (
             f"Absolute column missing: {spec.absolute_column!r}"

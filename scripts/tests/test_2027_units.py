@@ -140,6 +140,43 @@ def main() -> int:
         r[rai_col].dropna().between(0, 20).all(),
     )
 
+    # Start-ups per 1,000 LLCs from the WB LLC workbook, latest year per
+    # country (ADR 0027).
+    den = pd.read_csv(ROOT / "data" / "denominators.csv", dtype=str, keep_default_na=False)
+    den["Country"] = den["Country"].astype(str).str.strip()
+    den = den.set_index("Country")
+    llc_count = pd.to_numeric(den["LLC_count"].replace("", pd.NA))
+    llc_year = pd.to_numeric(den["LLC_source_year"].replace("", pd.NA))
+    check(
+        "LLC denominator covers 63/71 countries",
+        int((den["LLC_count"].str.strip() != "").sum()) == 63,
+    )
+    check(
+        "LLC denominator years are present and within 2016-2024",
+        llc_count.dropna().gt(0).all()
+        and llc_year.dropna().between(2016, 2024).all(),
+    )
+    check(
+        "19 LLC counts are older than 2024",
+        int(llc_year.lt(2024).sum()) == 19,
+    )
+    startups_rel = r["Number of Start-ups"]
+    startups_abs = a["Number of Start-ups"]
+    expected = startups_abs / (llc_count / 1000)
+    check(
+        "relative start-ups per 1,000 LLCs covers 63 countries",
+        int(startups_rel.notna().sum()) == 63,
+    )
+    check(
+        "relative start-ups equals absolute x 1000 / LLC",
+        (startups_rel.dropna() - expected.reindex(startups_rel.dropna().index)).abs().max()
+        < 1e-3,
+    )
+    check(
+        "relative start-ups formula spot-check (India, 2024 LLC)",
+        abs(get(r, "India", "Number of Start-ups") - 811818 * 1000 / 1831570) < 1e-3,
+    )
+
     failed = [c for c in checks if not c[1]]
     for name, ok, detail in checks:
         print(("PASS" if ok else "FAIL"), name, detail)
