@@ -116,6 +116,8 @@ Sources
 - ``data/2027 individual indicators/itu-transposed.csv`` ``Mobile data year``
 - ``data/SIDE 2027 - Absolute.csv`` internet-user, smartphone-user and
   mobile-subscription columns
+- ``data/2027 individual indicators/annual-scholarly-publications-on-artificial-intelligence.filtered/annual-scholarly-publications-on-artificial-intelligence.csv``
+  (OWID/CSET AI scholarly publications, 2024)
 
 Known gaps (2025 coverage)
 --------------------------
@@ -146,6 +148,13 @@ PPP factor: 71/71. 68 countries use 2025 for both legs; Ethiopia and Viet Nam
    Ember 2023 value, so 2022 is used; ``Electricity_generation_source_year``
    records the year. Denominator of the Relative "Renewable energy share of
    electricity production (%)" indicator.
+``AI_publications_2024``  All AI scholarly publications, country counts for 2024,
+   from OWID/CSET (Center for Security and Emerging Technology, Country
+   Activity Tracker), downloaded 2026-12-21. Matched to SIDE countries by ISO-3
+   code. Denominator of the Relative "Responsible AI - Conference Submissions
+   on RAI Topics (Total)" indicator, expressed per 1,000 AI publications
+   (ADR 0024). The numerator is 2026 data carried forward, so the ratio
+   deliberately mixes a 2024 denominator with a 2026 numerator.
 Run:  python scripts/build_denominators.py
 """
 from __future__ import annotations
@@ -178,6 +187,13 @@ EXCHANGE_RATE_PATH = REFERENCE / "WB official exchange rate by year.csv"
 ITU_SHEET = ROOT / "data" / "2027 individual indicators" / "itu-transposed.csv"
 AAL_EXPOSED_PATH = ROOT / "data" / "2027 individual indicators" / "aal-transposed.csv"
 EMBER_GENERATION_PATH = ROOT / "data" / "derived" / "ember_total_generation.csv"
+AI_PUBLICATIONS_PATH = (
+    ROOT
+    / "data"
+    / "2027 individual indicators"
+    / "annual-scholarly-publications-on-artificial-intelligence.filtered"
+    / "annual-scholarly-publications-on-artificial-intelligence.csv"
+)
 
 GNI_YEAR = "2025"
 LISTED_YEAR = "2025"
@@ -241,6 +257,7 @@ FIELDS = [
     "AAL_exposed_value_USD",
     "Total_electricity_generation_GWh",
     "Electricity_generation_source_year",
+    "AI_publications_2024",
 ]
 
 INTERNET_USERS_COLUMN = "Number of Internet Users (absolute numbers)"
@@ -383,6 +400,27 @@ def load_ember_generation() -> dict[str, tuple[str, str]]:
         }
 
 
+def load_ai_publications(countries: list[str]) -> dict[str, str]:
+    """Return ``{SIDE country: 2024 AI scholarly publications}`` by ISO-3 code."""
+    with AI_PUBLICATIONS_PATH.open(newline="", encoding="utf-8-sig") as handle:
+        rows = list(csv.DictReader(handle))
+    by_code = {
+        row["Code"].strip(): row["AI scholarly publications - Field: All"].strip()
+        for row in rows
+        if row["Code"].strip()
+    }
+    result: dict[str, str] = {}
+    for country in countries:
+        code = ISO3.get(country)
+        value = by_code.get(code, "")
+        assert code and value, f"no 2024 AI publications value for {country} ({code})"
+        assert value.isdigit() and int(value) > 0, (
+            f"bad 2024 AI publications value for {country}: {value!r}"
+        )
+        result[country] = value
+    return result
+
+
 def load_wdi_wide(path: Path) -> tuple[list[str], dict[str, list[str]]]:
     """Return (years, rows keyed by WDI country name) for a WDI wide extract."""
     with path.open(newline="", encoding="utf-8-sig") as handle:
@@ -497,6 +535,7 @@ def main() -> int:
     absolute_mobile = load_absolute_mobile()
     aal_exposed = load_aal_exposed()
     ember_generation = load_ember_generation()
+    ai_publications = load_ai_publications(countries)
 
     records: list[dict[str, str]] = []
     gni_carried_back: list[tuple[str, str, float]] = []
@@ -577,6 +616,7 @@ def main() -> int:
                 "AAL_exposed_value_USD": exposed,
                 "Total_electricity_generation_GWh": generation,
                 "Electricity_generation_source_year": generation_year,
+                "AI_publications_2024": ai_publications[country],
             }
         )
 
@@ -633,6 +673,7 @@ def main() -> int:
     print(f"  Total electricity generation {EMBER_YEAR}: {71 - len(generation_carried_back)}/71")
     for country, year in generation_carried_back:
         print(f"    carried back: {country} -> {year}")
+    print(f"  AI publications 2024 (OWID/CSET): {len(records)}/71")
     return 0
 
 

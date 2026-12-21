@@ -112,6 +112,34 @@ def main() -> int:
         ].dropna().between(0, 100).all(),
     )
 
+    # RAI conference submissions per 1,000 AI scholarly publications (ADR 0024).
+    rai_col = "Responsible AI - Conference Submissions on RAI Topics (Total)"
+    ai_pubs = (
+        pd.read_csv(ROOT / "data" / "denominators.csv", dtype=str, keep_default_na=False)
+        .set_index("Country")["AI_publications_2024"]
+        .astype(float)
+    )
+    check(
+        "AI publications denominator covers 71 countries",
+        len(ai_pubs) == 71 and ai_pubs.gt(0).all(),
+    )
+    check(
+        "relative RAI submissions is per 1,000 AI publications",
+        abs(
+            get(r, us, rai_col)
+            - get(a, us, rai_col) / ai_pubs.at[us] * 1000
+        )
+        < 0.0001,
+    )
+    check(
+        "relative RAI submissions coverage matches the numerator",
+        int(r[rai_col].notna().sum()) == int(a[rai_col].notna().sum()) == 28,
+    )
+    check(
+        "relative RAI submissions within 0-20 per 1,000",
+        r[rai_col].dropna().between(0, 20).all(),
+    )
+
     failed = [c for c in checks if not c[1]]
     for name, ok, detail in checks:
         print(("PASS" if ok else "FAIL"), name, detail)

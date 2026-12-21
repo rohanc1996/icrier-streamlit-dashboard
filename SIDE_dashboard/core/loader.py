@@ -185,6 +185,8 @@ RELATIVE_TO_CANONICAL = {
     "Digitally delivered services (imports, million USD) as percent of GDP": "Digitally delivered services (imports)",
     "Drones revenue per capita (USD)": "Drones revenue (millions of USD)",
     "% of social media users aged 16+ using social media for work-related activities": "Number of internet users (16-64 years) using social media for work related activities",
+    # 2027 normalises RAI conference submissions by AI publications (ADR 0024).
+    "Responsible AI - Conference Submissions on RAI Topics (per 1,000 AI publications)": "Responsible AI - Conference Submissions on RAI Topics (Total)",
 }
 # Relative-file columns that are metadata or duplicate variants, never indicators.
 RELATIVE_DROP = {"BLOC"}
@@ -206,6 +208,10 @@ RELATIVE_LABEL_FIXES = {
     "Number of AI users": "% of population using AI",
     "Total AI Private Investment in Millions": "AI private investment (% of GDP)",
     "Newly Funded AI Companies": "Newly Funded AI Companies per 1,000 LLCs",
+    "Responsible AI - Conference Submissions on RAI Topics (Total)":
+        "Responsible-AI conference submissions per 1,000 AI publications",
+    "Responsible AI - Conference Submissions on RAI Topics (per 1,000 AI publications)":
+        "Responsible-AI conference submissions per 1,000 AI publications",
     "Consumer Spend per internet user on Mobile Apps (millions USD)  PPP per internet user":
         "Consumer spend per internet user on mobile apps (USD PPP)",
     "Percent of internet users using e-commerce users":

@@ -1142,6 +1142,8 @@ def test_relative_friendly_labels() -> None:
         "E-waste generated (million kg)":
             "E-waste generated (kg per capita) - directly from source",
         "Number of Secure servers": "Number of Secure servers per internet user",
+        "Responsible AI - Conference Submissions on RAI Topics (Total)":
+            "Responsible-AI conference submissions per 1,000 AI publications",
     }
     for key, label in expected_relative.items():
         check(f"Relative label: {label}",

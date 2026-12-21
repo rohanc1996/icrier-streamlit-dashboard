@@ -39,6 +39,10 @@ because the 2027 source already states a share, on a different base from 2026.
 Start-ups per 1,000 LLCs stays empty — the registered-company denominator is
 not in the repo.
 
+RAI conference submissions is expressed per 1,000 AI scholarly publications
+using the 2024 OWID/CSET denominator (ADR 0024), replacing the raw total carried
+in 2026.
+
 Run:  python scripts/build_relative_2027.py --dry-run
       python scripts/build_relative_2027.py
 """
@@ -110,6 +114,11 @@ RENAMES = {
         "Share of population using smartphones"
     ),
     "Newly Funded AI Companies": "Newly Funded AI Companies per 1,000 LLCs",
+    # 2027 normalises RAI conference submissions by AI publications (ADR 0024).
+    "Responsible AI - Conference Submissions on RAI Topics (Total)": (
+        "Responsible AI - Conference Submissions on RAI Topics "
+        "(per 1,000 AI publications)"
+    ),
 }
 
 
@@ -427,10 +436,17 @@ SPECS: tuple[Spec, ...] = (
     Spec("AI commercial", "AI commercial", copy=True),
     Spec("AI Innovation - Research", "AI Innovation - Research", copy=True),
     Spec("Safety and security", "Safety and security", copy=True),
+    # 2027 reports RAI conference submissions per 1,000 AI scholarly
+    # publications (ADR 0024). The numerator is 2026 data carried forward and
+    # the denominator is 2024 OWID/CSET data, so this is an intensity proxy, not
+    # a same-year share. The 2026 column was the raw total, so no level
+    # back-test is meaningful.
     Spec(
         "Responsible AI - Conference Submissions on RAI Topics (Total)",
         "Responsible AI - Conference Submissions on RAI Topics (Total)",
-        copy=True,
+        "ai_publications",
+        1000,
+        backtest=False,
     ),
     # SUSTAINABILITY.  Derived from the Absolute file and the denominator table,
     # so the 2027 values are reproducible rather than pasted from the source
@@ -491,6 +507,7 @@ DENOMINATOR_COLUMNS = {
     "mobile_subs": ("Mobile_subscriptions", 1.0),
     "elec_gen": ("Total_electricity_generation_GWh", 1.0),
     "aal_exposed": ("AAL_exposed_value_USD", 1.0),
+    "ai_publications": ("AI_publications_2024", 1.0),
 }
 
 
