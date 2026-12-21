@@ -84,7 +84,7 @@ COLUMN_ALIASES = {
     "Total AI Private Investment as a share of GDP": "Total AI Private Investment in Millions",
     "Newly Funded AI Companies per LLC company": "Newly Funded AI Companies",
     # PROTECT · Preparedness
-    "Cybersecurity Revenue in billion USD": "Cybersecurity revenue (Mn USD)",
+    "Cybersecurity Revenue in million USD": "Cybersecurity revenue (Mn USD)",
     # PROTECT · Risk of Attack
     "Total number of email leaks": "Total number of email leaks (Quarterly average) (2022 Q3 - 2025 Q3)",
     # SUSTAINABILITY
@@ -248,7 +248,7 @@ HIERARCHY = [
             {
                 "name": "Preparedness",
                 "indicators": [
-                    ("Cybersecurity Revenue in billion USD", 0.5),
+                    ("Cybersecurity Revenue in million USD", 0.5),
                     ("Number of Secure servers", 0.5),
                 ],
             },

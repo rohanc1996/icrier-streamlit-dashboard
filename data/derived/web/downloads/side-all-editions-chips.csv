@@ -297,571 +297,571 @@ year,basis,method,iso3,country,rank,chips_score,coverage
 2026,absolute,z,LKA,Sri Lanka,69.0,0.42210000000000003,0.8359126984126984
 2026,absolute,z,IRQ,Iraq,70.0,0.4154,0.8109126984126984
 2026,absolute,z,DZA,Algeria,71.0,0.4122,0.7728174603174606
-2026,relative,full_minmax,USA,United States of America,1.0,0.6149,0.9472222222222223
-2026,relative,full_minmax,SGP,Singapore,2.0,0.5111,0.975
-2026,relative,full_minmax,KWT,Kuwait,3.0,0.4733,0.6730654761904764
-2026,relative,full_minmax,ARE,United Arab Emirates,4.0,0.45189999999999997,0.9583333333333334
-2026,relative,full_minmax,GBR,United Kingdom,5.0,0.447,0.984375
-2026,relative,full_minmax,CHN,China,6.0,0.44409999999999994,0.950595238095238
-2026,relative,full_minmax,SWE,Sweden,7.0,0.4329,0.9611111111111111
-2026,relative,full_minmax,IRL,Ireland,8.0,0.4302,1.0
-2026,relative,full_minmax,KOR,Republic of Korea,9.0,0.4261,1.0
-2026,relative,full_minmax,NOR,Norway,10.0,0.4227,0.9454861111111111
-2026,relative,full_minmax,DNK,Denmark,11.0,0.4199,1.0
-2026,relative,full_minmax,DEU,Germany,12.0,0.41229999999999994,1.0
-2026,relative,full_minmax,FRA,France,13.0,0.4118,0.959375
-2026,relative,full_minmax,NLD,Netherlands,14.0,0.4018,0.975
-2026,relative,full_minmax,CAN,Canada,15.0,0.39890000000000003,1.0
-2026,relative,full_minmax,JPN,Japan,16.0,0.397,0.9718749999999999
-2026,relative,full_minmax,FIN,Finland,17.0,0.3968,0.9916666666666666
-2026,relative,full_minmax,AUS,Australia,18.0,0.3889,1.0
-2026,relative,full_minmax,AUT,Austria,19.0,0.3871,0.984375
-2026,relative,full_minmax,ISR,Israel,20.0,0.3868,0.975
-2026,relative,full_minmax,CHE,Switzerland,21.0,0.3814,0.9861111111111112
-2026,relative,full_minmax,NZL,New Zealand,22.0,0.3705,0.9402777777777778
-2026,relative,full_minmax,QAT,Qatar,23.0,0.3685,0.7630952380952384
-2026,relative,full_minmax,ESP,Spain,24.0,0.3677,1.0
-2026,relative,full_minmax,CHL,Chile,25.0,0.364,0.925
-2026,relative,full_minmax,SAU,Saudi Arabia,26.0,0.36200000000000004,0.975
-2026,relative,full_minmax,BEL,Belgium,27.0,0.3601,0.9791666666666666
-2026,relative,full_minmax,PRT,Portugal,28.0,0.35009999999999997,1.0
-2026,relative,full_minmax,BRA,Brazil,29.0,0.34600000000000003,1.0
-2026,relative,full_minmax,POL,Poland,30.0,0.34590000000000004,0.9722222222222222
-2026,relative,full_minmax,MYS,Malaysia,31.0,0.3393,0.9718749999999999
-2026,relative,full_minmax,ITA,Italy,32.0,0.33759999999999996,1.0
-2026,relative,full_minmax,IND,India,33.0,0.3342,1.0
-2026,relative,full_minmax,HRV,Croatia,34.0,0.3306,0.9011904761904763
-2026,relative,full_minmax,DOM,Dominican Republic,35.0,0.3237,0.7255952380952383
-2026,relative,full_minmax,GRC,Greece,36.0,0.3233,0.925
-2026,relative,full_minmax,ROU,Romania,37.0,0.32170000000000004,0.8972222222222223
-2026,relative,full_minmax,CZE,Czechia,38.0,0.32030000000000003,0.925
-2026,relative,full_minmax,THA,Thailand,39.0,0.3166,0.9041666666666667
-2026,relative,full_minmax,HUN,Hungary,40.0,0.31489999999999996,0.8763888888888889
-2026,relative,full_minmax,CRI,Costa Rica,41.0,0.3127,0.7206349206349207
-2026,relative,full_minmax,BGR,Bulgaria,42.0,0.3116,0.8525793650793652
-2026,relative,full_minmax,SRB,Serbia,43.0,0.3085,0.8763888888888889
-2026,relative,full_minmax,VNM,Viet Nam,44.0,0.3084,0.8763888888888889
-2026,relative,full_minmax,PER,Peru,45.0,0.3069,0.8180555555555556
-2026,relative,full_minmax,ARG,Argentina,46.0,0.3056,0.8722222222222222
-2026,relative,full_minmax,KAZ,Kazakhstan,47.0,0.3034,0.7373015873015876
-2026,relative,full_minmax,SVK,Slovakia,48.0,0.3028,0.8567460317460318
-2026,relative,full_minmax,RUS,Russian Federation,49.0,0.3009,0.9111111111111111
-2026,relative,full_minmax,IDN,Indonesia,50.0,0.2991,0.909375
-2026,relative,full_minmax,MEX,Mexico,51.0,0.2974,0.9861111111111112
-2026,relative,full_minmax,TUR,Türkiye,52.0,0.29460000000000003,0.9861111111111112
-2026,relative,full_minmax,COL,Colombia,53.0,0.2887,0.875
-2026,relative,full_minmax,MAR,Morocco,54.0,0.2593,0.8430555555555556
-2026,relative,full_minmax,GTM,Guatemala,55.0,0.25329999999999997,0.7414682539682541
-2026,relative,full_minmax,UKR,Ukraine,55.0,0.25329999999999997,0.7569444444444448
-2026,relative,full_minmax,EGY,Egypt,57.0,0.2523,0.925
-2026,relative,full_minmax,PHL,Philippines,58.0,0.25120000000000003,0.8791666666666667
-2026,relative,full_minmax,KEN,Kenya,59.0,0.248,0.8486111111111111
-2026,relative,full_minmax,ZAF,South Africa,60.0,0.24719999999999998,0.9611111111111111
-2026,relative,full_minmax,NGA,Nigeria,61.0,0.24420000000000003,0.909375
-2026,relative,full_minmax,ECU,Ecuador,62.0,0.2401,0.7692460317460318
-2026,relative,full_minmax,GHA,Ghana,63.0,0.24,0.8458829365079367
-2026,relative,full_minmax,UZB,Uzbekistan,64.0,0.23379999999999998,0.7692460317460318
-2026,relative,full_minmax,PAK,Pakistan,65.0,0.2227,0.873263888888889
-2026,relative,full_minmax,IRQ,Iraq,66.0,0.2223,0.7553571428571432
-2026,relative,full_minmax,LKA,Sri Lanka,67.0,0.2181,0.8359126984126984
-2026,relative,full_minmax,DZA,Algeria,68.0,0.2143,0.7728174603174606
-2026,relative,full_minmax,ETH,Ethiopia,69.0,0.21309999999999998,0.8202876984126984
-2026,relative,full_minmax,BGD,Bangladesh,70.0,0.2102,0.8478174603174603
-2026,relative,full_minmax,RWA,Rwanda,71.0,0.1931,0.8081349206349208
-2026,relative,z,USA,United States of America,1.0,0.6862999999999999,0.9472222222222223
-2026,relative,z,SGP,Singapore,2.0,0.66,0.975
-2026,relative,z,GBR,United Kingdom,3.0,0.6137,0.984375
-2026,relative,z,SWE,Sweden,4.0,0.5982999999999999,0.9611111111111111
-2026,relative,z,CHN,China,5.0,0.5932,0.950595238095238
-2026,relative,z,KOR,Republic of Korea,6.0,0.591,1.0
-2026,relative,z,IRL,Ireland,7.0,0.5905,1.0
-2026,relative,z,ARE,United Arab Emirates,8.0,0.5885,0.9583333333333334
-2026,relative,z,DNK,Denmark,9.0,0.5825,1.0
-2026,relative,z,FRA,France,10.0,0.5771000000000001,0.959375
-2026,relative,z,NLD,Netherlands,11.0,0.5731,0.975
-2026,relative,z,CAN,Canada,12.0,0.5714,1.0
-2026,relative,z,FIN,Finland,13.0,0.5700999999999999,0.9916666666666666
-2026,relative,z,DEU,Germany,14.0,0.5696,1.0
-2026,relative,z,NOR,Norway,15.0,0.5674,0.9454861111111111
-2026,relative,z,ISR,Israel,16.0,0.5595,0.975
-2026,relative,z,CHE,Switzerland,17.0,0.5549000000000001,0.9861111111111112
-2026,relative,z,AUT,Austria,18.0,0.5495,0.984375
-2026,relative,z,JPN,Japan,19.0,0.5443,0.9718749999999999
-2026,relative,z,AUS,Australia,20.0,0.5422,1.0
-2026,relative,z,KWT,Kuwait,21.0,0.5345,0.6730654761904764
-2026,relative,z,ESP,Spain,22.0,0.5312,1.0
-2026,relative,z,SAU,Saudi Arabia,23.0,0.5236,0.975
-2026,relative,z,NZL,New Zealand,24.0,0.5205,0.9402777777777778
-2026,relative,z,CHL,Chile,25.0,0.5191,0.925
-2026,relative,z,QAT,Qatar,25.0,0.5191,0.7630952380952384
-2026,relative,z,BEL,Belgium,27.0,0.5169,0.9791666666666666
-2026,relative,z,POL,Poland,28.0,0.51,0.9722222222222222
-2026,relative,z,MYS,Malaysia,29.0,0.5053,0.9718749999999999
-2026,relative,z,PRT,Portugal,30.0,0.5039,1.0
-2026,relative,z,HRV,Croatia,31.0,0.5012,0.9011904761904763
-2026,relative,z,BRA,Brazil,32.0,0.5009,1.0
-2026,relative,z,ITA,Italy,33.0,0.5005,1.0
-2026,relative,z,IND,India,34.0,0.49310000000000004,1.0
-2026,relative,z,GRC,Greece,35.0,0.4816,0.925
-2026,relative,z,CZE,Czechia,36.0,0.479,0.925
-2026,relative,z,ROU,Romania,37.0,0.47369999999999995,0.8972222222222223
-2026,relative,z,BGR,Bulgaria,38.0,0.46520000000000006,0.8525793650793652
-2026,relative,z,HUN,Hungary,38.0,0.46520000000000006,0.8763888888888889
-2026,relative,z,SVK,Slovakia,40.0,0.4647,0.8567460317460318
-2026,relative,z,THA,Thailand,41.0,0.4646,0.9041666666666667
-2026,relative,z,RUS,Russian Federation,42.0,0.4595,0.9111111111111111
-2026,relative,z,VNM,Viet Nam,43.0,0.45740000000000003,0.8763888888888889
-2026,relative,z,PER,Peru,44.0,0.45409999999999995,0.8180555555555556
-2026,relative,z,SRB,Serbia,45.0,0.4517,0.8763888888888889
-2026,relative,z,ARG,Argentina,46.0,0.4501,0.8722222222222222
-2026,relative,z,IDN,Indonesia,47.0,0.4498,0.909375
-2026,relative,z,TUR,Türkiye,48.0,0.4475,0.9861111111111112
-2026,relative,z,KAZ,Kazakhstan,49.0,0.44689999999999996,0.7373015873015876
-2026,relative,z,MEX,Mexico,50.0,0.4445,0.9861111111111112
-2026,relative,z,COL,Colombia,51.0,0.4443,0.875
-2026,relative,z,CRI,Costa Rica,52.0,0.4368,0.7206349206349207
-2026,relative,z,MAR,Morocco,53.0,0.4139,0.8430555555555556
-2026,relative,z,DOM,Dominican Republic,54.0,0.41350000000000003,0.7255952380952383
-2026,relative,z,EGY,Egypt,55.0,0.40700000000000003,0.925
-2026,relative,z,PHL,Philippines,56.0,0.4057,0.8791666666666667
-2026,relative,z,ZAF,South Africa,56.0,0.4057,0.9611111111111111
-2026,relative,z,GHA,Ghana,58.0,0.3954,0.8458829365079367
-2026,relative,z,UKR,Ukraine,59.0,0.3946,0.7569444444444448
-2026,relative,z,GTM,Guatemala,60.0,0.3931,0.7414682539682541
-2026,relative,z,NGA,Nigeria,61.0,0.3922,0.909375
-2026,relative,z,KEN,Kenya,62.0,0.3825,0.8486111111111111
-2026,relative,z,UZB,Uzbekistan,63.0,0.3771,0.7692460317460318
-2026,relative,z,ECU,Ecuador,64.0,0.3757,0.7692460317460318
-2026,relative,z,PAK,Pakistan,65.0,0.3754,0.873263888888889
-2026,relative,z,DZA,Algeria,66.0,0.3737,0.7728174603174606
-2026,relative,z,IRQ,Iraq,67.0,0.3711,0.7553571428571432
-2026,relative,z,LKA,Sri Lanka,68.0,0.3685,0.8359126984126984
-2026,relative,z,ETH,Ethiopia,69.0,0.3639,0.8202876984126984
-2026,relative,z,BGD,Bangladesh,70.0,0.3569,0.8478174603174603
-2026,relative,z,RWA,Rwanda,71.0,0.35200000000000004,0.8081349206349208
-2026,combined,full_minmax,USA,United States of America,1.0,0.6437999999999999,0.9472222222222223
-2026,combined,full_minmax,CHN,China,2.0,0.5158,0.950595238095238
-2026,combined,full_minmax,SGP,Singapore,3.0,0.3821,0.975
-2026,combined,full_minmax,GBR,United Kingdom,4.0,0.3814,0.984375
-2026,combined,full_minmax,IND,India,5.0,0.36920000000000003,1.0
-2026,combined,full_minmax,ARE,United Arab Emirates,6.0,0.3464,0.9583333333333334
-2026,combined,full_minmax,FRA,France,7.0,0.3372,0.959375
-2026,combined,full_minmax,DEU,Germany,8.0,0.3354,1.0
-2026,combined,full_minmax,KWT,Kuwait,9.0,0.3299,0.6730654761904764
-2026,combined,full_minmax,KOR,Republic of Korea,10.0,0.32659999999999995,1.0
-2026,combined,full_minmax,CAN,Canada,11.0,0.3166,1.0
-2026,combined,full_minmax,JPN,Japan,12.0,0.31629999999999997,0.9718749999999999
-2026,combined,full_minmax,SWE,Sweden,13.0,0.315,0.9611111111111111
-2026,combined,full_minmax,DNK,Denmark,14.0,0.3144,1.0
-2026,combined,full_minmax,IRL,Ireland,15.0,0.31420000000000003,1.0
-2026,combined,full_minmax,NLD,Netherlands,16.0,0.3078,0.975
-2026,combined,full_minmax,ISR,Israel,17.0,0.3005,0.975
-2026,combined,full_minmax,BRA,Brazil,18.0,0.3003,1.0
-2026,combined,full_minmax,AUS,Australia,19.0,0.2985,1.0
-2026,combined,full_minmax,NOR,Norway,20.0,0.298,0.9454861111111111
-2026,combined,full_minmax,ESP,Spain,21.0,0.2964,1.0
-2026,combined,full_minmax,FIN,Finland,22.0,0.2922,0.9916666666666666
-2026,combined,full_minmax,AUT,Austria,23.0,0.2902,0.984375
-2026,combined,full_minmax,CHE,Switzerland,24.0,0.28809999999999997,0.9861111111111112
-2026,combined,full_minmax,NZL,New Zealand,25.0,0.2848,0.9402777777777778
-2026,combined,full_minmax,CHL,Chile,26.0,0.2836,0.925
-2026,combined,full_minmax,POL,Poland,27.0,0.2813,0.9722222222222222
-2026,combined,full_minmax,QAT,Qatar,28.0,0.27690000000000003,0.7630952380952384
-2026,combined,full_minmax,PRT,Portugal,29.0,0.2752,1.0
-2026,combined,full_minmax,SAU,Saudi Arabia,30.0,0.2712,0.975
-2026,combined,full_minmax,BEL,Belgium,31.0,0.271,0.9791666666666666
-2026,combined,full_minmax,ITA,Italy,32.0,0.2705,1.0
-2026,combined,full_minmax,MYS,Malaysia,33.0,0.2686,0.9718749999999999
-2026,combined,full_minmax,VNM,Viet Nam,34.0,0.26839999999999997,0.8763888888888889
-2026,combined,full_minmax,ROU,Romania,35.0,0.2677,0.8972222222222223
-2026,combined,full_minmax,IDN,Indonesia,36.0,0.2666,0.909375
-2026,combined,full_minmax,THA,Thailand,37.0,0.2646,0.9041666666666667
-2026,combined,full_minmax,PER,Peru,38.0,0.2576,0.8180555555555556
-2026,combined,full_minmax,HRV,Croatia,39.0,0.2566,0.9011904761904763
-2026,combined,full_minmax,HUN,Hungary,40.0,0.2522,0.8763888888888889
-2026,combined,full_minmax,RUS,Russian Federation,40.0,0.2522,0.9111111111111111
-2026,combined,full_minmax,GRC,Greece,42.0,0.25129999999999997,0.925
-2026,combined,full_minmax,CRI,Costa Rica,43.0,0.251,0.7206349206349207
-2026,combined,full_minmax,BGR,Bulgaria,44.0,0.2495,0.8525793650793652
-2026,combined,full_minmax,MEX,Mexico,45.0,0.2494,0.9861111111111112
-2026,combined,full_minmax,CZE,Czechia,46.0,0.2493,0.925
-2026,combined,full_minmax,SRB,Serbia,47.0,0.2481,0.8763888888888889
-2026,combined,full_minmax,TUR,Türkiye,48.0,0.2458,0.9861111111111112
-2026,combined,full_minmax,ARG,Argentina,49.0,0.2418,0.8722222222222222
-2026,combined,full_minmax,DOM,Dominican Republic,50.0,0.2404,0.7255952380952383
-2026,combined,full_minmax,COL,Colombia,51.0,0.23920000000000002,0.875
-2026,combined,full_minmax,SVK,Slovakia,52.0,0.2348,0.8567460317460318
-2026,combined,full_minmax,KAZ,Kazakhstan,53.0,0.2284,0.7373015873015876
-2026,combined,full_minmax,PHL,Philippines,54.0,0.2268,0.8791666666666667
-2026,combined,full_minmax,MAR,Morocco,55.0,0.22399999999999998,0.8430555555555556
-2026,combined,full_minmax,NGA,Nigeria,56.0,0.221,0.909375
-2026,combined,full_minmax,UKR,Ukraine,57.0,0.21899999999999997,0.7569444444444448
-2026,combined,full_minmax,KEN,Kenya,58.0,0.2175,0.8486111111111111
-2026,combined,full_minmax,ZAF,South Africa,59.0,0.2139,0.9611111111111111
-2026,combined,full_minmax,PAK,Pakistan,60.0,0.21109999999999998,0.873263888888889
-2026,combined,full_minmax,EGY,Egypt,61.0,0.2104,0.925
-2026,combined,full_minmax,GHA,Ghana,62.0,0.2079,0.8458829365079367
-2026,combined,full_minmax,GTM,Guatemala,63.0,0.2076,0.7414682539682541
-2026,combined,full_minmax,UZB,Uzbekistan,64.0,0.2052,0.7692460317460318
-2026,combined,full_minmax,BGD,Bangladesh,65.0,0.1996,0.8478174603174603
-2026,combined,full_minmax,ECU,Ecuador,66.0,0.19870000000000002,0.7692460317460318
-2026,combined,full_minmax,ETH,Ethiopia,67.0,0.1974,0.8202876984126984
-2026,combined,full_minmax,IRQ,Iraq,68.0,0.1924,0.7553571428571432
-2026,combined,full_minmax,LKA,Sri Lanka,68.0,0.1924,0.8359126984126984
-2026,combined,full_minmax,DZA,Algeria,70.0,0.1858,0.7728174603174606
-2026,combined,full_minmax,RWA,Rwanda,71.0,0.1844,0.8081349206349208
-2026,combined,z,USA,United States of America,1.0,0.7476999999999999,0.9472222222222223
-2026,combined,z,CHN,China,2.0,0.6738,0.950595238095238
-2026,combined,z,GBR,United Kingdom,3.0,0.6057,0.984375
-2026,combined,z,SGP,Singapore,4.0,0.5952000000000001,0.975
-2026,combined,z,IND,India,5.0,0.5767,1.0
-2026,combined,z,FRA,France,6.0,0.5660000000000001,0.959375
-2026,combined,z,DEU,Germany,7.0,0.5638000000000001,1.0
-2026,combined,z,KOR,Republic of Korea,8.0,0.5542,1.0
-2026,combined,z,CAN,Canada,9.0,0.5499,1.0
-2026,combined,z,ARE,United Arab Emirates,10.0,0.5468,0.9583333333333334
-2026,combined,z,JPN,Japan,11.0,0.5424,0.9718749999999999
-2026,combined,z,SWE,Sweden,12.0,0.5373,0.9611111111111111
-2026,combined,z,NLD,Netherlands,13.0,0.5357999999999999,0.975
-2026,combined,z,DNK,Denmark,14.0,0.532,1.0
-2026,combined,z,IRL,Ireland,15.0,0.5314,1.0
-2026,combined,z,BRA,Brazil,16.0,0.5276,1.0
-2026,combined,z,ISR,Israel,17.0,0.5261,0.975
-2026,combined,z,ESP,Spain,18.0,0.5196999999999999,1.0
-2026,combined,z,FIN,Finland,19.0,0.5175,0.9916666666666666
-2026,combined,z,AUS,Australia,20.0,0.5158,1.0
-2026,combined,z,CHE,Switzerland,21.0,0.5154,0.9861111111111112
-2026,combined,z,AUT,Austria,22.0,0.508,0.984375
-2026,combined,z,NOR,Norway,23.0,0.5056,0.9454861111111111
-2026,combined,z,POL,Poland,24.0,0.5018,0.9722222222222222
-2026,combined,z,KWT,Kuwait,25.0,0.4951,0.6730654761904764
-2026,combined,z,SAU,Saudi Arabia,26.0,0.4928,0.975
-2026,combined,z,CHL,Chile,27.0,0.49219999999999997,0.925
-2026,combined,z,ITA,Italy,28.0,0.4916,1.0
-2026,combined,z,NZL,New Zealand,29.0,0.48979999999999996,0.9402777777777778
-2026,combined,z,PRT,Portugal,30.0,0.4888,1.0
-2026,combined,z,MYS,Malaysia,31.0,0.4882,0.9718749999999999
-2026,combined,z,BEL,Belgium,32.0,0.4829,0.9791666666666666
-2026,combined,z,IDN,Indonesia,33.0,0.4824,0.909375
-2026,combined,z,QAT,Qatar,34.0,0.4806,0.7630952380952384
-2026,combined,z,VNM,Viet Nam,35.0,0.47700000000000004,0.8763888888888889
-2026,combined,z,HRV,Croatia,36.0,0.47609999999999997,0.9011904761904763
-2026,combined,z,ROU,Romania,37.0,0.47479999999999994,0.8972222222222223
-2026,combined,z,RUS,Russian Federation,38.0,0.47259999999999996,0.9111111111111111
-2026,combined,z,THA,Thailand,39.0,0.46799999999999997,0.9041666666666667
-2026,combined,z,GRC,Greece,40.0,0.4625,0.925
-2026,combined,z,MEX,Mexico,41.0,0.4617,0.9861111111111112
-2026,combined,z,CZE,Czechia,42.0,0.4598,0.925
-2026,combined,z,TUR,Türkiye,43.0,0.45899999999999996,0.9861111111111112
-2026,combined,z,PER,Peru,44.0,0.456,0.8180555555555556
-2026,combined,z,HUN,Hungary,45.0,0.45539999999999997,0.8763888888888889
-2026,combined,z,BGR,Bulgaria,46.0,0.45380000000000004,0.8525793650793652
-2026,combined,z,SRB,Serbia,47.0,0.44880000000000003,0.8763888888888889
-2026,combined,z,SVK,Slovakia,48.0,0.4474,0.8567460317460318
-2026,combined,z,ARG,Argentina,49.0,0.4464,0.8722222222222222
-2026,combined,z,COL,Colombia,49.0,0.4464,0.875
-2026,combined,z,CRI,Costa Rica,51.0,0.4412,0.7206349206349207
-2026,combined,z,KAZ,Kazakhstan,52.0,0.43829999999999997,0.7373015873015876
-2026,combined,z,PHL,Philippines,53.0,0.43320000000000003,0.8791666666666667
-2026,combined,z,MAR,Morocco,54.0,0.431,0.8430555555555556
-2026,combined,z,ZAF,South Africa,55.0,0.4277,0.9611111111111111
-2026,combined,z,NGA,Nigeria,56.0,0.4266,0.909375
-2026,combined,z,EGY,Egypt,57.0,0.4242,0.925
-2026,combined,z,PAK,Pakistan,58.0,0.42219999999999996,0.873263888888889
-2026,combined,z,DOM,Dominican Republic,59.0,0.42200000000000004,0.7255952380952383
-2026,combined,z,GHA,Ghana,60.0,0.41609999999999997,0.8458829365079367
-2026,combined,z,UKR,Ukraine,61.0,0.4146,0.7569444444444448
-2026,combined,z,UZB,Uzbekistan,62.0,0.4122,0.7692460317460318
-2026,combined,z,GTM,Guatemala,63.0,0.41009999999999996,0.7414682539682541
-2026,combined,z,KEN,Kenya,64.0,0.4096,0.8486111111111111
-2026,combined,z,BGD,Bangladesh,65.0,0.4029,0.8478174603174603
-2026,combined,z,ETH,Ethiopia,66.0,0.3998,0.8202876984126984
-2026,combined,z,ECU,Ecuador,67.0,0.3996,0.7692460317460318
-2026,combined,z,LKA,Sri Lanka,68.0,0.3953,0.8359126984126984
-2026,combined,z,IRQ,Iraq,69.0,0.3932,0.7553571428571432
-2026,combined,z,DZA,Algeria,70.0,0.39299999999999996,0.7728174603174606
-2026,combined,z,RWA,Rwanda,71.0,0.3884,0.8081349206349208
-2027,absolute,full_minmax,USA,United States of America,1.0,0.6423000000000001,0.8990079365079365
-2027,absolute,full_minmax,CHN,China,2.0,0.601,0.9542857142857142
-2027,absolute,full_minmax,IND,India,3.0,0.3937,0.9642857142857142
-2027,absolute,full_minmax,GBR,United Kingdom,4.0,0.34619999999999995,0.9392857142857142
-2027,absolute,full_minmax,SGP,Singapore,5.0,0.3283,0.9153968253968253
-2027,absolute,full_minmax,DEU,Germany,6.0,0.31329999999999997,0.9523809523809523
-2027,absolute,full_minmax,BRA,Brazil,7.0,0.306,0.9642857142857142
-2027,absolute,full_minmax,FRA,France,8.0,0.305,0.9392857142857142
-2027,absolute,full_minmax,KOR,Republic of Korea,9.0,0.2866,0.9642857142857142
-2027,absolute,full_minmax,VNM,Viet Nam,10.0,0.2789,0.8520238095238094
-2027,absolute,full_minmax,CAN,Canada,11.0,0.2766,0.9542857142857142
-2027,absolute,full_minmax,MYS,Malaysia,12.0,0.2703,0.9386607142857143
-2027,absolute,full_minmax,HUN,Hungary,13.0,0.2696,0.8859126984126984
-2027,absolute,full_minmax,NLD,Netherlands,14.0,0.26899999999999996,0.9392857142857142
-2027,absolute,full_minmax,POL,Poland,15.0,0.26890000000000003,0.9392857142857142
-2027,absolute,full_minmax,ARE,United Arab Emirates,16.0,0.2682,0.9442857142857142
-2027,absolute,full_minmax,IDN,Indonesia,17.0,0.263,0.9000496031746033
-2027,absolute,full_minmax,ROU,Romania,17.0,0.263,0.9156746031746031
-2027,absolute,full_minmax,DNK,Denmark,19.0,0.2613,0.9404761904761905
-2027,absolute,full_minmax,PHL,Philippines,20.0,0.2612,0.8728174603174601
-2027,absolute,full_minmax,ESP,Spain,21.0,0.2611,0.9642857142857142
-2027,absolute,full_minmax,JPN,Japan,22.0,0.2594,0.9292857142857142
-2027,absolute,full_minmax,SWE,Sweden,23.0,0.25920000000000004,0.9003968253968253
-2027,absolute,full_minmax,TUR,Türkiye,24.0,0.2576,0.8825396825396824
-2027,absolute,full_minmax,BGR,Bulgaria,25.0,0.25739999999999996,0.8740079365079364
-2027,absolute,full_minmax,IRL,Ireland,26.0,0.257,0.9642857142857142
-2027,absolute,full_minmax,RUS,Russian Federation,27.0,0.2562,0.8190079365079366
-2027,absolute,full_minmax,CRI,Costa Rica,28.0,0.2561,0.8108333333333333
-2027,absolute,full_minmax,AUT,Austria,29.0,0.2553,0.9367559523809524
-2027,absolute,full_minmax,CHL,Chile,30.0,0.2548,0.8740079365079364
-2027,absolute,full_minmax,CHE,Switzerland,31.0,0.2527,0.9642857142857142
-2027,absolute,full_minmax,FIN,Finland,32.0,0.2516,0.907142857142857
-2027,absolute,full_minmax,UKR,Ukraine,33.0,0.2507,0.809484126984127
-2027,absolute,full_minmax,ITA,Italy,34.0,0.2493,0.9423809523809523
-2027,absolute,full_minmax,SRB,Serbia,35.0,0.2483,0.8978174603174602
-2027,absolute,full_minmax,ISR,Israel,36.0,0.24780000000000002,0.9253968253968253
-2027,absolute,full_minmax,UZB,Uzbekistan,37.0,0.2468,0.8358333333333333
-2027,absolute,full_minmax,COL,Colombia,38.0,0.24559999999999998,0.9156746031746031
-2027,absolute,full_minmax,ECU,Ecuador,39.0,0.24420000000000003,0.7702777777777778
-2027,absolute,full_minmax,THA,Thailand,39.0,0.24420000000000003,0.9017857142857143
-2027,absolute,full_minmax,NOR,Norway,41.0,0.24309999999999998,0.9003968253968253
-2027,absolute,full_minmax,PRT,Portugal,42.0,0.2422,0.9523809523809523
-2027,absolute,full_minmax,NZL,New Zealand,43.0,0.2414,0.9078968253968254
-2027,absolute,full_minmax,AUS,Australia,44.0,0.24050000000000002,0.9517857142857142
-2027,absolute,full_minmax,MEX,Mexico,45.0,0.2404,0.9503968253968254
-2027,absolute,full_minmax,PER,Peru,46.0,0.2401,0.865674603174603
-2027,absolute,full_minmax,KAZ,Kazakhstan,47.0,0.2397,0.7781349206349207
-2027,absolute,full_minmax,ARG,Argentina,48.0,0.2373,0.8906746031746031
-2027,absolute,full_minmax,CZE,Czechia,48.0,0.2373,0.9037698412698413
-2027,absolute,full_minmax,NGA,Nigeria,48.0,0.2373,0.8625496031746032
-2027,absolute,full_minmax,KEN,Kenya,51.0,0.2352,0.9056746031746031
-2027,absolute,full_minmax,HRV,Croatia,52.0,0.23309999999999997,0.8918650793650794
-2027,absolute,full_minmax,DOM,Dominican Republic,53.0,0.2328,0.8577380952380952
-2027,absolute,full_minmax,PAK,Pakistan,54.0,0.2321,0.8929067460317461
-2027,absolute,full_minmax,BGD,Bangladesh,55.0,0.2311,0.8535317460317459
-2027,absolute,full_minmax,SAU,Saudi Arabia,56.0,0.23070000000000002,0.9042857142857141
-2027,absolute,full_minmax,GTM,Guatemala,57.0,0.22820000000000001,0.7702777777777778
-2027,absolute,full_minmax,SVK,Slovakia,58.0,0.2242,0.8775793650793652
-2027,absolute,full_minmax,GRC,Greece,59.0,0.2223,0.9056746031746031
-2027,absolute,full_minmax,QAT,Qatar,60.0,0.2193,0.8813888888888889
-2027,absolute,full_minmax,GHA,Ghana,61.0,0.2183,0.8756448412698414
-2027,absolute,full_minmax,RWA,Rwanda,62.0,0.2173,0.8099404761904764
-2027,absolute,full_minmax,BEL,Belgium,63.0,0.2161,0.9642857142857142
-2027,absolute,full_minmax,ZAF,South Africa,64.0,0.2024,0.9278968253968254
-2027,absolute,full_minmax,KWT,Kuwait,65.0,0.1989,0.8179761904761904
-2027,absolute,full_minmax,EGY,Egypt,66.0,0.19870000000000002,0.9037698412698413
-2027,absolute,full_minmax,MAR,Morocco,67.0,0.1843,0.8699603174603172
-2027,absolute,full_minmax,ETH,Ethiopia,68.0,0.17850000000000002,0.7649900793650795
-2027,absolute,full_minmax,LKA,Sri Lanka,69.0,0.1512,0.8179761904761904
-2027,absolute,full_minmax,IRQ,Iraq,70.0,0.1464,0.7721825396825396
-2027,absolute,full_minmax,DZA,Algeria,71.0,0.1348,0.7992857142857142
+2026,relative,full_minmax,USA,United States of America,1.0,0.6169,0.9315972222222223
+2026,relative,full_minmax,SGP,Singapore,2.0,0.5108,0.959375
+2026,relative,full_minmax,KWT,Kuwait,3.0,0.4755,0.6574404761904764
+2026,relative,full_minmax,ARE,United Arab Emirates,4.0,0.4522,0.9427083333333334
+2026,relative,full_minmax,GBR,United Kingdom,5.0,0.4471,0.9687499999999999
+2026,relative,full_minmax,CHN,China,6.0,0.44299999999999995,0.934970238095238
+2026,relative,full_minmax,SWE,Sweden,7.0,0.4328,0.9454861111111111
+2026,relative,full_minmax,IRL,Ireland,8.0,0.43060000000000004,0.984375
+2026,relative,full_minmax,KOR,Republic of Korea,9.0,0.42700000000000005,0.984375
+2026,relative,full_minmax,NOR,Norway,10.0,0.4238,0.929861111111111
+2026,relative,full_minmax,DNK,Denmark,11.0,0.4192,0.984375
+2026,relative,full_minmax,FRA,France,12.0,0.4122,0.9437499999999999
+2026,relative,full_minmax,DEU,Germany,13.0,0.4118,0.984375
+2026,relative,full_minmax,NLD,Netherlands,14.0,0.40159999999999996,0.959375
+2026,relative,full_minmax,CAN,Canada,15.0,0.39990000000000003,0.984375
+2026,relative,full_minmax,JPN,Japan,16.0,0.3982,0.9562499999999999
+2026,relative,full_minmax,FIN,Finland,17.0,0.3972,0.9760416666666666
+2026,relative,full_minmax,AUS,Australia,18.0,0.3899,0.984375
+2026,relative,full_minmax,AUT,Austria,19.0,0.387,0.9687499999999999
+2026,relative,full_minmax,ISR,Israel,20.0,0.38689999999999997,0.959375
+2026,relative,full_minmax,CHE,Switzerland,21.0,0.382,0.9704861111111112
+2026,relative,full_minmax,NZL,New Zealand,22.0,0.3704,0.9246527777777778
+2026,relative,full_minmax,ESP,Spain,23.0,0.36810000000000004,0.984375
+2026,relative,full_minmax,QAT,Qatar,24.0,0.368,0.7474702380952384
+2026,relative,full_minmax,CHL,Chile,25.0,0.36479999999999996,0.909375
+2026,relative,full_minmax,SAU,Saudi Arabia,26.0,0.3616,0.959375
+2026,relative,full_minmax,BEL,Belgium,27.0,0.36090000000000005,0.9635416666666666
+2026,relative,full_minmax,PRT,Portugal,28.0,0.3507,0.984375
+2026,relative,full_minmax,BRA,Brazil,29.0,0.3472,0.984375
+2026,relative,full_minmax,POL,Poland,30.0,0.3464,0.9565972222222222
+2026,relative,full_minmax,MYS,Malaysia,31.0,0.3408,0.9562499999999999
+2026,relative,full_minmax,ITA,Italy,32.0,0.3386,0.984375
+2026,relative,full_minmax,IND,India,33.0,0.3336,0.984375
+2026,relative,full_minmax,HRV,Croatia,34.0,0.3312,0.8855654761904763
+2026,relative,full_minmax,DOM,Dominican Republic,35.0,0.3268,0.7099702380952384
+2026,relative,full_minmax,GRC,Greece,36.0,0.3249,0.909375
+2026,relative,full_minmax,CZE,Czechia,37.0,0.32270000000000004,0.909375
+2026,relative,full_minmax,ROU,Romania,38.0,0.3215,0.8815972222222223
+2026,relative,full_minmax,THA,Thailand,39.0,0.3191,0.8885416666666667
+2026,relative,full_minmax,HUN,Hungary,40.0,0.316,0.8607638888888889
+2026,relative,full_minmax,CRI,Costa Rica,41.0,0.3145,0.7050099206349207
+2026,relative,full_minmax,BGR,Bulgaria,42.0,0.3143,0.8369543650793652
+2026,relative,full_minmax,VNM,Viet Nam,43.0,0.3105,0.8607638888888889
+2026,relative,full_minmax,PER,Peru,44.0,0.3091,0.8024305555555556
+2026,relative,full_minmax,KAZ,Kazakhstan,45.0,0.307,0.7216765873015876
+2026,relative,full_minmax,SRB,Serbia,45.0,0.307,0.8607638888888889
+2026,relative,full_minmax,ARG,Argentina,47.0,0.3059,0.8565972222222222
+2026,relative,full_minmax,SVK,Slovakia,48.0,0.30469999999999997,0.8411210317460318
+2026,relative,full_minmax,IDN,Indonesia,49.0,0.3042,0.89375
+2026,relative,full_minmax,RUS,Russian Federation,50.0,0.301,0.8954861111111111
+2026,relative,full_minmax,MEX,Mexico,51.0,0.2993,0.9704861111111112
+2026,relative,full_minmax,TUR,Türkiye,52.0,0.2954,0.9704861111111112
+2026,relative,full_minmax,COL,Colombia,53.0,0.2913,0.859375
+2026,relative,full_minmax,GTM,Guatemala,54.0,0.2641,0.7258432539682541
+2026,relative,full_minmax,MAR,Morocco,55.0,0.2582,0.8274305555555556
+2026,relative,full_minmax,UKR,Ukraine,56.0,0.2562,0.7413194444444448
+2026,relative,full_minmax,PHL,Philippines,57.0,0.2531,0.8635416666666667
+2026,relative,full_minmax,EGY,Egypt,58.0,0.2504,0.909375
+2026,relative,full_minmax,NGA,Nigeria,59.0,0.2494,0.89375
+2026,relative,full_minmax,ECU,Ecuador,60.0,0.24760000000000001,0.7536210317460318
+2026,relative,full_minmax,ZAF,South Africa,61.0,0.2473,0.9454861111111111
+2026,relative,full_minmax,KEN,Kenya,62.0,0.24359999999999998,0.8329861111111112
+2026,relative,full_minmax,GHA,Ghana,63.0,0.23420000000000002,0.8302579365079367
+2026,relative,full_minmax,UZB,Uzbekistan,64.0,0.2316,0.7536210317460318
+2026,relative,full_minmax,IRQ,Iraq,65.0,0.22940000000000002,0.7397321428571432
+2026,relative,full_minmax,PAK,Pakistan,66.0,0.226,0.8576388888888888
+2026,relative,full_minmax,DZA,Algeria,67.0,0.218,0.7571924603174606
+2026,relative,full_minmax,LKA,Sri Lanka,68.0,0.21420000000000003,0.8202876984126984
+2026,relative,full_minmax,BGD,Bangladesh,69.0,0.2138,0.8321924603174603
+2026,relative,full_minmax,ETH,Ethiopia,70.0,0.20879999999999999,0.8046626984126984
+2026,relative,full_minmax,RWA,Rwanda,71.0,0.195,0.7925099206349208
+2026,relative,z,USA,United States of America,1.0,0.6875,0.9315972222222223
+2026,relative,z,SGP,Singapore,2.0,0.659,0.959375
+2026,relative,z,GBR,United Kingdom,3.0,0.6129,0.9687499999999999
+2026,relative,z,SWE,Sweden,4.0,0.5972999999999999,0.9454861111111111
+2026,relative,z,CHN,China,5.0,0.5913,0.934970238095238
+2026,relative,z,KOR,Republic of Korea,6.0,0.5911,0.984375
+2026,relative,z,IRL,Ireland,7.0,0.5901,0.984375
+2026,relative,z,ARE,United Arab Emirates,8.0,0.588,0.9427083333333334
+2026,relative,z,DNK,Denmark,9.0,0.5811999999999999,0.984375
+2026,relative,z,FRA,France,10.0,0.5766,0.9437499999999999
+2026,relative,z,NLD,Netherlands,11.0,0.5721,0.959375
+2026,relative,z,CAN,Canada,12.0,0.5715,0.984375
+2026,relative,z,FIN,Finland,13.0,0.5697,0.9760416666666666
+2026,relative,z,DEU,Germany,14.0,0.5683,0.984375
+2026,relative,z,NOR,Norway,15.0,0.5676,0.929861111111111
+2026,relative,z,ISR,Israel,16.0,0.5589,0.959375
+2026,relative,z,CHE,Switzerland,17.0,0.5546,0.9704861111111112
+2026,relative,z,AUT,Austria,18.0,0.5482,0.9687499999999999
+2026,relative,z,JPN,Japan,19.0,0.5447,0.9562499999999999
+2026,relative,z,AUS,Australia,20.0,0.5423,0.984375
+2026,relative,z,KWT,Kuwait,21.0,0.5356000000000001,0.6574404761904764
+2026,relative,z,ESP,Spain,22.0,0.5307999999999999,0.984375
+2026,relative,z,SAU,Saudi Arabia,23.0,0.5225,0.959375
+2026,relative,z,NZL,New Zealand,24.0,0.5196000000000001,0.9246527777777778
+2026,relative,z,CHL,Chile,25.0,0.519,0.909375
+2026,relative,z,QAT,Qatar,26.0,0.5178,0.7474702380952384
+2026,relative,z,BEL,Belgium,27.0,0.5169,0.9635416666666666
+2026,relative,z,POL,Poland,28.0,0.5097,0.9565972222222222
+2026,relative,z,MYS,Malaysia,29.0,0.5053,0.9562499999999999
+2026,relative,z,PRT,Portugal,30.0,0.5036999999999999,0.984375
+2026,relative,z,BRA,Brazil,31.0,0.5011,0.984375
+2026,relative,z,HRV,Croatia,32.0,0.501,0.8855654761904763
+2026,relative,z,ITA,Italy,33.0,0.5007,0.984375
+2026,relative,z,IND,India,34.0,0.4919,0.984375
+2026,relative,z,GRC,Greece,35.0,0.48229999999999995,0.909375
+2026,relative,z,CZE,Czechia,36.0,0.4807,0.909375
+2026,relative,z,ROU,Romania,37.0,0.47259999999999996,0.8815972222222223
+2026,relative,z,BGR,Bulgaria,38.0,0.4671,0.8369543650793652
+2026,relative,z,THA,Thailand,39.0,0.466,0.8885416666666667
+2026,relative,z,SVK,Slovakia,40.0,0.4658,0.8411210317460318
+2026,relative,z,HUN,Hungary,41.0,0.4653,0.8607638888888889
+2026,relative,z,RUS,Russian Federation,42.0,0.45880000000000004,0.8954861111111111
+2026,relative,z,VNM,Viet Nam,43.0,0.4586,0.8607638888888889
+2026,relative,z,PER,Peru,44.0,0.45530000000000004,0.8024305555555556
+2026,relative,z,IDN,Indonesia,45.0,0.4533,0.89375
+2026,relative,z,KAZ,Kazakhstan,46.0,0.4497,0.7216765873015876
+2026,relative,z,SRB,Serbia,47.0,0.44909999999999994,0.8607638888888889
+2026,relative,z,ARG,Argentina,48.0,0.44880000000000003,0.8565972222222222
+2026,relative,z,TUR,Türkiye,49.0,0.4473,0.9704861111111112
+2026,relative,z,COL,Colombia,50.0,0.4458,0.859375
+2026,relative,z,MEX,Mexico,51.0,0.44549999999999995,0.9704861111111112
+2026,relative,z,CRI,Costa Rica,52.0,0.4375,0.7050099206349207
+2026,relative,z,DOM,Dominican Republic,53.0,0.4155,0.7099702380952384
+2026,relative,z,MAR,Morocco,54.0,0.41159999999999997,0.8274305555555556
+2026,relative,z,PHL,Philippines,55.0,0.40630000000000005,0.8635416666666667
+2026,relative,z,ZAF,South Africa,56.0,0.4054,0.9454861111111111
+2026,relative,z,EGY,Egypt,57.0,0.4039,0.909375
+2026,relative,z,GTM,Guatemala,58.0,0.39799999999999996,0.7258432539682541
+2026,relative,z,UKR,Ukraine,59.0,0.39630000000000004,0.7413194444444448
+2026,relative,z,NGA,Nigeria,60.0,0.3925,0.89375
+2026,relative,z,GHA,Ghana,61.0,0.389,0.8302579365079367
+2026,relative,z,ECU,Ecuador,62.0,0.3788,0.7536210317460318
+2026,relative,z,KEN,Kenya,63.0,0.3786,0.8329861111111112
+2026,relative,z,PAK,Pakistan,64.0,0.3765,0.8576388888888888
+2026,relative,z,DZA,Algeria,65.0,0.3761,0.7571924603174606
+2026,relative,z,UZB,Uzbekistan,66.0,0.37579999999999997,0.7536210317460318
+2026,relative,z,IRQ,Iraq,67.0,0.3747,0.7397321428571432
+2026,relative,z,LKA,Sri Lanka,68.0,0.36479999999999996,0.8202876984126984
+2026,relative,z,ETH,Ethiopia,69.0,0.36060000000000003,0.8046626984126984
+2026,relative,z,BGD,Bangladesh,70.0,0.35969999999999996,0.8321924603174603
+2026,relative,z,RWA,Rwanda,71.0,0.3522,0.7925099206349208
+2026,combined,full_minmax,USA,United States of America,1.0,0.6448,0.9315972222222223
+2026,combined,full_minmax,CHN,China,2.0,0.5153,0.934970238095238
+2026,combined,full_minmax,SGP,Singapore,3.0,0.382,0.959375
+2026,combined,full_minmax,GBR,United Kingdom,4.0,0.3814,0.9687499999999999
+2026,combined,full_minmax,IND,India,5.0,0.3688,0.984375
+2026,combined,full_minmax,ARE,United Arab Emirates,6.0,0.3465,0.9427083333333334
+2026,combined,full_minmax,FRA,France,7.0,0.33740000000000003,0.9437499999999999
+2026,combined,full_minmax,DEU,Germany,8.0,0.33520000000000005,0.984375
+2026,combined,full_minmax,KWT,Kuwait,9.0,0.331,0.6574404761904764
+2026,combined,full_minmax,KOR,Republic of Korea,10.0,0.3271,0.984375
+2026,combined,full_minmax,CAN,Canada,11.0,0.3171,0.984375
+2026,combined,full_minmax,JPN,Japan,12.0,0.3169,0.9562499999999999
+2026,combined,full_minmax,SWE,Sweden,13.0,0.315,0.9454861111111111
+2026,combined,full_minmax,IRL,Ireland,14.0,0.3144,0.984375
+2026,combined,full_minmax,DNK,Denmark,15.0,0.314,0.984375
+2026,combined,full_minmax,NLD,Netherlands,16.0,0.30760000000000004,0.959375
+2026,combined,full_minmax,BRA,Brazil,17.0,0.3009,0.984375
+2026,combined,full_minmax,ISR,Israel,18.0,0.3006,0.959375
+2026,combined,full_minmax,AUS,Australia,19.0,0.2991,0.984375
+2026,combined,full_minmax,NOR,Norway,20.0,0.2985,0.929861111111111
+2026,combined,full_minmax,ESP,Spain,21.0,0.2966,0.984375
+2026,combined,full_minmax,FIN,Finland,22.0,0.2924,0.9760416666666666
+2026,combined,full_minmax,AUT,Austria,23.0,0.2901,0.9687499999999999
+2026,combined,full_minmax,CHE,Switzerland,24.0,0.2884,0.9704861111111112
+2026,combined,full_minmax,NZL,New Zealand,25.0,0.2848,0.9246527777777778
+2026,combined,full_minmax,CHL,Chile,26.0,0.284,0.909375
+2026,combined,full_minmax,POL,Poland,27.0,0.2815,0.9565972222222222
+2026,combined,full_minmax,QAT,Qatar,28.0,0.2766,0.7474702380952384
+2026,combined,full_minmax,PRT,Portugal,29.0,0.2754,0.984375
+2026,combined,full_minmax,BEL,Belgium,30.0,0.27140000000000003,0.9635416666666666
+2026,combined,full_minmax,ITA,Italy,31.0,0.271,0.984375
+2026,combined,full_minmax,SAU,Saudi Arabia,31.0,0.271,0.959375
+2026,combined,full_minmax,MYS,Malaysia,33.0,0.26940000000000003,0.9562499999999999
+2026,combined,full_minmax,VNM,Viet Nam,33.0,0.26940000000000003,0.8607638888888889
+2026,combined,full_minmax,IDN,Indonesia,35.0,0.2692,0.89375
+2026,combined,full_minmax,ROU,Romania,36.0,0.2676,0.8815972222222223
+2026,combined,full_minmax,THA,Thailand,37.0,0.2659,0.8885416666666667
+2026,combined,full_minmax,PER,Peru,38.0,0.2587,0.8024305555555556
+2026,combined,full_minmax,HRV,Croatia,39.0,0.257,0.8855654761904763
+2026,combined,full_minmax,HUN,Hungary,40.0,0.2527,0.8607638888888889
+2026,combined,full_minmax,RUS,Russian Federation,41.0,0.2523,0.8954861111111111
+2026,combined,full_minmax,GRC,Greece,42.0,0.2521,0.909375
+2026,combined,full_minmax,CRI,Costa Rica,43.0,0.2518,0.7050099206349207
+2026,combined,full_minmax,BGR,Bulgaria,44.0,0.25079999999999997,0.8369543650793652
+2026,combined,full_minmax,CZE,Czechia,45.0,0.2504,0.909375
+2026,combined,full_minmax,MEX,Mexico,45.0,0.2504,0.9704861111111112
+2026,combined,full_minmax,SRB,Serbia,47.0,0.24739999999999998,0.8607638888888889
+2026,combined,full_minmax,TUR,Türkiye,48.0,0.2462,0.9704861111111112
+2026,combined,full_minmax,ARG,Argentina,49.0,0.242,0.8565972222222222
+2026,combined,full_minmax,DOM,Dominican Republic,49.0,0.242,0.7099702380952384
+2026,combined,full_minmax,COL,Colombia,51.0,0.24050000000000002,0.859375
+2026,combined,full_minmax,SVK,Slovakia,52.0,0.23579999999999998,0.8411210317460318
+2026,combined,full_minmax,KAZ,Kazakhstan,53.0,0.2302,0.7216765873015876
+2026,combined,full_minmax,PHL,Philippines,54.0,0.2278,0.8635416666666667
+2026,combined,full_minmax,NGA,Nigeria,55.0,0.2236,0.89375
+2026,combined,full_minmax,MAR,Morocco,56.0,0.2234,0.8274305555555556
+2026,combined,full_minmax,UKR,Ukraine,57.0,0.22039999999999998,0.7413194444444448
+2026,combined,full_minmax,KEN,Kenya,58.0,0.21530000000000002,0.8329861111111112
+2026,combined,full_minmax,ZAF,South Africa,59.0,0.2139,0.9454861111111111
+2026,combined,full_minmax,GTM,Guatemala,60.0,0.213,0.7258432539682541
+2026,combined,full_minmax,PAK,Pakistan,61.0,0.21280000000000002,0.8576388888888888
+2026,combined,full_minmax,EGY,Egypt,62.0,0.2095,0.909375
+2026,combined,full_minmax,GHA,Ghana,63.0,0.205,0.8302579365079367
+2026,combined,full_minmax,UZB,Uzbekistan,64.0,0.20420000000000002,0.7536210317460318
+2026,combined,full_minmax,ECU,Ecuador,65.0,0.2024,0.7536210317460318
+2026,combined,full_minmax,BGD,Bangladesh,66.0,0.2014,0.8321924603174603
+2026,combined,full_minmax,IRQ,Iraq,67.0,0.1959,0.7397321428571432
+2026,combined,full_minmax,ETH,Ethiopia,68.0,0.19519999999999998,0.8046626984126984
+2026,combined,full_minmax,LKA,Sri Lanka,69.0,0.1905,0.8202876984126984
+2026,combined,full_minmax,DZA,Algeria,70.0,0.1877,0.7571924603174606
+2026,combined,full_minmax,RWA,Rwanda,71.0,0.18539999999999998,0.7925099206349208
+2026,combined,z,USA,United States of America,1.0,0.7483,0.9315972222222223
+2026,combined,z,CHN,China,2.0,0.6728000000000001,0.934970238095238
+2026,combined,z,GBR,United Kingdom,3.0,0.6053000000000001,0.9687499999999999
+2026,combined,z,SGP,Singapore,4.0,0.5946,0.959375
+2026,combined,z,IND,India,5.0,0.5761,0.984375
+2026,combined,z,FRA,France,6.0,0.5658,0.9437499999999999
+2026,combined,z,DEU,Germany,7.0,0.5632,0.984375
+2026,combined,z,KOR,Republic of Korea,8.0,0.5543,0.984375
+2026,combined,z,CAN,Canada,9.0,0.55,0.984375
+2026,combined,z,ARE,United Arab Emirates,10.0,0.5466,0.9427083333333334
+2026,combined,z,JPN,Japan,11.0,0.5426,0.9562499999999999
+2026,combined,z,SWE,Sweden,12.0,0.5367999999999999,0.9454861111111111
+2026,combined,z,NLD,Netherlands,13.0,0.5353,0.959375
+2026,combined,z,DNK,Denmark,14.0,0.5314,0.984375
+2026,combined,z,IRL,Ireland,15.0,0.5312,0.984375
+2026,combined,z,BRA,Brazil,16.0,0.5277000000000001,0.984375
+2026,combined,z,ISR,Israel,17.0,0.5257999999999999,0.959375
+2026,combined,z,ESP,Spain,18.0,0.5195000000000001,0.984375
+2026,combined,z,FIN,Finland,19.0,0.5173,0.9760416666666666
+2026,combined,z,AUS,Australia,20.0,0.5158,0.984375
+2026,combined,z,CHE,Switzerland,21.0,0.5152,0.9704861111111112
+2026,combined,z,AUT,Austria,22.0,0.5074000000000001,0.9687499999999999
+2026,combined,z,NOR,Norway,23.0,0.5057,0.929861111111111
+2026,combined,z,POL,Poland,24.0,0.5015999999999999,0.9565972222222222
+2026,combined,z,KWT,Kuwait,25.0,0.49570000000000003,0.6574404761904764
+2026,combined,z,CHL,Chile,26.0,0.49219999999999997,0.909375
+2026,combined,z,SAU,Saudi Arabia,26.0,0.49219999999999997,0.959375
+2026,combined,z,ITA,Italy,28.0,0.4917,0.984375
+2026,combined,z,NZL,New Zealand,29.0,0.4894,0.9246527777777778
+2026,combined,z,PRT,Portugal,30.0,0.4886,0.984375
+2026,combined,z,MYS,Malaysia,31.0,0.4882,0.9562499999999999
+2026,combined,z,IDN,Indonesia,32.0,0.4842,0.89375
+2026,combined,z,BEL,Belgium,33.0,0.4829,0.9635416666666666
+2026,combined,z,QAT,Qatar,34.0,0.4799,0.7474702380952384
+2026,combined,z,VNM,Viet Nam,35.0,0.47759999999999997,0.8607638888888889
+2026,combined,z,HRV,Croatia,36.0,0.47600000000000003,0.8855654761904763
+2026,combined,z,ROU,Romania,37.0,0.4743,0.8815972222222223
+2026,combined,z,RUS,Russian Federation,38.0,0.4722,0.8954861111111111
+2026,combined,z,THA,Thailand,39.0,0.46869999999999995,0.8885416666666667
+2026,combined,z,GRC,Greece,40.0,0.4628,0.909375
+2026,combined,z,MEX,Mexico,41.0,0.4622,0.9704861111111112
+2026,combined,z,CZE,Czechia,42.0,0.4607,0.909375
+2026,combined,z,TUR,Türkiye,43.0,0.45890000000000003,0.9704861111111112
+2026,combined,z,PER,Peru,44.0,0.45659999999999995,0.8024305555555556
+2026,combined,z,HUN,Hungary,45.0,0.45549999999999996,0.8607638888888889
+2026,combined,z,BGR,Bulgaria,46.0,0.4548,0.8369543650793652
+2026,combined,z,SVK,Slovakia,47.0,0.44799999999999995,0.8411210317460318
+2026,combined,z,SRB,Serbia,48.0,0.4476,0.8607638888888889
+2026,combined,z,COL,Colombia,49.0,0.4472,0.859375
+2026,combined,z,ARG,Argentina,50.0,0.4457,0.8565972222222222
+2026,combined,z,CRI,Costa Rica,51.0,0.4415,0.7050099206349207
+2026,combined,z,KAZ,Kazakhstan,52.0,0.4397,0.7216765873015876
+2026,combined,z,PHL,Philippines,53.0,0.4335,0.8635416666666667
+2026,combined,z,MAR,Morocco,54.0,0.42979999999999996,0.8274305555555556
+2026,combined,z,ZAF,South Africa,55.0,0.4276,0.9454861111111111
+2026,combined,z,NGA,Nigeria,56.0,0.4268,0.89375
+2026,combined,z,DOM,Dominican Republic,57.0,0.423,0.7099702380952384
+2026,combined,z,PAK,Pakistan,58.0,0.4228,0.8576388888888888
+2026,combined,z,EGY,Egypt,59.0,0.4226,0.909375
+2026,combined,z,UKR,Ukraine,60.0,0.4154,0.7413194444444448
+2026,combined,z,GHA,Ghana,61.0,0.4129,0.8302579365079367
+2026,combined,z,GTM,Guatemala,62.0,0.41259999999999997,0.7258432539682541
+2026,combined,z,UZB,Uzbekistan,63.0,0.41159999999999997,0.7536210317460318
+2026,combined,z,KEN,Kenya,64.0,0.40759999999999996,0.8329861111111112
+2026,combined,z,BGD,Bangladesh,65.0,0.4042,0.8321924603174603
+2026,combined,z,ECU,Ecuador,66.0,0.4012,0.7536210317460318
+2026,combined,z,ETH,Ethiopia,67.0,0.3981,0.8046626984126984
+2026,combined,z,IRQ,Iraq,68.0,0.3951,0.7397321428571432
+2026,combined,z,DZA,Algeria,69.0,0.3942,0.7571924603174606
+2026,combined,z,LKA,Sri Lanka,70.0,0.3934,0.8202876984126984
+2026,combined,z,RWA,Rwanda,71.0,0.3885,0.7925099206349208
+2027,absolute,full_minmax,USA,United States of America,1.0,0.6401,0.8990079365079365
+2027,absolute,full_minmax,CHN,China,2.0,0.6035,0.9542857142857142
+2027,absolute,full_minmax,IND,India,3.0,0.3881,0.9642857142857142
+2027,absolute,full_minmax,GBR,United Kingdom,4.0,0.3411,0.9392857142857142
+2027,absolute,full_minmax,SGP,Singapore,5.0,0.32270000000000004,0.9153968253968253
+2027,absolute,full_minmax,DEU,Germany,6.0,0.3086,0.9523809523809523
+2027,absolute,full_minmax,BRA,Brazil,7.0,0.3036,0.9642857142857142
+2027,absolute,full_minmax,FRA,France,8.0,0.2994,0.9392857142857142
+2027,absolute,full_minmax,KOR,Republic of Korea,9.0,0.2818,0.9642857142857142
+2027,absolute,full_minmax,VNM,Viet Nam,10.0,0.2788,0.8420238095238094
+2027,absolute,full_minmax,CAN,Canada,11.0,0.2713,0.9542857142857142
+2027,absolute,full_minmax,HUN,Hungary,12.0,0.2693,0.8759126984126984
+2027,absolute,full_minmax,MYS,Malaysia,13.0,0.268,0.9386607142857143
+2027,absolute,full_minmax,POL,Poland,14.0,0.2662,0.9392857142857142
+2027,absolute,full_minmax,NLD,Netherlands,15.0,0.2646,0.9392857142857142
+2027,absolute,full_minmax,ARE,United Arab Emirates,16.0,0.2644,0.9442857142857142
+2027,absolute,full_minmax,ROU,Romania,17.0,0.2631,0.9056746031746031
+2027,absolute,full_minmax,IDN,Indonesia,18.0,0.262,0.9000496031746033
+2027,absolute,full_minmax,PHL,Philippines,19.0,0.2595,0.8728174603174601
+2027,absolute,full_minmax,ESP,Spain,20.0,0.2577,0.9642857142857142
+2027,absolute,full_minmax,DNK,Denmark,21.0,0.257,0.9404761904761905
+2027,absolute,full_minmax,TUR,Türkiye,21.0,0.257,0.8725396825396823
+2027,absolute,full_minmax,RUS,Russian Federation,23.0,0.2565,0.8090079365079367
+2027,absolute,full_minmax,CRI,Costa Rica,24.0,0.256,0.8008333333333333
+2027,absolute,full_minmax,JPN,Japan,25.0,0.2556,0.9292857142857142
+2027,absolute,full_minmax,BGR,Bulgaria,26.0,0.255,0.8740079365079364
+2027,absolute,full_minmax,SWE,Sweden,27.0,0.2539,0.9003968253968253
+2027,absolute,full_minmax,IRL,Ireland,28.0,0.2534,0.9642857142857142
+2027,absolute,full_minmax,AUT,Austria,29.0,0.2519,0.9367559523809524
+2027,absolute,full_minmax,CHL,Chile,29.0,0.2519,0.8740079365079364
+2027,absolute,full_minmax,UKR,Ukraine,31.0,0.2505,0.799484126984127
+2027,absolute,full_minmax,SRB,Serbia,32.0,0.2482,0.8878174603174602
+2027,absolute,full_minmax,UZB,Uzbekistan,32.0,0.2482,0.8258333333333333
+2027,absolute,full_minmax,CHE,Switzerland,34.0,0.24719999999999998,0.9642857142857142
+2027,absolute,full_minmax,FIN,Finland,35.0,0.2463,0.907142857142857
+2027,absolute,full_minmax,COL,Colombia,36.0,0.2455,0.9056746031746031
+2027,absolute,full_minmax,ITA,Italy,37.0,0.2451,0.9423809523809523
+2027,absolute,full_minmax,THA,Thailand,38.0,0.24230000000000002,0.9017857142857143
+2027,absolute,full_minmax,ISR,Israel,39.0,0.2419,0.9253968253968253
+2027,absolute,full_minmax,PRT,Portugal,39.0,0.2419,0.9423809523809523
+2027,absolute,full_minmax,PER,Peru,41.0,0.23989999999999997,0.855674603174603
+2027,absolute,full_minmax,MEX,Mexico,42.0,0.2384,0.9503968253968254
+2027,absolute,full_minmax,NOR,Norway,43.0,0.23809999999999998,0.9003968253968253
+2027,absolute,full_minmax,NZL,New Zealand,44.0,0.23800000000000002,0.9178968253968254
+2027,absolute,full_minmax,NGA,Nigeria,45.0,0.2378,0.8525496031746032
+2027,absolute,full_minmax,AUS,Australia,46.0,0.2371,0.9517857142857142
+2027,absolute,full_minmax,ARG,Argentina,47.0,0.2368,0.8806746031746031
+2027,absolute,full_minmax,CZE,Czechia,48.0,0.2364,0.8937698412698413
+2027,absolute,full_minmax,KEN,Kenya,49.0,0.2354,0.8956746031746031
+2027,absolute,full_minmax,DOM,Dominican Republic,50.0,0.233,0.8477380952380952
+2027,absolute,full_minmax,PAK,Pakistan,51.0,0.2321,0.8829067460317461
+2027,absolute,full_minmax,ECU,Ecuador,52.0,0.23190000000000002,0.7602777777777778
+2027,absolute,full_minmax,BGD,Bangladesh,53.0,0.231,0.8435317460317459
+2027,absolute,full_minmax,HRV,Croatia,54.0,0.2306,0.8918650793650794
+2027,absolute,full_minmax,SAU,Saudi Arabia,55.0,0.2268,0.9042857142857141
+2027,absolute,full_minmax,KAZ,Kazakhstan,56.0,0.22579999999999997,0.7681349206349207
+2027,absolute,full_minmax,SVK,Slovakia,57.0,0.22390000000000002,0.8675793650793651
+2027,absolute,full_minmax,GRC,Greece,58.0,0.2208,0.8956746031746031
+2027,absolute,full_minmax,GTM,Guatemala,59.0,0.2195,0.7602777777777778
+2027,absolute,full_minmax,GHA,Ghana,60.0,0.21850000000000003,0.8656448412698413
+2027,absolute,full_minmax,RWA,Rwanda,61.0,0.2183,0.7999404761904764
+2027,absolute,full_minmax,QAT,Qatar,62.0,0.21660000000000001,0.8813888888888889
+2027,absolute,full_minmax,BEL,Belgium,63.0,0.213,0.9642857142857142
+2027,absolute,full_minmax,ZAF,South Africa,64.0,0.2006,0.9278968253968254
+2027,absolute,full_minmax,EGY,Egypt,65.0,0.1984,0.8937698412698413
+2027,absolute,full_minmax,KWT,Kuwait,66.0,0.1977,0.8079761904761904
+2027,absolute,full_minmax,MAR,Morocco,67.0,0.1855,0.8599603174603172
+2027,absolute,full_minmax,ETH,Ethiopia,68.0,0.1797,0.7549900793650794
+2027,absolute,full_minmax,LKA,Sri Lanka,69.0,0.1509,0.8079761904761904
+2027,absolute,full_minmax,IRQ,Iraq,70.0,0.147,0.7621825396825396
+2027,absolute,full_minmax,DZA,Algeria,71.0,0.1336,0.7892857142857141
 2027,absolute,z,USA,United States of America,1.0,0.763,0.8990079365079365
-2027,absolute,z,CHN,China,2.0,0.7284999999999999,0.9542857142857142
-2027,absolute,z,IND,India,3.0,0.6213000000000001,0.9642857142857142
-2027,absolute,z,GBR,United Kingdom,4.0,0.5908,0.9392857142857142
-2027,absolute,z,DEU,Germany,5.0,0.5719,0.9523809523809523
-2027,absolute,z,SGP,Singapore,6.0,0.5586,0.9153968253968253
-2027,absolute,z,FRA,France,7.0,0.5518,0.9392857142857142
-2027,absolute,z,BRA,Brazil,8.0,0.5513,0.9642857142857142
-2027,absolute,z,KOR,Republic of Korea,9.0,0.5324,0.9642857142857142
-2027,absolute,z,CAN,Canada,10.0,0.5244,0.9542857142857142
-2027,absolute,z,JPN,Japan,11.0,0.5222,0.9292857142857142
-2027,absolute,z,NLD,Netherlands,12.0,0.5094,0.9392857142857142
-2027,absolute,z,VNM,Viet Nam,13.0,0.5068,0.8520238095238094
-2027,absolute,z,ESP,Spain,14.0,0.5025,0.9642857142857142
-2027,absolute,z,ISR,Israel,15.0,0.4999,0.9253968253968253
-2027,absolute,z,POL,Poland,16.0,0.49939999999999996,0.9392857142857142
-2027,absolute,z,ARE,United Arab Emirates,17.0,0.4986,0.9442857142857142
-2027,absolute,z,MYS,Malaysia,18.0,0.49579999999999996,0.9386607142857143
-2027,absolute,z,IDN,Indonesia,19.0,0.49450000000000005,0.9000496031746033
-2027,absolute,z,RUS,Russian Federation,20.0,0.4935,0.8190079365079366
-2027,absolute,z,SWE,Sweden,21.0,0.4902,0.9003968253968253
-2027,absolute,z,DNK,Denmark,22.0,0.4901,0.9404761904761905
-2027,absolute,z,CHE,Switzerland,23.0,0.48869999999999997,0.9642857142857142
-2027,absolute,z,AUS,Australia,24.0,0.48710000000000003,0.9517857142857142
-2027,absolute,z,ROU,Romania,25.0,0.4865,0.9156746031746031
-2027,absolute,z,IRL,Ireland,26.0,0.485,0.9642857142857142
-2027,absolute,z,ITA,Italy,27.0,0.4829,0.9423809523809523
-2027,absolute,z,THA,Thailand,28.0,0.4817,0.9017857142857143
-2027,absolute,z,AUT,Austria,29.0,0.48119999999999996,0.9367559523809524
-2027,absolute,z,FIN,Finland,30.0,0.48109999999999997,0.907142857142857
-2027,absolute,z,PRT,Portugal,31.0,0.4782,0.9523809523809523
-2027,absolute,z,MEX,Mexico,32.0,0.47590000000000005,0.9503968253968254
-2027,absolute,z,HUN,Hungary,33.0,0.47450000000000003,0.8859126984126984
-2027,absolute,z,NZL,New Zealand,34.0,0.473,0.9078968253968254
-2027,absolute,z,PHL,Philippines,35.0,0.4728,0.8728174603174601
-2027,absolute,z,TUR,Türkiye,36.0,0.4694,0.8825396825396824
-2027,absolute,z,CHL,Chile,37.0,0.4686,0.8740079365079364
-2027,absolute,z,NGA,Nigeria,38.0,0.4685,0.8625496031746032
-2027,absolute,z,SAU,Saudi Arabia,39.0,0.4681,0.9042857142857141
-2027,absolute,z,NOR,Norway,40.0,0.46590000000000004,0.9003968253968253
-2027,absolute,z,COL,Colombia,41.0,0.4645,0.9156746031746031
-2027,absolute,z,BGR,Bulgaria,42.0,0.462,0.8740079365079364
-2027,absolute,z,PAK,Pakistan,43.0,0.4607,0.8929067460317461
-2027,absolute,z,UKR,Ukraine,44.0,0.4593,0.809484126984127
-2027,absolute,z,ARG,Argentina,45.0,0.45770000000000005,0.8906746031746031
-2027,absolute,z,CZE,Czechia,46.0,0.4559,0.9037698412698413
-2027,absolute,z,PER,Peru,47.0,0.4551,0.865674603174603
-2027,absolute,z,SRB,Serbia,47.0,0.4551,0.8978174603174602
-2027,absolute,z,HRV,Croatia,49.0,0.45399999999999996,0.8918650793650794
-2027,absolute,z,KAZ,Kazakhstan,50.0,0.45299999999999996,0.7781349206349207
-2027,absolute,z,CRI,Costa Rica,51.0,0.4515,0.8108333333333333
-2027,absolute,z,BEL,Belgium,52.0,0.4514,0.9642857142857142
-2027,absolute,z,UZB,Uzbekistan,53.0,0.4499,0.8358333333333333
-2027,absolute,z,KWT,Kuwait,54.0,0.4483,0.8179761904761904
-2027,absolute,z,QAT,Qatar,55.0,0.4482,0.8813888888888889
-2027,absolute,z,KEN,Kenya,56.0,0.4475,0.9056746031746031
-2027,absolute,z,GRC,Greece,57.0,0.4462,0.9056746031746031
-2027,absolute,z,SVK,Slovakia,58.0,0.4459,0.8775793650793652
-2027,absolute,z,BGD,Bangladesh,59.0,0.44549999999999995,0.8535317460317459
-2027,absolute,z,GHA,Ghana,60.0,0.44439999999999996,0.8756448412698414
-2027,absolute,z,ZAF,South Africa,61.0,0.4436,0.9278968253968254
-2027,absolute,z,ECU,Ecuador,62.0,0.44310000000000005,0.7702777777777778
-2027,absolute,z,MAR,Morocco,63.0,0.4415,0.8699603174603172
-2027,absolute,z,DOM,Dominican Republic,64.0,0.4353,0.8577380952380952
-2027,absolute,z,RWA,Rwanda,65.0,0.4346,0.8099404761904764
-2027,absolute,z,EGY,Egypt,66.0,0.4337,0.9037698412698413
-2027,absolute,z,GTM,Guatemala,67.0,0.429,0.7702777777777778
-2027,absolute,z,ETH,Ethiopia,68.0,0.425,0.7649900793650795
-2027,absolute,z,LKA,Sri Lanka,69.0,0.4157,0.8179761904761904
-2027,absolute,z,IRQ,Iraq,70.0,0.4021,0.7721825396825396
-2027,absolute,z,DZA,Algeria,71.0,0.4012,0.7992857142857142
-2027,relative,full_minmax,USA,United States of America,1.0,0.626,0.8712301587301586
-2027,relative,full_minmax,SGP,Singapore,2.0,0.6076,0.8876190476190475
-2027,relative,full_minmax,CHN,China,3.0,0.496,0.9265079365079364
-2027,relative,full_minmax,SWE,Sweden,4.0,0.47090000000000004,0.8726190476190474
-2027,relative,full_minmax,DNK,Denmark,5.0,0.462,0.9126984126984127
-2027,relative,full_minmax,KOR,Republic of Korea,6.0,0.4542,0.9365079365079364
-2027,relative,full_minmax,NOR,Norway,7.0,0.4521,0.8726190476190474
-2027,relative,full_minmax,NLD,Netherlands,8.0,0.4395,0.9115079365079364
-2027,relative,full_minmax,IRL,Ireland,9.0,0.4385,0.9365079365079364
-2027,relative,full_minmax,GBR,United Kingdom,10.0,0.4375,0.9115079365079364
-2027,relative,full_minmax,ARE,United Arab Emirates,11.0,0.4285,0.9026190476190475
-2027,relative,full_minmax,FIN,Finland,12.0,0.4255,0.8793650793650793
-2027,relative,full_minmax,DEU,Germany,13.0,0.42469999999999997,0.9246031746031745
-2027,relative,full_minmax,FRA,France,14.0,0.4238,0.9115079365079364
-2027,relative,full_minmax,AUT,Austria,15.0,0.42229999999999995,0.9089781746031746
-2027,relative,full_minmax,CHE,Switzerland,16.0,0.4208,0.9365079365079364
-2027,relative,full_minmax,CAN,Canada,17.0,0.4169,0.9265079365079364
-2027,relative,full_minmax,ISR,Israel,17.0,0.4169,0.8976190476190475
-2027,relative,full_minmax,KWT,Kuwait,19.0,0.415,0.7901984126984126
-2027,relative,full_minmax,AUS,Australia,20.0,0.4061,0.9240079365079364
-2027,relative,full_minmax,JPN,Japan,21.0,0.3969,0.9015079365079364
-2027,relative,full_minmax,NZL,New Zealand,21.0,0.3969,0.8801190476190476
-2027,relative,full_minmax,QAT,Qatar,23.0,0.39049999999999996,0.853611111111111
-2027,relative,full_minmax,CHL,Chile,24.0,0.3887,0.8462301587301586
-2027,relative,full_minmax,ESP,Spain,25.0,0.3868,0.9365079365079364
-2027,relative,full_minmax,BRA,Brazil,26.0,0.3857,0.9365079365079364
-2027,relative,full_minmax,MYS,Malaysia,27.0,0.3856,0.9108829365079365
-2027,relative,full_minmax,BGR,Bulgaria,28.0,0.385,0.8462301587301586
-2027,relative,full_minmax,HUN,Hungary,29.0,0.3835,0.8581349206349205
-2027,relative,full_minmax,SAU,Saudi Arabia,30.0,0.38,0.8765079365079365
-2027,relative,full_minmax,POL,Poland,31.0,0.3787,0.9115079365079364
-2027,relative,full_minmax,BEL,Belgium,32.0,0.3671,0.9365079365079364
-2027,relative,full_minmax,CZE,Czechia,33.0,0.366,0.8759920634920635
-2027,relative,full_minmax,PRT,Portugal,33.0,0.366,0.9246031746031745
-2027,relative,full_minmax,ROU,Romania,35.0,0.36,0.8878968253968254
-2027,relative,full_minmax,ITA,Italy,36.0,0.3543,0.9146031746031745
-2027,relative,full_minmax,RUS,Russian Federation,37.0,0.3539,0.7912301587301589
-2027,relative,full_minmax,HRV,Croatia,38.0,0.3481,0.8640873015873015
-2027,relative,full_minmax,ARG,Argentina,39.0,0.34259999999999996,0.8628968253968252
-2027,relative,full_minmax,SVK,Slovakia,40.0,0.34159999999999996,0.8498015873015873
-2027,relative,full_minmax,CRI,Costa Rica,41.0,0.3406,0.7830555555555555
-2027,relative,full_minmax,COL,Colombia,42.0,0.3356,0.8878968253968254
-2027,relative,full_minmax,TUR,Türkiye,42.0,0.3356,0.8547619047619045
-2027,relative,full_minmax,KAZ,Kazakhstan,44.0,0.3353,0.7503571428571431
-2027,relative,full_minmax,VNM,Viet Nam,45.0,0.3308,0.8242460317460316
-2027,relative,full_minmax,IND,India,46.0,0.32780000000000004,0.9365079365079364
-2027,relative,full_minmax,SRB,Serbia,47.0,0.32689999999999997,0.8700396825396823
-2027,relative,full_minmax,GRC,Greece,48.0,0.3248,0.8778968253968253
-2027,relative,full_minmax,PER,Peru,49.0,0.3236,0.8378968253968252
-2027,relative,full_minmax,THA,Thailand,50.0,0.3195,0.8740079365079364
-2027,relative,full_minmax,MEX,Mexico,51.0,0.3178,0.9226190476190476
-2027,relative,full_minmax,UKR,Ukraine,52.0,0.3041,0.7817063492063493
-2027,relative,full_minmax,IDN,Indonesia,53.0,0.3031,0.8722718253968254
-2027,relative,full_minmax,ECU,Ecuador,54.0,0.3012,0.7425
-2027,relative,full_minmax,DOM,Dominican Republic,55.0,0.2893,0.8299603174603174
-2027,relative,full_minmax,PHL,Philippines,56.0,0.2844,0.8450396825396823
-2027,relative,full_minmax,GTM,Guatemala,57.0,0.2841,0.7425
-2027,relative,full_minmax,UZB,Uzbekistan,58.0,0.278,0.8080555555555555
-2027,relative,full_minmax,GHA,Ghana,59.0,0.2691,0.8478670634920635
-2027,relative,full_minmax,NGA,Nigeria,60.0,0.2669,0.8347718253968254
-2027,relative,full_minmax,ZAF,South Africa,61.0,0.2668,0.9001190476190476
-2027,relative,full_minmax,KEN,Kenya,62.0,0.2575,0.8778968253968253
-2027,relative,full_minmax,EGY,Egypt,63.0,0.2487,0.8759920634920635
-2027,relative,full_minmax,MAR,Morocco,64.0,0.24309999999999998,0.8421825396825394
-2027,relative,full_minmax,RWA,Rwanda,65.0,0.2289,0.7821626984126987
-2027,relative,full_minmax,BGD,Bangladesh,66.0,0.2242,0.8257539682539681
-2027,relative,full_minmax,PAK,Pakistan,67.0,0.22390000000000002,0.8651289682539682
-2027,relative,full_minmax,DZA,Algeria,68.0,0.2115,0.7715079365079365
-2027,relative,full_minmax,IRQ,Iraq,69.0,0.19469999999999998,0.7444047619047619
-2027,relative,full_minmax,LKA,Sri Lanka,70.0,0.1907,0.7901984126984126
-2027,relative,full_minmax,ETH,Ethiopia,71.0,0.1685,0.7372123015873018
-2027,relative,z,SGP,Singapore,1.0,0.6923,0.8876190476190475
-2027,relative,z,USA,United States of America,2.0,0.6918000000000001,0.8712301587301586
-2027,relative,z,CHN,China,3.0,0.6107,0.9265079365079364
-2027,relative,z,KOR,Republic of Korea,4.0,0.6064,0.9365079365079364
-2027,relative,z,DNK,Denmark,5.0,0.5988,0.9126984126984127
-2027,relative,z,SWE,Sweden,6.0,0.5972999999999999,0.8726190476190474
-2027,relative,z,GBR,United Kingdom,7.0,0.5904,0.9115079365079364
-2027,relative,z,NLD,Netherlands,8.0,0.5866,0.9115079365079364
-2027,relative,z,ISR,Israel,9.0,0.583,0.8976190476190475
-2027,relative,z,IRL,Ireland,10.0,0.5775,0.9365079365079364
-2027,relative,z,CHE,Switzerland,11.0,0.5758,0.9365079365079364
-2027,relative,z,FRA,France,12.0,0.5754,0.9115079365079364
-2027,relative,z,NOR,Norway,13.0,0.5746,0.8726190476190474
-2027,relative,z,DEU,Germany,14.0,0.5739,0.9246031746031745
-2027,relative,z,CAN,Canada,15.0,0.5710999999999999,0.9265079365079364
-2027,relative,z,ARE,United Arab Emirates,16.0,0.57,0.9026190476190475
-2027,relative,z,FIN,Finland,17.0,0.5667,0.8793650793650793
-2027,relative,z,AUT,Austria,18.0,0.5507,0.9089781746031746
+2027,absolute,z,CHN,China,2.0,0.7293999999999999,0.9542857142857142
+2027,absolute,z,IND,India,3.0,0.6177,0.9642857142857142
+2027,absolute,z,GBR,United Kingdom,4.0,0.5879,0.9392857142857142
+2027,absolute,z,DEU,Germany,5.0,0.5690999999999999,0.9523809523809523
+2027,absolute,z,SGP,Singapore,6.0,0.5556,0.9153968253968253
+2027,absolute,z,BRA,Brazil,7.0,0.551,0.9642857142857142
+2027,absolute,z,FRA,France,8.0,0.5478999999999999,0.9392857142857142
+2027,absolute,z,KOR,Republic of Korea,9.0,0.5296,0.9642857142857142
+2027,absolute,z,CAN,Canada,10.0,0.5209,0.9542857142857142
+2027,absolute,z,JPN,Japan,11.0,0.5204,0.9292857142857142
+2027,absolute,z,VNM,Viet Nam,12.0,0.5078,0.8420238095238094
+2027,absolute,z,NLD,Netherlands,13.0,0.5067,0.9392857142857142
+2027,absolute,z,ESP,Spain,14.0,0.501,0.9642857142857142
+2027,absolute,z,POL,Poland,15.0,0.4988,0.9392857142857142
+2027,absolute,z,ARE,United Arab Emirates,16.0,0.4965,0.9442857142857142
+2027,absolute,z,ISR,Israel,17.0,0.496,0.9253968253968253
+2027,absolute,z,IDN,Indonesia,18.0,0.4959,0.9000496031746033
+2027,absolute,z,MYS,Malaysia,19.0,0.49570000000000003,0.9386607142857143
+2027,absolute,z,RUS,Russian Federation,20.0,0.4946,0.8090079365079367
+2027,absolute,z,DNK,Denmark,21.0,0.4874,0.9404761904761905
+2027,absolute,z,ROU,Romania,22.0,0.48729999999999996,0.9056746031746031
+2027,absolute,z,SWE,Sweden,23.0,0.48700000000000004,0.9003968253968253
+2027,absolute,z,AUS,Australia,24.0,0.4857,0.9517857142857142
+2027,absolute,z,CHE,Switzerland,25.0,0.48479999999999995,0.9642857142857142
+2027,absolute,z,IRL,Ireland,26.0,0.48310000000000003,0.9642857142857142
+2027,absolute,z,THA,Thailand,27.0,0.48200000000000004,0.9017857142857143
+2027,absolute,z,ITA,Italy,28.0,0.48109999999999997,0.9423809523809523
+2027,absolute,z,AUT,Austria,29.0,0.4796,0.9367559523809524
+2027,absolute,z,PRT,Portugal,30.0,0.47840000000000005,0.9423809523809523
+2027,absolute,z,FIN,Finland,31.0,0.4779,0.907142857142857
+2027,absolute,z,MEX,Mexico,32.0,0.47619999999999996,0.9503968253968254
+2027,absolute,z,HUN,Hungary,33.0,0.47509999999999997,0.8759126984126984
+2027,absolute,z,PHL,Philippines,34.0,0.47340000000000004,0.8728174603174601
+2027,absolute,z,NZL,New Zealand,35.0,0.47159999999999996,0.9178968253968254
+2027,absolute,z,NGA,Nigeria,36.0,0.4698,0.8525496031746032
+2027,absolute,z,TUR,Türkiye,36.0,0.4698,0.8725396825396823
+2027,absolute,z,CHL,Chile,38.0,0.4675,0.8740079365079364
+2027,absolute,z,SAU,Saudi Arabia,39.0,0.46659999999999996,0.9042857142857141
+2027,absolute,z,COL,Colombia,40.0,0.46520000000000006,0.9056746031746031
+2027,absolute,z,NOR,Norway,41.0,0.46299999999999997,0.9003968253968253
+2027,absolute,z,BGR,Bulgaria,42.0,0.4617,0.8740079365079364
+2027,absolute,z,PAK,Pakistan,42.0,0.4617,0.8829067460317461
+2027,absolute,z,UKR,Ukraine,44.0,0.4604,0.799484126984127
+2027,absolute,z,ARG,Argentina,45.0,0.4579,0.8806746031746031
+2027,absolute,z,SRB,Serbia,46.0,0.4558,0.8878174603174602
+2027,absolute,z,CZE,Czechia,47.0,0.4557,0.8937698412698413
+2027,absolute,z,PER,Peru,47.0,0.4557,0.855674603174603
+2027,absolute,z,HRV,Croatia,49.0,0.4536,0.8918650793650794
+2027,absolute,z,KAZ,Kazakhstan,50.0,0.4524,0.7681349206349207
+2027,absolute,z,UZB,Uzbekistan,51.0,0.4522,0.8258333333333333
+2027,absolute,z,CRI,Costa Rica,52.0,0.452,0.8008333333333333
+2027,absolute,z,BEL,Belgium,53.0,0.4501,0.9642857142857142
+2027,absolute,z,KEN,Kenya,54.0,0.4486,0.8956746031746031
+2027,absolute,z,KWT,Kuwait,55.0,0.44789999999999996,0.8079761904761904
+2027,absolute,z,QAT,Qatar,56.0,0.4475,0.8813888888888889
+2027,absolute,z,BGD,Bangladesh,57.0,0.44630000000000003,0.8435317460317459
+2027,absolute,z,SVK,Slovakia,58.0,0.4461,0.8675793650793651
+2027,absolute,z,GHA,Ghana,59.0,0.4454,0.8656448412698413
+2027,absolute,z,GRC,Greece,60.0,0.44520000000000004,0.8956746031746031
+2027,absolute,z,ECU,Ecuador,61.0,0.44409999999999994,0.7602777777777778
+2027,absolute,z,ZAF,South Africa,62.0,0.444,0.9278968253968254
+2027,absolute,z,MAR,Morocco,63.0,0.4437,0.8599603174603172
+2027,absolute,z,DOM,Dominican Republic,64.0,0.4363,0.8477380952380952
+2027,absolute,z,RWA,Rwanda,65.0,0.4362,0.7999404761904764
+2027,absolute,z,EGY,Egypt,66.0,0.4343,0.8937698412698413
+2027,absolute,z,GTM,Guatemala,67.0,0.4335,0.7602777777777778
+2027,absolute,z,ETH,Ethiopia,68.0,0.42719999999999997,0.7549900793650794
+2027,absolute,z,LKA,Sri Lanka,69.0,0.4163,0.8079761904761904
+2027,absolute,z,IRQ,Iraq,70.0,0.40409999999999996,0.7621825396825396
+2027,absolute,z,DZA,Algeria,71.0,0.4021,0.7892857142857141
+2027,relative,full_minmax,USA,United States of America,1.0,0.6256,0.8712301587301586
+2027,relative,full_minmax,SGP,Singapore,2.0,0.6104999999999999,0.8876190476190475
+2027,relative,full_minmax,CHN,China,3.0,0.49700000000000005,0.9265079365079364
+2027,relative,full_minmax,SWE,Sweden,4.0,0.4706,0.8726190476190474
+2027,relative,full_minmax,DNK,Denmark,5.0,0.4586,0.9126984126984127
+2027,relative,full_minmax,KOR,Republic of Korea,6.0,0.4556,0.9365079365079364
+2027,relative,full_minmax,NOR,Norway,7.0,0.4484,0.8726190476190474
+2027,relative,full_minmax,NLD,Netherlands,8.0,0.4449,0.9115079365079364
+2027,relative,full_minmax,IRL,Ireland,9.0,0.4439,0.9365079365079364
+2027,relative,full_minmax,GBR,United Kingdom,10.0,0.442,0.9115079365079364
+2027,relative,full_minmax,FIN,Finland,11.0,0.4329,0.8793650793650793
+2027,relative,full_minmax,ARE,United Arab Emirates,12.0,0.42729999999999996,0.9026190476190475
+2027,relative,full_minmax,DEU,Germany,13.0,0.42460000000000003,0.9246031746031745
+2027,relative,full_minmax,FRA,France,14.0,0.4204,0.9115079365079364
+2027,relative,full_minmax,AUT,Austria,15.0,0.41969999999999996,0.9089781746031746
+2027,relative,full_minmax,ISR,Israel,16.0,0.4172,0.8976190476190475
+2027,relative,full_minmax,CHE,Switzerland,17.0,0.4169,0.9365079365079364
+2027,relative,full_minmax,CAN,Canada,18.0,0.4153,0.9265079365079364
+2027,relative,full_minmax,KWT,Kuwait,19.0,0.4142,0.7801984126984126
+2027,relative,full_minmax,AUS,Australia,20.0,0.4094,0.9240079365079364
+2027,relative,full_minmax,JPN,Japan,21.0,0.3979,0.9015079365079364
+2027,relative,full_minmax,NZL,New Zealand,22.0,0.3948,0.8901190476190476
+2027,relative,full_minmax,QAT,Qatar,23.0,0.3886,0.853611111111111
+2027,relative,full_minmax,ESP,Spain,24.0,0.3875,0.9365079365079364
+2027,relative,full_minmax,BRA,Brazil,25.0,0.387,0.9365079365079364
+2027,relative,full_minmax,MYS,Malaysia,26.0,0.3864,0.9108829365079365
+2027,relative,full_minmax,HUN,Hungary,27.0,0.3837,0.8481349206349205
+2027,relative,full_minmax,BGR,Bulgaria,28.0,0.3833,0.8462301587301586
+2027,relative,full_minmax,SAU,Saudi Arabia,29.0,0.3796,0.8765079365079365
+2027,relative,full_minmax,POL,Poland,30.0,0.3765,0.9115079365079364
+2027,relative,full_minmax,CHL,Chile,31.0,0.3753,0.8462301587301586
+2027,relative,full_minmax,BEL,Belgium,32.0,0.3693,0.9365079365079364
+2027,relative,full_minmax,PRT,Portugal,33.0,0.366,0.9146031746031745
+2027,relative,full_minmax,CZE,Czechia,34.0,0.36579999999999996,0.8659920634920634
+2027,relative,full_minmax,ROU,Romania,35.0,0.3604,0.8778968253968253
+2027,relative,full_minmax,HRV,Croatia,36.0,0.35600000000000004,0.8640873015873015
+2027,relative,full_minmax,RUS,Russian Federation,37.0,0.3555,0.781230158730159
+2027,relative,full_minmax,ITA,Italy,38.0,0.3518,0.9146031746031745
+2027,relative,full_minmax,ARG,Argentina,39.0,0.34240000000000004,0.8528968253968252
+2027,relative,full_minmax,SVK,Slovakia,40.0,0.3417,0.8398015873015873
+2027,relative,full_minmax,CRI,Costa Rica,41.0,0.3411,0.7730555555555556
+2027,relative,full_minmax,COL,Colombia,42.0,0.3356,0.8778968253968253
+2027,relative,full_minmax,TUR,Türkiye,43.0,0.33520000000000005,0.8447619047619046
+2027,relative,full_minmax,VNM,Viet Nam,44.0,0.3308,0.8142460317460316
+2027,relative,full_minmax,KAZ,Kazakhstan,45.0,0.33020000000000005,0.740357142857143
+2027,relative,full_minmax,SRB,Serbia,46.0,0.3273,0.8600396825396823
+2027,relative,full_minmax,IND,India,47.0,0.3249,0.9365079365079364
+2027,relative,full_minmax,PER,Peru,48.0,0.3236,0.8278968253968252
+2027,relative,full_minmax,GRC,Greece,49.0,0.3235,0.8678968253968252
+2027,relative,full_minmax,THA,Thailand,50.0,0.3204,0.8740079365079364
+2027,relative,full_minmax,MEX,Mexico,51.0,0.31629999999999997,0.9226190476190476
+2027,relative,full_minmax,IDN,Indonesia,52.0,0.3071,0.8722718253968254
+2027,relative,full_minmax,UKR,Ukraine,53.0,0.3039,0.7717063492063494
+2027,relative,full_minmax,ECU,Ecuador,54.0,0.2932,0.7325000000000002
+2027,relative,full_minmax,PHL,Philippines,55.0,0.2925,0.8450396825396823
+2027,relative,full_minmax,DOM,Dominican Republic,56.0,0.2899,0.8199603174603174
+2027,relative,full_minmax,GTM,Guatemala,57.0,0.2815,0.7325000000000002
+2027,relative,full_minmax,UZB,Uzbekistan,58.0,0.27949999999999997,0.7980555555555555
+2027,relative,full_minmax,GHA,Ghana,59.0,0.2693,0.8378670634920635
+2027,relative,full_minmax,NGA,Nigeria,60.0,0.2675,0.8247718253968254
+2027,relative,full_minmax,ZAF,South Africa,61.0,0.26530000000000004,0.9001190476190476
+2027,relative,full_minmax,KEN,Kenya,62.0,0.25780000000000003,0.8678968253968252
+2027,relative,full_minmax,EGY,Egypt,63.0,0.24850000000000003,0.8659920634920634
+2027,relative,full_minmax,MAR,Morocco,64.0,0.2443,0.8321825396825394
+2027,relative,full_minmax,RWA,Rwanda,65.0,0.23010000000000003,0.7721626984126987
+2027,relative,full_minmax,BGD,Bangladesh,66.0,0.2241,0.8157539682539681
+2027,relative,full_minmax,PAK,Pakistan,67.0,0.2238,0.8551289682539682
+2027,relative,full_minmax,DZA,Algeria,68.0,0.2104,0.7615079365079365
+2027,relative,full_minmax,IRQ,Iraq,69.0,0.1954,0.734404761904762
+2027,relative,full_minmax,LKA,Sri Lanka,70.0,0.1905,0.7801984126984126
+2027,relative,full_minmax,ETH,Ethiopia,71.0,0.1698,0.7272123015873018
+2027,relative,z,SGP,Singapore,1.0,0.6915,0.8876190476190475
+2027,relative,z,USA,United States of America,2.0,0.6894,0.8712301587301586
+2027,relative,z,CHN,China,3.0,0.6095,0.9265079365079364
+2027,relative,z,KOR,Republic of Korea,4.0,0.6053000000000001,0.9365079365079364
+2027,relative,z,DNK,Denmark,5.0,0.595,0.9126984126984127
+2027,relative,z,SWE,Sweden,6.0,0.5946,0.8726190476190474
+2027,relative,z,GBR,United Kingdom,7.0,0.5906,0.9115079365079364
+2027,relative,z,NLD,Netherlands,8.0,0.5876,0.9115079365079364
+2027,relative,z,ISR,Israel,9.0,0.5811,0.8976190476190475
+2027,relative,z,IRL,Ireland,10.0,0.5795,0.9365079365079364
+2027,relative,z,DEU,Germany,11.0,0.5719,0.9246031746031745
+2027,relative,z,CHE,Switzerland,12.0,0.5711999999999999,0.9365079365079364
+2027,relative,z,FRA,France,13.0,0.5710000000000001,0.9115079365079364
+2027,relative,z,NOR,Norway,14.0,0.5704,0.8726190476190474
+2027,relative,z,FIN,Finland,15.0,0.5692,0.8793650793650793
+2027,relative,z,ARE,United Arab Emirates,16.0,0.5678,0.9026190476190475
+2027,relative,z,CAN,Canada,16.0,0.5678,0.9265079365079364
+2027,relative,z,AUT,Austria,18.0,0.5479999999999999,0.9089781746031746
 2027,relative,z,AUS,Australia,19.0,0.5443,0.9240079365079364
-2027,relative,z,KWT,Kuwait,20.0,0.5364,0.7901984126984126
-2027,relative,z,JPN,Japan,21.0,0.5355,0.9015079365079364
-2027,relative,z,ESP,Spain,22.0,0.5351,0.9365079365079364
-2027,relative,z,NZL,New Zealand,23.0,0.5282,0.8801190476190476
-2027,relative,z,QAT,Qatar,24.0,0.5254,0.853611111111111
-2027,relative,z,BRA,Brazil,25.0,0.5174,0.9365079365079364
-2027,relative,z,SAU,Saudi Arabia,26.0,0.5165,0.8765079365079365
-2027,relative,z,MYS,Malaysia,27.0,0.5162,0.9108829365079365
-2027,relative,z,POL,Poland,28.0,0.5157,0.9115079365079364
-2027,relative,z,BEL,Belgium,29.0,0.5141,0.9365079365079364
-2027,relative,z,CHL,Chile,30.0,0.5105,0.8462301587301586
-2027,relative,z,BGR,Bulgaria,31.0,0.5065999999999999,0.8462301587301586
-2027,relative,z,PRT,Portugal,32.0,0.49939999999999996,0.9246031746031745
-2027,relative,z,HUN,Hungary,33.0,0.4987,0.8581349206349205
-2027,relative,z,CZE,Czechia,34.0,0.49689999999999995,0.8759920634920635
-2027,relative,z,ITA,Italy,35.0,0.4955,0.9146031746031745
-2027,relative,z,ROU,Romania,36.0,0.49219999999999997,0.8878968253968254
-2027,relative,z,HRV,Croatia,37.0,0.4878,0.8640873015873015
-2027,relative,z,SVK,Slovakia,38.0,0.47659999999999997,0.8498015873015873
-2027,relative,z,RUS,Russian Federation,39.0,0.47479999999999994,0.7912301587301589
-2027,relative,z,IND,India,40.0,0.4715,0.9365079365079364
-2027,relative,z,THA,Thailand,41.0,0.4694,0.8740079365079364
-2027,relative,z,ARG,Argentina,42.0,0.4629,0.8628968253968252
-2027,relative,z,GRC,Greece,43.0,0.4622,0.8778968253968253
-2027,relative,z,KAZ,Kazakhstan,43.0,0.4622,0.7503571428571431
-2027,relative,z,VNM,Viet Nam,45.0,0.46140000000000003,0.8242460317460316
-2027,relative,z,COL,Colombia,46.0,0.4611,0.8878968253968254
-2027,relative,z,TUR,Türkiye,47.0,0.4489,0.8547619047619045
-2027,relative,z,MEX,Mexico,48.0,0.4487,0.9226190476190476
-2027,relative,z,SRB,Serbia,49.0,0.4439,0.8700396825396823
-2027,relative,z,PER,Peru,50.0,0.44310000000000005,0.8378968253968252
-2027,relative,z,CRI,Costa Rica,51.0,0.4422,0.7830555555555555
-2027,relative,z,IDN,Indonesia,52.0,0.4315,0.8722718253968254
-2027,relative,z,PHL,Philippines,53.0,0.41700000000000004,0.8450396825396823
-2027,relative,z,ECU,Ecuador,54.0,0.4118,0.7425
-2027,relative,z,UKR,Ukraine,55.0,0.4094,0.7817063492063493
-2027,relative,z,ZAF,South Africa,56.0,0.408,0.9001190476190476
-2027,relative,z,DOM,Dominican Republic,57.0,0.4069,0.8299603174603174
-2027,relative,z,GHA,Ghana,58.0,0.39899999999999997,0.8478670634920635
-2027,relative,z,GTM,Guatemala,59.0,0.3986,0.7425
-2027,relative,z,UZB,Uzbekistan,60.0,0.3985,0.8080555555555555
-2027,relative,z,MAR,Morocco,61.0,0.3947,0.8421825396825394
-2027,relative,z,NGA,Nigeria,62.0,0.3945,0.8347718253968254
-2027,relative,z,EGY,Egypt,63.0,0.3895,0.8759920634920635
-2027,relative,z,KEN,Kenya,64.0,0.3887,0.8778968253968253
-2027,relative,z,RWA,Rwanda,65.0,0.36829999999999996,0.7821626984126987
-2027,relative,z,PAK,Pakistan,66.0,0.35619999999999996,0.8651289682539682
-2027,relative,z,LKA,Sri Lanka,67.0,0.3543,0.7901984126984126
-2027,relative,z,DZA,Algeria,68.0,0.35369999999999996,0.7715079365079365
-2027,relative,z,IRQ,Iraq,69.0,0.345,0.7444047619047619
-2027,relative,z,BGD,Bangladesh,70.0,0.3448,0.8257539682539681
-2027,relative,z,ETH,Ethiopia,71.0,0.31829999999999997,0.7372123015873018
+2027,relative,z,KWT,Kuwait,20.0,0.5359,0.7801984126984126
+2027,relative,z,ESP,Spain,21.0,0.5343,0.9365079365079364
+2027,relative,z,JPN,Japan,22.0,0.5342,0.9015079365079364
+2027,relative,z,NZL,New Zealand,23.0,0.5255,0.8901190476190476
+2027,relative,z,QAT,Qatar,24.0,0.5235,0.853611111111111
+2027,relative,z,BRA,Brazil,25.0,0.5176,0.9365079365079364
+2027,relative,z,MYS,Malaysia,26.0,0.5161,0.9108829365079365
+2027,relative,z,SAU,Saudi Arabia,27.0,0.515,0.8765079365079365
+2027,relative,z,BEL,Belgium,28.0,0.5146999999999999,0.9365079365079364
+2027,relative,z,POL,Poland,29.0,0.5138,0.9115079365079364
+2027,relative,z,BGR,Bulgaria,30.0,0.5051,0.8462301587301586
+2027,relative,z,CHL,Chile,31.0,0.501,0.8462301587301586
+2027,relative,z,PRT,Portugal,32.0,0.4996,0.9146031746031745
+2027,relative,z,HUN,Hungary,33.0,0.49939999999999996,0.8481349206349205
+2027,relative,z,CZE,Czechia,34.0,0.49700000000000005,0.8659920634920634
+2027,relative,z,ROU,Romania,35.0,0.493,0.8778968253968253
+2027,relative,z,ITA,Italy,36.0,0.4924,0.9146031746031745
+2027,relative,z,HRV,Croatia,37.0,0.49219999999999997,0.8640873015873015
+2027,relative,z,SVK,Slovakia,38.0,0.47700000000000004,0.8398015873015873
+2027,relative,z,RUS,Russian Federation,39.0,0.4763,0.781230158730159
+2027,relative,z,THA,Thailand,40.0,0.4696,0.8740079365079364
+2027,relative,z,IND,India,41.0,0.46759999999999996,0.9365079365079364
+2027,relative,z,ARG,Argentina,42.0,0.4631,0.8528968253968252
+2027,relative,z,VNM,Viet Nam,43.0,0.4622,0.8142460317460316
+2027,relative,z,COL,Colombia,44.0,0.4618,0.8778968253968253
+2027,relative,z,KAZ,Kazakhstan,45.0,0.46140000000000003,0.740357142857143
+2027,relative,z,GRC,Greece,46.0,0.4612,0.8678968253968252
+2027,relative,z,TUR,Türkiye,47.0,0.44909999999999994,0.8447619047619046
+2027,relative,z,MEX,Mexico,48.0,0.4476,0.9226190476190476
+2027,relative,z,SRB,Serbia,49.0,0.4447,0.8600396825396823
+2027,relative,z,PER,Peru,50.0,0.4436,0.8278968253968252
+2027,relative,z,CRI,Costa Rica,51.0,0.4428,0.7730555555555556
+2027,relative,z,IDN,Indonesia,52.0,0.43420000000000003,0.8722718253968254
+2027,relative,z,PHL,Philippines,53.0,0.4219,0.8450396825396823
+2027,relative,z,UKR,Ukraine,54.0,0.4103,0.7717063492063494
+2027,relative,z,DOM,Dominican Republic,55.0,0.4079,0.8199603174603174
+2027,relative,z,ECU,Ecuador,56.0,0.4077,0.7325000000000002
+2027,relative,z,ZAF,South Africa,57.0,0.4069,0.9001190476190476
+2027,relative,z,GTM,Guatemala,58.0,0.4012,0.7325000000000002
+2027,relative,z,UZB,Uzbekistan,59.0,0.4006,0.7980555555555555
+2027,relative,z,GHA,Ghana,60.0,0.39990000000000003,0.8378670634920635
+2027,relative,z,MAR,Morocco,61.0,0.3968,0.8321825396825394
+2027,relative,z,NGA,Nigeria,62.0,0.3958,0.8247718253968254
+2027,relative,z,EGY,Egypt,63.0,0.3899,0.8659920634920634
+2027,relative,z,KEN,Kenya,64.0,0.3896,0.8678968253968252
+2027,relative,z,RWA,Rwanda,65.0,0.3699,0.7721626984126987
+2027,relative,z,PAK,Pakistan,66.0,0.35700000000000004,0.8551289682539682
+2027,relative,z,LKA,Sri Lanka,67.0,0.3546,0.7801984126984126
+2027,relative,z,DZA,Algeria,68.0,0.3544,0.7615079365079365
+2027,relative,z,IRQ,Iraq,69.0,0.3469,0.734404761904762
+2027,relative,z,BGD,Bangladesh,70.0,0.3454,0.8157539682539681
+2027,relative,z,ETH,Ethiopia,71.0,0.3204,0.7272123015873018
