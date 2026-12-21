@@ -302,7 +302,8 @@ HIERARCHY = [
 #
 # 2027 adds (all with the default equal weights inside their group):
 #   - CONNECT · Access        -> Gender gap in internet use
-#   - PROTECT · Preparedness  -> NCSI Index Score (Preparedness becomes equal)
+#   - PROTECT · Preparedness  -> NCSI Index Score (group becomes equal) and
+#                                retires "Number of Secure servers" (ADR 0025)
 #   - HARNESS · Apps and platform -> Online Services Index (group becomes equal)
 #   - HARNESS · Real Economy  -> digitally delivered services (imports),
 #                                ICT Goods imports, ICT Goods exports
@@ -351,8 +352,16 @@ def _extend_2027(spec: list[dict]) -> list[dict]:
     ]
     connect_access["indicators"].append(("Gender gap in internet use", None))
 
+    # 2027 drops "Number of Secure servers": its source was not updated and the
+    # series carried forward from 2026 is a known corrupted series.  Removing
+    # it leaves Cybersecurity Revenue and NCSI as the two equal Preparedness
+    # leaves (ADR 0025).  The baseline keeps it so 2024-2026 score unchanged.
     preparedness = _find_sub_pillar(out, "PROTECT", "Preparedness")
-    preparedness["indicators"] = [(name, None) for name, _ in preparedness["indicators"]]
+    preparedness["indicators"] = [
+        (name, None)
+        for name, _ in preparedness["indicators"]
+        if name != "Number of Secure servers"
+    ]
     preparedness["indicators"].append(("NCSI Index Score", None))
 
     apps = _find_sub_pillar(out, "HARNESS", "Apps and platform")

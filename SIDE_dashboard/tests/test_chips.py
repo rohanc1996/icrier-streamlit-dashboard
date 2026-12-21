@@ -857,8 +857,8 @@ def test_2027_extension() -> None:
 
     pillars, unresolved = H.resolve_hierarchy(data.numeric_df.columns)
     check("2027 spec has no unresolved names", not unresolved)
-    check("2027 spec adds 9 indicators and retires 1 (66 leaves)",
-          len(H.all_leaves(pillars)) == 66)
+    check("2027 spec has 65 leaves (adds 9, retires 2)",
+          len(H.all_leaves(pillars)) == 65)
 
     def sub(pillar_name, sub_name):
         for pillar in pillars:
@@ -871,8 +871,11 @@ def test_2027_extension() -> None:
     prep = sub("PROTECT", "Preparedness")
     names = [leaf.name for leaf in prep.leaves]
     check("NCSI is in PROTECT · Preparedness", "NCSI Index Score" in names)
-    check("Preparedness has equal weights",
-          np.allclose([leaf.weight for leaf in prep.leaves], 1 / 3))
+    check("Secure servers is not in 2027 PROTECT · Preparedness",
+          "Number of Secure servers" not in names, str(names))
+    check("Preparedness has two equal weights",
+          len(prep.leaves) == 2
+          and np.allclose([leaf.weight for leaf in prep.leaves], 1 / 2))
 
     access = sub("CONNECT", "Access")
     access_names = [leaf.name for leaf in access.leaves]
@@ -940,7 +943,6 @@ def test_2027_extension() -> None:
         "Public trust score",
         "Safety and security",
         "Open Data Score",
-        "Number of Secure servers",
         "AAL by Climate (Million USD) for the Telecom Sector- Existing Climate",
         "Price of cheapest smartphone (PPP$)",
         "Consumer Spend on Mobile Apps (millions USD)",
@@ -982,6 +984,8 @@ def test_2027_extension() -> None:
           len(H.all_leaves(baseline)) == 58)
     check("baseline has no NCSI",
           "NCSI Index Score" not in [leaf.name for leaf in H.all_leaves(baseline)])
+    check("baseline keeps Secure servers for earlier editions",
+          "Number of Secure servers" in [leaf.name for leaf in H.all_leaves(baseline)])
 
 
 def test_empty_edition_chips() -> None:
@@ -1141,7 +1145,6 @@ def test_relative_friendly_labels() -> None:
             "Renewable energy share of electricity production (%)",
         "E-waste generated (million kg)":
             "E-waste generated (kg per capita) - directly from source",
-        "Number of Secure servers": "Number of Secure servers per internet user",
         "Responsible AI - Conference Submissions on RAI Topics (Total)":
             "Responsible-AI conference submissions per 1,000 AI publications",
     }

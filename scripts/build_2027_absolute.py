@@ -167,8 +167,6 @@ MAPPING: dict[str, dict[str, str | None]] = {
     "SIDE 2027 Absolute - Protect.csv": {
         "Cybersecurity Revenue in million USD":
             "Cybersecurity revenue (Mn USD)",
-        "Number of Secure servers":
-            "Number of Secure servers",
         "NCSI Index Score":
             "NCSI Index Score",
         "Ransomware attacks 30 day average":

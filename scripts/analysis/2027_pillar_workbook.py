@@ -516,6 +516,11 @@ CURATED = {
          "ADR 0002"),
     ],
     "PROTECT": [
+        ("2026-12-21", "Both", "removed", "Preparedness", "Number of Secure servers",
+         "Dropped from the 2027 edition and framework; Preparedness becomes two equal leaves at 1/2 each",
+         "Source not updated and the carried-forward series is known corrupted. "
+         "Earlier editions still score it.",
+         "ADR 0025"),
         ("2026-12-16", "Both", "data corrected", "Preparedness", "Cybersecurity revenue",
          "Chile value corrected by a factor of 10 — Absolute 3011.66 → 301.66 Mn USD; "
          "Relative 348.134 → 34.8705 per internet user",
@@ -569,6 +574,7 @@ CURATED = {
 REMOVED_LEAF_GROUP = {
     "AI Skilled population (vibrancy)": ("HARNESS", "AI"),
     "Net exports": ("HARNESS", "Real Economy"),
+    "Number of Secure servers": ("PROTECT", "Preparedness"),
 }
 
 

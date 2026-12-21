@@ -387,11 +387,6 @@ SPECS: tuple[Spec, ...] = (
         ppp=True,
     ),
     Spec(
-        "Number of Secure servers per internet user",
-        "Number of Secure servers",
-        "iu",
-    ),
-    Spec(
         "Ransomware attacks detected per month as a % of internet users",
         "Ransomware attacks 30 day average",
         "iu",

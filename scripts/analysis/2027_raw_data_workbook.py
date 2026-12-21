@@ -2,14 +2,14 @@
 """Build the 2027 pre-normalization (raw source-value) workbook.
 
 Two data sheets — Absolute and Relative — carrying the current 2027 values
-for the 66 indicators used in the CHIPS framework, before any scaling,
+for the 65 indicators used in the CHIPS framework, before any scaling,
 scoring or ranking. Values are read through the canonical loader so country
 names, headers and unit corrections match the engine exactly.
 
 Sheets:
     Read me           sources, scope, caveats
-    Absolute          71 countries x 66 CHIPS indicators
-    Relative          71 countries x 66 CHIPS indicators
+    Absolute          71 countries x 65 CHIPS indicators
+    Relative          71 countries x 65 CHIPS indicators
     Column catalogue  framework position, weights and labels for every column
 
 Run:

@@ -43,10 +43,7 @@ PERCENT_OVER_100_OK = {
 }
 
 # Known corrupted / deferred columns: reported but not flagged as a label bug.
-KNOWN_DEFERRED = {
-    "Number of Secure servers",
-    "Number of Secure servers per internet user",
-}
+KNOWN_DEFERRED: set[str] = set()
 
 # Percent-of-GDP columns can legitimately be negative (net trade exposure).
 PERCENT_CAN_BE_NEGATIVE = {
