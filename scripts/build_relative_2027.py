@@ -157,11 +157,15 @@ SPECS: tuple[Spec, ...] = (
         "gni_ppp",
         1200,
     ),
+    # 2027 publishes the smartphone price in nominal USD (GDIP's raw price),
+    # so affordability uses nominal GNI per capita rather than the PPP series.
+    # No PPP conversion is applied to either leg (docs/decisions/0026).
     Spec(
         "Price of cheapest smartphone (% of GNI per capita)",
         "Price of cheapest smartphone (PPP$)",
-        "gni_ppp",
+        "gni_usd",
         12,
+        backtest=False,
     ),
     Spec(
         "Price of fixed broadband internet (% of GNI)",
@@ -498,6 +502,7 @@ DENOMINATOR_COLUMNS = {
     "labour": ("Labour_force_2025", 1.0),
     "startups": ("Startups_tracxn", 1.0),
     "gdp": ("GDP_2025_USD", 1.0),
+    "gni_usd": ("GNI_pc_USD", 1.0),
     "fixed_subs": ("Fixed_broadband_subscriptions", 1.0),
     "mobile_subs": ("Mobile_subscriptions", 1.0),
     "elec_gen": ("Total_electricity_generation_GWh", 1.0),
@@ -628,7 +633,7 @@ def main() -> int:
     denominators = build_denominators(den)
     ppp = den["PPP_factor_2025"].astype(float)
 
-    assert len(SPECS) == 55, f"expected 55 columns to write, got {len(SPECS)}"
+    assert len(SPECS) == 54, f"expected 54 columns to write, got {len(SPECS)}"
     for spec in SPECS:
         assert spec.absolute_column in absolute.columns, (
             f"Absolute column missing: {spec.absolute_column!r}"

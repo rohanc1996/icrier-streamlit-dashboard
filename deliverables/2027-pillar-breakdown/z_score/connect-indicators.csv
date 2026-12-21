@@ -8,7 +8,7 @@ Algeria,CONNECT,Access,Number of internet users,0.05,0.0125,45.5,present
 Algeria,CONNECT,Access,Number of smart phone users,0.05,0.0125,45.7,present
 Algeria,CONNECT,Access,Population covered by LTE,0.05,0.0125,45.2,present
 Algeria,CONNECT,Affordability,"Fixed (broadband) internet price, USD PPP",0.0625,0.0156,56.0,present
-Algeria,CONNECT,Affordability,Price of cheapest smartphone in USD PPP,0.0625,0.0156,31.1,present
+Algeria,CONNECT,Affordability,Price of cheapest smartphone,0.0625,0.0156,57.3,present
 Algeria,CONNECT,Affordability,Price of mobile data and voice basket (HC) PPP,0.0625,0.0156,49.1,present
 Algeria,CONNECT,Affordability,Price of mobile data and voice basket (LC) PPP,0.0625,0.0156,35.2,present
 Algeria,CONNECT,Quality,Median Fixed Broadband Download Speeds (Mbps),0.125,0.0312,31.8,present
@@ -22,7 +22,7 @@ Argentina,CONNECT,Access,Number of internet users,0.05,0.0125,45.7,present
 Argentina,CONNECT,Access,Number of smart phone users,0.05,0.0125,45.7,present
 Argentina,CONNECT,Access,Population covered by LTE,0.05,0.0125,45.0,present
 Argentina,CONNECT,Affordability,"Fixed (broadband) internet price, USD PPP",0.0625,0.0156,1.3,present
-Argentina,CONNECT,Affordability,Price of cheapest smartphone in USD PPP,0.0625,0.0156,37.8,present
+Argentina,CONNECT,Affordability,Price of cheapest smartphone,0.0625,0.0156,27.8,present
 Argentina,CONNECT,Affordability,Price of mobile data and voice basket (HC) PPP,0.0625,0.0156,60.2,present
 Argentina,CONNECT,Affordability,Price of mobile data and voice basket (LC) PPP,0.0625,0.0156,48.9,present
 Argentina,CONNECT,Quality,Median Fixed Broadband Download Speeds (Mbps),0.125,0.0312,44.1,present
@@ -36,7 +36,7 @@ Australia,CONNECT,Access,Number of internet users,0.05,0.0125,43.5,present
 Australia,CONNECT,Access,Number of smart phone users,0.05,0.0125,44.2,present
 Australia,CONNECT,Access,Population covered by LTE,0.05,0.0125,43.1,present
 Australia,CONNECT,Affordability,"Fixed (broadband) internet price, USD PPP",0.0625,0.0156,32.1,present
-Australia,CONNECT,Affordability,Price of cheapest smartphone in USD PPP,0.0625,0.0156,60.1,present
+Australia,CONNECT,Affordability,Price of cheapest smartphone,0.0625,0.0156,28.2,present
 Australia,CONNECT,Affordability,Price of mobile data and voice basket (HC) PPP,0.0625,0.0156,41.1,present
 Australia,CONNECT,Affordability,Price of mobile data and voice basket (LC) PPP,0.0625,0.0156,26.6,present
 Australia,CONNECT,Quality,Median Fixed Broadband Download Speeds (Mbps),0.125,0.0312,52.4,present
@@ -50,7 +50,7 @@ Austria,CONNECT,Access,Number of internet users,0.05,0.0125,41.2,present
 Austria,CONNECT,Access,Number of smart phone users,0.05,0.0125,41.9,present
 Austria,CONNECT,Access,Population covered by LTE,0.05,0.0125,41.2,present
 Austria,CONNECT,Affordability,"Fixed (broadband) internet price, USD PPP",0.0625,0.0156,54.0,present
-Austria,CONNECT,Affordability,Price of cheapest smartphone in USD PPP,0.0625,0.0156,,missing
+Austria,CONNECT,Affordability,Price of cheapest smartphone,0.0625,0.0156,,missing
 Austria,CONNECT,Affordability,Price of mobile data and voice basket (HC) PPP,0.0625,0.0156,76.2,present
 Austria,CONNECT,Affordability,Price of mobile data and voice basket (LC) PPP,0.0625,0.0156,71.1,present
 Austria,CONNECT,Quality,Median Fixed Broadband Download Speeds (Mbps),0.125,0.0312,35.5,present
@@ -64,7 +64,7 @@ Bangladesh,CONNECT,Access,Number of internet users,0.05,0.0125,51.9,present
 Bangladesh,CONNECT,Access,Number of smart phone users,0.05,0.0125,52.0,present
 Bangladesh,CONNECT,Access,Population covered by LTE,0.05,0.0125,58.4,present
 Bangladesh,CONNECT,Affordability,"Fixed (broadband) internet price, USD PPP",0.0625,0.0156,80.8,present
-Bangladesh,CONNECT,Affordability,Price of cheapest smartphone in USD PPP,0.0625,0.0156,40.3,present
+Bangladesh,CONNECT,Affordability,Price of cheapest smartphone,0.0625,0.0156,68.3,present
 Bangladesh,CONNECT,Affordability,Price of mobile data and voice basket (HC) PPP,0.0625,0.0156,77.5,present
 Bangladesh,CONNECT,Affordability,Price of mobile data and voice basket (LC) PPP,0.0625,0.0156,74.4,present
 Bangladesh,CONNECT,Quality,Median Fixed Broadband Download Speeds (Mbps),0.125,0.0312,27.2,present
@@ -78,7 +78,7 @@ Belgium,CONNECT,Access,Number of internet users,0.05,0.0125,41.6,present
 Belgium,CONNECT,Access,Number of smart phone users,0.05,0.0125,42.2,present
 Belgium,CONNECT,Access,Population covered by LTE,0.05,0.0125,41.5,present
 Belgium,CONNECT,Affordability,"Fixed (broadband) internet price, USD PPP",0.0625,0.0156,42.1,present
-Belgium,CONNECT,Affordability,Price of cheapest smartphone in USD PPP,0.0625,0.0156,35.1,present
+Belgium,CONNECT,Affordability,Price of cheapest smartphone,0.0625,0.0156,15.3,present
 Belgium,CONNECT,Affordability,Price of mobile data and voice basket (HC) PPP,0.0625,0.0156,53.2,present
 Belgium,CONNECT,Affordability,Price of mobile data and voice basket (LC) PPP,0.0625,0.0156,40.1,present
 Belgium,CONNECT,Quality,Median Fixed Broadband Download Speeds (Mbps),0.125,0.0312,43.0,present
@@ -92,7 +92,7 @@ Brazil,CONNECT,Access,Number of internet users,0.05,0.0125,65.3,present
 Brazil,CONNECT,Access,Number of smart phone users,0.05,0.0125,59.2,present
 Brazil,CONNECT,Access,Population covered by LTE,0.05,0.0125,60.9,present
 Brazil,CONNECT,Affordability,"Fixed (broadband) internet price, USD PPP",0.0625,0.0156,54.2,present
-Brazil,CONNECT,Affordability,Price of cheapest smartphone in USD PPP,0.0625,0.0156,70.2,present
+Brazil,CONNECT,Affordability,Price of cheapest smartphone,0.0625,0.0156,72.3,present
 Brazil,CONNECT,Affordability,Price of mobile data and voice basket (HC) PPP,0.0625,0.0156,74.8,present
 Brazil,CONNECT,Affordability,Price of mobile data and voice basket (LC) PPP,0.0625,0.0156,69.0,present
 Brazil,CONNECT,Quality,Median Fixed Broadband Download Speeds (Mbps),0.125,0.0312,67.3,present
@@ -106,7 +106,7 @@ Bulgaria,CONNECT,Access,Number of internet users,0.05,0.0125,40.8,present
 Bulgaria,CONNECT,Access,Number of smart phone users,0.05,0.0125,41.5,present
 Bulgaria,CONNECT,Access,Population covered by LTE,0.05,0.0125,41.0,present
 Bulgaria,CONNECT,Affordability,"Fixed (broadband) internet price, USD PPP",0.0625,0.0156,60.7,present
-Bulgaria,CONNECT,Affordability,Price of cheapest smartphone in USD PPP,0.0625,0.0156,45.0,present
+Bulgaria,CONNECT,Affordability,Price of cheapest smartphone,0.0625,0.0156,52.6,present
 Bulgaria,CONNECT,Affordability,Price of mobile data and voice basket (HC) PPP,0.0625,0.0156,59.1,present
 Bulgaria,CONNECT,Affordability,Price of mobile data and voice basket (LC) PPP,0.0625,0.0156,22.9,present
 Bulgaria,CONNECT,Quality,Median Fixed Broadband Download Speeds (Mbps),0.125,0.0312,32.0,present
@@ -120,7 +120,7 @@ Canada,CONNECT,Access,Number of internet users,0.05,0.0125,45.3,present
 Canada,CONNECT,Access,Number of smart phone users,0.05,0.0125,45.7,present
 Canada,CONNECT,Access,Population covered by LTE,0.05,0.0125,44.4,present
 Canada,CONNECT,Affordability,"Fixed (broadband) internet price, USD PPP",0.0625,0.0156,15.6,present
-Canada,CONNECT,Affordability,Price of cheapest smartphone in USD PPP,0.0625,0.0156,75.8,present
+Canada,CONNECT,Affordability,Price of cheapest smartphone,0.0625,0.0156,62.8,present
 Canada,CONNECT,Affordability,Price of mobile data and voice basket (HC) PPP,0.0625,0.0156,40.7,present
 Canada,CONNECT,Affordability,Price of mobile data and voice basket (LC) PPP,0.0625,0.0156,35.4,present
 Canada,CONNECT,Quality,Median Fixed Broadband Download Speeds (Mbps),0.125,0.0312,70.6,present
@@ -134,7 +134,7 @@ Chile,CONNECT,Access,Number of internet users,0.05,0.0125,42.5,present
 Chile,CONNECT,Access,Number of smart phone users,0.05,0.0125,42.2,present
 Chile,CONNECT,Access,Population covered by LTE,0.05,0.0125,42.3,present
 Chile,CONNECT,Affordability,"Fixed (broadband) internet price, USD PPP",0.0625,0.0156,47.6,present
-Chile,CONNECT,Affordability,Price of cheapest smartphone in USD PPP,0.0625,0.0156,45.6,present
+Chile,CONNECT,Affordability,Price of cheapest smartphone,0.0625,0.0156,49.2,present
 Chile,CONNECT,Affordability,Price of mobile data and voice basket (HC) PPP,0.0625,0.0156,73.8,present
 Chile,CONNECT,Affordability,Price of mobile data and voice basket (LC) PPP,0.0625,0.0156,59.6,present
 Chile,CONNECT,Quality,Median Fixed Broadband Download Speeds (Mbps),0.125,0.0312,86.6,present
@@ -148,7 +148,7 @@ China,CONNECT,Access,Number of internet users,0.05,0.0125,99.9,present
 China,CONNECT,Access,Number of smart phone users,0.05,0.0125,99.9,present
 China,CONNECT,Access,Population covered by LTE,0.05,0.0125,99.6,present
 China,CONNECT,Affordability,"Fixed (broadband) internet price, USD PPP",0.0625,0.0156,80.9,present
-China,CONNECT,Affordability,Price of cheapest smartphone in USD PPP,0.0625,0.0156,12.4,present
+China,CONNECT,Affordability,Price of cheapest smartphone,0.0625,0.0156,19.2,present
 China,CONNECT,Affordability,Price of mobile data and voice basket (HC) PPP,0.0625,0.0156,69.7,present
 China,CONNECT,Affordability,Price of mobile data and voice basket (LC) PPP,0.0625,0.0156,77.3,present
 China,CONNECT,Quality,Median Fixed Broadband Download Speeds (Mbps),0.125,0.0312,63.0,present
@@ -162,7 +162,7 @@ Colombia,CONNECT,Access,Number of internet users,0.05,0.0125,46.0,present
 Colombia,CONNECT,Access,Number of smart phone users,0.05,0.0125,46.1,present
 Colombia,CONNECT,Access,Population covered by LTE,0.05,0.0125,45.8,present
 Colombia,CONNECT,Affordability,"Fixed (broadband) internet price, USD PPP",0.0625,0.0156,47.3,present
-Colombia,CONNECT,Affordability,Price of cheapest smartphone in USD PPP,0.0625,0.0156,47.4,present
+Colombia,CONNECT,Affordability,Price of cheapest smartphone,0.0625,0.0156,62.5,present
 Colombia,CONNECT,Affordability,Price of mobile data and voice basket (HC) PPP,0.0625,0.0156,58.5,present
 Colombia,CONNECT,Affordability,Price of mobile data and voice basket (LC) PPP,0.0625,0.0156,46.7,present
 Colombia,CONNECT,Quality,Median Fixed Broadband Download Speeds (Mbps),0.125,0.0312,64.1,present
@@ -176,7 +176,7 @@ Costa Rica,CONNECT,Access,Number of internet users,0.05,0.0125,40.7,present
 Costa Rica,CONNECT,Access,Number of smart phone users,0.05,0.0125,41.3,present
 Costa Rica,CONNECT,Access,Population covered by LTE,0.05,0.0125,40.8,present
 Costa Rica,CONNECT,Affordability,"Fixed (broadband) internet price, USD PPP",0.0625,0.0156,32.9,present
-Costa Rica,CONNECT,Affordability,Price of cheapest smartphone in USD PPP,0.0625,0.0156,72.8,present
+Costa Rica,CONNECT,Affordability,Price of cheapest smartphone,0.0625,0.0156,69.4,present
 Costa Rica,CONNECT,Affordability,Price of mobile data and voice basket (HC) PPP,0.0625,0.0156,64.0,present
 Costa Rica,CONNECT,Affordability,Price of mobile data and voice basket (LC) PPP,0.0625,0.0156,53.9,present
 Costa Rica,CONNECT,Quality,Median Fixed Broadband Download Speeds (Mbps),0.125,0.0312,53.4,present
@@ -190,7 +190,7 @@ Croatia,CONNECT,Access,Number of internet users,0.05,0.0125,40.5,present
 Croatia,CONNECT,Access,Number of smart phone users,0.05,0.0125,41.3,present
 Croatia,CONNECT,Access,Population covered by LTE,0.05,0.0125,40.7,present
 Croatia,CONNECT,Affordability,"Fixed (broadband) internet price, USD PPP",0.0625,0.0156,76.8,present
-Croatia,CONNECT,Affordability,Price of cheapest smartphone in USD PPP,0.0625,0.0156,64.3,present
+Croatia,CONNECT,Affordability,Price of cheapest smartphone,0.0625,0.0156,65.5,present
 Croatia,CONNECT,Affordability,Price of mobile data and voice basket (HC) PPP,0.0625,0.0156,66.7,present
 Croatia,CONNECT,Affordability,Price of mobile data and voice basket (LC) PPP,0.0625,0.0156,57.6,present
 Croatia,CONNECT,Quality,Median Fixed Broadband Download Speeds (Mbps),0.125,0.0312,31.8,present
@@ -204,7 +204,7 @@ Czechia,CONNECT,Access,Number of internet users,0.05,0.0125,41.4,present
 Czechia,CONNECT,Access,Number of smart phone users,0.05,0.0125,42.1,present
 Czechia,CONNECT,Access,Population covered by LTE,0.05,0.0125,41.4,present
 Czechia,CONNECT,Affordability,"Fixed (broadband) internet price, USD PPP",0.0625,0.0156,53.3,present
-Czechia,CONNECT,Affordability,Price of cheapest smartphone in USD PPP,0.0625,0.0156,69.0,present
+Czechia,CONNECT,Affordability,Price of cheapest smartphone,0.0625,0.0156,66.8,present
 Czechia,CONNECT,Affordability,Price of mobile data and voice basket (HC) PPP,0.0625,0.0156,29.4,present
 Czechia,CONNECT,Affordability,Price of mobile data and voice basket (LC) PPP,0.0625,0.0156,18.9,present
 Czechia,CONNECT,Quality,Median Fixed Broadband Download Speeds (Mbps),0.125,0.0312,31.6,present
@@ -218,7 +218,7 @@ Denmark,CONNECT,Access,Number of internet users,0.05,0.0125,40.9,present
 Denmark,CONNECT,Access,Number of smart phone users,0.05,0.0125,41.6,present
 Denmark,CONNECT,Access,Population covered by LTE,0.05,0.0125,40.9,present
 Denmark,CONNECT,Affordability,"Fixed (broadband) internet price, USD PPP",0.0625,0.0156,51.7,present
-Denmark,CONNECT,Affordability,Price of cheapest smartphone in USD PPP,0.0625,0.0156,33.9,present
+Denmark,CONNECT,Affordability,Price of cheapest smartphone,0.0625,0.0156,9.1,present
 Denmark,CONNECT,Affordability,Price of mobile data and voice basket (HC) PPP,0.0625,0.0156,45.6,present
 Denmark,CONNECT,Affordability,Price of mobile data and voice basket (LC) PPP,0.0625,0.0156,69.9,present
 Denmark,CONNECT,Quality,Median Fixed Broadband Download Speeds (Mbps),0.125,0.0312,75.1,present
@@ -232,7 +232,7 @@ Dominican Republic,CONNECT,Access,Number of internet users,0.05,0.0125,41.5,pres
 Dominican Republic,CONNECT,Access,Number of smart phone users,0.05,0.0125,41.7,present
 Dominican Republic,CONNECT,Access,Population covered by LTE,0.05,0.0125,41.5,present
 Dominican Republic,CONNECT,Affordability,"Fixed (broadband) internet price, USD PPP",0.0625,0.0156,51.5,present
-Dominican Republic,CONNECT,Affordability,Price of cheapest smartphone in USD PPP,0.0625,0.0156,60.8,present
+Dominican Republic,CONNECT,Affordability,Price of cheapest smartphone,0.0625,0.0156,68.6,present
 Dominican Republic,CONNECT,Affordability,Price of mobile data and voice basket (HC) PPP,0.0625,0.0156,4.1,present
 Dominican Republic,CONNECT,Affordability,Price of mobile data and voice basket (LC) PPP,0.0625,0.0156,23.4,present
 Dominican Republic,CONNECT,Quality,Median Fixed Broadband Download Speeds (Mbps),0.125,0.0312,27.8,present
@@ -246,7 +246,7 @@ Ecuador,CONNECT,Access,Number of internet users,0.05,0.0125,42.1,present
 Ecuador,CONNECT,Access,Number of smart phone users,0.05,0.0125,41.8,present
 Ecuador,CONNECT,Access,Population covered by LTE,0.05,0.0125,42.1,present
 Ecuador,CONNECT,Affordability,"Fixed (broadband) internet price, USD PPP",0.0625,0.0156,38.7,present
-Ecuador,CONNECT,Affordability,Price of cheapest smartphone in USD PPP,0.0625,0.0156,13.9,present
+Ecuador,CONNECT,Affordability,Price of cheapest smartphone,0.0625,0.0156,26.2,present
 Ecuador,CONNECT,Affordability,Price of mobile data and voice basket (HC) PPP,0.0625,0.0156,43.9,present
 Ecuador,CONNECT,Affordability,Price of mobile data and voice basket (LC) PPP,0.0625,0.0156,18.9,present
 Ecuador,CONNECT,Quality,Median Fixed Broadband Download Speeds (Mbps),0.125,0.0312,59.1,present
@@ -260,7 +260,7 @@ Egypt,CONNECT,Access,Number of internet users,0.05,0.0125,51.3,present
 Egypt,CONNECT,Access,Number of smart phone users,0.05,0.0125,50.9,present
 Egypt,CONNECT,Access,Population covered by LTE,0.05,0.0125,52.4,present
 Egypt,CONNECT,Affordability,"Fixed (broadband) internet price, USD PPP",0.0625,0.0156,59.4,present
-Egypt,CONNECT,Affordability,Price of cheapest smartphone in USD PPP,0.0625,0.0156,4.7,present
+Egypt,CONNECT,Affordability,Price of cheapest smartphone,0.0625,0.0156,64.5,present
 Egypt,CONNECT,Affordability,Price of mobile data and voice basket (HC) PPP,0.0625,0.0156,43.3,present
 Egypt,CONNECT,Affordability,Price of mobile data and voice basket (LC) PPP,0.0625,0.0156,72.4,present
 Egypt,CONNECT,Quality,Median Fixed Broadband Download Speeds (Mbps),0.125,0.0312,34.9,present
@@ -274,7 +274,7 @@ Ethiopia,CONNECT,Access,Number of internet users,0.05,0.0125,43.4,present
 Ethiopia,CONNECT,Access,Number of smart phone users,0.05,0.0125,44.3,present
 Ethiopia,CONNECT,Access,Population covered by LTE,0.05,0.0125,50.7,present
 Ethiopia,CONNECT,Affordability,"Fixed (broadband) internet price, USD PPP",0.0625,0.0156,65.1,present
-Ethiopia,CONNECT,Affordability,Price of cheapest smartphone in USD PPP,0.0625,0.0156,,missing
+Ethiopia,CONNECT,Affordability,Price of cheapest smartphone,0.0625,0.0156,,missing
 Ethiopia,CONNECT,Affordability,Price of mobile data and voice basket (HC) PPP,0.0625,0.0156,75.6,present
 Ethiopia,CONNECT,Affordability,Price of mobile data and voice basket (LC) PPP,0.0625,0.0156,84.3,present
 Ethiopia,CONNECT,Quality,Median Fixed Broadband Download Speeds (Mbps),0.125,0.0312,17.1,present
@@ -288,7 +288,7 @@ Finland,CONNECT,Access,Number of internet users,0.05,0.0125,40.8,present
 Finland,CONNECT,Access,Number of smart phone users,0.05,0.0125,41.5,present
 Finland,CONNECT,Access,Population covered by LTE,0.05,0.0125,40.9,present
 Finland,CONNECT,Affordability,"Fixed (broadband) internet price, USD PPP",0.0625,0.0156,44.4,present
-Finland,CONNECT,Affordability,Price of cheapest smartphone in USD PPP,0.0625,0.0156,75.5,present
+Finland,CONNECT,Affordability,Price of cheapest smartphone,0.0625,0.0156,64.1,present
 Finland,CONNECT,Affordability,Price of mobile data and voice basket (HC) PPP,0.0625,0.0156,33.8,present
 Finland,CONNECT,Affordability,Price of mobile data and voice basket (LC) PPP,0.0625,0.0156,49.7,present
 Finland,CONNECT,Quality,Median Fixed Broadband Download Speeds (Mbps),0.125,0.0312,51.3,present
@@ -302,7 +302,7 @@ France,CONNECT,Access,Number of internet users,0.05,0.0125,48.9,present
 France,CONNECT,Access,Number of smart phone users,0.05,0.0125,48.6,present
 France,CONNECT,Access,Population covered by LTE,0.05,0.0125,47.2,present
 France,CONNECT,Affordability,"Fixed (broadband) internet price, USD PPP",0.0625,0.0156,47.8,present
-France,CONNECT,Affordability,Price of cheapest smartphone in USD PPP,0.0625,0.0156,78.7,present
+France,CONNECT,Affordability,Price of cheapest smartphone,0.0625,0.0156,72.9,present
 France,CONNECT,Affordability,Price of mobile data and voice basket (HC) PPP,0.0625,0.0156,71.1,present
 France,CONNECT,Affordability,Price of mobile data and voice basket (LC) PPP,0.0625,0.0156,63.8,present
 France,CONNECT,Quality,Median Fixed Broadband Download Speeds (Mbps),0.125,0.0312,84.5,present
@@ -316,7 +316,7 @@ Germany,CONNECT,Access,Number of internet users,0.05,0.0125,51.1,present
 Germany,CONNECT,Access,Number of smart phone users,0.05,0.0125,50.8,present
 Germany,CONNECT,Access,Population covered by LTE,0.05,0.0125,49.1,present
 Germany,CONNECT,Affordability,"Fixed (broadband) internet price, USD PPP",0.0625,0.0156,48.2,present
-Germany,CONNECT,Affordability,Price of cheapest smartphone in USD PPP,0.0625,0.0156,24.1,present
+Germany,CONNECT,Affordability,Price of cheapest smartphone,0.0625,0.0156,7.4,present
 Germany,CONNECT,Affordability,Price of mobile data and voice basket (HC) PPP,0.0625,0.0156,70.5,present
 Germany,CONNECT,Affordability,Price of mobile data and voice basket (LC) PPP,0.0625,0.0156,63.0,present
 Germany,CONNECT,Quality,Median Fixed Broadband Download Speeds (Mbps),0.125,0.0312,33.9,present
@@ -330,7 +330,7 @@ Ghana,CONNECT,Access,Number of internet users,0.05,0.0125,43.3,present
 Ghana,CONNECT,Access,Number of smart phone users,0.05,0.0125,43.8,present
 Ghana,CONNECT,Access,Population covered by LTE,0.05,0.0125,43.9,present
 Ghana,CONNECT,Affordability,"Fixed (broadband) internet price, USD PPP",0.0625,0.0156,71.6,present
-Ghana,CONNECT,Affordability,Price of cheapest smartphone in USD PPP,0.0625,0.0156,,missing
+Ghana,CONNECT,Affordability,Price of cheapest smartphone,0.0625,0.0156,,missing
 Ghana,CONNECT,Affordability,Price of mobile data and voice basket (HC) PPP,0.0625,0.0156,52.6,present
 Ghana,CONNECT,Affordability,Price of mobile data and voice basket (LC) PPP,0.0625,0.0156,83.7,present
 Ghana,CONNECT,Quality,Median Fixed Broadband Download Speeds (Mbps),0.125,0.0312,24.9,present
@@ -344,7 +344,7 @@ Greece,CONNECT,Access,Number of internet users,0.05,0.0125,41.3,present
 Greece,CONNECT,Access,Number of smart phone users,0.05,0.0125,42.0,present
 Greece,CONNECT,Access,Population covered by LTE,0.05,0.0125,41.3,present
 Greece,CONNECT,Affordability,"Fixed (broadband) internet price, USD PPP",0.0625,0.0156,44.9,present
-Greece,CONNECT,Affordability,Price of cheapest smartphone in USD PPP,0.0625,0.0156,62.8,present
+Greece,CONNECT,Affordability,Price of cheapest smartphone,0.0625,0.0156,59.2,present
 Greece,CONNECT,Affordability,Price of mobile data and voice basket (HC) PPP,0.0625,0.0156,46.4,present
 Greece,CONNECT,Affordability,Price of mobile data and voice basket (LC) PPP,0.0625,0.0156,39.5,present
 Greece,CONNECT,Quality,Median Fixed Broadband Download Speeds (Mbps),0.125,0.0312,31.4,present
@@ -358,7 +358,7 @@ Guatemala,CONNECT,Access,Number of internet users,0.05,0.0125,41.8,present
 Guatemala,CONNECT,Access,Number of smart phone users,0.05,0.0125,42.3,present
 Guatemala,CONNECT,Access,Population covered by LTE,0.05,0.0125,42.1,present
 Guatemala,CONNECT,Affordability,"Fixed (broadband) internet price, USD PPP",0.0625,0.0156,31.1,present
-Guatemala,CONNECT,Affordability,Price of cheapest smartphone in USD PPP,0.0625,0.0156,79.9,present
+Guatemala,CONNECT,Affordability,Price of cheapest smartphone,0.0625,0.0156,80.9,present
 Guatemala,CONNECT,Affordability,Price of mobile data and voice basket (HC) PPP,0.0625,0.0156,28.8,present
 Guatemala,CONNECT,Affordability,Price of mobile data and voice basket (LC) PPP,0.0625,0.0156,15.4,present
 Guatemala,CONNECT,Quality,Median Fixed Broadband Download Speeds (Mbps),0.125,0.0312,33.1,present
@@ -372,7 +372,7 @@ Hungary,CONNECT,Access,Number of internet users,0.05,0.0125,41.2,present
 Hungary,CONNECT,Access,Number of smart phone users,0.05,0.0125,42.0,present
 Hungary,CONNECT,Access,Population covered by LTE,0.05,0.0125,41.3,present
 Hungary,CONNECT,Affordability,"Fixed (broadband) internet price, USD PPP",0.0625,0.0156,61.4,present
-Hungary,CONNECT,Affordability,Price of cheapest smartphone in USD PPP,0.0625,0.0156,54.6,present
+Hungary,CONNECT,Affordability,Price of cheapest smartphone,0.0625,0.0156,55.8,present
 Hungary,CONNECT,Affordability,Price of mobile data and voice basket (HC) PPP,0.0625,0.0156,14.6,present
 Hungary,CONNECT,Affordability,Price of mobile data and voice basket (LC) PPP,0.0625,0.0156,36.0,present
 Hungary,CONNECT,Quality,Median Fixed Broadband Download Speeds (Mbps),0.125,0.0312,73.4,present
@@ -386,7 +386,7 @@ India,CONNECT,Access,Number of internet users,0.05,0.0125,98.7,present
 India,CONNECT,Access,Number of smart phone users,0.05,0.0125,98.9,present
 India,CONNECT,Access,Population covered by LTE,0.05,0.0125,99.7,present
 India,CONNECT,Affordability,"Fixed (broadband) internet price, USD PPP",0.0625,0.0156,69.5,present
-India,CONNECT,Affordability,Price of cheapest smartphone in USD PPP,0.0625,0.0156,29.1,present
+India,CONNECT,Affordability,Price of cheapest smartphone,0.0625,0.0156,66.5,present
 India,CONNECT,Affordability,Price of mobile data and voice basket (HC) PPP,0.0625,0.0156,72.9,present
 India,CONNECT,Affordability,Price of mobile data and voice basket (LC) PPP,0.0625,0.0156,73.6,present
 India,CONNECT,Quality,Median Fixed Broadband Download Speeds (Mbps),0.125,0.0312,25.8,present
@@ -400,7 +400,7 @@ Indonesia,CONNECT,Access,Number of internet users,0.05,0.0125,69.0,present
 Indonesia,CONNECT,Access,Number of smart phone users,0.05,0.0125,69.3,present
 Indonesia,CONNECT,Access,Population covered by LTE,0.05,0.0125,68.9,present
 Indonesia,CONNECT,Affordability,"Fixed (broadband) internet price, USD PPP",0.0625,0.0156,61.4,present
-Indonesia,CONNECT,Affordability,Price of cheapest smartphone in USD PPP,0.0625,0.0156,,missing
+Indonesia,CONNECT,Affordability,Price of cheapest smartphone,0.0625,0.0156,,missing
 Indonesia,CONNECT,Affordability,Price of mobile data and voice basket (HC) PPP,0.0625,0.0156,67.9,present
 Indonesia,CONNECT,Affordability,Price of mobile data and voice basket (LC) PPP,0.0625,0.0156,56.2,present
 Indonesia,CONNECT,Quality,Median Fixed Broadband Download Speeds (Mbps),0.125,0.0312,23.7,present
@@ -414,7 +414,7 @@ Iraq,CONNECT,Access,Number of internet users,0.05,0.0125,45.4,present
 Iraq,CONNECT,Access,Number of smart phone users,0.05,0.0125,44.5,present
 Iraq,CONNECT,Access,Population covered by LTE,0.05,0.0125,45.1,present
 Iraq,CONNECT,Affordability,"Fixed (broadband) internet price, USD PPP",0.0625,0.0156,31.7,present
-Iraq,CONNECT,Affordability,Price of cheapest smartphone in USD PPP,0.0625,0.0156,53.5,present
+Iraq,CONNECT,Affordability,Price of cheapest smartphone,0.0625,0.0156,66.1,present
 Iraq,CONNECT,Affordability,Price of mobile data and voice basket (HC) PPP,0.0625,0.0156,42.1,present
 Iraq,CONNECT,Affordability,Price of mobile data and voice basket (LC) PPP,0.0625,0.0156,27.6,present
 Iraq,CONNECT,Quality,Median Fixed Broadband Download Speeds (Mbps),0.125,0.0312,23.5,present
@@ -428,7 +428,7 @@ Ireland,CONNECT,Access,Number of internet users,0.05,0.0125,40.8,present
 Ireland,CONNECT,Access,Number of smart phone users,0.05,0.0125,41.5,present
 Ireland,CONNECT,Access,Population covered by LTE,0.05,0.0125,40.9,present
 Ireland,CONNECT,Affordability,"Fixed (broadband) internet price, USD PPP",0.0625,0.0156,55.8,present
-Ireland,CONNECT,Affordability,Price of cheapest smartphone in USD PPP,0.0625,0.0156,70.4,present
+Ireland,CONNECT,Affordability,Price of cheapest smartphone,0.0625,0.0156,53.6,present
 Ireland,CONNECT,Affordability,Price of mobile data and voice basket (HC) PPP,0.0625,0.0156,53.5,present
 Ireland,CONNECT,Affordability,Price of mobile data and voice basket (LC) PPP,0.0625,0.0156,40.5,present
 Ireland,CONNECT,Quality,Median Fixed Broadband Download Speeds (Mbps),0.125,0.0312,59.6,present
@@ -442,7 +442,7 @@ Israel,CONNECT,Access,Number of internet users,0.05,0.0125,41.2,present
 Israel,CONNECT,Access,Number of smart phone users,0.05,0.0125,41.9,present
 Israel,CONNECT,Access,Population covered by LTE,0.05,0.0125,41.3,present
 Israel,CONNECT,Affordability,"Fixed (broadband) internet price, USD PPP",0.0625,0.0156,64.3,present
-Israel,CONNECT,Affordability,Price of cheapest smartphone in USD PPP,0.0625,0.0156,68.4,present
+Israel,CONNECT,Affordability,Price of cheapest smartphone,0.0625,0.0156,40.1,present
 Israel,CONNECT,Affordability,Price of mobile data and voice basket (HC) PPP,0.0625,0.0156,73.7,present
 Israel,CONNECT,Affordability,Price of mobile data and voice basket (LC) PPP,0.0625,0.0156,67.4,present
 Israel,CONNECT,Quality,Median Fixed Broadband Download Speeds (Mbps),0.125,0.0312,78.5,present
@@ -456,7 +456,7 @@ Italy,CONNECT,Access,Number of internet users,0.05,0.0125,47.3,present
 Italy,CONNECT,Access,Number of smart phone users,0.05,0.0125,48.0,present
 Italy,CONNECT,Access,Population covered by LTE,0.05,0.0125,46.4,present
 Italy,CONNECT,Affordability,"Fixed (broadband) internet price, USD PPP",0.0625,0.0156,47.6,present
-Italy,CONNECT,Affordability,Price of cheapest smartphone in USD PPP,0.0625,0.0156,58.5,present
+Italy,CONNECT,Affordability,Price of cheapest smartphone,0.0625,0.0156,48.6,present
 Italy,CONNECT,Affordability,Price of mobile data and voice basket (HC) PPP,0.0625,0.0156,50.5,present
 Italy,CONNECT,Affordability,Price of mobile data and voice basket (LC) PPP,0.0625,0.0156,36.8,present
 Italy,CONNECT,Quality,Median Fixed Broadband Download Speeds (Mbps),0.125,0.0312,36.1,present
@@ -470,7 +470,7 @@ Japan,CONNECT,Access,Number of internet users,0.05,0.0125,54.4,present
 Japan,CONNECT,Access,Number of smart phone users,0.05,0.0125,55.4,present
 Japan,CONNECT,Access,Population covered by LTE,0.05,0.0125,52.7,present
 Japan,CONNECT,Affordability,"Fixed (broadband) internet price, USD PPP",0.0625,0.0156,50.2,present
-Japan,CONNECT,Affordability,Price of cheapest smartphone in USD PPP,0.0625,0.0156,40.1,present
+Japan,CONNECT,Affordability,Price of cheapest smartphone,0.0625,0.0156,34.6,present
 Japan,CONNECT,Affordability,Price of mobile data and voice basket (HC) PPP,0.0625,0.0156,35.0,present
 Japan,CONNECT,Affordability,Price of mobile data and voice basket (LC) PPP,0.0625,0.0156,27.9,present
 Japan,CONNECT,Quality,Median Fixed Broadband Download Speeds (Mbps),0.125,0.0312,67.1,present
@@ -484,7 +484,7 @@ Kazakhstan,CONNECT,Access,Number of internet users,0.05,0.0125,42.6,present
 Kazakhstan,CONNECT,Access,Number of smart phone users,0.05,0.0125,43.1,present
 Kazakhstan,CONNECT,Access,Population covered by LTE,0.05,0.0125,42.4,present
 Kazakhstan,CONNECT,Affordability,"Fixed (broadband) internet price, USD PPP",0.0625,0.0156,70.4,present
-Kazakhstan,CONNECT,Affordability,Price of cheapest smartphone in USD PPP,0.0625,0.0156,37.0,present
+Kazakhstan,CONNECT,Affordability,Price of cheapest smartphone,0.0625,0.0156,55.6,present
 Kazakhstan,CONNECT,Affordability,Price of mobile data and voice basket (HC) PPP,0.0625,0.0156,27.2,present
 Kazakhstan,CONNECT,Affordability,Price of mobile data and voice basket (LC) PPP,0.0625,0.0156,14.2,present
 Kazakhstan,CONNECT,Quality,Median Fixed Broadband Download Speeds (Mbps),0.125,0.0312,31.1,present
@@ -498,7 +498,7 @@ Kenya,CONNECT,Access,Number of internet users,0.05,0.0125,44.1,present
 Kenya,CONNECT,Access,Number of smart phone users,0.05,0.0125,44.1,present
 Kenya,CONNECT,Access,Population covered by LTE,0.05,0.0125,46.1,present
 Kenya,CONNECT,Affordability,"Fixed (broadband) internet price, USD PPP",0.0625,0.0156,27.3,present
-Kenya,CONNECT,Affordability,Price of cheapest smartphone in USD PPP,0.0625,0.0156,57.0,present
+Kenya,CONNECT,Affordability,Price of cheapest smartphone,0.0625,0.0156,70.7,present
 Kenya,CONNECT,Affordability,Price of mobile data and voice basket (HC) PPP,0.0625,0.0156,51.7,present
 Kenya,CONNECT,Affordability,Price of mobile data and voice basket (LC) PPP,0.0625,0.0156,78.3,present
 Kenya,CONNECT,Quality,Median Fixed Broadband Download Speeds (Mbps),0.125,0.0312,19.2,present
@@ -512,7 +512,7 @@ Kuwait,CONNECT,Access,Number of internet users,0.05,0.0125,40.7,present
 Kuwait,CONNECT,Access,Number of smart phone users,0.05,0.0125,41.4,present
 Kuwait,CONNECT,Access,Population covered by LTE,0.05,0.0125,40.8,present
 Kuwait,CONNECT,Affordability,"Fixed (broadband) internet price, USD PPP",0.0625,0.0156,66.3,present
-Kuwait,CONNECT,Affordability,Price of cheapest smartphone in USD PPP,0.0625,0.0156,56.4,present
+Kuwait,CONNECT,Affordability,Price of cheapest smartphone,0.0625,0.0156,51.6,present
 Kuwait,CONNECT,Affordability,Price of mobile data and voice basket (HC) PPP,0.0625,0.0156,25.7,present
 Kuwait,CONNECT,Affordability,Price of mobile data and voice basket (LC) PPP,0.0625,0.0156,16.2,present
 Kuwait,CONNECT,Quality,Median Fixed Broadband Download Speeds (Mbps),0.125,0.0312,72.8,present
@@ -526,7 +526,7 @@ Malaysia,CONNECT,Access,Number of internet users,0.05,0.0125,44.6,present
 Malaysia,CONNECT,Access,Number of smart phone users,0.05,0.0125,45.3,present
 Malaysia,CONNECT,Access,Population covered by LTE,0.05,0.0125,44.0,present
 Malaysia,CONNECT,Affordability,"Fixed (broadband) internet price, USD PPP",0.0625,0.0156,29.4,present
-Malaysia,CONNECT,Affordability,Price of cheapest smartphone in USD PPP,0.0625,0.0156,,missing
+Malaysia,CONNECT,Affordability,Price of cheapest smartphone,0.0625,0.0156,,missing
 Malaysia,CONNECT,Affordability,Price of mobile data and voice basket (HC) PPP,0.0625,0.0156,66.4,present
 Malaysia,CONNECT,Affordability,Price of mobile data and voice basket (LC) PPP,0.0625,0.0156,48.3,present
 Malaysia,CONNECT,Quality,Median Fixed Broadband Download Speeds (Mbps),0.125,0.0312,52.6,present
@@ -540,7 +540,7 @@ Mexico,CONNECT,Access,Number of internet users,0.05,0.0125,54.8,present
 Mexico,CONNECT,Access,Number of smart phone users,0.05,0.0125,52.0,present
 Mexico,CONNECT,Access,Population covered by LTE,0.05,0.0125,53.8,present
 Mexico,CONNECT,Affordability,"Fixed (broadband) internet price, USD PPP",0.0625,0.0156,62.0,present
-Mexico,CONNECT,Affordability,Price of cheapest smartphone in USD PPP,0.0625,0.0156,76.6,present
+Mexico,CONNECT,Affordability,Price of cheapest smartphone,0.0625,0.0156,74.3,present
 Mexico,CONNECT,Affordability,Price of mobile data and voice basket (HC) PPP,0.0625,0.0156,40.8,present
 Mexico,CONNECT,Affordability,Price of mobile data and voice basket (LC) PPP,0.0625,0.0156,55.8,present
 Mexico,CONNECT,Quality,Median Fixed Broadband Download Speeds (Mbps),0.125,0.0312,37.7,present
@@ -554,7 +554,7 @@ Morocco,CONNECT,Access,Number of internet users,0.05,0.0125,44.2,present
 Morocco,CONNECT,Access,Number of smart phone users,0.05,0.0125,44.8,present
 Morocco,CONNECT,Access,Population covered by LTE,0.05,0.0125,44.3,present
 Morocco,CONNECT,Affordability,"Fixed (broadband) internet price, USD PPP",0.0625,0.0156,68.7,present
-Morocco,CONNECT,Affordability,Price of cheapest smartphone in USD PPP,0.0625,0.0156,67.4,present
+Morocco,CONNECT,Affordability,Price of cheapest smartphone,0.0625,0.0156,73.8,present
 Morocco,CONNECT,Affordability,Price of mobile data and voice basket (HC) PPP,0.0625,0.0156,63.4,present
 Morocco,CONNECT,Affordability,Price of mobile data and voice basket (LC) PPP,0.0625,0.0156,80.4,present
 Morocco,CONNECT,Quality,Median Fixed Broadband Download Speeds (Mbps),0.125,0.0312,24.5,present
@@ -568,7 +568,7 @@ Netherlands,CONNECT,Access,Number of internet users,0.05,0.0125,42.5,present
 Netherlands,CONNECT,Access,Number of smart phone users,0.05,0.0125,43.1,present
 Netherlands,CONNECT,Access,Population covered by LTE,0.05,0.0125,42.2,present
 Netherlands,CONNECT,Affordability,"Fixed (broadband) internet price, USD PPP",0.0625,0.0156,42.5,present
-Netherlands,CONNECT,Affordability,Price of cheapest smartphone in USD PPP,0.0625,0.0156,34.6,present
+Netherlands,CONNECT,Affordability,Price of cheapest smartphone,0.0625,0.0156,11.0,present
 Netherlands,CONNECT,Affordability,Price of mobile data and voice basket (HC) PPP,0.0625,0.0156,30.2,present
 Netherlands,CONNECT,Affordability,Price of mobile data and voice basket (LC) PPP,0.0625,0.0156,38.0,present
 Netherlands,CONNECT,Quality,Median Fixed Broadband Download Speeds (Mbps),0.125,0.0312,64.1,present
@@ -582,7 +582,7 @@ New Zealand,CONNECT,Access,Number of internet users,0.05,0.0125,40.7,present
 New Zealand,CONNECT,Access,Number of smart phone users,0.05,0.0125,41.5,present
 New Zealand,CONNECT,Access,Population covered by LTE,0.05,0.0125,40.9,present
 New Zealand,CONNECT,Affordability,"Fixed (broadband) internet price, USD PPP",0.0625,0.0156,50.0,present
-New Zealand,CONNECT,Affordability,Price of cheapest smartphone in USD PPP,0.0625,0.0156,81.4,present
+New Zealand,CONNECT,Affordability,Price of cheapest smartphone,0.0625,0.0156,72.2,present
 New Zealand,CONNECT,Affordability,Price of mobile data and voice basket (HC) PPP,0.0625,0.0156,34.4,present
 New Zealand,CONNECT,Affordability,Price of mobile data and voice basket (LC) PPP,0.0625,0.0156,62.1,present
 New Zealand,CONNECT,Quality,Median Fixed Broadband Download Speeds (Mbps),0.125,0.0312,60.8,present
@@ -596,7 +596,7 @@ Nigeria,CONNECT,Access,Number of internet users,0.05,0.0125,54.2,present
 Nigeria,CONNECT,Access,Number of smart phone users,0.05,0.0125,52.0,present
 Nigeria,CONNECT,Access,Population covered by LTE,0.05,0.0125,60.1,present
 Nigeria,CONNECT,Affordability,"Fixed (broadband) internet price, USD PPP",0.0625,0.0156,37.8,present
-Nigeria,CONNECT,Affordability,Price of cheapest smartphone in USD PPP,0.0625,0.0156,,missing
+Nigeria,CONNECT,Affordability,Price of cheapest smartphone,0.0625,0.0156,,missing
 Nigeria,CONNECT,Affordability,Price of mobile data and voice basket (HC) PPP,0.0625,0.0156,73.1,present
 Nigeria,CONNECT,Affordability,Price of mobile data and voice basket (LC) PPP,0.0625,0.0156,72.7,present
 Nigeria,CONNECT,Quality,Median Fixed Broadband Download Speeds (Mbps),0.125,0.0312,21.0,present
@@ -610,7 +610,7 @@ Norway,CONNECT,Access,Number of internet users,0.05,0.0125,40.8,present
 Norway,CONNECT,Access,Number of smart phone users,0.05,0.0125,41.5,present
 Norway,CONNECT,Access,Population covered by LTE,0.05,0.0125,40.9,present
 Norway,CONNECT,Affordability,"Fixed (broadband) internet price, USD PPP",0.0625,0.0156,9.5,present
-Norway,CONNECT,Affordability,Price of cheapest smartphone in USD PPP,0.0625,0.0156,52.5,present
+Norway,CONNECT,Affordability,Price of cheapest smartphone,0.0625,0.0156,25.9,present
 Norway,CONNECT,Affordability,Price of mobile data and voice basket (HC) PPP,0.0625,0.0156,18.4,present
 Norway,CONNECT,Affordability,Price of mobile data and voice basket (LC) PPP,0.0625,0.0156,8.1,present
 Norway,CONNECT,Quality,Median Fixed Broadband Download Speeds (Mbps),0.125,0.0312,46.9,present
@@ -624,7 +624,7 @@ Pakistan,CONNECT,Access,Number of internet users,0.05,0.0125,56.6,present
 Pakistan,CONNECT,Access,Number of smart phone users,0.05,0.0125,56.9,present
 Pakistan,CONNECT,Access,Population covered by LTE,0.05,0.0125,61.7,present
 Pakistan,CONNECT,Affordability,"Fixed (broadband) internet price, USD PPP",0.0625,0.0156,71.6,present
-Pakistan,CONNECT,Affordability,Price of cheapest smartphone in USD PPP,0.0625,0.0156,,missing
+Pakistan,CONNECT,Affordability,Price of cheapest smartphone,0.0625,0.0156,,missing
 Pakistan,CONNECT,Affordability,Price of mobile data and voice basket (HC) PPP,0.0625,0.0156,75.7,present
 Pakistan,CONNECT,Affordability,Price of mobile data and voice basket (LC) PPP,0.0625,0.0156,78.1,present
 Pakistan,CONNECT,Quality,Median Fixed Broadband Download Speeds (Mbps),0.125,0.0312,18.2,present
@@ -638,7 +638,7 @@ Peru,CONNECT,Access,Number of internet users,0.05,0.0125,43.9,present
 Peru,CONNECT,Access,Number of smart phone users,0.05,0.0125,43.9,present
 Peru,CONNECT,Access,Population covered by LTE,0.05,0.0125,43.7,present
 Peru,CONNECT,Affordability,"Fixed (broadband) internet price, USD PPP",0.0625,0.0156,58.0,present
-Peru,CONNECT,Affordability,Price of cheapest smartphone in USD PPP,0.0625,0.0156,57.7,present
+Peru,CONNECT,Affordability,Price of cheapest smartphone,0.0625,0.0156,62.1,present
 Peru,CONNECT,Affordability,Price of mobile data and voice basket (HC) PPP,0.0625,0.0156,69.4,present
 Peru,CONNECT,Affordability,Price of mobile data and voice basket (LC) PPP,0.0625,0.0156,61.4,present
 Peru,CONNECT,Quality,Median Fixed Broadband Download Speeds (Mbps),0.125,0.0312,69.8,present
@@ -652,7 +652,7 @@ Philippines,CONNECT,Access,Number of internet users,0.05,0.0125,52.4,present
 Philippines,CONNECT,Access,Number of smart phone users,0.05,0.0125,50.6,present
 Philippines,CONNECT,Access,Population covered by LTE,0.05,0.0125,52.3,present
 Philippines,CONNECT,Affordability,"Fixed (broadband) internet price, USD PPP",0.0625,0.0156,50.4,present
-Philippines,CONNECT,Affordability,Price of cheapest smartphone in USD PPP,0.0625,0.0156,28.8,present
+Philippines,CONNECT,Affordability,Price of cheapest smartphone,0.0625,0.0156,55.8,present
 Philippines,CONNECT,Affordability,Price of mobile data and voice basket (HC) PPP,0.0625,0.0156,46.3,present
 Philippines,CONNECT,Affordability,Price of mobile data and voice basket (LC) PPP,0.0625,0.0156,54.4,present
 Philippines,CONNECT,Quality,Median Fixed Broadband Download Speeds (Mbps),0.125,0.0312,37.5,present
@@ -666,7 +666,7 @@ Poland,CONNECT,Access,Number of internet users,0.05,0.0125,44.4,present
 Poland,CONNECT,Access,Number of smart phone users,0.05,0.0125,45.1,present
 Poland,CONNECT,Access,Population covered by LTE,0.05,0.0125,44.2,present
 Poland,CONNECT,Affordability,"Fixed (broadband) internet price, USD PPP",0.0625,0.0156,62.4,present
-Poland,CONNECT,Affordability,Price of cheapest smartphone in USD PPP,0.0625,0.0156,67.4,present
+Poland,CONNECT,Affordability,Price of cheapest smartphone,0.0625,0.0156,69.2,present
 Poland,CONNECT,Affordability,Price of mobile data and voice basket (HC) PPP,0.0625,0.0156,69.2,present
 Poland,CONNECT,Affordability,Price of mobile data and voice basket (LC) PPP,0.0625,0.0156,61.1,present
 Poland,CONNECT,Quality,Median Fixed Broadband Download Speeds (Mbps),0.125,0.0312,62.3,present
@@ -680,7 +680,7 @@ Portugal,CONNECT,Access,Number of internet users,0.05,0.0125,41.3,present
 Portugal,CONNECT,Access,Number of smart phone users,0.05,0.0125,42.0,present
 Portugal,CONNECT,Access,Population covered by LTE,0.05,0.0125,41.4,present
 Portugal,CONNECT,Affordability,"Fixed (broadband) internet price, USD PPP",0.0625,0.0156,67.5,present
-Portugal,CONNECT,Affordability,Price of cheapest smartphone in USD PPP,0.0625,0.0156,68.4,present
+Portugal,CONNECT,Affordability,Price of cheapest smartphone,0.0625,0.0156,63.6,present
 Portugal,CONNECT,Affordability,Price of mobile data and voice basket (HC) PPP,0.0625,0.0156,70.5,present
 Portugal,CONNECT,Affordability,Price of mobile data and voice basket (LC) PPP,0.0625,0.0156,63.0,present
 Portugal,CONNECT,Quality,Median Fixed Broadband Download Speeds (Mbps),0.125,0.0312,70.7,present
@@ -694,7 +694,7 @@ Qatar,CONNECT,Access,Number of internet users,0.05,0.0125,40.5,present
 Qatar,CONNECT,Access,Number of smart phone users,0.05,0.0125,41.2,present
 Qatar,CONNECT,Access,Population covered by LTE,0.05,0.0125,40.6,present
 Qatar,CONNECT,Affordability,"Fixed (broadband) internet price, USD PPP",0.0625,0.0156,2.6,present
-Qatar,CONNECT,Affordability,Price of cheapest smartphone in USD PPP,0.0625,0.0156,57.5,present
+Qatar,CONNECT,Affordability,Price of cheapest smartphone,0.0625,0.0156,52.7,present
 Qatar,CONNECT,Affordability,Price of mobile data and voice basket (HC) PPP,0.0625,0.0156,49.3,present
 Qatar,CONNECT,Affordability,Price of mobile data and voice basket (LC) PPP,0.0625,0.0156,50.7,present
 Qatar,CONNECT,Quality,Median Fixed Broadband Download Speeds (Mbps),0.125,0.0312,65.5,present
@@ -708,7 +708,7 @@ Republic of Korea,CONNECT,Access,Number of internet users,0.05,0.0125,46.5,prese
 Republic of Korea,CONNECT,Access,Number of smart phone users,0.05,0.0125,47.4,present
 Republic of Korea,CONNECT,Access,Population covered by LTE,0.05,0.0125,45.6,present
 Republic of Korea,CONNECT,Affordability,"Fixed (broadband) internet price, USD PPP",0.0625,0.0156,56.7,present
-Republic of Korea,CONNECT,Affordability,Price of cheapest smartphone in USD PPP,0.0625,0.0156,11.9,present
+Republic of Korea,CONNECT,Affordability,Price of cheapest smartphone,0.0625,0.0156,10.4,present
 Republic of Korea,CONNECT,Affordability,Price of mobile data and voice basket (HC) PPP,0.0625,0.0156,37.2,present
 Republic of Korea,CONNECT,Affordability,Price of mobile data and voice basket (LC) PPP,0.0625,0.0156,35.4,present
 Republic of Korea,CONNECT,Quality,Median Fixed Broadband Download Speeds (Mbps),0.125,0.0312,69.5,present
@@ -722,7 +722,7 @@ Romania,CONNECT,Access,Number of internet users,0.05,0.0125,42.2,present
 Romania,CONNECT,Access,Number of smart phone users,0.05,0.0125,42.9,present
 Romania,CONNECT,Access,Population covered by LTE,0.05,0.0125,42.2,present
 Romania,CONNECT,Affordability,"Fixed (broadband) internet price, USD PPP",0.0625,0.0156,77.0,present
-Romania,CONNECT,Affordability,Price of cheapest smartphone in USD PPP,0.0625,0.0156,80.2,present
+Romania,CONNECT,Affordability,Price of cheapest smartphone,0.0625,0.0156,30.6,present
 Romania,CONNECT,Affordability,Price of mobile data and voice basket (HC) PPP,0.0625,0.0156,70.1,present
 Romania,CONNECT,Affordability,Price of mobile data and voice basket (LC) PPP,0.0625,0.0156,62.3,present
 Romania,CONNECT,Quality,Median Fixed Broadband Download Speeds (Mbps),0.125,0.0312,74.2,present
@@ -736,7 +736,7 @@ Russian Federation,CONNECT,Access,Number of internet users,0.05,0.0125,58.7,pres
 Russian Federation,CONNECT,Access,Number of smart phone users,0.05,0.0125,56.9,present
 Russian Federation,CONNECT,Access,Population covered by LTE,0.05,0.0125,54.4,present
 Russian Federation,CONNECT,Affordability,"Fixed (broadband) internet price, USD PPP",0.0625,0.0156,73.4,present
-Russian Federation,CONNECT,Affordability,Price of cheapest smartphone in USD PPP,0.0625,0.0156,58.0,present
+Russian Federation,CONNECT,Affordability,Price of cheapest smartphone,0.0625,0.0156,70.8,present
 Russian Federation,CONNECT,Affordability,Price of mobile data and voice basket (HC) PPP,0.0625,0.0156,46.0,present
 Russian Federation,CONNECT,Affordability,Price of mobile data and voice basket (LC) PPP,0.0625,0.0156,57.8,present
 Russian Federation,CONNECT,Quality,Median Fixed Broadband Download Speeds (Mbps),0.125,0.0312,,missing
@@ -750,7 +750,7 @@ Rwanda,CONNECT,Access,Number of internet users,0.05,0.0125,40.7,present
 Rwanda,CONNECT,Access,Number of smart phone users,0.05,0.0125,41.2,present
 Rwanda,CONNECT,Access,Population covered by LTE,0.05,0.0125,41.8,present
 Rwanda,CONNECT,Affordability,"Fixed (broadband) internet price, USD PPP",0.0625,0.0156,26.0,present
-Rwanda,CONNECT,Affordability,Price of cheapest smartphone in USD PPP,0.0625,0.0156,73.0,present
+Rwanda,CONNECT,Affordability,Price of cheapest smartphone,0.0625,0.0156,80.8,present
 Rwanda,CONNECT,Affordability,Price of mobile data and voice basket (HC) PPP,0.0625,0.0156,75.5,present
 Rwanda,CONNECT,Affordability,Price of mobile data and voice basket (LC) PPP,0.0625,0.0156,76.3,present
 Rwanda,CONNECT,Quality,Median Fixed Broadband Download Speeds (Mbps),0.125,0.0312,21.5,present
@@ -764,7 +764,7 @@ Saudi Arabia,CONNECT,Access,Number of internet users,0.05,0.0125,44.8,present
 Saudi Arabia,CONNECT,Access,Number of smart phone users,0.05,0.0125,44.3,present
 Saudi Arabia,CONNECT,Access,Population covered by LTE,0.05,0.0125,43.8,present
 Saudi Arabia,CONNECT,Affordability,"Fixed (broadband) internet price, USD PPP",0.0625,0.0156,75.7,present
-Saudi Arabia,CONNECT,Affordability,Price of cheapest smartphone in USD PPP,0.0625,0.0156,7.6,present
+Saudi Arabia,CONNECT,Affordability,Price of cheapest smartphone,0.0625,0.0156,12.8,present
 Saudi Arabia,CONNECT,Affordability,Price of mobile data and voice basket (HC) PPP,0.0625,0.0156,14.7,present
 Saudi Arabia,CONNECT,Affordability,Price of mobile data and voice basket (LC) PPP,0.0625,0.0156,31.9,present
 Saudi Arabia,CONNECT,Quality,Median Fixed Broadband Download Speeds (Mbps),0.125,0.0312,51.6,present
@@ -778,7 +778,7 @@ Serbia,CONNECT,Access,Number of internet users,0.05,0.0125,40.8,present
 Serbia,CONNECT,Access,Number of smart phone users,0.05,0.0125,41.6,present
 Serbia,CONNECT,Access,Population covered by LTE,0.05,0.0125,41.0,present
 Serbia,CONNECT,Affordability,"Fixed (broadband) internet price, USD PPP",0.0625,0.0156,48.1,present
-Serbia,CONNECT,Affordability,Price of cheapest smartphone in USD PPP,0.0625,0.0156,61.3,present
+Serbia,CONNECT,Affordability,Price of cheapest smartphone,0.0625,0.0156,66.4,present
 Serbia,CONNECT,Affordability,Price of mobile data and voice basket (HC) PPP,0.0625,0.0156,30.4,present
 Serbia,CONNECT,Affordability,Price of mobile data and voice basket (LC) PPP,0.0625,0.0156,73.6,present
 Serbia,CONNECT,Quality,Median Fixed Broadband Download Speeds (Mbps),0.125,0.0312,36.8,present
@@ -792,7 +792,7 @@ Singapore,CONNECT,Access,Number of internet users,0.05,0.0125,40.8,present
 Singapore,CONNECT,Access,Number of smart phone users,0.05,0.0125,41.6,present
 Singapore,CONNECT,Access,Population covered by LTE,0.05,0.0125,40.9,present
 Singapore,CONNECT,Affordability,"Fixed (broadband) internet price, USD PPP",0.0625,0.0156,21.1,present
-Singapore,CONNECT,Affordability,Price of cheapest smartphone in USD PPP,0.0625,0.0156,48.5,present
+Singapore,CONNECT,Affordability,Price of cheapest smartphone,0.0625,0.0156,43.7,present
 Singapore,CONNECT,Affordability,Price of mobile data and voice basket (HC) PPP,0.0625,0.0156,69.4,present
 Singapore,CONNECT,Affordability,Price of mobile data and voice basket (LC) PPP,0.0625,0.0156,61.4,present
 Singapore,CONNECT,Quality,Median Fixed Broadband Download Speeds (Mbps),0.125,0.0312,95.3,present
@@ -806,7 +806,7 @@ Slovakia,CONNECT,Access,Number of internet users,0.05,0.0125,40.7,present
 Slovakia,CONNECT,Access,Number of smart phone users,0.05,0.0125,41.4,present
 Slovakia,CONNECT,Access,Population covered by LTE,0.05,0.0125,40.9,present
 Slovakia,CONNECT,Affordability,"Fixed (broadband) internet price, USD PPP",0.0625,0.0156,66.3,present
-Slovakia,CONNECT,Affordability,Price of cheapest smartphone in USD PPP,0.0625,0.0156,60.3,present
+Slovakia,CONNECT,Affordability,Price of cheapest smartphone,0.0625,0.0156,56.7,present
 Slovakia,CONNECT,Affordability,Price of mobile data and voice basket (HC) PPP,0.0625,0.0156,20.3,present
 Slovakia,CONNECT,Affordability,Price of mobile data and voice basket (LC) PPP,0.0625,0.0156,28.8,present
 Slovakia,CONNECT,Quality,Median Fixed Broadband Download Speeds (Mbps),0.125,0.0312,37.6,present
@@ -820,7 +820,7 @@ South Africa,CONNECT,Access,Number of internet users,0.05,0.0125,46.7,present
 South Africa,CONNECT,Access,Number of smart phone users,0.05,0.0125,46.1,present
 South Africa,CONNECT,Access,Population covered by LTE,0.05,0.0125,47.0,present
 South Africa,CONNECT,Affordability,"Fixed (broadband) internet price, USD PPP",0.0625,0.0156,52.9,present
-South Africa,CONNECT,Affordability,Price of cheapest smartphone in USD PPP,0.0625,0.0156,80.1,present
+South Africa,CONNECT,Affordability,Price of cheapest smartphone,0.0625,0.0156,81.5,present
 South Africa,CONNECT,Affordability,Price of mobile data and voice basket (HC) PPP,0.0625,0.0156,11.8,present
 South Africa,CONNECT,Affordability,Price of mobile data and voice basket (LC) PPP,0.0625,0.0156,63.8,present
 South Africa,CONNECT,Quality,Median Fixed Broadband Download Speeds (Mbps),0.125,0.0312,23.4,present
@@ -834,7 +834,7 @@ Spain,CONNECT,Access,Number of internet users,0.05,0.0125,46.3,present
 Spain,CONNECT,Access,Number of smart phone users,0.05,0.0125,46.8,present
 Spain,CONNECT,Access,Population covered by LTE,0.05,0.0125,45.3,present
 Spain,CONNECT,Affordability,"Fixed (broadband) internet price, USD PPP",0.0625,0.0156,60.9,present
-Spain,CONNECT,Affordability,Price of cheapest smartphone in USD PPP,0.0625,0.0156,51.7,present
+Spain,CONNECT,Affordability,Price of cheapest smartphone,0.0625,0.0156,41.9,present
 Spain,CONNECT,Affordability,Price of mobile data and voice basket (HC) PPP,0.0625,0.0156,61.6,present
 Spain,CONNECT,Affordability,Price of mobile data and voice basket (LC) PPP,0.0625,0.0156,50.7,present
 Spain,CONNECT,Quality,Median Fixed Broadband Download Speeds (Mbps),0.125,0.0312,72.1,present
@@ -848,7 +848,7 @@ Sri Lanka,CONNECT,Access,Number of internet users,0.05,0.0125,41.7,present
 Sri Lanka,CONNECT,Access,Number of smart phone users,0.05,0.0125,41.6,present
 Sri Lanka,CONNECT,Access,Population covered by LTE,0.05,0.0125,42.6,present
 Sri Lanka,CONNECT,Affordability,"Fixed (broadband) internet price, USD PPP",0.0625,0.0156,81.0,present
-Sri Lanka,CONNECT,Affordability,Price of cheapest smartphone in USD PPP,0.0625,0.0156,8.6,present
+Sri Lanka,CONNECT,Affordability,Price of cheapest smartphone,0.0625,0.0156,42.4,present
 Sri Lanka,CONNECT,Affordability,Price of mobile data and voice basket (HC) PPP,0.0625,0.0156,80.1,present
 Sri Lanka,CONNECT,Affordability,Price of mobile data and voice basket (LC) PPP,0.0625,0.0156,82.0,present
 Sri Lanka,CONNECT,Quality,Median Fixed Broadband Download Speeds (Mbps),0.125,0.0312,21.0,present
@@ -862,7 +862,7 @@ Sweden,CONNECT,Access,Number of internet users,0.05,0.0125,41.5,present
 Sweden,CONNECT,Access,Number of smart phone users,0.05,0.0125,42.2,present
 Sweden,CONNECT,Access,Population covered by LTE,0.05,0.0125,41.4,present
 Sweden,CONNECT,Affordability,"Fixed (broadband) internet price, USD PPP",0.0625,0.0156,27.6,present
-Sweden,CONNECT,Affordability,Price of cheapest smartphone in USD PPP,0.0625,0.0156,34.4,present
+Sweden,CONNECT,Affordability,Price of cheapest smartphone,0.0625,0.0156,12.8,present
 Sweden,CONNECT,Affordability,Price of mobile data and voice basket (HC) PPP,0.0625,0.0156,48.7,present
 Sweden,CONNECT,Affordability,Price of mobile data and voice basket (LC) PPP,0.0625,0.0156,54.0,present
 Sweden,CONNECT,Quality,Median Fixed Broadband Download Speeds (Mbps),0.125,0.0312,57.1,present
@@ -876,7 +876,7 @@ Switzerland,CONNECT,Access,Number of internet users,0.05,0.0125,41.2,present
 Switzerland,CONNECT,Access,Number of smart phone users,0.05,0.0125,41.9,present
 Switzerland,CONNECT,Access,Population covered by LTE,0.05,0.0125,41.2,present
 Switzerland,CONNECT,Affordability,"Fixed (broadband) internet price, USD PPP",0.0625,0.0156,35.2,present
-Switzerland,CONNECT,Affordability,Price of cheapest smartphone in USD PPP,0.0625,0.0156,57.7,present
+Switzerland,CONNECT,Affordability,Price of cheapest smartphone,0.0625,0.0156,19.7,present
 Switzerland,CONNECT,Affordability,Price of mobile data and voice basket (HC) PPP,0.0625,0.0156,23.6,present
 Switzerland,CONNECT,Affordability,Price of mobile data and voice basket (LC) PPP,0.0625,0.0156,27.0,present
 Switzerland,CONNECT,Quality,Median Fixed Broadband Download Speeds (Mbps),0.125,0.0312,75.5,present
@@ -890,7 +890,7 @@ Thailand,CONNECT,Access,Number of internet users,0.05,0.0125,48.9,present
 Thailand,CONNECT,Access,Number of smart phone users,0.05,0.0125,47.9,present
 Thailand,CONNECT,Access,Population covered by LTE,0.05,0.0125,47.7,present
 Thailand,CONNECT,Affordability,"Fixed (broadband) internet price, USD PPP",0.0625,0.0156,44.8,present
-Thailand,CONNECT,Affordability,Price of cheapest smartphone in USD PPP,0.0625,0.0156,33.2,present
+Thailand,CONNECT,Affordability,Price of cheapest smartphone,0.0625,0.0156,64.3,present
 Thailand,CONNECT,Affordability,Price of mobile data and voice basket (HC) PPP,0.0625,0.0156,55.7,present
 Thailand,CONNECT,Affordability,Price of mobile data and voice basket (LC) PPP,0.0625,0.0156,42.2,present
 Thailand,CONNECT,Quality,Median Fixed Broadband Download Speeds (Mbps),0.125,0.0312,78.8,present
@@ -904,7 +904,7 @@ Türkiye,CONNECT,Access,Number of internet users,0.05,0.0125,50.8,present
 Türkiye,CONNECT,Access,Number of smart phone users,0.05,0.0125,51.0,present
 Türkiye,CONNECT,Access,Population covered by LTE,0.05,0.0125,49.4,present
 Türkiye,CONNECT,Affordability,"Fixed (broadband) internet price, USD PPP",0.0625,0.0156,50.7,present
-Türkiye,CONNECT,Affordability,Price of cheapest smartphone in USD PPP,0.0625,0.0156,57.5,present
+Türkiye,CONNECT,Affordability,Price of cheapest smartphone,0.0625,0.0156,59.1,present
 Türkiye,CONNECT,Affordability,Price of mobile data and voice basket (HC) PPP,0.0625,0.0156,61.2,present
 Türkiye,CONNECT,Affordability,Price of mobile data and voice basket (LC) PPP,0.0625,0.0156,50.2,present
 Türkiye,CONNECT,Quality,Median Fixed Broadband Download Speeds (Mbps),0.125,0.0312,30.3,present
@@ -918,7 +918,7 @@ Ukraine,CONNECT,Access,Number of internet users,0.05,0.0125,45.0,present
 Ukraine,CONNECT,Access,Number of smart phone users,0.05,0.0125,45.4,present
 Ukraine,CONNECT,Access,Population covered by LTE,0.05,0.0125,44.0,present
 Ukraine,CONNECT,Affordability,"Fixed (broadband) internet price, USD PPP",0.0625,0.0156,46.5,present
-Ukraine,CONNECT,Affordability,Price of cheapest smartphone in USD PPP,0.0625,0.0156,33.2,present
+Ukraine,CONNECT,Affordability,Price of cheapest smartphone,0.0625,0.0156,59.7,present
 Ukraine,CONNECT,Affordability,Price of mobile data and voice basket (HC) PPP,0.0625,0.0156,50.3,present
 Ukraine,CONNECT,Affordability,Price of mobile data and voice basket (LC) PPP,0.0625,0.0156,36.7,present
 Ukraine,CONNECT,Quality,Median Fixed Broadband Download Speeds (Mbps),0.125,0.0312,31.7,present
@@ -932,7 +932,7 @@ United Arab Emirates,CONNECT,Access,Number of internet users,0.05,0.0125,41.6,pr
 United Arab Emirates,CONNECT,Access,Number of smart phone users,0.05,0.0125,42.4,present
 United Arab Emirates,CONNECT,Access,Population covered by LTE,0.05,0.0125,41.5,present
 United Arab Emirates,CONNECT,Affordability,"Fixed (broadband) internet price, USD PPP",0.0625,0.0156,65.3,present
-United Arab Emirates,CONNECT,Affordability,Price of cheapest smartphone in USD PPP,0.0625,0.0156,60.8,present
+United Arab Emirates,CONNECT,Affordability,Price of cheapest smartphone,0.0625,0.0156,54.3,present
 United Arab Emirates,CONNECT,Affordability,Price of mobile data and voice basket (HC) PPP,0.0625,0.0156,7.7,present
 United Arab Emirates,CONNECT,Affordability,Price of mobile data and voice basket (LC) PPP,0.0625,0.0156,38.3,present
 United Arab Emirates,CONNECT,Quality,Median Fixed Broadband Download Speeds (Mbps),0.125,0.0312,89.5,present
@@ -946,7 +946,7 @@ United Kingdom,CONNECT,Access,Number of internet users,0.05,0.0125,49.4,present
 United Kingdom,CONNECT,Access,Number of smart phone users,0.05,0.0125,46.6,present
 United Kingdom,CONNECT,Access,Population covered by LTE,0.05,0.0125,47.5,present
 United Kingdom,CONNECT,Affordability,"Fixed (broadband) internet price, USD PPP",0.0625,0.0156,45.3,present
-United Kingdom,CONNECT,Affordability,Price of cheapest smartphone in USD PPP,0.0625,0.0156,70.0,present
+United Kingdom,CONNECT,Affordability,Price of cheapest smartphone,0.0625,0.0156,51.9,present
 United Kingdom,CONNECT,Affordability,Price of mobile data and voice basket (HC) PPP,0.0625,0.0156,69.7,present
 United Kingdom,CONNECT,Affordability,Price of mobile data and voice basket (LC) PPP,0.0625,0.0156,61.9,present
 United Kingdom,CONNECT,Quality,Median Fixed Broadband Download Speeds (Mbps),0.125,0.0312,55.4,present
@@ -960,7 +960,7 @@ United States of America,CONNECT,Access,Number of internet users,0.05,0.0125,81.
 United States of America,CONNECT,Access,Number of smart phone users,0.05,0.0125,73.7,present
 United States of America,CONNECT,Access,Population covered by LTE,0.05,0.0125,74.2,present
 United States of America,CONNECT,Affordability,"Fixed (broadband) internet price, USD PPP",0.0625,0.0156,39.2,present
-United States of America,CONNECT,Affordability,Price of cheapest smartphone in USD PPP,0.0625,0.0156,55.1,present
+United States of America,CONNECT,Affordability,Price of cheapest smartphone,0.0625,0.0156,19.4,present
 United States of America,CONNECT,Affordability,Price of mobile data and voice basket (HC) PPP,0.0625,0.0156,8.6,present
 United States of America,CONNECT,Affordability,Price of mobile data and voice basket (LC) PPP,0.0625,0.0156,2.8,present
 United States of America,CONNECT,Quality,Median Fixed Broadband Download Speeds (Mbps),0.125,0.0312,80.5,present
@@ -974,7 +974,7 @@ Uzbekistan,CONNECT,Access,Number of internet users,0.05,0.0125,44.4,present
 Uzbekistan,CONNECT,Access,Number of smart phone users,0.05,0.0125,43.7,present
 Uzbekistan,CONNECT,Access,Population covered by LTE,0.05,0.0125,44.0,present
 Uzbekistan,CONNECT,Affordability,"Fixed (broadband) internet price, USD PPP",0.0625,0.0156,77.7,present
-Uzbekistan,CONNECT,Affordability,Price of cheapest smartphone in USD PPP,0.0625,0.0156,22.2,present
+Uzbekistan,CONNECT,Affordability,Price of cheapest smartphone,0.0625,0.0156,55.4,present
 Uzbekistan,CONNECT,Affordability,Price of mobile data and voice basket (HC) PPP,0.0625,0.0156,79.0,present
 Uzbekistan,CONNECT,Affordability,Price of mobile data and voice basket (LC) PPP,0.0625,0.0156,75.0,present
 Uzbekistan,CONNECT,Quality,Median Fixed Broadband Download Speeds (Mbps),0.125,0.0312,32.0,present
@@ -988,7 +988,7 @@ Viet Nam,CONNECT,Access,Number of internet users,0.05,0.0125,52.3,present
 Viet Nam,CONNECT,Access,Number of smart phone users,0.05,0.0125,52.6,present
 Viet Nam,CONNECT,Access,Population covered by LTE,0.05,0.0125,50.9,present
 Viet Nam,CONNECT,Affordability,"Fixed (broadband) internet price, USD PPP",0.0625,0.0156,70.0,present
-Viet Nam,CONNECT,Affordability,Price of cheapest smartphone in USD PPP,0.0625,0.0156,45.8,present
+Viet Nam,CONNECT,Affordability,Price of cheapest smartphone,0.0625,0.0156,70.6,present
 Viet Nam,CONNECT,Affordability,Price of mobile data and voice basket (HC) PPP,0.0625,0.0156,71.8,present
 Viet Nam,CONNECT,Affordability,Price of mobile data and voice basket (LC) PPP,0.0625,0.0156,62.5,present
 Viet Nam,CONNECT,Quality,Median Fixed Broadband Download Speeds (Mbps),0.125,0.0312,77.8,present

@@ -38,7 +38,7 @@ COLUMN_ALIASES = {
     # CONNECT · Affordability
     "Price of mobile data and voice basket (HC) PPP": "Price of mobile data and voice basket (HC) (PPP)",
     "Price of mobile data and voice basket (LC) PPP": "Price of mobile data and voice basket (LC) (PPP)",
-    "Price of cheapest smartphone in USD PPP": "Price of cheapest smartphone (PPP$)",
+    "Price of cheapest smartphone": "Price of cheapest smartphone (PPP$)",
     "Fixed (broadband) internet price, USD PPP": "Price of fixed broadband internet (PPP)",
     # CONNECT · Quality
     "Median Fixed Broadband Download Speeds (Mbps)": "Median Fixed Broadband Download Speed (Mbps)",
@@ -110,7 +110,7 @@ HIERARCHY = [
                 "indicators": [
                     ("Price of mobile data and voice basket (HC) PPP", 0.25),
                     ("Price of mobile data and voice basket (LC) PPP", 0.25),
-                    ("Price of cheapest smartphone in USD PPP", 0.25),
+                    ("Price of cheapest smartphone", 0.25),
                     ("Fixed (broadband) internet price, USD PPP", 0.25),
                 ],
             },

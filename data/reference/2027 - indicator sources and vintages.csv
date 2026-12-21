@@ -1,7 +1,7 @@
 Dataset,Pillar,Sub-pillar,Indicator,Data source,Vintage,Mixed years,Note
 Absolute,CONNECT,Affordability,Price of mobile data and voice basket (HC) PPP,ITU Datahub,2025,No,2026 ITU value not released yet.
 Absolute,CONNECT,Affordability,Price of mobile data and voice basket (LC) PPP,ITU Datahub,2025,No,2026 ITU value not released yet.
-Absolute,CONNECT,Affordability,Price of cheapest smartphone in USD PPP,GDIP,2024 (carried forward from SIDE 2026),No,GDIP published no 2025/2026 raw data; the SIDE 2026 series was reused.
+Absolute,CONNECT,Affordability,Price of cheapest smartphone,GDIP,2024,No,GDIP cheapest smartphone price in nominal USD; published 2027 header is Price of cheapest smartphone (USD); no PPP conversion applied (ADR 0026).
 Absolute,CONNECT,Affordability,"Fixed (broadband) internet price, USD PPP",ITU Datahub,2025,No,2026 ITU value not released yet.
 Absolute,CONNECT,Quality,Median Mobile Download Speeds (Mbps),Ookla Speedtest,2026,No,Speedtest data dated September 2026.
 Absolute,CONNECT,Quality,Median Fixed Broadband Download Speeds (Mbps),Ookla Speedtest,2026,No,Speedtest data dated September 2026.
@@ -66,7 +66,7 @@ Absolute,SUSTAINABILITY,Sustainability,Average Annual Loss by Climate (USD milli
 Absolute,SUSTAINABILITY,Sustainability,Data-centre water-stress exposure (0-100),WRI Aqueduct 4.0; Epoch AI and PeeringDB facility data,2027 edition (facility snapshot date not recorded),Unknown,Capacity-weighted mean sub-basin water-stress score for data centres; countries with <3 facilities blank (ADR 0015).
 Relative,CONNECT,Affordability,Price of mobile data and voice basket (HC) PPP,Derived: ITU Datahub price ÷ World Bank GNI per capita (PPP),Price 2025; GNI 2025 (Kuwait and UAE 2024),Yes,Absolute PPP$ price converted to % of monthly GNI per capita; GNI is 2024 for Kuwait and UAE.
 Relative,CONNECT,Affordability,Price of mobile data and voice basket (LC) PPP,Derived: ITU Datahub price ÷ World Bank GNI per capita (PPP),Price 2025; GNI 2025 (Kuwait and UAE 2024),Yes,Absolute PPP$ price converted to % of monthly GNI per capita; GNI is 2024 for Kuwait and UAE.
-Relative,CONNECT,Affordability,Price of cheapest smartphone in USD PPP,Derived: GDIP price ÷ World Bank GNI per capita (PPP),Price 2024 (carried from SIDE 2026); GNI 2025 (Kuwait and UAE 2024),Yes,Absolute PPP$ price converted to % of annual GNI per capita; numerator and two GNI values differ in year.
+Relative,CONNECT,Affordability,Price of cheapest smartphone,Derived: GDIP price ÷ World Bank GNI per capita (current USD),Price 2024; GNI 2025 (Kuwait and UAE 2024),Yes,Absolute nominal USD price converted to % of annual GNI per capita; no PPP conversion on either leg (ADR 0026).
 Relative,CONNECT,Affordability,"Fixed (broadband) internet price, USD PPP",Derived: ITU Datahub price ÷ World Bank GNI per capita (PPP),Price 2025; GNI 2025 (Kuwait and UAE 2024),Yes,Absolute PPP$ price converted to % of monthly GNI per capita; GNI is 2024 for Kuwait and UAE.
 Relative,CONNECT,Quality,Median Mobile Download Speeds (Mbps),Ookla Speedtest (carried from Absolute),2026,No,Relative value is identical to the Absolute column.
 Relative,CONNECT,Quality,Median Fixed Broadband Download Speeds (Mbps),Ookla Speedtest (carried from Absolute),2026,No,Relative value is identical to the Absolute column.

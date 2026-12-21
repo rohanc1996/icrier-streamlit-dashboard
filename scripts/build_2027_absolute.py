@@ -62,8 +62,8 @@ MAPPING: dict[str, dict[str, str | None]] = {
             "Price of mobile data and voice basket (HC)  (PPP)",
         "Price of mobile data and voice basket (LC) PPP":
             "Price of mobile data and voice basket (LC) (PPP)",
-        "Price of cheapest smartphone in USD PPP":
-            "Price of cheapest smartphone (PPP$)",
+        "Price of cheapest smartphone (USD)":
+            "Price of cheapest smartphone (USD)",
         "Fixed (broadband) internet price, USD PPP":
             "Price of fixed broadband internet (PPP)",
         "Median Mobile Download Speeds (Mbps)":

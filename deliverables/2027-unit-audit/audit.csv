@@ -1,7 +1,7 @@
 variant,header,n,min,median,max,max_per_capita,empty,flags
 Absolute,Price of mobile data and voice basket (HC) (PPP),71,8.15,22.14,57.56,7.570873031741503e-06,False,
 Absolute,Price of mobile data and voice basket (LC) (PPP),71,3.88,17.0,48.95,7.013960876538816e-06,False,
-Absolute,Price of cheapest smartphone (PPP$),64,59.0,172.0,480.0,5.423813235965723e-05,False,
+Absolute,Price of cheapest smartphone (USD),64,27.06,90.945,235.69,3.723777415003431e-05,False,
 Absolute,Price of fixed broadband internet (PPP),71,8.33,42.05,149.12,4.2511142084971576e-05,False,
 Absolute,Median Mobile Download Speeds (Mbps),68,32.36,104.94,681.14,0.00016894375890797136,False,
 Absolute,Median Fixed Broadband Download Speed (Mbps),70,11.04,167.14,476.02,8.108333688199974e-05,False,
@@ -78,7 +78,7 @@ Absolute,ICT Goods exports (million USD),62,2.9,3631.1795,816643.0,0.03907388868
 Absolute,Data-centre water-stress exposure (0-100),65,0.0,34.3,100.0,3.209356944358416e-05,False,
 Relative,Price of mobile data and voice basket (HC) (% of GNI PC),71,0.127758,0.665397,4.43721,2.173849074262225e-07,False,
 Relative,Price of mobile data and voice basket (LC) (% of GNI PC),71,0.127758,0.5539,2.71236,1.604094516011397e-07,False,
-Relative,Price of cheapest smartphone (% of GNI per capita),64,0.0130018,0.0457641,0.315977,2.009953641691824e-08,False,
+Relative,Price of cheapest smartphone (% of GNI per capita),64,0.0129599,0.04660015,0.317673,2.0956472911163242e-08,False,
 Relative,Price of fixed broadband internet (% of GNI),71,0.248224,1.10716,19.4793,1.3370062516897641e-06,False,
 Relative,Median Mobile Download Speeds (Mbps),68,32.36,104.94,681.14,0.00016894375890797136,False,
 Relative,Median Fixed Broadband Download Speed (Mbps),70,11.04,167.14,476.02,8.108333688199974e-05,False,

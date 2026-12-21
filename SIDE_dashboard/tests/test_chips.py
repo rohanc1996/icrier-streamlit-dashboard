@@ -944,7 +944,6 @@ def test_2027_extension() -> None:
         "Safety and security",
         "Open Data Score",
         "AAL by Climate (Million USD) for the Telecom Sector- Existing Climate",
-        "Price of cheapest smartphone (PPP$)",
         "Consumer Spend on Mobile Apps (millions USD)",
         "Responsible AI - Conference Submissions on RAI Topics (Total)",
     }

@@ -268,6 +268,19 @@ EDITION_ADJUSTMENTS: dict[str, dict[str, tuple[str, float]]] = {
             ("Digitally delivered services (exports)", 1.0),
         "ICT Goods imports (million USD)": ("ICT Goods imports", 1.0),
         "ICT Goods exports (million USD)": ("ICT Goods exports", 1.0),
+        # 2027 publishes the smartphone price in nominal USD (docs/decisions/0026);
+        # keep the canonical framework key so earlier editions and the CHIPS
+        # hierarchy still resolve against the same leaf.
+        "Price of cheapest smartphone (USD)":
+            ("Price of cheapest smartphone (PPP$)", 1.0),
+    },
+}
+
+# Edition-specific reader-facing labels for canonical columns whose 2027
+# published header changed meaning/unit but keeps the canonical framework key.
+EDITION_FRIENDLY_NAMES: dict[str, dict[str, str]] = {
+    "2027": {
+        "Price of cheapest smartphone (PPP$)": "Cheapest smartphone price (USD)",
     },
 }
 
@@ -590,6 +603,14 @@ def load_app_data(path: Path | str = DATA_FILE) -> AppData:
     ]
 
     friendly_names = {c: resolve_friendly_name(c) for c in numeric_df.columns}
+    edition_friendly = (
+        EDITION_FRIENDLY_NAMES.get(_edition_match.group(1), {})
+        if _edition_match
+        else {}
+    )
+    for col, label in edition_friendly.items():
+        if col in friendly_names:
+            friendly_names[col] = label
 
     # The canonical key is shared by both bases but holds different quantities:
     # the Absolute edition carries totals, while the Relative edition carries

@@ -1,11 +1,12 @@
 #!/usr/bin/env python3
 """Export 2027 CONNECT price indicators in nominal USD alongside CHIPS scores.
 
-The four absolute price columns are published in PPP$; this divides each by
-``PPP_factor_2025`` (FCRF / PA.NUS.PPP, from data/denominators.csv) to get
-nominal USD. Scores come from the dashboard's own CHIPS engine on the 2027
-Absolute dataset (default z-score method, 0-1 scale); they are not recomputed
-on the nominal values.
+The mobile basket and fixed-broadband columns are published in PPP$; this
+divides them by ``PPP_factor_2025`` (FCRF / PA.NUS.PPP, from
+data/denominators.csv) to get nominal USD. The smartphone price is already
+published in nominal USD. Scores come from the dashboard's own CHIPS engine on
+the 2027 Absolute dataset (default z-score method, 0-1 scale); they are not
+recomputed on the nominal values.
 
 Output: deliverables/nominal-connect-prices/connect_nominal_with_chips.csv
 Run:    ./.venv/bin/python scripts/analysis/export_nominal_connect_prices.py
@@ -26,12 +27,12 @@ ABSOLUTE = ROOT / "data" / "SIDE 2027 - Absolute.csv"
 DENOMINATORS = ROOT / "data" / "denominators.csv"
 OUT = ROOT / "deliverables" / "nominal-connect-prices" / "connect_nominal_with_chips.csv"
 
-# Absolute PPP$ columns -> nominal output header.
+# Absolute columns -> (nominal output header, needs PPP-factor division).
 COLUMNS = [
-    ("Price of mobile data and voice basket (HC)  (PPP)", "Mobile HC (USD)"),
-    ("Price of mobile data and voice basket (LC) (PPP)", "Mobile LC (USD)"),
-    ("Price of cheapest smartphone (PPP$)", "Smartphone (USD)"),
-    ("Price of fixed broadband internet (PPP)", "Fixed broadband (USD)"),
+    ("Price of mobile data and voice basket (HC)  (PPP)", "Mobile HC (USD)", True),
+    ("Price of mobile data and voice basket (LC) (PPP)", "Mobile LC (USD)", True),
+    ("Price of cheapest smartphone (USD)", "Smartphone (USD)", False),
+    ("Price of fixed broadband internet (PPP)", "Fixed broadband (USD)", True),
 ]
 
 
@@ -58,7 +59,7 @@ def main() -> int:
     with ABSOLUTE.open(newline="", encoding="utf-8") as fh:
         rows = list(csv.reader(fh))
     hdr = rows[0]
-    ppp_idx = [hdr.index(name) for name, _ in COLUMNS]
+    col_specs = [(hdr.index(name), needs_ppp) for name, _, needs_ppp in COLUMNS]
 
     OUT.parent.mkdir(parents=True, exist_ok=True)
     with OUT.open("w", newline="", encoding="utf-8") as fh:
@@ -66,7 +67,7 @@ def main() -> int:
         writer.writerow(
             [
                 "Country",
-                *[label for _, label in COLUMNS],
+                *[label for _, label, _ in COLUMNS],
                 "CONNECT · Affordability",
                 "CONNECT",
                 "CHIPS",
@@ -78,11 +79,14 @@ def main() -> int:
                 continue
             f = factor[country]
             nominal = []
-            for i in ppp_idx:
+            for i, needs_ppp in col_specs:
                 value = num(row[i])
-                nominal.append(
-                    "" if (value is None or not f) else f"{value / f:.2f}"
-                )
+                if value is None:
+                    nominal.append("")
+                elif needs_ppp:
+                    nominal.append("" if not f else f"{value / f:.2f}")
+                else:
+                    nominal.append(f"{value:.2f}")
             score = scores.loc[country]
             writer.writerow(
                 [
