@@ -1,0 +1,66 @@
+indicator,pillar,sub_pillar,group,weight_base,weight_test,carried_forward,changed
+Price of mobile data and voice basket (HC) (PPP),CONNECT,Affordability,Affordability,0.25000000,0.25000000,False,False
+Price of mobile data and voice basket (LC) (PPP),CONNECT,Affordability,Affordability,0.25000000,0.25000000,False,False
+Price of cheapest smartphone (PPP$),CONNECT,Affordability,Affordability,0.25000000,0.25000000,False,False
+Price of fixed broadband internet (PPP),CONNECT,Affordability,Affordability,0.25000000,0.25000000,False,False
+Median Mobile Download Speeds (Mbps),CONNECT,Quality,Quality,0.50000000,0.50000000,False,False
+Median Fixed Broadband Download Speed (Mbps),CONNECT,Quality,Quality,0.50000000,0.50000000,False,False
+Number of Internet Users (absolute numbers),CONNECT,Access,Access,0.20000000,0.20000000,False,False
+Mobile Cellular Subscriptions in millions (absolute numbers),CONNECT,Access,Access,0.20000000,0.20000000,False,False
+Population covered by LTE (Absolute numbers),CONNECT,Access,Access,0.20000000,0.20000000,False,False
+Number of smartphone users (million),CONNECT,Access,Access,0.20000000,0.20000000,False,False
+"Gender gap - Number of women that need to use the internet (or stop using the internet, if negative) to achieve parity in internet penetration rate",CONNECT,Access,Access,0.20000000,0.20000000,False,False
+Number of AI users,CONNECT,AI,AI,0.33333333,0.33333333,False,False
+Compute capacity,CONNECT,AI,AI,0.33333333,0.33333333,True,False
+AI Infrastructure.1,CONNECT,AI,AI,0.33333333,0.33333333,False,False
+Number of internet users (16-64 years) using social media for work related activities,HARNESS,Apps and platform,Apps and platform,0.14285714,0.14285714,False,False
+Number of users of digital food delivery platforms (millions),HARNESS,Apps and platform,Apps and platform,0.14285714,0.14285714,False,False
+Number of users of digital health applications,HARNESS,Apps and platform,Apps and platform,0.14285714,0.14285714,False,False
+Number of e-commerce users,HARNESS,Apps and platform,Apps and platform,0.14285714,0.14285714,False,False
+Consumer Spend on Mobile Apps (millions USD),HARNESS,Apps and platform,Apps and platform,0.14285714,0.14285714,True,False
+Number of video on demand users,HARNESS,Apps and platform,Apps and platform,0.14285714,0.14285714,False,False
+Online Services Index,HARNESS,Apps and platform,Apps and platform,0.14285714,0.14285714,False,False
+Fixed-broadband Internet traffic (EB),HARNESS,Data Intensity,Data Intensity,0.50000000,0.50000000,False,False
+Mobile broadband internet traffic (EB),HARNESS,Data Intensity,Data Intensity,0.50000000,0.50000000,False,False
+Value of digital payment transactions (millions of dollars),HARNESS,Fintech,Fintech,0.50000000,0.50000000,False,False
+Users of Digital Payments (in millions),HARNESS,Fintech,Fintech,0.50000000,0.50000000,False,False
+Digitally delivered services (exports),HARNESS,Real Economy,Real Economy,0.20000000,0.20000000,False,False
+Employment: ICT sector (thousands),HARNESS,Real Economy,Real Economy,0.20000000,0.20000000,False,False
+Digitally delivered services (imports),HARNESS,Real Economy,Real Economy,0.20000000,0.20000000,False,False
+ICT Goods imports,HARNESS,Real Economy,Real Economy,0.20000000,0.20000000,False,False
+ICT Goods exports,HARNESS,Real Economy,Real Economy,0.20000000,0.20000000,False,False
+Open Data Score,HARNESS,AI,AI,0.20000000,0.20000000,True,False
+Development: Open Source models score,HARNESS,AI,AI,0.20000000,0.20000000,False,False
+AI Talent Pillar Score,HARNESS,AI,AI,0.20000000,0.20000000,False,False
+Availability zones hosting high AI capability (Tier 1) GPUs,HARNESS,AI,AI,0.20000000,0.20000000,False,False
+AI tech cycle trade exposure (% of GDP),HARNESS,AI,AI,0.20000000,0.20000000,False,False
+Number of Start-ups,INNOVATE,Investments and Startups,Investments and Startups,0.33333333,0.33333333,False,False
+Valuation of Unicorns (Millions of USD),INNOVATE,Investments and Startups,Investments and Startups,0.33333333,0.33333333,False,False
+Total funding till date of Startups having their Head Quarters or atleast one office location in India (Millions of USD),INNOVATE,Investments and Startups,Investments and Startups,0.33333333,0.33333333,False,False
+Consumer and Industrial IoT revenues (millions of USD),INNOVATE,Other Emerging Technology,Other Emerging Technology,0.14285714,0.14285714,False,False
+AR/ VR revenues (millions of USD),INNOVATE,Other Emerging Technology,Other Emerging Technology,0.14285714,0.14285714,False,False
+Metaverse revenue (millions of USD),INNOVATE,Other Emerging Technology,Other Emerging Technology,0.14285714,0.14285714,False,False
+DeFi revenue (millions of USD),INNOVATE,Other Emerging Technology,Other Emerging Technology,0.14285714,0.14285714,False,False
+Robotics revenue (millions of USD),INNOVATE,Other Emerging Technology,Other Emerging Technology,0.14285714,0.14285714,False,False
+Drones revenue (millions of USD),INNOVATE,Other Emerging Technology,Other Emerging Technology,0.14285714,0.14285714,False,False
+Crypto Index Score,INNOVATE,Other Emerging Technology,Other Emerging Technology,0.14285714,0.14285714,False,False
+AI Innovation - Research,INNOVATE,AI,Research,0.50000000,0.66666667,False,True
+AI Research and Development- score,INNOVATE,AI,Research,0.50000000,0.33333333,True,True
+Total AI Private Investment in Millions,INNOVATE,AI,Investment & commercial,0.33333333,0.40000000,False,True
+Newly Funded AI Companies,INNOVATE,AI,Investment & commercial,0.33333333,0.20000000,True,True
+AI commercial,INNOVATE,AI,Investment & commercial,0.33333333,0.40000000,False,True
+Cybersecurity revenue (Mn USD),PROTECT,Preparedness,Preparedness,0.50000000,0.50000000,False,False
+NCSI Index Score,PROTECT,Preparedness,Preparedness,0.50000000,0.50000000,False,False
+Ransomware attacks 30 day average,PROTECT,Risk of Attack,Risk of Attack,0.33333333,0.33333333,False,False
+Ransomware victims,PROTECT,Risk of Attack,Risk of Attack,0.33333333,0.33333333,False,False
+Total number of email leaks (Quarterly average) (2022 Q3 - 2025 Q3),PROTECT,Risk of Attack,Risk of Attack,0.33333333,0.33333333,False,False
+Safety and security,PROTECT,AI,AI,0.33333333,0.33333333,True,False
+Responsible AI - Conference Submissions on RAI Topics (Total),PROTECT,AI,AI,0.33333333,0.33333333,True,False
+Public trust score,PROTECT,AI,AI,0.33333333,0.33333333,True,False
+E-waste generated (million kg),SUSTAINABILITY,Sustainability,Sustainability,0.14285714,0.14285714,True,False
+Number of energy and digital startups,SUSTAINABILITY,Sustainability,Sustainability,0.14285714,0.14285714,False,False
+VC investments in AI and environmental sustainability by country (USD million),SUSTAINABILITY,Sustainability,Sustainability,0.14285714,0.14285714,False,False
+Patents filed (2000-2024) in Smart Grids,SUSTAINABILITY,Sustainability,Sustainability,0.14285714,0.14285714,False,False
+Total renewable energy production (GWh),SUSTAINABILITY,Sustainability,Sustainability,0.14285714,0.14285714,True,False
+AAL by Climate (Million USD) for the Telecom Sector- Existing Climate,SUSTAINABILITY,Sustainability,Sustainability,0.14285714,0.14285714,True,False
+Data-centre water-stress exposure (0-100),SUSTAINABILITY,Sustainability,Sustainability,0.14285714,0.14285714,False,False
