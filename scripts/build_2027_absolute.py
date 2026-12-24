@@ -189,8 +189,8 @@ MAPPING: dict[str, dict[str, str | None]] = {
             "Number of energy and digital startups",
         "VC investments in AI and environmental sustainability by country (USD million)":
             "VC investments in AI and environmental sustainability by country (USD million)",
-        "Patents filed (2000-2024) in Smart Grids":
-            "Patents filed (2000-2024) in Smart Grids",
+        "Patents filed (2000-2025) in Smart Grids":
+            "Patents filed (2000-2025) in Smart Grids",
         "Total renewable energy production (GWh)":
             "Total renewable energy production (GWh)",
         "Average Annual Loss by Climate (USD million)":

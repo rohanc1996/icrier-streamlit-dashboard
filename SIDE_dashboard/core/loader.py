@@ -281,6 +281,7 @@ EDITION_ADJUSTMENTS: dict[str, dict[str, tuple[str, float]]] = {
 EDITION_FRIENDLY_NAMES: dict[str, dict[str, str]] = {
     "2027": {
         "Price of cheapest smartphone (PPP$)": "Cheapest smartphone price (USD)",
+        "Patents filed (2000-2025) in Smart Grids": "Smart-grid patents (2000-2025)",
     },
 }
 

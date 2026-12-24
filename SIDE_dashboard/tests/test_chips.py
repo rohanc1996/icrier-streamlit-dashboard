@@ -785,11 +785,15 @@ def test_year_registry_and_drift() -> None:
     # A relative file with shifted year ranges still maps to canonical headers.
     shifted_rel = loader._relative_rename_map([
         "Patents filed (2000-2024) in Smart Grids as a % of enabling tech patents",
+        "Patents filed (2000-2025) in Smart Grids as a % of enabling tech patents",
         "Total number of email leaks (Quarterly average) (2023 Q3 - 2026 Q3)",
         "Brand new indicator not in the map",
     ])
     check("shifted relative patent maps to canonical",
           shifted_rel.get("Patents filed (2000-2024) in Smart Grids as a % of enabling tech patents")
+          == "Patents filed (2000-2024) in Smart Grids")
+    check("2027 relative patent maps to canonical",
+          shifted_rel.get("Patents filed (2000-2025) in Smart Grids as a % of enabling tech patents")
           == "Patents filed (2000-2024) in Smart Grids")
     check("shifted relative email leaks maps to canonical",
           shifted_rel.get("Total number of email leaks (Quarterly average) (2023 Q3 - 2026 Q3)")

@@ -177,6 +177,69 @@ def main() -> int:
         abs(get(r, "India", "Number of Start-ups") - 811818 * 1000 / 1831570) < 1e-3,
     )
 
+    # Smart-grid patents, 2000-2025 cumulative count and share of enabling
+    # patents from the IRENA INSPIRE workbook (ADR 0028).
+    sg_abs_col = "Patents filed (2000-2025) in Smart Grids"
+    sg_rel_col = "Patents filed (2000-2024) in Smart Grids"
+    sg_src = pd.read_csv(
+        ROOT / "data" / "2027 individual indicators" / "smart_grid_patents_2027.csv",
+        dtype=str,
+        keep_default_na=False,
+    ).set_index("Country")
+    sg_count = pd.to_numeric(
+        sg_src["Smart Grid Patents (2000-2025)"].replace("", pd.NA)
+    )
+    sg_enabling = pd.to_numeric(
+        sg_src["Total Enabling Patents (2000-2025)"].replace("", pd.NA)
+    )
+    check(
+        "absolute smart-grid patents covers 70 countries",
+        int(a[sg_abs_col].notna().sum()) == 70,
+    )
+    check(
+        "relative smart-grid share covers 60 countries",
+        int(r[sg_rel_col].notna().sum()) == 60,
+    )
+    check(
+        "absolute smart-grid patents are non-negative counts",
+        a[sg_abs_col].dropna().between(0, 100000).all(),
+    )
+    check(
+        "relative smart-grid share is within 0-100",
+        r[sg_rel_col].dropna().between(0, 100).all(),
+    )
+    aligned_abs = sg_count.reindex(a.index)
+    check(
+        "absolute smart-grid equals the source counts",
+        ((a[sg_abs_col] - aligned_abs).abs().fillna(0) < 1e-9).all()
+        and (a[sg_abs_col].notna() == aligned_abs.notna()).all(),
+    )
+    expected_share = (sg_count / sg_enabling * 100).reindex(r.index)
+    check(
+        "relative smart-grid share equals count / enabling x 100",
+        (
+            (r[sg_rel_col] - expected_share).abs().fillna(0) < 1e-6
+        ).all()
+        and (r[sg_rel_col].notna() == expected_share.notna()).all(),
+    )
+    check(
+        "smart-grid share is blank where the enabling denominator is zero",
+        r.loc[
+            sg_enabling.reindex(sg_src.index).eq(0).reindex(r.index).fillna(False),
+            sg_rel_col,
+        ].isna().all(),
+    )
+    check(
+        "Viet Nam has no smart-grid values in either edition",
+        pd.isna(a.at["Viet Nam", sg_abs_col])
+        and pd.isna(r.at["Viet Nam", sg_rel_col]),
+    )
+    check(
+        "2027 smart-grid friendly label names the 2000-2025 window",
+        load_app_data(ABS).friendly_names.get(sg_abs_col)
+        == "Smart-grid patents (2000-2025)",
+    )
+
     failed = [c for c in checks if not c[1]]
     for name, ok, detail in checks:
         print(("PASS" if ok else "FAIL"), name, detail)
