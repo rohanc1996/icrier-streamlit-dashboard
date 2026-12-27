@@ -119,18 +119,21 @@ def variant_block(bundle, pillar) -> tuple[pd.DataFrame, list[tuple[str, int, in
 
     cols = ["Country"]
     bands = []
+    flat = H.is_flat_pillar(pillar)
     for sp in pillar.sub_pillars:
         leaves = sp.leaves or [x for g in sp.groups for x in g.leaves]
         start = len(cols) + 1
+        label = pillar.name if flat else sp.name
         for leaf in leaves:
-            cols.append(f"{sp.name} · {leaf.name} — score")
-            cols.append(f"{sp.name} · {leaf.name} — raw")
-        bands.append((sp.name, start, len(cols)))
+            cols.append(f"{label} · {leaf.name} — score")
+            cols.append(f"{label} · {leaf.name} — raw")
+        bands.append((label, start, len(cols)))
 
-    start = len(cols) + 1
-    for sp in pillar.sub_pillars:
-        cols.append(f"{sp.name} — score")
-    bands.append(("Sub-pillar scores", start, len(cols)))
+    if not flat:
+        start = len(cols) + 1
+        for sp in pillar.sub_pillars:
+            cols.append(f"{sp.name} — score")
+        bands.append(("Sub-pillar scores", start, len(cols)))
 
     start = len(cols) + 1
     cols += [f"{pillar.name} — score", f"{pillar.name} — rank"]
@@ -156,6 +159,7 @@ def variant_block(bundle, pillar) -> tuple[pd.DataFrame, list[tuple[str, int, in
 
         row = {"Country": res.country}
         for sp in pillar.sub_pillars:
+            label = pillar.name if flat else sp.name
             for leaf in sp.leaves or [x for g in sp.groups for x in g.leaves]:
                 child = leaf_nodes.get(leaf.name)
                 score = None if child is None or child.score is None else child.score * 100
@@ -164,12 +168,13 @@ def variant_block(bundle, pillar) -> tuple[pd.DataFrame, list[tuple[str, int, in
                     value = raw.at[res.country, leaf.column]
                     if pd.isna(value):
                         value = None
-                row[f"{sp.name} · {leaf.name} — score"] = score
-                row[f"{sp.name} · {leaf.name} — raw"] = value
-        for child in node.children:
-            row[f"{child.name} — score"] = (
-                None if child.score is None else child.score * 100
-            )
+                row[f"{label} · {leaf.name} — score"] = score
+                row[f"{label} · {leaf.name} — raw"] = value
+        if not flat:
+            for child in node.children:
+                row[f"{child.name} — score"] = (
+                    None if child.score is None else child.score * 100
+                )
         row[f"{pillar.name} — score"] = (
             None if node.score is None else node.score * 100
         )
@@ -297,9 +302,10 @@ READ_ME = [
     ("WEIGHTS", "h2"),
     ("A pillar's share of CHIPS: CONNECT 25%, HARNESS 25%, INNOVATE 25%, PROTECT 12.5%, SUSTAINABILITY 12.5%.", ""),
     ("Sub-pillars are equal members of their pillar: CONNECT 4 × 25%, HARNESS 5 × 20%, INNOVATE 3 × 33.3%, "
-     "PROTECT 3 × 33.3%, SUSTAINABILITY 1 × 100%.", ""),
-    ("Indicators are equal within a sub-pillar except INNOVATE · AI, which nests two internal groups "
-     "(the research pair, and the other three) — see the weight column on 'Column layout'.", ""),
+     "SUSTAINABILITY 1 × 100%. PROTECT is flat in 2027 and has no sub-pillars (ADR 0029).", ""),
+    ("Indicators are equal within a group except INNOVATE · AI, which nests two internal groups, and the "
+     "fully carried-forward indicators whose weight is halved under ADR 0030 — see 'Column layout' for "
+     "the effective weights.", ""),
     ("Weights shift only when data is missing: a dropped sub-pillar is redistributed across the survivors. "
      "The score sheets show the sub-pillars that were dropped, not the reweighting itself.", ""),
     ("", ""),
@@ -444,7 +450,7 @@ CURATED = {
     ],
     "HARNESS": [
         ("2026-12-03", "Both", "added", "Apps and platform", "Online Services Index",
-         "Added as the 7th equal leaf (1/7); the drifted 0.17 weights that summed to 1.02 are retired",
+         "Added as the 7th leaf; final weights reflect ADR 0030 (see Column layout)",
          "UN E-Government Survey, 71/71 coverage.",
          "ADR 0009"),
         ("2026-12-03", "Both", "removed", "Real Economy", "Digitally delivered services (Net exports)",
@@ -517,7 +523,7 @@ CURATED = {
     ],
     "PROTECT": [
         ("2026-12-21", "Both", "removed", "Preparedness", "Number of Secure servers",
-         "Dropped from the 2027 edition and framework; Preparedness becomes two equal leaves at 1/2 each",
+         "Dropped from the 2027 edition and framework; PROTECT later becomes flat (ADR 0029)",
          "Source not updated and the carried-forward series is known corrupted. "
          "Earlier editions still score it.",
          "ADR 0025"),
@@ -528,7 +534,7 @@ CURATED = {
          "together; the CHIPS engine recomputes Chile's PROTECT score and rank.",
          "2027 data correction (2026-12-16)"),
         ("2026-12-03", "Both", "added", "Preparedness", "NCSI Index Score",
-         "Added as the 3rd equal leaf; Preparedness moves from 2 to 3 at 1/3 each",
+         "Added to Preparedness; PROTECT later becomes the eight-leaf flat pillar of ADR 0029",
          "eGA National Cyber Security Index, 66/71 coverage.",
          "ADR 0009"),
         ("2026-11-25", "Both", "method (proposed)", "AI", "Tortoise-provider indicators",
@@ -546,7 +552,7 @@ CURATED = {
     ],
     "SUSTAINABILITY": [
         ("2026-12-04", "Both", "added", "Sustainability", "Data-centre water-stress exposure (0-100)",
-         "Added as the 7th equal leaf (1/7); inverted because lower is better",
+         "Added as the 7th leaf; final weights reflect ADR 0030 (see Column layout); inverted because lower is better",
          "WRI Aqueduct 4.0 bws_score, capacity-weighted across facilities. An intensity, not a total — "
          "absolute exposure is reported but does not enter the composite. Countries with fewer than three "
          "facilities are left blank.",

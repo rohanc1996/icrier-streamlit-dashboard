@@ -1,569 +1,569 @@
 Country,pillar,sub_pillar,Indicator,weight_in_pillar,weight_in_chips,score,status
-Algeria,PROTECT,AI,Public trust score,0.1111,0.0139,64.4,present
-Algeria,PROTECT,AI,Responsible AI - Conference Submissions on RAI Topics (Total),0.1111,0.0139,,missing
-Algeria,PROTECT,AI,Safety and security,0.1111,0.0139,23.2,present
-Algeria,PROTECT,Preparedness,Cybersecurity Revenue in million USD,0.1667,0.0208,43.9,present
-Algeria,PROTECT,Preparedness,NCSI Index Score,0.1667,0.0208,10.0,present
-Algeria,PROTECT,Risk of Attack,Ransomware attacks 30 day average,0.1111,0.0139,51.8,present
-Algeria,PROTECT,Risk of Attack,Ransomware victims,0.1111,0.0139,56.8,present
-Algeria,PROTECT,Risk of Attack,Total number of email leaks,0.1111,0.0139,57.3,present
-Argentina,PROTECT,AI,Public trust score,0.1111,0.0139,48.3,present
-Argentina,PROTECT,AI,Responsible AI - Conference Submissions on RAI Topics (Total),0.1111,0.0139,,missing
-Argentina,PROTECT,AI,Safety and security,0.1111,0.0139,78.8,present
-Argentina,PROTECT,Preparedness,Cybersecurity Revenue in million USD,0.1667,0.0208,45.2,present
-Argentina,PROTECT,Preparedness,NCSI Index Score,0.1667,0.0208,45.7,present
-Argentina,PROTECT,Risk of Attack,Ransomware attacks 30 day average,0.1111,0.0139,56.9,present
-Argentina,PROTECT,Risk of Attack,Ransomware victims,0.1111,0.0139,51.0,present
-Argentina,PROTECT,Risk of Attack,Total number of email leaks,0.1111,0.0139,54.9,present
-Australia,PROTECT,AI,Public trust score,0.1111,0.0139,22.7,present
-Australia,PROTECT,AI,Responsible AI - Conference Submissions on RAI Topics (Total),0.1111,0.0139,44.2,present
-Australia,PROTECT,AI,Safety and security,0.1111,0.0139,83.3,present
-Australia,PROTECT,Preparedness,Cybersecurity Revenue in million USD,0.1667,0.0208,53.7,present
-Australia,PROTECT,Preparedness,NCSI Index Score,0.1667,0.0208,67.7,present
-Australia,PROTECT,Risk of Attack,Ransomware attacks 30 day average,0.1111,0.0139,56.8,present
-Australia,PROTECT,Risk of Attack,Ransomware victims,0.1111,0.0139,47.6,present
-Australia,PROTECT,Risk of Attack,Total number of email leaks,0.1111,0.0139,51.3,present
-Austria,PROTECT,AI,Public trust score,0.1111,0.0139,39.8,present
-Austria,PROTECT,AI,Responsible AI - Conference Submissions on RAI Topics (Total),0.1111,0.0139,41.2,present
-Austria,PROTECT,AI,Safety and security,0.1111,0.0139,74.0,present
-Austria,PROTECT,Preparedness,Cybersecurity Revenue in million USD,0.1667,0.0208,44.9,present
-Austria,PROTECT,Preparedness,NCSI Index Score,0.1667,0.0208,67.7,present
-Austria,PROTECT,Risk of Attack,Ransomware attacks 30 day average,0.1111,0.0139,57.4,present
-Austria,PROTECT,Risk of Attack,Ransomware victims,0.1111,0.0139,53.8,present
-Austria,PROTECT,Risk of Attack,Total number of email leaks,0.1111,0.0139,56.6,present
-Bangladesh,PROTECT,AI,Public trust score,0.1111,0.0139,82.6,present
-Bangladesh,PROTECT,AI,Responsible AI - Conference Submissions on RAI Topics (Total),0.1111,0.0139,,missing
-Bangladesh,PROTECT,AI,Safety and security,0.1111,0.0139,23.2,present
-Bangladesh,PROTECT,Preparedness,Cybersecurity Revenue in million USD,0.1667,0.0208,44.0,present
-Bangladesh,PROTECT,Preparedness,NCSI Index Score,0.1667,0.0208,40.7,present
-Bangladesh,PROTECT,Risk of Attack,Ransomware attacks 30 day average,0.1111,0.0139,56.2,present
-Bangladesh,PROTECT,Risk of Attack,Ransomware victims,0.1111,0.0139,56.4,present
-Bangladesh,PROTECT,Risk of Attack,Total number of email leaks,0.1111,0.0139,57.1,present
-Belgium,PROTECT,AI,Public trust score,0.1111,0.0139,17.2,present
-Belgium,PROTECT,AI,Responsible AI - Conference Submissions on RAI Topics (Total),0.1111,0.0139,41.2,present
-Belgium,PROTECT,AI,Safety and security,0.1111,0.0139,55.1,present
-Belgium,PROTECT,Preparedness,Cybersecurity Revenue in million USD,0.1667,0.0208,45.2,present
-Belgium,PROTECT,Preparedness,NCSI Index Score,0.1667,0.0208,63.1,present
-Belgium,PROTECT,Risk of Attack,Ransomware attacks 30 day average,0.1111,0.0139,58.4,present
-Belgium,PROTECT,Risk of Attack,Ransomware victims,0.1111,0.0139,54.5,present
-Belgium,PROTECT,Risk of Attack,Total number of email leaks,0.1111,0.0139,56.3,present
-Brazil,PROTECT,AI,Public trust score,0.1111,0.0139,70.3,present
-Brazil,PROTECT,AI,Responsible AI - Conference Submissions on RAI Topics (Total),0.1111,0.0139,42.7,present
-Brazil,PROTECT,AI,Safety and security,0.1111,0.0139,71.2,present
-Brazil,PROTECT,Preparedness,Cybersecurity Revenue in million USD,0.1667,0.0208,50.7,present
-Brazil,PROTECT,Preparedness,NCSI Index Score,0.1667,0.0208,48.2,present
-Brazil,PROTECT,Risk of Attack,Ransomware attacks 30 day average,0.1111,0.0139,19.9,present
-Brazil,PROTECT,Risk of Attack,Ransomware victims,0.1111,0.0139,43.5,present
-Brazil,PROTECT,Risk of Attack,Total number of email leaks,0.1111,0.0139,46.4,present
-Bulgaria,PROTECT,AI,Public trust score,0.1111,0.0139,41.7,present
-Bulgaria,PROTECT,AI,Responsible AI - Conference Submissions on RAI Topics (Total),0.1111,0.0139,,missing
-Bulgaria,PROTECT,AI,Safety and security,0.1111,0.0139,55.1,present
-Bulgaria,PROTECT,Preparedness,Cybersecurity Revenue in million USD,0.1667,0.0208,43.8,present
-Bulgaria,PROTECT,Preparedness,NCSI Index Score,0.1667,0.0208,61.9,present
-Bulgaria,PROTECT,Risk of Attack,Ransomware attacks 30 day average,0.1111,0.0139,57.7,present
-Bulgaria,PROTECT,Risk of Attack,Ransomware victims,0.1111,0.0139,56.1,present
-Bulgaria,PROTECT,Risk of Attack,Total number of email leaks,0.1111,0.0139,57.0,present
-Canada,PROTECT,AI,Public trust score,0.1111,0.0139,17.2,present
-Canada,PROTECT,AI,Responsible AI - Conference Submissions on RAI Topics (Total),0.1111,0.0139,50.4,present
-Canada,PROTECT,AI,Safety and security,0.1111,0.0139,55.1,present
-Canada,PROTECT,Preparedness,Cybersecurity Revenue in million USD,0.1667,0.0208,53.1,present
-Canada,PROTECT,Preparedness,NCSI Index Score,0.1667,0.0208,64.3,present
-Canada,PROTECT,Risk of Attack,Ransomware attacks 30 day average,0.1111,0.0139,57.1,present
-Canada,PROTECT,Risk of Attack,Ransomware victims,0.1111,0.0139,39.6,present
-Canada,PROTECT,Risk of Attack,Total number of email leaks,0.1111,0.0139,51.0,present
-Chile,PROTECT,AI,Public trust score,0.1111,0.0139,45.4,present
-Chile,PROTECT,AI,Responsible AI - Conference Submissions on RAI Topics (Total),0.1111,0.0139,,missing
-Chile,PROTECT,AI,Safety and security,0.1111,0.0139,43.2,present
-Chile,PROTECT,Preparedness,Cybersecurity Revenue in million USD,0.1667,0.0208,44.2,present
-Chile,PROTECT,Preparedness,NCSI Index Score,0.1667,0.0208,67.7,present
-Chile,PROTECT,Risk of Attack,Ransomware attacks 30 day average,0.1111,0.0139,57.8,present
-Chile,PROTECT,Risk of Attack,Ransomware victims,0.1111,0.0139,54.2,present
-Chile,PROTECT,Risk of Attack,Total number of email leaks,0.1111,0.0139,56.4,present
-China,PROTECT,AI,Public trust score,0.1111,0.0139,39.8,present
-China,PROTECT,AI,Responsible AI - Conference Submissions on RAI Topics (Total),0.1111,0.0139,84.2,present
-China,PROTECT,AI,Safety and security,0.1111,0.0139,83.3,present
-China,PROTECT,Preparedness,Cybersecurity Revenue in million USD,0.1667,0.0208,77.8,present
-China,PROTECT,Preparedness,NCSI Index Score,0.1667,0.0208,44.4,present
-China,PROTECT,Risk of Attack,Ransomware attacks 30 day average,0.1111,0.0139,27.0,present
-China,PROTECT,Risk of Attack,Ransomware victims,0.1111,0.0139,53.6,present
-China,PROTECT,Risk of Attack,Total number of email leaks,0.1111,0.0139,2.6,present
-Colombia,PROTECT,AI,Public trust score,0.1111,0.0139,59.9,present
-Colombia,PROTECT,AI,Responsible AI - Conference Submissions on RAI Topics (Total),0.1111,0.0139,,missing
-Colombia,PROTECT,AI,Safety and security,0.1111,0.0139,37.8,present
-Colombia,PROTECT,Preparedness,Cybersecurity Revenue in million USD,0.1667,0.0208,44.5,present
-Colombia,PROTECT,Preparedness,NCSI Index Score,0.1667,0.0208,27.2,present
-Colombia,PROTECT,Risk of Attack,Ransomware attacks 30 day average,0.1111,0.0139,55.7,present
-Colombia,PROTECT,Risk of Attack,Ransomware victims,0.1111,0.0139,53.5,present
-Colombia,PROTECT,Risk of Attack,Total number of email leaks,0.1111,0.0139,55.6,present
-Costa Rica,PROTECT,AI,Public trust score,0.1111,0.0139,,missing
-Costa Rica,PROTECT,AI,Responsible AI - Conference Submissions on RAI Topics (Total),0.1111,0.0139,,missing
-Costa Rica,PROTECT,AI,Safety and security,0.1111,0.0139,50.6,present
-Costa Rica,PROTECT,Preparedness,Cybersecurity Revenue in million USD,0.1667,0.0208,43.8,present
-Costa Rica,PROTECT,Preparedness,NCSI Index Score,0.1667,0.0208,33.7,present
-Costa Rica,PROTECT,Risk of Attack,Ransomware attacks 30 day average,0.1111,0.0139,58.4,present
-Costa Rica,PROTECT,Risk of Attack,Ransomware victims,0.1111,0.0139,56.7,present
-Costa Rica,PROTECT,Risk of Attack,Total number of email leaks,0.1111,0.0139,57.4,present
-Croatia,PROTECT,AI,Public trust score,0.1111,0.0139,41.7,present
-Croatia,PROTECT,AI,Responsible AI - Conference Submissions on RAI Topics (Total),0.1111,0.0139,,missing
-Croatia,PROTECT,AI,Safety and security,0.1111,0.0139,23.2,present
-Croatia,PROTECT,Preparedness,Cybersecurity Revenue in million USD,0.1667,0.0208,43.8,present
-Croatia,PROTECT,Preparedness,NCSI Index Score,0.1667,0.0208,64.3,present
-Croatia,PROTECT,Risk of Attack,Ransomware attacks 30 day average,0.1111,0.0139,58.3,present
-Croatia,PROTECT,Risk of Attack,Ransomware victims,0.1111,0.0139,56.4,present
-Croatia,PROTECT,Risk of Attack,Total number of email leaks,0.1111,0.0139,57.4,present
-Czechia,PROTECT,AI,Public trust score,0.1111,0.0139,49.3,present
-Czechia,PROTECT,AI,Responsible AI - Conference Submissions on RAI Topics (Total),0.1111,0.0139,,missing
-Czechia,PROTECT,AI,Safety and security,0.1111,0.0139,55.1,present
-Czechia,PROTECT,Preparedness,Cybersecurity Revenue in million USD,0.1667,0.0208,44.4,present
-Czechia,PROTECT,Preparedness,NCSI Index Score,0.1667,0.0208,72.9,present
-Czechia,PROTECT,Risk of Attack,Ransomware attacks 30 day average,0.1111,0.0139,58.0,present
-Czechia,PROTECT,Risk of Attack,Ransomware victims,0.1111,0.0139,53.8,present
-Czechia,PROTECT,Risk of Attack,Total number of email leaks,0.1111,0.0139,55.4,present
-Denmark,PROTECT,AI,Public trust score,0.1111,0.0139,42.6,present
-Denmark,PROTECT,AI,Responsible AI - Conference Submissions on RAI Topics (Total),0.1111,0.0139,41.2,present
-Denmark,PROTECT,AI,Safety and security,0.1111,0.0139,83.3,present
-Denmark,PROTECT,Preparedness,Cybersecurity Revenue in million USD,0.1667,0.0208,44.7,present
-Denmark,PROTECT,Preparedness,NCSI Index Score,0.1667,0.0208,72.9,present
-Denmark,PROTECT,Risk of Attack,Ransomware attacks 30 day average,0.1111,0.0139,58.5,present
-Denmark,PROTECT,Risk of Attack,Ransomware victims,0.1111,0.0139,55.7,present
-Denmark,PROTECT,Risk of Attack,Total number of email leaks,0.1111,0.0139,56.7,present
-Dominican Republic,PROTECT,AI,Public trust score,0.1111,0.0139,,missing
-Dominican Republic,PROTECT,AI,Responsible AI - Conference Submissions on RAI Topics (Total),0.1111,0.0139,,missing
-Dominican Republic,PROTECT,AI,Safety and security,0.1111,0.0139,23.2,present
-Dominican Republic,PROTECT,Preparedness,Cybersecurity Revenue in million USD,0.1667,0.0208,43.9,present
-Dominican Republic,PROTECT,Preparedness,NCSI Index Score,0.1667,0.0208,59.5,present
-Dominican Republic,PROTECT,Risk of Attack,Ransomware attacks 30 day average,0.1111,0.0139,58.4,present
-Dominican Republic,PROTECT,Risk of Attack,Ransomware victims,0.1111,0.0139,56.5,present
-Dominican Republic,PROTECT,Risk of Attack,Total number of email leaks,0.1111,0.0139,57.4,present
-Ecuador,PROTECT,AI,Public trust score,0.1111,0.0139,,missing
-Ecuador,PROTECT,AI,Responsible AI - Conference Submissions on RAI Topics (Total),0.1111,0.0139,,missing
-Ecuador,PROTECT,AI,Safety and security,0.1111,0.0139,55.1,present
-Ecuador,PROTECT,Preparedness,Cybersecurity Revenue in million USD,0.1667,0.0208,43.8,present
-Ecuador,PROTECT,Preparedness,NCSI Index Score,0.1667,0.0208,12.5,present
-Ecuador,PROTECT,Risk of Attack,Ransomware attacks 30 day average,0.1111,0.0139,57.7,present
-Ecuador,PROTECT,Risk of Attack,Ransomware victims,0.1111,0.0139,56.1,present
-Ecuador,PROTECT,Risk of Attack,Total number of email leaks,0.1111,0.0139,57.3,present
-Egypt,PROTECT,AI,Public trust score,0.1111,0.0139,66.1,present
-Egypt,PROTECT,AI,Responsible AI - Conference Submissions on RAI Topics (Total),0.1111,0.0139,,missing
-Egypt,PROTECT,AI,Safety and security,0.1111,0.0139,71.2,present
-Egypt,PROTECT,Preparedness,Cybersecurity Revenue in million USD,0.1667,0.0208,44.0,present
-Egypt,PROTECT,Preparedness,NCSI Index Score,0.1667,0.0208,29.3,present
-Egypt,PROTECT,Risk of Attack,Ransomware attacks 30 day average,0.1111,0.0139,0.1,present
-Egypt,PROTECT,Risk of Attack,Ransomware victims,0.1111,0.0139,54.6,present
-Egypt,PROTECT,Risk of Attack,Total number of email leaks,0.1111,0.0139,56.9,present
-Ethiopia,PROTECT,AI,Public trust score,0.1111,0.0139,41.7,present
-Ethiopia,PROTECT,AI,Responsible AI - Conference Submissions on RAI Topics (Total),0.1111,0.0139,,missing
-Ethiopia,PROTECT,AI,Safety and security,0.1111,0.0139,55.1,present
-Ethiopia,PROTECT,Preparedness,Cybersecurity Revenue in million USD,0.1667,0.0208,43.8,present
-Ethiopia,PROTECT,Preparedness,NCSI Index Score,0.1667,0.0208,31.4,present
-Ethiopia,PROTECT,Risk of Attack,Ransomware attacks 30 day average,0.1111,0.0139,58.2,present
-Ethiopia,PROTECT,Risk of Attack,Ransomware victims,0.1111,0.0139,56.8,present
-Ethiopia,PROTECT,Risk of Attack,Total number of email leaks,0.1111,0.0139,57.5,present
-Finland,PROTECT,AI,Public trust score,0.1111,0.0139,41.7,present
-Finland,PROTECT,AI,Responsible AI - Conference Submissions on RAI Topics (Total),0.1111,0.0139,40.8,present
-Finland,PROTECT,AI,Safety and security,0.1111,0.0139,23.2,present
-Finland,PROTECT,Preparedness,Cybersecurity Revenue in million USD,0.1667,0.0208,44.4,present
-Finland,PROTECT,Preparedness,NCSI Index Score,0.1667,0.0208,80.2,present
-Finland,PROTECT,Risk of Attack,Ransomware attacks 30 day average,0.1111,0.0139,58.4,present
-Finland,PROTECT,Risk of Attack,Ransomware victims,0.1111,0.0139,55.5,present
-Finland,PROTECT,Risk of Attack,Total number of email leaks,0.1111,0.0139,57.1,present
-France,PROTECT,AI,Public trust score,0.1111,0.0139,14.2,present
-France,PROTECT,AI,Responsible AI - Conference Submissions on RAI Topics (Total),0.1111,0.0139,44.6,present
-France,PROTECT,AI,Safety and security,0.1111,0.0139,83.3,present
-France,PROTECT,Preparedness,Cybersecurity Revenue in million USD,0.1667,0.0208,57.8,present
-France,PROTECT,Preparedness,NCSI Index Score,0.1667,0.0208,72.9,present
-France,PROTECT,Risk of Attack,Ransomware attacks 30 day average,0.1111,0.0139,56.0,present
-France,PROTECT,Risk of Attack,Ransomware victims,0.1111,0.0139,42.8,present
-France,PROTECT,Risk of Attack,Total number of email leaks,0.1111,0.0139,33.3,present
-Germany,PROTECT,AI,Public trust score,0.1111,0.0139,29.4,present
-Germany,PROTECT,AI,Responsible AI - Conference Submissions on RAI Topics (Total),0.1111,0.0139,55.2,present
-Germany,PROTECT,AI,Safety and security,0.1111,0.0139,71.2,present
-Germany,PROTECT,Preparedness,Cybersecurity Revenue in million USD,0.1667,0.0208,62.2,present
-Germany,PROTECT,Preparedness,NCSI Index Score,0.1667,0.0208,67.7,present
-Germany,PROTECT,Risk of Attack,Ransomware attacks 30 day average,0.1111,0.0139,48.4,present
-Germany,PROTECT,Risk of Attack,Ransomware victims,0.1111,0.0139,30.4,present
-Germany,PROTECT,Risk of Attack,Total number of email leaks,0.1111,0.0139,41.1,present
-Ghana,PROTECT,AI,Public trust score,0.1111,0.0139,41.7,present
-Ghana,PROTECT,AI,Responsible AI - Conference Submissions on RAI Topics (Total),0.1111,0.0139,,missing
-Ghana,PROTECT,AI,Safety and security,0.1111,0.0139,37.8,present
-Ghana,PROTECT,Preparedness,Cybersecurity Revenue in million USD,0.1667,0.0208,43.7,present
-Ghana,PROTECT,Preparedness,NCSI Index Score,0.1667,0.0208,35.9,present
-Ghana,PROTECT,Risk of Attack,Ransomware attacks 30 day average,0.1111,0.0139,58.5,present
-Ghana,PROTECT,Risk of Attack,Ransomware victims,0.1111,0.0139,56.5,present
-Ghana,PROTECT,Risk of Attack,Total number of email leaks,0.1111,0.0139,57.4,present
-Greece,PROTECT,AI,Public trust score,0.1111,0.0139,41.7,present
-Greece,PROTECT,AI,Responsible AI - Conference Submissions on RAI Topics (Total),0.1111,0.0139,,missing
-Greece,PROTECT,AI,Safety and security,0.1111,0.0139,55.1,present
-Greece,PROTECT,Preparedness,Cybersecurity Revenue in million USD,0.1667,0.0208,43.9,present
-Greece,PROTECT,Preparedness,NCSI Index Score,0.1667,0.0208,67.7,present
-Greece,PROTECT,Risk of Attack,Ransomware attacks 30 day average,0.1111,0.0139,57.1,present
-Greece,PROTECT,Risk of Attack,Ransomware victims,0.1111,0.0139,56.0,present
-Greece,PROTECT,Risk of Attack,Total number of email leaks,0.1111,0.0139,56.9,present
-Guatemala,PROTECT,AI,Public trust score,0.1111,0.0139,,missing
-Guatemala,PROTECT,AI,Responsible AI - Conference Submissions on RAI Topics (Total),0.1111,0.0139,,missing
-Guatemala,PROTECT,AI,Safety and security,0.1111,0.0139,18.3,present
-Guatemala,PROTECT,Preparedness,Cybersecurity Revenue in million USD,0.1667,0.0208,43.7,present
-Guatemala,PROTECT,Preparedness,NCSI Index Score,0.1667,0.0208,3.7,present
-Guatemala,PROTECT,Risk of Attack,Ransomware attacks 30 day average,0.1111,0.0139,58.5,present
-Guatemala,PROTECT,Risk of Attack,Ransomware victims,0.1111,0.0139,56.7,present
-Guatemala,PROTECT,Risk of Attack,Total number of email leaks,0.1111,0.0139,57.4,present
-Hungary,PROTECT,AI,Public trust score,0.1111,0.0139,31.8,present
-Hungary,PROTECT,AI,Responsible AI - Conference Submissions on RAI Topics (Total),0.1111,0.0139,,missing
-Hungary,PROTECT,AI,Safety and security,0.1111,0.0139,37.8,present
-Hungary,PROTECT,Preparedness,Cybersecurity Revenue in million USD,0.1667,0.0208,44.1,present
-Hungary,PROTECT,Preparedness,NCSI Index Score,0.1667,0.0208,77.6,present
-Hungary,PROTECT,Risk of Attack,Ransomware attacks 30 day average,0.1111,0.0139,58.3,present
-Hungary,PROTECT,Risk of Attack,Ransomware victims,0.1111,0.0139,56.3,present
-Hungary,PROTECT,Risk of Attack,Total number of email leaks,0.1111,0.0139,56.5,present
-India,PROTECT,AI,Public trust score,0.1111,0.0139,84.2,present
-India,PROTECT,AI,Responsible AI - Conference Submissions on RAI Topics (Total),0.1111,0.0139,47.9,present
-India,PROTECT,AI,Safety and security,0.1111,0.0139,71.2,present
-India,PROTECT,Preparedness,Cybersecurity Revenue in million USD,0.1667,0.0208,50.7,present
-India,PROTECT,Preparedness,NCSI Index Score,0.1667,0.0208,54.5,present
-India,PROTECT,Risk of Attack,Ransomware attacks 30 day average,0.1111,0.0139,48.5,present
-India,PROTECT,Risk of Attack,Ransomware victims,0.1111,0.0139,45.3,present
-India,PROTECT,Risk of Attack,Total number of email leaks,0.1111,0.0139,40.2,present
-Indonesia,PROTECT,AI,Public trust score,0.1111,0.0139,87.0,present
-Indonesia,PROTECT,AI,Responsible AI - Conference Submissions on RAI Topics (Total),0.1111,0.0139,,missing
-Indonesia,PROTECT,AI,Safety and security,0.1111,0.0139,55.1,present
-Indonesia,PROTECT,Preparedness,Cybersecurity Revenue in million USD,0.1667,0.0208,49.3,present
-Indonesia,PROTECT,Preparedness,NCSI Index Score,0.1667,0.0208,17.7,present
-Indonesia,PROTECT,Risk of Attack,Ransomware attacks 30 day average,0.1111,0.0139,55.5,present
-Indonesia,PROTECT,Risk of Attack,Ransomware victims,0.1111,0.0139,53.6,present
-Indonesia,PROTECT,Risk of Attack,Total number of email leaks,0.1111,0.0139,54.1,present
-Iraq,PROTECT,AI,Public trust score,0.1111,0.0139,49.3,present
-Iraq,PROTECT,AI,Responsible AI - Conference Submissions on RAI Topics (Total),0.1111,0.0139,,missing
-Iraq,PROTECT,AI,Safety and security,0.1111,0.0139,37.8,present
-Iraq,PROTECT,Preparedness,Cybersecurity Revenue in million USD,0.1667,0.0208,44.0,present
-Iraq,PROTECT,Preparedness,NCSI Index Score,0.1667,0.0208,4.9,present
-Iraq,PROTECT,Risk of Attack,Ransomware attacks 30 day average,0.1111,0.0139,57.3,present
-Iraq,PROTECT,Risk of Attack,Ransomware victims,0.1111,0.0139,56.8,present
-Iraq,PROTECT,Risk of Attack,Total number of email leaks,0.1111,0.0139,57.5,present
-Ireland,PROTECT,AI,Public trust score,0.1111,0.0139,17.2,present
-Ireland,PROTECT,AI,Responsible AI - Conference Submissions on RAI Topics (Total),0.1111,0.0139,40.1,present
-Ireland,PROTECT,AI,Safety and security,0.1111,0.0139,37.8,present
-Ireland,PROTECT,Preparedness,Cybersecurity Revenue in million USD,0.1667,0.0208,45.0,present
-Ireland,PROTECT,Preparedness,NCSI Index Score,0.1667,0.0208,46.9,present
-Ireland,PROTECT,Risk of Attack,Ransomware attacks 30 day average,0.1111,0.0139,58.3,present
-Ireland,PROTECT,Risk of Attack,Ransomware victims,0.1111,0.0139,55.5,present
-Ireland,PROTECT,Risk of Attack,Total number of email leaks,0.1111,0.0139,56.9,present
-Israel,PROTECT,AI,Public trust score,0.1111,0.0139,42.6,present
-Israel,PROTECT,AI,Responsible AI - Conference Submissions on RAI Topics (Total),0.1111,0.0139,42.7,present
-Israel,PROTECT,AI,Safety and security,0.1111,0.0139,55.1,present
-Israel,PROTECT,Preparedness,Cybersecurity Revenue in million USD,0.1667,0.0208,45.9,present
-Israel,PROTECT,Preparedness,NCSI Index Score,0.1667,0.0208,,missing
-Israel,PROTECT,Risk of Attack,Ransomware attacks 30 day average,0.1111,0.0139,58.5,present
-Israel,PROTECT,Risk of Attack,Ransomware victims,0.1111,0.0139,54.6,present
-Israel,PROTECT,Risk of Attack,Total number of email leaks,0.1111,0.0139,56.8,present
-Italy,PROTECT,AI,Public trust score,0.1111,0.0139,51.2,present
-Italy,PROTECT,AI,Responsible AI - Conference Submissions on RAI Topics (Total),0.1111,0.0139,44.2,present
-Italy,PROTECT,AI,Safety and security,0.1111,0.0139,71.2,present
-Italy,PROTECT,Preparedness,Cybersecurity Revenue in million USD,0.1667,0.0208,50.5,present
-Italy,PROTECT,Preparedness,NCSI Index Score,0.1667,0.0208,73.9,present
-Italy,PROTECT,Risk of Attack,Ransomware attacks 30 day average,0.1111,0.0139,36.7,present
-Italy,PROTECT,Risk of Attack,Ransomware victims,0.1111,0.0139,40.4,present
-Italy,PROTECT,Risk of Attack,Total number of email leaks,0.1111,0.0139,49.4,present
-Japan,PROTECT,AI,Public trust score,0.1111,0.0139,27.0,present
-Japan,PROTECT,AI,Responsible AI - Conference Submissions on RAI Topics (Total),0.1111,0.0139,46.7,present
-Japan,PROTECT,AI,Safety and security,0.1111,0.0139,83.3,present
-Japan,PROTECT,Preparedness,Cybersecurity Revenue in million USD,0.1667,0.0208,65.5,present
-Japan,PROTECT,Preparedness,NCSI Index Score,0.1667,0.0208,64.3,present
-Japan,PROTECT,Risk of Attack,Ransomware attacks 30 day average,0.1111,0.0139,48.0,present
-Japan,PROTECT,Risk of Attack,Ransomware victims,0.1111,0.0139,49.1,present
-Japan,PROTECT,Risk of Attack,Total number of email leaks,0.1111,0.0139,53.0,present
-Kazakhstan,PROTECT,AI,Public trust score,0.1111,0.0139,,missing
-Kazakhstan,PROTECT,AI,Responsible AI - Conference Submissions on RAI Topics (Total),0.1111,0.0139,,missing
-Kazakhstan,PROTECT,AI,Safety and security,0.1111,0.0139,23.2,present
-Kazakhstan,PROTECT,Preparedness,Cybersecurity Revenue in million USD,0.1667,0.0208,44.3,present
-Kazakhstan,PROTECT,Preparedness,NCSI Index Score,0.1667,0.0208,59.5,present
-Kazakhstan,PROTECT,Risk of Attack,Ransomware attacks 30 day average,0.1111,0.0139,55.5,present
-Kazakhstan,PROTECT,Risk of Attack,Ransomware victims,0.1111,0.0139,56.8,present
-Kazakhstan,PROTECT,Risk of Attack,Total number of email leaks,0.1111,0.0139,56.9,present
-Kenya,PROTECT,AI,Public trust score,0.1111,0.0139,41.7,present
-Kenya,PROTECT,AI,Responsible AI - Conference Submissions on RAI Topics (Total),0.1111,0.0139,,missing
-Kenya,PROTECT,AI,Safety and security,0.1111,0.0139,83.3,present
-Kenya,PROTECT,Preparedness,Cybersecurity Revenue in million USD,0.1667,0.0208,43.7,present
-Kenya,PROTECT,Preparedness,NCSI Index Score,0.1667,0.0208,48.2,present
-Kenya,PROTECT,Risk of Attack,Ransomware attacks 30 day average,0.1111,0.0139,57.6,present
-Kenya,PROTECT,Risk of Attack,Ransomware victims,0.1111,0.0139,56.6,present
-Kenya,PROTECT,Risk of Attack,Total number of email leaks,0.1111,0.0139,57.3,present
-Kuwait,PROTECT,AI,Public trust score,0.1111,0.0139,,missing
-Kuwait,PROTECT,AI,Responsible AI - Conference Submissions on RAI Topics (Total),0.1111,0.0139,,missing
-Kuwait,PROTECT,AI,Safety and security,0.1111,0.0139,33.6,present
-Kuwait,PROTECT,Preparedness,Cybersecurity Revenue in million USD,0.1667,0.0208,43.8,present
-Kuwait,PROTECT,Preparedness,NCSI Index Score,0.1667,0.0208,14.9,present
-Kuwait,PROTECT,Risk of Attack,Ransomware attacks 30 day average,0.1111,0.0139,58.3,present
-Kuwait,PROTECT,Risk of Attack,Ransomware victims,0.1111,0.0139,56.7,present
-Kuwait,PROTECT,Risk of Attack,Total number of email leaks,0.1111,0.0139,57.4,present
-Malaysia,PROTECT,AI,Public trust score,0.1111,0.0139,91.4,present
-Malaysia,PROTECT,AI,Responsible AI - Conference Submissions on RAI Topics (Total),0.1111,0.0139,40.1,present
-Malaysia,PROTECT,AI,Safety and security,0.1111,0.0139,23.2,present
-Malaysia,PROTECT,Preparedness,Cybersecurity Revenue in million USD,0.1667,0.0208,44.7,present
-Malaysia,PROTECT,Preparedness,NCSI Index Score,0.1667,0.0208,49.5,present
-Malaysia,PROTECT,Risk of Attack,Ransomware attacks 30 day average,0.1111,0.0139,55.0,present
-Malaysia,PROTECT,Risk of Attack,Ransomware victims,0.1111,0.0139,52.2,present
-Malaysia,PROTECT,Risk of Attack,Total number of email leaks,0.1111,0.0139,56.3,present
-Mexico,PROTECT,AI,Public trust score,0.1111,0.0139,82.6,present
-Mexico,PROTECT,AI,Responsible AI - Conference Submissions on RAI Topics (Total),0.1111,0.0139,,missing
-Mexico,PROTECT,AI,Safety and security,0.1111,0.0139,17.1,present
-Mexico,PROTECT,Preparedness,Cybersecurity Revenue in million USD,0.1667,0.0208,50.9,present
-Mexico,PROTECT,Preparedness,NCSI Index Score,0.1667,0.0208,33.7,present
-Mexico,PROTECT,Risk of Attack,Ransomware attacks 30 day average,0.1111,0.0139,49.0,present
-Mexico,PROTECT,Risk of Attack,Ransomware victims,0.1111,0.0139,48.3,present
-Mexico,PROTECT,Risk of Attack,Total number of email leaks,0.1111,0.0139,54.4,present
-Morocco,PROTECT,AI,Public trust score,0.1111,0.0139,41.7,present
-Morocco,PROTECT,AI,Responsible AI - Conference Submissions on RAI Topics (Total),0.1111,0.0139,,missing
-Morocco,PROTECT,AI,Safety and security,0.1111,0.0139,23.2,present
-Morocco,PROTECT,Preparedness,Cybersecurity Revenue in million USD,0.1667,0.0208,43.9,present
-Morocco,PROTECT,Preparedness,NCSI Index Score,0.1667,0.0208,52.0,present
-Morocco,PROTECT,Risk of Attack,Ransomware attacks 30 day average,0.1111,0.0139,56.9,present
-Morocco,PROTECT,Risk of Attack,Ransomware victims,0.1111,0.0139,56.0,present
-Morocco,PROTECT,Risk of Attack,Total number of email leaks,0.1111,0.0139,57.2,present
-Netherlands,PROTECT,AI,Public trust score,0.1111,0.0139,27.0,present
-Netherlands,PROTECT,AI,Responsible AI - Conference Submissions on RAI Topics (Total),0.1111,0.0139,45.8,present
-Netherlands,PROTECT,AI,Safety and security,0.1111,0.0139,55.1,present
-Netherlands,PROTECT,Preparedness,Cybersecurity Revenue in million USD,0.1667,0.0208,50.8,present
-Netherlands,PROTECT,Preparedness,NCSI Index Score,0.1667,0.0208,63.1,present
-Netherlands,PROTECT,Risk of Attack,Ransomware attacks 30 day average,0.1111,0.0139,57.1,present
-Netherlands,PROTECT,Risk of Attack,Ransomware victims,0.1111,0.0139,53.3,present
-Netherlands,PROTECT,Risk of Attack,Total number of email leaks,0.1111,0.0139,54.4,present
-New Zealand,PROTECT,AI,Public trust score,0.1111,0.0139,24.8,present
-New Zealand,PROTECT,AI,Responsible AI - Conference Submissions on RAI Topics (Total),0.1111,0.0139,,missing
-New Zealand,PROTECT,AI,Safety and security,0.1111,0.0139,47.8,present
-New Zealand,PROTECT,Preparedness,Cybersecurity Revenue in million USD,0.1667,0.0208,44.9,present
-New Zealand,PROTECT,Preparedness,NCSI Index Score,0.1667,0.0208,38.3,present
-New Zealand,PROTECT,Risk of Attack,Ransomware attacks 30 day average,0.1111,0.0139,58.2,present
-New Zealand,PROTECT,Risk of Attack,Ransomware victims,0.1111,0.0139,56.0,present
-New Zealand,PROTECT,Risk of Attack,Total number of email leaks,0.1111,0.0139,57.0,present
-Nigeria,PROTECT,AI,Public trust score,0.1111,0.0139,82.6,present
-Nigeria,PROTECT,AI,Responsible AI - Conference Submissions on RAI Topics (Total),0.1111,0.0139,,missing
-Nigeria,PROTECT,AI,Safety and security,0.1111,0.0139,55.1,present
-Nigeria,PROTECT,Preparedness,Cybersecurity Revenue in million USD,0.1667,0.0208,43.9,present
-Nigeria,PROTECT,Preparedness,NCSI Index Score,0.1667,0.0208,52.0,present
-Nigeria,PROTECT,Risk of Attack,Ransomware attacks 30 day average,0.1111,0.0139,58.3,present
-Nigeria,PROTECT,Risk of Attack,Ransomware victims,0.1111,0.0139,56.3,present
-Nigeria,PROTECT,Risk of Attack,Total number of email leaks,0.1111,0.0139,57.0,present
-Norway,PROTECT,AI,Public trust score,0.1111,0.0139,18.9,present
-Norway,PROTECT,AI,Responsible AI - Conference Submissions on RAI Topics (Total),0.1111,0.0139,,missing
-Norway,PROTECT,AI,Safety and security,0.1111,0.0139,55.1,present
-Norway,PROTECT,Preparedness,Cybersecurity Revenue in million USD,0.1667,0.0208,45.0,present
-Norway,PROTECT,Preparedness,NCSI Index Score,0.1667,0.0208,59.5,present
-Norway,PROTECT,Risk of Attack,Ransomware attacks 30 day average,0.1111,0.0139,58.3,present
-Norway,PROTECT,Risk of Attack,Ransomware victims,0.1111,0.0139,55.8,present
-Norway,PROTECT,Risk of Attack,Total number of email leaks,0.1111,0.0139,57.0,present
-Pakistan,PROTECT,AI,Public trust score,0.1111,0.0139,82.6,present
-Pakistan,PROTECT,AI,Responsible AI - Conference Submissions on RAI Topics (Total),0.1111,0.0139,,missing
-Pakistan,PROTECT,AI,Safety and security,0.1111,0.0139,55.1,present
-Pakistan,PROTECT,Preparedness,Cybersecurity Revenue in million USD,0.1667,0.0208,44.0,present
-Pakistan,PROTECT,Preparedness,NCSI Index Score,0.1667,0.0208,18.4,present
-Pakistan,PROTECT,Risk of Attack,Ransomware attacks 30 day average,0.1111,0.0139,55.7,present
-Pakistan,PROTECT,Risk of Attack,Ransomware victims,0.1111,0.0139,56.3,present
-Pakistan,PROTECT,Risk of Attack,Total number of email leaks,0.1111,0.0139,56.8,present
-Peru,PROTECT,AI,Public trust score,0.1111,0.0139,70.3,present
-Peru,PROTECT,AI,Responsible AI - Conference Submissions on RAI Topics (Total),0.1111,0.0139,,missing
-Peru,PROTECT,AI,Safety and security,0.1111,0.0139,55.1,present
-Peru,PROTECT,Preparedness,Cybersecurity Revenue in million USD,0.1667,0.0208,44.0,present
-Peru,PROTECT,Preparedness,NCSI Index Score,0.1667,0.0208,43.2,present
-Peru,PROTECT,Risk of Attack,Ransomware attacks 30 day average,0.1111,0.0139,35.4,present
-Peru,PROTECT,Risk of Attack,Ransomware victims,0.1111,0.0139,54.5,present
-Peru,PROTECT,Risk of Attack,Total number of email leaks,0.1111,0.0139,56.3,present
-Philippines,PROTECT,AI,Public trust score,0.1111,0.0139,71.1,present
-Philippines,PROTECT,AI,Responsible AI - Conference Submissions on RAI Topics (Total),0.1111,0.0139,,missing
-Philippines,PROTECT,AI,Safety and security,0.1111,0.0139,55.1,present
-Philippines,PROTECT,Preparedness,Cybersecurity Revenue in million USD,0.1667,0.0208,44.1,present
-Philippines,PROTECT,Preparedness,NCSI Index Score,0.1667,0.0208,26.2,present
-Philippines,PROTECT,Risk of Attack,Ransomware attacks 30 day average,0.1111,0.0139,56.5,present
-Philippines,PROTECT,Risk of Attack,Ransomware victims,0.1111,0.0139,54.3,present
-Philippines,PROTECT,Risk of Attack,Total number of email leaks,0.1111,0.0139,54.6,present
-Poland,PROTECT,AI,Public trust score,0.1111,0.0139,42.6,present
-Poland,PROTECT,AI,Responsible AI - Conference Submissions on RAI Topics (Total),0.1111,0.0139,40.2,present
-Poland,PROTECT,AI,Safety and security,0.1111,0.0139,80.7,present
-Poland,PROTECT,Preparedness,Cybersecurity Revenue in million USD,0.1667,0.0208,45.8,present
-Poland,PROTECT,Preparedness,NCSI Index Score,0.1667,0.0208,73.9,present
-Poland,PROTECT,Risk of Attack,Ransomware attacks 30 day average,0.1111,0.0139,57.7,present
-Poland,PROTECT,Risk of Attack,Ransomware victims,0.1111,0.0139,53.6,present
-Poland,PROTECT,Risk of Attack,Total number of email leaks,0.1111,0.0139,51.6,present
-Portugal,PROTECT,AI,Public trust score,0.1111,0.0139,49.3,present
-Portugal,PROTECT,AI,Responsible AI - Conference Submissions on RAI Topics (Total),0.1111,0.0139,40.1,present
-Portugal,PROTECT,AI,Safety and security,0.1111,0.0139,55.1,present
-Portugal,PROTECT,Preparedness,Cybersecurity Revenue in million USD,0.1667,0.0208,44.0,present
-Portugal,PROTECT,Preparedness,NCSI Index Score,0.1667,0.0208,68.8,present
-Portugal,PROTECT,Risk of Attack,Ransomware attacks 30 day average,0.1111,0.0139,55.5,present
-Portugal,PROTECT,Risk of Attack,Ransomware victims,0.1111,0.0139,54.6,present
-Portugal,PROTECT,Risk of Attack,Total number of email leaks,0.1111,0.0139,56.2,present
-Qatar,PROTECT,AI,Public trust score,0.1111,0.0139,41.7,present
-Qatar,PROTECT,AI,Responsible AI - Conference Submissions on RAI Topics (Total),0.1111,0.0139,,missing
-Qatar,PROTECT,AI,Safety and security,0.1111,0.0139,23.2,present
-Qatar,PROTECT,Preparedness,Cybersecurity Revenue in million USD,0.1667,0.0208,43.9,present
-Qatar,PROTECT,Preparedness,NCSI Index Score,0.1667,0.0208,32.5,present
-Qatar,PROTECT,Risk of Attack,Ransomware attacks 30 day average,0.1111,0.0139,58.2,present
-Qatar,PROTECT,Risk of Attack,Ransomware victims,0.1111,0.0139,56.5,present
-Qatar,PROTECT,Risk of Attack,Total number of email leaks,0.1111,0.0139,57.3,present
-Republic of Korea,PROTECT,AI,Public trust score,0.1111,0.0139,57.1,present
-Republic of Korea,PROTECT,AI,Responsible AI - Conference Submissions on RAI Topics (Total),0.1111,0.0139,42.7,present
-Republic of Korea,PROTECT,AI,Safety and security,0.1111,0.0139,83.3,present
-Republic of Korea,PROTECT,Preparedness,Cybersecurity Revenue in million USD,0.1667,0.0208,51.7,present
-Republic of Korea,PROTECT,Preparedness,NCSI Index Score,0.1667,0.0208,65.4,present
-Republic of Korea,PROTECT,Risk of Attack,Ransomware attacks 30 day average,0.1111,0.0139,42.0,present
-Republic of Korea,PROTECT,Risk of Attack,Ransomware victims,0.1111,0.0139,52.2,present
-Republic of Korea,PROTECT,Risk of Attack,Total number of email leaks,0.1111,0.0139,55.5,present
-Romania,PROTECT,AI,Public trust score,0.1111,0.0139,74.9,present
-Romania,PROTECT,AI,Responsible AI - Conference Submissions on RAI Topics (Total),0.1111,0.0139,,missing
-Romania,PROTECT,AI,Safety and security,0.1111,0.0139,47.8,present
-Romania,PROTECT,Preparedness,Cybersecurity Revenue in million USD,0.1667,0.0208,44.1,present
-Romania,PROTECT,Preparedness,NCSI Index Score,0.1667,0.0208,76.7,present
-Romania,PROTECT,Risk of Attack,Ransomware attacks 30 day average,0.1111,0.0139,58.0,present
-Romania,PROTECT,Risk of Attack,Ransomware victims,0.1111,0.0139,55.5,present
-Romania,PROTECT,Risk of Attack,Total number of email leaks,0.1111,0.0139,56.9,present
-Russian Federation,PROTECT,AI,Public trust score,0.1111,0.0139,58.0,present
-Russian Federation,PROTECT,AI,Responsible AI - Conference Submissions on RAI Topics (Total),0.1111,0.0139,40.8,present
-Russian Federation,PROTECT,AI,Safety and security,0.1111,0.0139,37.8,present
-Russian Federation,PROTECT,Preparedness,Cybersecurity Revenue in million USD,0.1667,0.0208,52.5,present
-Russian Federation,PROTECT,Preparedness,NCSI Index Score,0.1667,0.0208,,missing
-Russian Federation,PROTECT,Risk of Attack,Ransomware attacks 30 day average,0.1111,0.0139,2.3,present
-Russian Federation,PROTECT,Risk of Attack,Ransomware victims,0.1111,0.0139,55.1,present
-Russian Federation,PROTECT,Risk of Attack,Total number of email leaks,0.1111,0.0139,2.3,present
-Rwanda,PROTECT,AI,Public trust score,0.1111,0.0139,41.7,present
-Rwanda,PROTECT,AI,Responsible AI - Conference Submissions on RAI Topics (Total),0.1111,0.0139,,missing
-Rwanda,PROTECT,AI,Safety and security,0.1111,0.0139,55.1,present
-Rwanda,PROTECT,Preparedness,Cybersecurity Revenue in million USD,0.1667,0.0208,43.6,present
-Rwanda,PROTECT,Preparedness,NCSI Index Score,0.1667,0.0208,38.3,present
-Rwanda,PROTECT,Risk of Attack,Ransomware attacks 30 day average,0.1111,0.0139,58.5,present
-Rwanda,PROTECT,Risk of Attack,Ransomware victims,0.1111,0.0139,,missing
-Rwanda,PROTECT,Risk of Attack,Total number of email leaks,0.1111,0.0139,57.5,present
-Saudi Arabia,PROTECT,AI,Public trust score,0.1111,0.0139,66.1,present
-Saudi Arabia,PROTECT,AI,Responsible AI - Conference Submissions on RAI Topics (Total),0.1111,0.0139,40.4,present
-Saudi Arabia,PROTECT,AI,Safety and security,0.1111,0.0139,55.1,present
-Saudi Arabia,PROTECT,Preparedness,Cybersecurity Revenue in million USD,0.1667,0.0208,44.7,present
-Saudi Arabia,PROTECT,Preparedness,NCSI Index Score,0.1667,0.0208,58.3,present
-Saudi Arabia,PROTECT,Risk of Attack,Ransomware attacks 30 day average,0.1111,0.0139,32.6,present
-Saudi Arabia,PROTECT,Risk of Attack,Ransomware victims,0.1111,0.0139,55.3,present
-Saudi Arabia,PROTECT,Risk of Attack,Total number of email leaks,0.1111,0.0139,56.8,present
-Serbia,PROTECT,AI,Public trust score,0.1111,0.0139,41.7,present
-Serbia,PROTECT,AI,Responsible AI - Conference Submissions on RAI Topics (Total),0.1111,0.0139,,missing
-Serbia,PROTECT,AI,Safety and security,0.1111,0.0139,23.2,present
-Serbia,PROTECT,Preparedness,Cybersecurity Revenue in million USD,0.1667,0.0208,43.9,present
-Serbia,PROTECT,Preparedness,NCSI Index Score,0.1667,0.0208,61.9,present
-Serbia,PROTECT,Risk of Attack,Ransomware attacks 30 day average,0.1111,0.0139,57.3,present
-Serbia,PROTECT,Risk of Attack,Ransomware victims,0.1111,0.0139,56.6,present
-Serbia,PROTECT,Risk of Attack,Total number of email leaks,0.1111,0.0139,57.4,present
-Singapore,PROTECT,AI,Public trust score,0.1111,0.0139,62.6,present
-Singapore,PROTECT,AI,Responsible AI - Conference Submissions on RAI Topics (Total),0.1111,0.0139,47.3,present
-Singapore,PROTECT,AI,Safety and security,0.1111,0.0139,83.3,present
-Singapore,PROTECT,Preparedness,Cybersecurity Revenue in million USD,0.1667,0.0208,44.9,present
-Singapore,PROTECT,Preparedness,NCSI Index Score,0.1667,0.0208,67.7,present
-Singapore,PROTECT,Risk of Attack,Ransomware attacks 30 day average,0.1111,0.0139,56.0,present
-Singapore,PROTECT,Risk of Attack,Ransomware victims,0.1111,0.0139,,missing
-Singapore,PROTECT,Risk of Attack,Total number of email leaks,0.1111,0.0139,56.7,present
-Slovakia,PROTECT,AI,Public trust score,0.1111,0.0139,41.7,present
-Slovakia,PROTECT,AI,Responsible AI - Conference Submissions on RAI Topics (Total),0.1111,0.0139,,missing
-Slovakia,PROTECT,AI,Safety and security,0.1111,0.0139,23.2,present
-Slovakia,PROTECT,Preparedness,Cybersecurity Revenue in million USD,0.1667,0.0208,43.9,present
-Slovakia,PROTECT,Preparedness,NCSI Index Score,0.1667,0.0208,70.9,present
-Slovakia,PROTECT,Risk of Attack,Ransomware attacks 30 day average,0.1111,0.0139,58.3,present
-Slovakia,PROTECT,Risk of Attack,Ransomware victims,0.1111,0.0139,56.5,present
-Slovakia,PROTECT,Risk of Attack,Total number of email leaks,0.1111,0.0139,57.0,present
-South Africa,PROTECT,AI,Public trust score,0.1111,0.0139,57.1,present
-South Africa,PROTECT,AI,Responsible AI - Conference Submissions on RAI Topics (Total),0.1111,0.0139,,missing
-South Africa,PROTECT,AI,Safety and security,0.1111,0.0139,31.2,present
-South Africa,PROTECT,Preparedness,Cybersecurity Revenue in million USD,0.1667,0.0208,45.2,present
-South Africa,PROTECT,Preparedness,NCSI Index Score,0.1667,0.0208,21.7,present
-South Africa,PROTECT,Risk of Attack,Ransomware attacks 30 day average,0.1111,0.0139,56.4,present
-South Africa,PROTECT,Risk of Attack,Ransomware victims,0.1111,0.0139,54.1,present
-South Africa,PROTECT,Risk of Attack,Total number of email leaks,0.1111,0.0139,56.4,present
-Spain,PROTECT,AI,Public trust score,0.1111,0.0139,39.8,present
-Spain,PROTECT,AI,Responsible AI - Conference Submissions on RAI Topics (Total),0.1111,0.0139,40.2,present
-Spain,PROTECT,AI,Safety and security,0.1111,0.0139,83.3,present
-Spain,PROTECT,Preparedness,Cybersecurity Revenue in million USD,0.1667,0.0208,51.2,present
-Spain,PROTECT,Preparedness,NCSI Index Score,0.1667,0.0208,72.9,present
-Spain,PROTECT,Risk of Attack,Ransomware attacks 30 day average,0.1111,0.0139,44.1,present
-Spain,PROTECT,Risk of Attack,Ransomware victims,0.1111,0.0139,45.5,present
-Spain,PROTECT,Risk of Attack,Total number of email leaks,0.1111,0.0139,52.0,present
-Sri Lanka,PROTECT,AI,Public trust score,0.1111,0.0139,41.7,present
-Sri Lanka,PROTECT,AI,Responsible AI - Conference Submissions on RAI Topics (Total),0.1111,0.0139,,missing
-Sri Lanka,PROTECT,AI,Safety and security,0.1111,0.0139,31.2,present
-Sri Lanka,PROTECT,Preparedness,Cybersecurity Revenue in million USD,0.1667,0.0208,43.7,present
-Sri Lanka,PROTECT,Preparedness,NCSI Index Score,0.1667,0.0208,,missing
-Sri Lanka,PROTECT,Risk of Attack,Ransomware attacks 30 day average,0.1111,0.0139,56.5,present
-Sri Lanka,PROTECT,Risk of Attack,Ransomware victims,0.1111,0.0139,56.6,present
-Sri Lanka,PROTECT,Risk of Attack,Total number of email leaks,0.1111,0.0139,57.4,present
-Sweden,PROTECT,AI,Public trust score,0.1111,0.0139,22.7,present
-Sweden,PROTECT,AI,Responsible AI - Conference Submissions on RAI Topics (Total),0.1111,0.0139,,missing
-Sweden,PROTECT,AI,Safety and security,0.1111,0.0139,23.2,present
-Sweden,PROTECT,Preparedness,Cybersecurity Revenue in million USD,0.1667,0.0208,47.2,present
-Sweden,PROTECT,Preparedness,NCSI Index Score,0.1667,0.0208,69.8,present
-Sweden,PROTECT,Risk of Attack,Ransomware attacks 30 day average,0.1111,0.0139,58.4,present
-Sweden,PROTECT,Risk of Attack,Ransomware victims,0.1111,0.0139,53.2,present
-Sweden,PROTECT,Risk of Attack,Total number of email leaks,0.1111,0.0139,56.4,present
-Switzerland,PROTECT,AI,Public trust score,0.1111,0.0139,22.1,present
-Switzerland,PROTECT,AI,Responsible AI - Conference Submissions on RAI Topics (Total),0.1111,0.0139,45.2,present
-Switzerland,PROTECT,AI,Safety and security,0.1111,0.0139,23.2,present
-Switzerland,PROTECT,Preparedness,Cybersecurity Revenue in million USD,0.1667,0.0208,45.8,present
-Switzerland,PROTECT,Preparedness,NCSI Index Score,0.1667,0.0208,59.5,present
-Switzerland,PROTECT,Risk of Attack,Ransomware attacks 30 day average,0.1111,0.0139,57.8,present
-Switzerland,PROTECT,Risk of Attack,Ransomware victims,0.1111,0.0139,51.0,present
-Switzerland,PROTECT,Risk of Attack,Total number of email leaks,0.1111,0.0139,56.6,present
-Thailand,PROTECT,AI,Public trust score,0.1111,0.0139,91.4,present
-Thailand,PROTECT,AI,Responsible AI - Conference Submissions on RAI Topics (Total),0.1111,0.0139,,missing
-Thailand,PROTECT,AI,Safety and security,0.1111,0.0139,23.2,present
-Thailand,PROTECT,Preparedness,Cybersecurity Revenue in million USD,0.1667,0.0208,44.4,present
-Thailand,PROTECT,Preparedness,NCSI Index Score,0.1667,0.0208,,missing
-Thailand,PROTECT,Risk of Attack,Ransomware attacks 30 day average,0.1111,0.0139,57.2,present
-Thailand,PROTECT,Risk of Attack,Ransomware victims,0.1111,0.0139,50.3,present
-Thailand,PROTECT,Risk of Attack,Total number of email leaks,0.1111,0.0139,56.4,present
-Türkiye,PROTECT,AI,Public trust score,0.1111,0.0139,80.9,present
-Türkiye,PROTECT,AI,Responsible AI - Conference Submissions on RAI Topics (Total),0.1111,0.0139,,missing
-Türkiye,PROTECT,AI,Safety and security,0.1111,0.0139,37.8,present
-Türkiye,PROTECT,Preparedness,Cybersecurity Revenue in million USD,0.1667,0.0208,44.9,present
-Türkiye,PROTECT,Preparedness,NCSI Index Score,0.1667,0.0208,48.2,present
-Türkiye,PROTECT,Risk of Attack,Ransomware attacks 30 day average,0.1111,0.0139,47.0,present
-Türkiye,PROTECT,Risk of Attack,Ransomware victims,0.1111,0.0139,50.8,present
-Türkiye,PROTECT,Risk of Attack,Total number of email leaks,0.1111,0.0139,55.3,present
-Ukraine,PROTECT,AI,Public trust score,0.1111,0.0139,49.3,present
-Ukraine,PROTECT,AI,Responsible AI - Conference Submissions on RAI Topics (Total),0.1111,0.0139,,missing
-Ukraine,PROTECT,AI,Safety and security,0.1111,0.0139,47.8,present
-Ukraine,PROTECT,Preparedness,Cybersecurity Revenue in million USD,0.1667,0.0208,43.9,present
-Ukraine,PROTECT,Preparedness,NCSI Index Score,0.1667,0.0208,71.9,present
-Ukraine,PROTECT,Risk of Attack,Ransomware attacks 30 day average,0.1111,0.0139,58.2,present
-Ukraine,PROTECT,Risk of Attack,Ransomware victims,0.1111,0.0139,56.6,present
-Ukraine,PROTECT,Risk of Attack,Total number of email leaks,0.1111,0.0139,54.5,present
-United Arab Emirates,PROTECT,AI,Public trust score,0.1111,0.0139,29.4,present
-United Arab Emirates,PROTECT,AI,Responsible AI - Conference Submissions on RAI Topics (Total),0.1111,0.0139,41.6,present
-United Arab Emirates,PROTECT,AI,Safety and security,0.1111,0.0139,23.2,present
-United Arab Emirates,PROTECT,Preparedness,Cybersecurity Revenue in million USD,0.1667,0.0208,44.8,present
-United Arab Emirates,PROTECT,Preparedness,NCSI Index Score,0.1667,0.0208,65.4,present
-United Arab Emirates,PROTECT,Risk of Attack,Ransomware attacks 30 day average,0.1111,0.0139,55.9,present
-United Arab Emirates,PROTECT,Risk of Attack,Ransomware victims,0.1111,0.0139,53.0,present
-United Arab Emirates,PROTECT,Risk of Attack,Total number of email leaks,0.1111,0.0139,57.0,present
-United Kingdom,PROTECT,AI,Public trust score,0.1111,0.0139,29.4,present
-United Kingdom,PROTECT,AI,Responsible AI - Conference Submissions on RAI Topics (Total),0.1111,0.0139,52.7,present
-United Kingdom,PROTECT,AI,Safety and security,0.1111,0.0139,83.3,present
-United Kingdom,PROTECT,Preparedness,Cybersecurity Revenue in million USD,0.1667,0.0208,70.1,present
-United Kingdom,PROTECT,Preparedness,NCSI Index Score,0.1667,0.0208,60.7,present
-United Kingdom,PROTECT,Risk of Attack,Ransomware attacks 30 day average,0.1111,0.0139,56.6,present
-United Kingdom,PROTECT,Risk of Attack,Ransomware victims,0.1111,0.0139,34.0,present
-United Kingdom,PROTECT,Risk of Attack,Total number of email leaks,0.1111,0.0139,48.0,present
-United States of America,PROTECT,AI,Public trust score,0.1111,0.0139,,missing
-United States of America,PROTECT,AI,Responsible AI - Conference Submissions on RAI Topics (Total),0.1111,0.0139,99.2,present
-United States of America,PROTECT,AI,Safety and security,0.1111,0.0139,83.3,present
-United States of America,PROTECT,Preparedness,Cybersecurity Revenue in million USD,0.1667,0.0208,100.0,present
-United States of America,PROTECT,Preparedness,NCSI Index Score,0.1667,0.0208,66.6,present
-United States of America,PROTECT,Risk of Attack,Ransomware attacks 30 day average,0.1111,0.0139,,missing
-United States of America,PROTECT,Risk of Attack,Ransomware victims,0.1111,0.0139,0.0,present
-United States of America,PROTECT,Risk of Attack,Total number of email leaks,0.1111,0.0139,0.2,present
-Uzbekistan,PROTECT,AI,Public trust score,0.1111,0.0139,,missing
-Uzbekistan,PROTECT,AI,Responsible AI - Conference Submissions on RAI Topics (Total),0.1111,0.0139,,missing
-Uzbekistan,PROTECT,AI,Safety and security,0.1111,0.0139,23.2,present
-Uzbekistan,PROTECT,Preparedness,Cybersecurity Revenue in million USD,0.1667,0.0208,43.7,present
-Uzbekistan,PROTECT,Preparedness,NCSI Index Score,0.1667,0.0208,25.3,present
-Uzbekistan,PROTECT,Risk of Attack,Ransomware attacks 30 day average,0.1111,0.0139,55.6,present
-Uzbekistan,PROTECT,Risk of Attack,Ransomware victims,0.1111,0.0139,56.9,present
-Uzbekistan,PROTECT,Risk of Attack,Total number of email leaks,0.1111,0.0139,57.1,present
-Viet Nam,PROTECT,AI,Public trust score,0.1111,0.0139,82.6,present
-Viet Nam,PROTECT,AI,Responsible AI - Conference Submissions on RAI Topics (Total),0.1111,0.0139,,missing
-Viet Nam,PROTECT,AI,Safety and security,0.1111,0.0139,23.2,present
-Viet Nam,PROTECT,Preparedness,Cybersecurity Revenue in million USD,0.1667,0.0208,44.3,present
-Viet Nam,PROTECT,Preparedness,NCSI Index Score,0.1667,0.0208,,missing
-Viet Nam,PROTECT,Risk of Attack,Ransomware attacks 30 day average,0.1111,0.0139,41.8,present
-Viet Nam,PROTECT,Risk of Attack,Ransomware victims,0.1111,0.0139,54.8,present
-Viet Nam,PROTECT,Risk of Attack,Total number of email leaks,0.1111,0.0139,52.8,present
+Algeria,PROTECT,PROTECT,Cybersecurity Revenue in million USD,0.1538,0.0192,43.9,present
+Algeria,PROTECT,PROTECT,NCSI Index Score,0.1538,0.0192,10.0,present
+Algeria,PROTECT,PROTECT,Public trust score,0.0769,0.0096,64.4,present
+Algeria,PROTECT,PROTECT,Ransomware attacks 30 day average,0.1538,0.0192,51.8,present
+Algeria,PROTECT,PROTECT,Ransomware victims,0.1538,0.0192,56.8,present
+Algeria,PROTECT,PROTECT,Responsible AI - Conference Submissions on RAI Topics (Total),0.0769,0.0096,,missing
+Algeria,PROTECT,PROTECT,Safety and security,0.0769,0.0096,23.2,present
+Algeria,PROTECT,PROTECT,Total number of email leaks,0.1538,0.0192,57.3,present
+Argentina,PROTECT,PROTECT,Cybersecurity Revenue in million USD,0.1538,0.0192,45.2,present
+Argentina,PROTECT,PROTECT,NCSI Index Score,0.1538,0.0192,45.7,present
+Argentina,PROTECT,PROTECT,Public trust score,0.0769,0.0096,48.3,present
+Argentina,PROTECT,PROTECT,Ransomware attacks 30 day average,0.1538,0.0192,56.9,present
+Argentina,PROTECT,PROTECT,Ransomware victims,0.1538,0.0192,51.0,present
+Argentina,PROTECT,PROTECT,Responsible AI - Conference Submissions on RAI Topics (Total),0.0769,0.0096,,missing
+Argentina,PROTECT,PROTECT,Safety and security,0.0769,0.0096,78.8,present
+Argentina,PROTECT,PROTECT,Total number of email leaks,0.1538,0.0192,54.9,present
+Australia,PROTECT,PROTECT,Cybersecurity Revenue in million USD,0.1538,0.0192,53.7,present
+Australia,PROTECT,PROTECT,NCSI Index Score,0.1538,0.0192,67.7,present
+Australia,PROTECT,PROTECT,Public trust score,0.0769,0.0096,22.7,present
+Australia,PROTECT,PROTECT,Ransomware attacks 30 day average,0.1538,0.0192,56.8,present
+Australia,PROTECT,PROTECT,Ransomware victims,0.1538,0.0192,47.6,present
+Australia,PROTECT,PROTECT,Responsible AI - Conference Submissions on RAI Topics (Total),0.0769,0.0096,44.2,present
+Australia,PROTECT,PROTECT,Safety and security,0.0769,0.0096,83.3,present
+Australia,PROTECT,PROTECT,Total number of email leaks,0.1538,0.0192,51.3,present
+Austria,PROTECT,PROTECT,Cybersecurity Revenue in million USD,0.1538,0.0192,44.9,present
+Austria,PROTECT,PROTECT,NCSI Index Score,0.1538,0.0192,67.7,present
+Austria,PROTECT,PROTECT,Public trust score,0.0769,0.0096,39.8,present
+Austria,PROTECT,PROTECT,Ransomware attacks 30 day average,0.1538,0.0192,57.4,present
+Austria,PROTECT,PROTECT,Ransomware victims,0.1538,0.0192,53.8,present
+Austria,PROTECT,PROTECT,Responsible AI - Conference Submissions on RAI Topics (Total),0.0769,0.0096,41.2,present
+Austria,PROTECT,PROTECT,Safety and security,0.0769,0.0096,74.0,present
+Austria,PROTECT,PROTECT,Total number of email leaks,0.1538,0.0192,56.6,present
+Bangladesh,PROTECT,PROTECT,Cybersecurity Revenue in million USD,0.1538,0.0192,44.0,present
+Bangladesh,PROTECT,PROTECT,NCSI Index Score,0.1538,0.0192,40.7,present
+Bangladesh,PROTECT,PROTECT,Public trust score,0.0769,0.0096,82.6,present
+Bangladesh,PROTECT,PROTECT,Ransomware attacks 30 day average,0.1538,0.0192,56.2,present
+Bangladesh,PROTECT,PROTECT,Ransomware victims,0.1538,0.0192,56.4,present
+Bangladesh,PROTECT,PROTECT,Responsible AI - Conference Submissions on RAI Topics (Total),0.0769,0.0096,,missing
+Bangladesh,PROTECT,PROTECT,Safety and security,0.0769,0.0096,23.2,present
+Bangladesh,PROTECT,PROTECT,Total number of email leaks,0.1538,0.0192,57.1,present
+Belgium,PROTECT,PROTECT,Cybersecurity Revenue in million USD,0.1538,0.0192,45.2,present
+Belgium,PROTECT,PROTECT,NCSI Index Score,0.1538,0.0192,63.1,present
+Belgium,PROTECT,PROTECT,Public trust score,0.0769,0.0096,17.2,present
+Belgium,PROTECT,PROTECT,Ransomware attacks 30 day average,0.1538,0.0192,58.4,present
+Belgium,PROTECT,PROTECT,Ransomware victims,0.1538,0.0192,54.5,present
+Belgium,PROTECT,PROTECT,Responsible AI - Conference Submissions on RAI Topics (Total),0.0769,0.0096,41.2,present
+Belgium,PROTECT,PROTECT,Safety and security,0.0769,0.0096,55.1,present
+Belgium,PROTECT,PROTECT,Total number of email leaks,0.1538,0.0192,56.3,present
+Brazil,PROTECT,PROTECT,Cybersecurity Revenue in million USD,0.1538,0.0192,50.7,present
+Brazil,PROTECT,PROTECT,NCSI Index Score,0.1538,0.0192,48.2,present
+Brazil,PROTECT,PROTECT,Public trust score,0.0769,0.0096,70.3,present
+Brazil,PROTECT,PROTECT,Ransomware attacks 30 day average,0.1538,0.0192,19.9,present
+Brazil,PROTECT,PROTECT,Ransomware victims,0.1538,0.0192,43.5,present
+Brazil,PROTECT,PROTECT,Responsible AI - Conference Submissions on RAI Topics (Total),0.0769,0.0096,42.7,present
+Brazil,PROTECT,PROTECT,Safety and security,0.0769,0.0096,71.2,present
+Brazil,PROTECT,PROTECT,Total number of email leaks,0.1538,0.0192,46.4,present
+Bulgaria,PROTECT,PROTECT,Cybersecurity Revenue in million USD,0.1538,0.0192,43.8,present
+Bulgaria,PROTECT,PROTECT,NCSI Index Score,0.1538,0.0192,61.9,present
+Bulgaria,PROTECT,PROTECT,Public trust score,0.0769,0.0096,41.7,present
+Bulgaria,PROTECT,PROTECT,Ransomware attacks 30 day average,0.1538,0.0192,57.7,present
+Bulgaria,PROTECT,PROTECT,Ransomware victims,0.1538,0.0192,56.1,present
+Bulgaria,PROTECT,PROTECT,Responsible AI - Conference Submissions on RAI Topics (Total),0.0769,0.0096,,missing
+Bulgaria,PROTECT,PROTECT,Safety and security,0.0769,0.0096,55.1,present
+Bulgaria,PROTECT,PROTECT,Total number of email leaks,0.1538,0.0192,57.0,present
+Canada,PROTECT,PROTECT,Cybersecurity Revenue in million USD,0.1538,0.0192,53.1,present
+Canada,PROTECT,PROTECT,NCSI Index Score,0.1538,0.0192,64.3,present
+Canada,PROTECT,PROTECT,Public trust score,0.0769,0.0096,17.2,present
+Canada,PROTECT,PROTECT,Ransomware attacks 30 day average,0.1538,0.0192,57.1,present
+Canada,PROTECT,PROTECT,Ransomware victims,0.1538,0.0192,39.6,present
+Canada,PROTECT,PROTECT,Responsible AI - Conference Submissions on RAI Topics (Total),0.0769,0.0096,50.4,present
+Canada,PROTECT,PROTECT,Safety and security,0.0769,0.0096,55.1,present
+Canada,PROTECT,PROTECT,Total number of email leaks,0.1538,0.0192,51.0,present
+Chile,PROTECT,PROTECT,Cybersecurity Revenue in million USD,0.1538,0.0192,44.2,present
+Chile,PROTECT,PROTECT,NCSI Index Score,0.1538,0.0192,67.7,present
+Chile,PROTECT,PROTECT,Public trust score,0.0769,0.0096,45.4,present
+Chile,PROTECT,PROTECT,Ransomware attacks 30 day average,0.1538,0.0192,57.8,present
+Chile,PROTECT,PROTECT,Ransomware victims,0.1538,0.0192,54.2,present
+Chile,PROTECT,PROTECT,Responsible AI - Conference Submissions on RAI Topics (Total),0.0769,0.0096,,missing
+Chile,PROTECT,PROTECT,Safety and security,0.0769,0.0096,43.2,present
+Chile,PROTECT,PROTECT,Total number of email leaks,0.1538,0.0192,56.4,present
+China,PROTECT,PROTECT,Cybersecurity Revenue in million USD,0.1538,0.0192,77.8,present
+China,PROTECT,PROTECT,NCSI Index Score,0.1538,0.0192,44.4,present
+China,PROTECT,PROTECT,Public trust score,0.0769,0.0096,39.8,present
+China,PROTECT,PROTECT,Ransomware attacks 30 day average,0.1538,0.0192,27.0,present
+China,PROTECT,PROTECT,Ransomware victims,0.1538,0.0192,53.6,present
+China,PROTECT,PROTECT,Responsible AI - Conference Submissions on RAI Topics (Total),0.0769,0.0096,84.2,present
+China,PROTECT,PROTECT,Safety and security,0.0769,0.0096,83.3,present
+China,PROTECT,PROTECT,Total number of email leaks,0.1538,0.0192,2.6,present
+Colombia,PROTECT,PROTECT,Cybersecurity Revenue in million USD,0.1538,0.0192,44.5,present
+Colombia,PROTECT,PROTECT,NCSI Index Score,0.1538,0.0192,27.2,present
+Colombia,PROTECT,PROTECT,Public trust score,0.0769,0.0096,59.9,present
+Colombia,PROTECT,PROTECT,Ransomware attacks 30 day average,0.1538,0.0192,55.7,present
+Colombia,PROTECT,PROTECT,Ransomware victims,0.1538,0.0192,53.5,present
+Colombia,PROTECT,PROTECT,Responsible AI - Conference Submissions on RAI Topics (Total),0.0769,0.0096,,missing
+Colombia,PROTECT,PROTECT,Safety and security,0.0769,0.0096,37.8,present
+Colombia,PROTECT,PROTECT,Total number of email leaks,0.1538,0.0192,55.6,present
+Costa Rica,PROTECT,PROTECT,Cybersecurity Revenue in million USD,0.1538,0.0192,43.8,present
+Costa Rica,PROTECT,PROTECT,NCSI Index Score,0.1538,0.0192,33.7,present
+Costa Rica,PROTECT,PROTECT,Public trust score,0.0769,0.0096,,missing
+Costa Rica,PROTECT,PROTECT,Ransomware attacks 30 day average,0.1538,0.0192,58.4,present
+Costa Rica,PROTECT,PROTECT,Ransomware victims,0.1538,0.0192,56.7,present
+Costa Rica,PROTECT,PROTECT,Responsible AI - Conference Submissions on RAI Topics (Total),0.0769,0.0096,,missing
+Costa Rica,PROTECT,PROTECT,Safety and security,0.0769,0.0096,50.6,present
+Costa Rica,PROTECT,PROTECT,Total number of email leaks,0.1538,0.0192,57.4,present
+Croatia,PROTECT,PROTECT,Cybersecurity Revenue in million USD,0.1538,0.0192,43.8,present
+Croatia,PROTECT,PROTECT,NCSI Index Score,0.1538,0.0192,64.3,present
+Croatia,PROTECT,PROTECT,Public trust score,0.0769,0.0096,41.7,present
+Croatia,PROTECT,PROTECT,Ransomware attacks 30 day average,0.1538,0.0192,58.3,present
+Croatia,PROTECT,PROTECT,Ransomware victims,0.1538,0.0192,56.4,present
+Croatia,PROTECT,PROTECT,Responsible AI - Conference Submissions on RAI Topics (Total),0.0769,0.0096,,missing
+Croatia,PROTECT,PROTECT,Safety and security,0.0769,0.0096,23.2,present
+Croatia,PROTECT,PROTECT,Total number of email leaks,0.1538,0.0192,57.4,present
+Czechia,PROTECT,PROTECT,Cybersecurity Revenue in million USD,0.1538,0.0192,44.4,present
+Czechia,PROTECT,PROTECT,NCSI Index Score,0.1538,0.0192,72.9,present
+Czechia,PROTECT,PROTECT,Public trust score,0.0769,0.0096,49.3,present
+Czechia,PROTECT,PROTECT,Ransomware attacks 30 day average,0.1538,0.0192,58.0,present
+Czechia,PROTECT,PROTECT,Ransomware victims,0.1538,0.0192,53.8,present
+Czechia,PROTECT,PROTECT,Responsible AI - Conference Submissions on RAI Topics (Total),0.0769,0.0096,,missing
+Czechia,PROTECT,PROTECT,Safety and security,0.0769,0.0096,55.1,present
+Czechia,PROTECT,PROTECT,Total number of email leaks,0.1538,0.0192,55.4,present
+Denmark,PROTECT,PROTECT,Cybersecurity Revenue in million USD,0.1538,0.0192,44.7,present
+Denmark,PROTECT,PROTECT,NCSI Index Score,0.1538,0.0192,72.9,present
+Denmark,PROTECT,PROTECT,Public trust score,0.0769,0.0096,42.6,present
+Denmark,PROTECT,PROTECT,Ransomware attacks 30 day average,0.1538,0.0192,58.5,present
+Denmark,PROTECT,PROTECT,Ransomware victims,0.1538,0.0192,55.7,present
+Denmark,PROTECT,PROTECT,Responsible AI - Conference Submissions on RAI Topics (Total),0.0769,0.0096,41.2,present
+Denmark,PROTECT,PROTECT,Safety and security,0.0769,0.0096,83.3,present
+Denmark,PROTECT,PROTECT,Total number of email leaks,0.1538,0.0192,56.7,present
+Dominican Republic,PROTECT,PROTECT,Cybersecurity Revenue in million USD,0.1538,0.0192,43.9,present
+Dominican Republic,PROTECT,PROTECT,NCSI Index Score,0.1538,0.0192,59.5,present
+Dominican Republic,PROTECT,PROTECT,Public trust score,0.0769,0.0096,,missing
+Dominican Republic,PROTECT,PROTECT,Ransomware attacks 30 day average,0.1538,0.0192,58.4,present
+Dominican Republic,PROTECT,PROTECT,Ransomware victims,0.1538,0.0192,56.5,present
+Dominican Republic,PROTECT,PROTECT,Responsible AI - Conference Submissions on RAI Topics (Total),0.0769,0.0096,,missing
+Dominican Republic,PROTECT,PROTECT,Safety and security,0.0769,0.0096,23.2,present
+Dominican Republic,PROTECT,PROTECT,Total number of email leaks,0.1538,0.0192,57.4,present
+Ecuador,PROTECT,PROTECT,Cybersecurity Revenue in million USD,0.1538,0.0192,43.8,present
+Ecuador,PROTECT,PROTECT,NCSI Index Score,0.1538,0.0192,12.5,present
+Ecuador,PROTECT,PROTECT,Public trust score,0.0769,0.0096,,missing
+Ecuador,PROTECT,PROTECT,Ransomware attacks 30 day average,0.1538,0.0192,57.7,present
+Ecuador,PROTECT,PROTECT,Ransomware victims,0.1538,0.0192,56.1,present
+Ecuador,PROTECT,PROTECT,Responsible AI - Conference Submissions on RAI Topics (Total),0.0769,0.0096,,missing
+Ecuador,PROTECT,PROTECT,Safety and security,0.0769,0.0096,55.1,present
+Ecuador,PROTECT,PROTECT,Total number of email leaks,0.1538,0.0192,57.3,present
+Egypt,PROTECT,PROTECT,Cybersecurity Revenue in million USD,0.1538,0.0192,44.0,present
+Egypt,PROTECT,PROTECT,NCSI Index Score,0.1538,0.0192,29.3,present
+Egypt,PROTECT,PROTECT,Public trust score,0.0769,0.0096,66.1,present
+Egypt,PROTECT,PROTECT,Ransomware attacks 30 day average,0.1538,0.0192,0.1,present
+Egypt,PROTECT,PROTECT,Ransomware victims,0.1538,0.0192,54.6,present
+Egypt,PROTECT,PROTECT,Responsible AI - Conference Submissions on RAI Topics (Total),0.0769,0.0096,,missing
+Egypt,PROTECT,PROTECT,Safety and security,0.0769,0.0096,71.2,present
+Egypt,PROTECT,PROTECT,Total number of email leaks,0.1538,0.0192,56.9,present
+Ethiopia,PROTECT,PROTECT,Cybersecurity Revenue in million USD,0.1538,0.0192,43.8,present
+Ethiopia,PROTECT,PROTECT,NCSI Index Score,0.1538,0.0192,31.4,present
+Ethiopia,PROTECT,PROTECT,Public trust score,0.0769,0.0096,41.7,present
+Ethiopia,PROTECT,PROTECT,Ransomware attacks 30 day average,0.1538,0.0192,58.2,present
+Ethiopia,PROTECT,PROTECT,Ransomware victims,0.1538,0.0192,56.8,present
+Ethiopia,PROTECT,PROTECT,Responsible AI - Conference Submissions on RAI Topics (Total),0.0769,0.0096,,missing
+Ethiopia,PROTECT,PROTECT,Safety and security,0.0769,0.0096,55.1,present
+Ethiopia,PROTECT,PROTECT,Total number of email leaks,0.1538,0.0192,57.5,present
+Finland,PROTECT,PROTECT,Cybersecurity Revenue in million USD,0.1538,0.0192,44.4,present
+Finland,PROTECT,PROTECT,NCSI Index Score,0.1538,0.0192,80.2,present
+Finland,PROTECT,PROTECT,Public trust score,0.0769,0.0096,41.7,present
+Finland,PROTECT,PROTECT,Ransomware attacks 30 day average,0.1538,0.0192,58.4,present
+Finland,PROTECT,PROTECT,Ransomware victims,0.1538,0.0192,55.5,present
+Finland,PROTECT,PROTECT,Responsible AI - Conference Submissions on RAI Topics (Total),0.0769,0.0096,40.8,present
+Finland,PROTECT,PROTECT,Safety and security,0.0769,0.0096,23.2,present
+Finland,PROTECT,PROTECT,Total number of email leaks,0.1538,0.0192,57.1,present
+France,PROTECT,PROTECT,Cybersecurity Revenue in million USD,0.1538,0.0192,57.8,present
+France,PROTECT,PROTECT,NCSI Index Score,0.1538,0.0192,72.9,present
+France,PROTECT,PROTECT,Public trust score,0.0769,0.0096,14.2,present
+France,PROTECT,PROTECT,Ransomware attacks 30 day average,0.1538,0.0192,56.0,present
+France,PROTECT,PROTECT,Ransomware victims,0.1538,0.0192,42.8,present
+France,PROTECT,PROTECT,Responsible AI - Conference Submissions on RAI Topics (Total),0.0769,0.0096,44.6,present
+France,PROTECT,PROTECT,Safety and security,0.0769,0.0096,83.3,present
+France,PROTECT,PROTECT,Total number of email leaks,0.1538,0.0192,33.3,present
+Germany,PROTECT,PROTECT,Cybersecurity Revenue in million USD,0.1538,0.0192,62.2,present
+Germany,PROTECT,PROTECT,NCSI Index Score,0.1538,0.0192,67.7,present
+Germany,PROTECT,PROTECT,Public trust score,0.0769,0.0096,29.4,present
+Germany,PROTECT,PROTECT,Ransomware attacks 30 day average,0.1538,0.0192,48.4,present
+Germany,PROTECT,PROTECT,Ransomware victims,0.1538,0.0192,30.4,present
+Germany,PROTECT,PROTECT,Responsible AI - Conference Submissions on RAI Topics (Total),0.0769,0.0096,55.2,present
+Germany,PROTECT,PROTECT,Safety and security,0.0769,0.0096,71.2,present
+Germany,PROTECT,PROTECT,Total number of email leaks,0.1538,0.0192,41.1,present
+Ghana,PROTECT,PROTECT,Cybersecurity Revenue in million USD,0.1538,0.0192,43.7,present
+Ghana,PROTECT,PROTECT,NCSI Index Score,0.1538,0.0192,35.9,present
+Ghana,PROTECT,PROTECT,Public trust score,0.0769,0.0096,41.7,present
+Ghana,PROTECT,PROTECT,Ransomware attacks 30 day average,0.1538,0.0192,58.5,present
+Ghana,PROTECT,PROTECT,Ransomware victims,0.1538,0.0192,56.5,present
+Ghana,PROTECT,PROTECT,Responsible AI - Conference Submissions on RAI Topics (Total),0.0769,0.0096,,missing
+Ghana,PROTECT,PROTECT,Safety and security,0.0769,0.0096,37.8,present
+Ghana,PROTECT,PROTECT,Total number of email leaks,0.1538,0.0192,57.4,present
+Greece,PROTECT,PROTECT,Cybersecurity Revenue in million USD,0.1538,0.0192,43.9,present
+Greece,PROTECT,PROTECT,NCSI Index Score,0.1538,0.0192,67.7,present
+Greece,PROTECT,PROTECT,Public trust score,0.0769,0.0096,41.7,present
+Greece,PROTECT,PROTECT,Ransomware attacks 30 day average,0.1538,0.0192,57.1,present
+Greece,PROTECT,PROTECT,Ransomware victims,0.1538,0.0192,56.0,present
+Greece,PROTECT,PROTECT,Responsible AI - Conference Submissions on RAI Topics (Total),0.0769,0.0096,,missing
+Greece,PROTECT,PROTECT,Safety and security,0.0769,0.0096,55.1,present
+Greece,PROTECT,PROTECT,Total number of email leaks,0.1538,0.0192,56.9,present
+Guatemala,PROTECT,PROTECT,Cybersecurity Revenue in million USD,0.1538,0.0192,43.7,present
+Guatemala,PROTECT,PROTECT,NCSI Index Score,0.1538,0.0192,3.7,present
+Guatemala,PROTECT,PROTECT,Public trust score,0.0769,0.0096,,missing
+Guatemala,PROTECT,PROTECT,Ransomware attacks 30 day average,0.1538,0.0192,58.5,present
+Guatemala,PROTECT,PROTECT,Ransomware victims,0.1538,0.0192,56.7,present
+Guatemala,PROTECT,PROTECT,Responsible AI - Conference Submissions on RAI Topics (Total),0.0769,0.0096,,missing
+Guatemala,PROTECT,PROTECT,Safety and security,0.0769,0.0096,18.3,present
+Guatemala,PROTECT,PROTECT,Total number of email leaks,0.1538,0.0192,57.4,present
+Hungary,PROTECT,PROTECT,Cybersecurity Revenue in million USD,0.1538,0.0192,44.1,present
+Hungary,PROTECT,PROTECT,NCSI Index Score,0.1538,0.0192,77.6,present
+Hungary,PROTECT,PROTECT,Public trust score,0.0769,0.0096,31.8,present
+Hungary,PROTECT,PROTECT,Ransomware attacks 30 day average,0.1538,0.0192,58.3,present
+Hungary,PROTECT,PROTECT,Ransomware victims,0.1538,0.0192,56.3,present
+Hungary,PROTECT,PROTECT,Responsible AI - Conference Submissions on RAI Topics (Total),0.0769,0.0096,,missing
+Hungary,PROTECT,PROTECT,Safety and security,0.0769,0.0096,37.8,present
+Hungary,PROTECT,PROTECT,Total number of email leaks,0.1538,0.0192,56.5,present
+India,PROTECT,PROTECT,Cybersecurity Revenue in million USD,0.1538,0.0192,50.7,present
+India,PROTECT,PROTECT,NCSI Index Score,0.1538,0.0192,54.5,present
+India,PROTECT,PROTECT,Public trust score,0.0769,0.0096,84.2,present
+India,PROTECT,PROTECT,Ransomware attacks 30 day average,0.1538,0.0192,48.5,present
+India,PROTECT,PROTECT,Ransomware victims,0.1538,0.0192,45.3,present
+India,PROTECT,PROTECT,Responsible AI - Conference Submissions on RAI Topics (Total),0.0769,0.0096,47.9,present
+India,PROTECT,PROTECT,Safety and security,0.0769,0.0096,71.2,present
+India,PROTECT,PROTECT,Total number of email leaks,0.1538,0.0192,40.2,present
+Indonesia,PROTECT,PROTECT,Cybersecurity Revenue in million USD,0.1538,0.0192,49.3,present
+Indonesia,PROTECT,PROTECT,NCSI Index Score,0.1538,0.0192,17.7,present
+Indonesia,PROTECT,PROTECT,Public trust score,0.0769,0.0096,87.0,present
+Indonesia,PROTECT,PROTECT,Ransomware attacks 30 day average,0.1538,0.0192,55.5,present
+Indonesia,PROTECT,PROTECT,Ransomware victims,0.1538,0.0192,53.6,present
+Indonesia,PROTECT,PROTECT,Responsible AI - Conference Submissions on RAI Topics (Total),0.0769,0.0096,,missing
+Indonesia,PROTECT,PROTECT,Safety and security,0.0769,0.0096,55.1,present
+Indonesia,PROTECT,PROTECT,Total number of email leaks,0.1538,0.0192,54.1,present
+Iraq,PROTECT,PROTECT,Cybersecurity Revenue in million USD,0.1538,0.0192,44.0,present
+Iraq,PROTECT,PROTECT,NCSI Index Score,0.1538,0.0192,4.9,present
+Iraq,PROTECT,PROTECT,Public trust score,0.0769,0.0096,49.3,present
+Iraq,PROTECT,PROTECT,Ransomware attacks 30 day average,0.1538,0.0192,57.3,present
+Iraq,PROTECT,PROTECT,Ransomware victims,0.1538,0.0192,56.8,present
+Iraq,PROTECT,PROTECT,Responsible AI - Conference Submissions on RAI Topics (Total),0.0769,0.0096,,missing
+Iraq,PROTECT,PROTECT,Safety and security,0.0769,0.0096,37.8,present
+Iraq,PROTECT,PROTECT,Total number of email leaks,0.1538,0.0192,57.5,present
+Ireland,PROTECT,PROTECT,Cybersecurity Revenue in million USD,0.1538,0.0192,45.0,present
+Ireland,PROTECT,PROTECT,NCSI Index Score,0.1538,0.0192,46.9,present
+Ireland,PROTECT,PROTECT,Public trust score,0.0769,0.0096,17.2,present
+Ireland,PROTECT,PROTECT,Ransomware attacks 30 day average,0.1538,0.0192,58.3,present
+Ireland,PROTECT,PROTECT,Ransomware victims,0.1538,0.0192,55.5,present
+Ireland,PROTECT,PROTECT,Responsible AI - Conference Submissions on RAI Topics (Total),0.0769,0.0096,40.1,present
+Ireland,PROTECT,PROTECT,Safety and security,0.0769,0.0096,37.8,present
+Ireland,PROTECT,PROTECT,Total number of email leaks,0.1538,0.0192,56.9,present
+Israel,PROTECT,PROTECT,Cybersecurity Revenue in million USD,0.1538,0.0192,45.9,present
+Israel,PROTECT,PROTECT,NCSI Index Score,0.1538,0.0192,,missing
+Israel,PROTECT,PROTECT,Public trust score,0.0769,0.0096,42.6,present
+Israel,PROTECT,PROTECT,Ransomware attacks 30 day average,0.1538,0.0192,58.5,present
+Israel,PROTECT,PROTECT,Ransomware victims,0.1538,0.0192,54.6,present
+Israel,PROTECT,PROTECT,Responsible AI - Conference Submissions on RAI Topics (Total),0.0769,0.0096,42.7,present
+Israel,PROTECT,PROTECT,Safety and security,0.0769,0.0096,55.1,present
+Israel,PROTECT,PROTECT,Total number of email leaks,0.1538,0.0192,56.8,present
+Italy,PROTECT,PROTECT,Cybersecurity Revenue in million USD,0.1538,0.0192,50.5,present
+Italy,PROTECT,PROTECT,NCSI Index Score,0.1538,0.0192,73.9,present
+Italy,PROTECT,PROTECT,Public trust score,0.0769,0.0096,51.2,present
+Italy,PROTECT,PROTECT,Ransomware attacks 30 day average,0.1538,0.0192,36.7,present
+Italy,PROTECT,PROTECT,Ransomware victims,0.1538,0.0192,40.4,present
+Italy,PROTECT,PROTECT,Responsible AI - Conference Submissions on RAI Topics (Total),0.0769,0.0096,44.2,present
+Italy,PROTECT,PROTECT,Safety and security,0.0769,0.0096,71.2,present
+Italy,PROTECT,PROTECT,Total number of email leaks,0.1538,0.0192,49.4,present
+Japan,PROTECT,PROTECT,Cybersecurity Revenue in million USD,0.1538,0.0192,65.5,present
+Japan,PROTECT,PROTECT,NCSI Index Score,0.1538,0.0192,64.3,present
+Japan,PROTECT,PROTECT,Public trust score,0.0769,0.0096,27.0,present
+Japan,PROTECT,PROTECT,Ransomware attacks 30 day average,0.1538,0.0192,48.0,present
+Japan,PROTECT,PROTECT,Ransomware victims,0.1538,0.0192,49.1,present
+Japan,PROTECT,PROTECT,Responsible AI - Conference Submissions on RAI Topics (Total),0.0769,0.0096,46.7,present
+Japan,PROTECT,PROTECT,Safety and security,0.0769,0.0096,83.3,present
+Japan,PROTECT,PROTECT,Total number of email leaks,0.1538,0.0192,53.0,present
+Kazakhstan,PROTECT,PROTECT,Cybersecurity Revenue in million USD,0.1538,0.0192,44.3,present
+Kazakhstan,PROTECT,PROTECT,NCSI Index Score,0.1538,0.0192,59.5,present
+Kazakhstan,PROTECT,PROTECT,Public trust score,0.0769,0.0096,,missing
+Kazakhstan,PROTECT,PROTECT,Ransomware attacks 30 day average,0.1538,0.0192,55.5,present
+Kazakhstan,PROTECT,PROTECT,Ransomware victims,0.1538,0.0192,56.8,present
+Kazakhstan,PROTECT,PROTECT,Responsible AI - Conference Submissions on RAI Topics (Total),0.0769,0.0096,,missing
+Kazakhstan,PROTECT,PROTECT,Safety and security,0.0769,0.0096,23.2,present
+Kazakhstan,PROTECT,PROTECT,Total number of email leaks,0.1538,0.0192,56.9,present
+Kenya,PROTECT,PROTECT,Cybersecurity Revenue in million USD,0.1538,0.0192,43.7,present
+Kenya,PROTECT,PROTECT,NCSI Index Score,0.1538,0.0192,48.2,present
+Kenya,PROTECT,PROTECT,Public trust score,0.0769,0.0096,41.7,present
+Kenya,PROTECT,PROTECT,Ransomware attacks 30 day average,0.1538,0.0192,57.6,present
+Kenya,PROTECT,PROTECT,Ransomware victims,0.1538,0.0192,56.6,present
+Kenya,PROTECT,PROTECT,Responsible AI - Conference Submissions on RAI Topics (Total),0.0769,0.0096,,missing
+Kenya,PROTECT,PROTECT,Safety and security,0.0769,0.0096,83.3,present
+Kenya,PROTECT,PROTECT,Total number of email leaks,0.1538,0.0192,57.3,present
+Kuwait,PROTECT,PROTECT,Cybersecurity Revenue in million USD,0.1538,0.0192,43.8,present
+Kuwait,PROTECT,PROTECT,NCSI Index Score,0.1538,0.0192,14.9,present
+Kuwait,PROTECT,PROTECT,Public trust score,0.0769,0.0096,,missing
+Kuwait,PROTECT,PROTECT,Ransomware attacks 30 day average,0.1538,0.0192,58.3,present
+Kuwait,PROTECT,PROTECT,Ransomware victims,0.1538,0.0192,56.7,present
+Kuwait,PROTECT,PROTECT,Responsible AI - Conference Submissions on RAI Topics (Total),0.0769,0.0096,,missing
+Kuwait,PROTECT,PROTECT,Safety and security,0.0769,0.0096,33.6,present
+Kuwait,PROTECT,PROTECT,Total number of email leaks,0.1538,0.0192,57.4,present
+Malaysia,PROTECT,PROTECT,Cybersecurity Revenue in million USD,0.1538,0.0192,44.7,present
+Malaysia,PROTECT,PROTECT,NCSI Index Score,0.1538,0.0192,49.5,present
+Malaysia,PROTECT,PROTECT,Public trust score,0.0769,0.0096,91.4,present
+Malaysia,PROTECT,PROTECT,Ransomware attacks 30 day average,0.1538,0.0192,55.0,present
+Malaysia,PROTECT,PROTECT,Ransomware victims,0.1538,0.0192,52.2,present
+Malaysia,PROTECT,PROTECT,Responsible AI - Conference Submissions on RAI Topics (Total),0.0769,0.0096,40.1,present
+Malaysia,PROTECT,PROTECT,Safety and security,0.0769,0.0096,23.2,present
+Malaysia,PROTECT,PROTECT,Total number of email leaks,0.1538,0.0192,56.3,present
+Mexico,PROTECT,PROTECT,Cybersecurity Revenue in million USD,0.1538,0.0192,50.9,present
+Mexico,PROTECT,PROTECT,NCSI Index Score,0.1538,0.0192,33.7,present
+Mexico,PROTECT,PROTECT,Public trust score,0.0769,0.0096,82.6,present
+Mexico,PROTECT,PROTECT,Ransomware attacks 30 day average,0.1538,0.0192,49.0,present
+Mexico,PROTECT,PROTECT,Ransomware victims,0.1538,0.0192,48.3,present
+Mexico,PROTECT,PROTECT,Responsible AI - Conference Submissions on RAI Topics (Total),0.0769,0.0096,,missing
+Mexico,PROTECT,PROTECT,Safety and security,0.0769,0.0096,17.1,present
+Mexico,PROTECT,PROTECT,Total number of email leaks,0.1538,0.0192,54.4,present
+Morocco,PROTECT,PROTECT,Cybersecurity Revenue in million USD,0.1538,0.0192,43.9,present
+Morocco,PROTECT,PROTECT,NCSI Index Score,0.1538,0.0192,52.0,present
+Morocco,PROTECT,PROTECT,Public trust score,0.0769,0.0096,41.7,present
+Morocco,PROTECT,PROTECT,Ransomware attacks 30 day average,0.1538,0.0192,56.9,present
+Morocco,PROTECT,PROTECT,Ransomware victims,0.1538,0.0192,56.0,present
+Morocco,PROTECT,PROTECT,Responsible AI - Conference Submissions on RAI Topics (Total),0.0769,0.0096,,missing
+Morocco,PROTECT,PROTECT,Safety and security,0.0769,0.0096,23.2,present
+Morocco,PROTECT,PROTECT,Total number of email leaks,0.1538,0.0192,57.2,present
+Netherlands,PROTECT,PROTECT,Cybersecurity Revenue in million USD,0.1538,0.0192,50.8,present
+Netherlands,PROTECT,PROTECT,NCSI Index Score,0.1538,0.0192,63.1,present
+Netherlands,PROTECT,PROTECT,Public trust score,0.0769,0.0096,27.0,present
+Netherlands,PROTECT,PROTECT,Ransomware attacks 30 day average,0.1538,0.0192,57.1,present
+Netherlands,PROTECT,PROTECT,Ransomware victims,0.1538,0.0192,53.3,present
+Netherlands,PROTECT,PROTECT,Responsible AI - Conference Submissions on RAI Topics (Total),0.0769,0.0096,45.8,present
+Netherlands,PROTECT,PROTECT,Safety and security,0.0769,0.0096,55.1,present
+Netherlands,PROTECT,PROTECT,Total number of email leaks,0.1538,0.0192,54.4,present
+New Zealand,PROTECT,PROTECT,Cybersecurity Revenue in million USD,0.1538,0.0192,44.9,present
+New Zealand,PROTECT,PROTECT,NCSI Index Score,0.1538,0.0192,38.3,present
+New Zealand,PROTECT,PROTECT,Public trust score,0.0769,0.0096,24.8,present
+New Zealand,PROTECT,PROTECT,Ransomware attacks 30 day average,0.1538,0.0192,58.2,present
+New Zealand,PROTECT,PROTECT,Ransomware victims,0.1538,0.0192,56.0,present
+New Zealand,PROTECT,PROTECT,Responsible AI - Conference Submissions on RAI Topics (Total),0.0769,0.0096,,missing
+New Zealand,PROTECT,PROTECT,Safety and security,0.0769,0.0096,47.8,present
+New Zealand,PROTECT,PROTECT,Total number of email leaks,0.1538,0.0192,57.0,present
+Nigeria,PROTECT,PROTECT,Cybersecurity Revenue in million USD,0.1538,0.0192,43.9,present
+Nigeria,PROTECT,PROTECT,NCSI Index Score,0.1538,0.0192,52.0,present
+Nigeria,PROTECT,PROTECT,Public trust score,0.0769,0.0096,82.6,present
+Nigeria,PROTECT,PROTECT,Ransomware attacks 30 day average,0.1538,0.0192,58.3,present
+Nigeria,PROTECT,PROTECT,Ransomware victims,0.1538,0.0192,56.3,present
+Nigeria,PROTECT,PROTECT,Responsible AI - Conference Submissions on RAI Topics (Total),0.0769,0.0096,,missing
+Nigeria,PROTECT,PROTECT,Safety and security,0.0769,0.0096,55.1,present
+Nigeria,PROTECT,PROTECT,Total number of email leaks,0.1538,0.0192,57.0,present
+Norway,PROTECT,PROTECT,Cybersecurity Revenue in million USD,0.1538,0.0192,45.0,present
+Norway,PROTECT,PROTECT,NCSI Index Score,0.1538,0.0192,59.5,present
+Norway,PROTECT,PROTECT,Public trust score,0.0769,0.0096,18.9,present
+Norway,PROTECT,PROTECT,Ransomware attacks 30 day average,0.1538,0.0192,58.3,present
+Norway,PROTECT,PROTECT,Ransomware victims,0.1538,0.0192,55.8,present
+Norway,PROTECT,PROTECT,Responsible AI - Conference Submissions on RAI Topics (Total),0.0769,0.0096,,missing
+Norway,PROTECT,PROTECT,Safety and security,0.0769,0.0096,55.1,present
+Norway,PROTECT,PROTECT,Total number of email leaks,0.1538,0.0192,57.0,present
+Pakistan,PROTECT,PROTECT,Cybersecurity Revenue in million USD,0.1538,0.0192,44.0,present
+Pakistan,PROTECT,PROTECT,NCSI Index Score,0.1538,0.0192,18.4,present
+Pakistan,PROTECT,PROTECT,Public trust score,0.0769,0.0096,82.6,present
+Pakistan,PROTECT,PROTECT,Ransomware attacks 30 day average,0.1538,0.0192,55.7,present
+Pakistan,PROTECT,PROTECT,Ransomware victims,0.1538,0.0192,56.3,present
+Pakistan,PROTECT,PROTECT,Responsible AI - Conference Submissions on RAI Topics (Total),0.0769,0.0096,,missing
+Pakistan,PROTECT,PROTECT,Safety and security,0.0769,0.0096,55.1,present
+Pakistan,PROTECT,PROTECT,Total number of email leaks,0.1538,0.0192,56.8,present
+Peru,PROTECT,PROTECT,Cybersecurity Revenue in million USD,0.1538,0.0192,44.0,present
+Peru,PROTECT,PROTECT,NCSI Index Score,0.1538,0.0192,43.2,present
+Peru,PROTECT,PROTECT,Public trust score,0.0769,0.0096,70.3,present
+Peru,PROTECT,PROTECT,Ransomware attacks 30 day average,0.1538,0.0192,35.4,present
+Peru,PROTECT,PROTECT,Ransomware victims,0.1538,0.0192,54.5,present
+Peru,PROTECT,PROTECT,Responsible AI - Conference Submissions on RAI Topics (Total),0.0769,0.0096,,missing
+Peru,PROTECT,PROTECT,Safety and security,0.0769,0.0096,55.1,present
+Peru,PROTECT,PROTECT,Total number of email leaks,0.1538,0.0192,56.3,present
+Philippines,PROTECT,PROTECT,Cybersecurity Revenue in million USD,0.1538,0.0192,44.1,present
+Philippines,PROTECT,PROTECT,NCSI Index Score,0.1538,0.0192,26.2,present
+Philippines,PROTECT,PROTECT,Public trust score,0.0769,0.0096,71.1,present
+Philippines,PROTECT,PROTECT,Ransomware attacks 30 day average,0.1538,0.0192,56.5,present
+Philippines,PROTECT,PROTECT,Ransomware victims,0.1538,0.0192,54.3,present
+Philippines,PROTECT,PROTECT,Responsible AI - Conference Submissions on RAI Topics (Total),0.0769,0.0096,,missing
+Philippines,PROTECT,PROTECT,Safety and security,0.0769,0.0096,55.1,present
+Philippines,PROTECT,PROTECT,Total number of email leaks,0.1538,0.0192,54.6,present
+Poland,PROTECT,PROTECT,Cybersecurity Revenue in million USD,0.1538,0.0192,45.8,present
+Poland,PROTECT,PROTECT,NCSI Index Score,0.1538,0.0192,73.9,present
+Poland,PROTECT,PROTECT,Public trust score,0.0769,0.0096,42.6,present
+Poland,PROTECT,PROTECT,Ransomware attacks 30 day average,0.1538,0.0192,57.7,present
+Poland,PROTECT,PROTECT,Ransomware victims,0.1538,0.0192,53.6,present
+Poland,PROTECT,PROTECT,Responsible AI - Conference Submissions on RAI Topics (Total),0.0769,0.0096,40.2,present
+Poland,PROTECT,PROTECT,Safety and security,0.0769,0.0096,80.7,present
+Poland,PROTECT,PROTECT,Total number of email leaks,0.1538,0.0192,51.6,present
+Portugal,PROTECT,PROTECT,Cybersecurity Revenue in million USD,0.1538,0.0192,44.0,present
+Portugal,PROTECT,PROTECT,NCSI Index Score,0.1538,0.0192,68.8,present
+Portugal,PROTECT,PROTECT,Public trust score,0.0769,0.0096,49.3,present
+Portugal,PROTECT,PROTECT,Ransomware attacks 30 day average,0.1538,0.0192,55.5,present
+Portugal,PROTECT,PROTECT,Ransomware victims,0.1538,0.0192,54.6,present
+Portugal,PROTECT,PROTECT,Responsible AI - Conference Submissions on RAI Topics (Total),0.0769,0.0096,40.1,present
+Portugal,PROTECT,PROTECT,Safety and security,0.0769,0.0096,55.1,present
+Portugal,PROTECT,PROTECT,Total number of email leaks,0.1538,0.0192,56.2,present
+Qatar,PROTECT,PROTECT,Cybersecurity Revenue in million USD,0.1538,0.0192,43.9,present
+Qatar,PROTECT,PROTECT,NCSI Index Score,0.1538,0.0192,32.5,present
+Qatar,PROTECT,PROTECT,Public trust score,0.0769,0.0096,41.7,present
+Qatar,PROTECT,PROTECT,Ransomware attacks 30 day average,0.1538,0.0192,58.2,present
+Qatar,PROTECT,PROTECT,Ransomware victims,0.1538,0.0192,56.5,present
+Qatar,PROTECT,PROTECT,Responsible AI - Conference Submissions on RAI Topics (Total),0.0769,0.0096,,missing
+Qatar,PROTECT,PROTECT,Safety and security,0.0769,0.0096,23.2,present
+Qatar,PROTECT,PROTECT,Total number of email leaks,0.1538,0.0192,57.3,present
+Republic of Korea,PROTECT,PROTECT,Cybersecurity Revenue in million USD,0.1538,0.0192,51.7,present
+Republic of Korea,PROTECT,PROTECT,NCSI Index Score,0.1538,0.0192,65.4,present
+Republic of Korea,PROTECT,PROTECT,Public trust score,0.0769,0.0096,57.1,present
+Republic of Korea,PROTECT,PROTECT,Ransomware attacks 30 day average,0.1538,0.0192,42.0,present
+Republic of Korea,PROTECT,PROTECT,Ransomware victims,0.1538,0.0192,52.2,present
+Republic of Korea,PROTECT,PROTECT,Responsible AI - Conference Submissions on RAI Topics (Total),0.0769,0.0096,42.7,present
+Republic of Korea,PROTECT,PROTECT,Safety and security,0.0769,0.0096,83.3,present
+Republic of Korea,PROTECT,PROTECT,Total number of email leaks,0.1538,0.0192,55.5,present
+Romania,PROTECT,PROTECT,Cybersecurity Revenue in million USD,0.1538,0.0192,44.1,present
+Romania,PROTECT,PROTECT,NCSI Index Score,0.1538,0.0192,76.7,present
+Romania,PROTECT,PROTECT,Public trust score,0.0769,0.0096,74.9,present
+Romania,PROTECT,PROTECT,Ransomware attacks 30 day average,0.1538,0.0192,58.0,present
+Romania,PROTECT,PROTECT,Ransomware victims,0.1538,0.0192,55.5,present
+Romania,PROTECT,PROTECT,Responsible AI - Conference Submissions on RAI Topics (Total),0.0769,0.0096,,missing
+Romania,PROTECT,PROTECT,Safety and security,0.0769,0.0096,47.8,present
+Romania,PROTECT,PROTECT,Total number of email leaks,0.1538,0.0192,56.9,present
+Russian Federation,PROTECT,PROTECT,Cybersecurity Revenue in million USD,0.1538,0.0192,52.5,present
+Russian Federation,PROTECT,PROTECT,NCSI Index Score,0.1538,0.0192,,missing
+Russian Federation,PROTECT,PROTECT,Public trust score,0.0769,0.0096,58.0,present
+Russian Federation,PROTECT,PROTECT,Ransomware attacks 30 day average,0.1538,0.0192,2.3,present
+Russian Federation,PROTECT,PROTECT,Ransomware victims,0.1538,0.0192,55.1,present
+Russian Federation,PROTECT,PROTECT,Responsible AI - Conference Submissions on RAI Topics (Total),0.0769,0.0096,40.8,present
+Russian Federation,PROTECT,PROTECT,Safety and security,0.0769,0.0096,37.8,present
+Russian Federation,PROTECT,PROTECT,Total number of email leaks,0.1538,0.0192,2.3,present
+Rwanda,PROTECT,PROTECT,Cybersecurity Revenue in million USD,0.1538,0.0192,43.6,present
+Rwanda,PROTECT,PROTECT,NCSI Index Score,0.1538,0.0192,38.3,present
+Rwanda,PROTECT,PROTECT,Public trust score,0.0769,0.0096,41.7,present
+Rwanda,PROTECT,PROTECT,Ransomware attacks 30 day average,0.1538,0.0192,58.5,present
+Rwanda,PROTECT,PROTECT,Ransomware victims,0.1538,0.0192,,missing
+Rwanda,PROTECT,PROTECT,Responsible AI - Conference Submissions on RAI Topics (Total),0.0769,0.0096,,missing
+Rwanda,PROTECT,PROTECT,Safety and security,0.0769,0.0096,55.1,present
+Rwanda,PROTECT,PROTECT,Total number of email leaks,0.1538,0.0192,57.5,present
+Saudi Arabia,PROTECT,PROTECT,Cybersecurity Revenue in million USD,0.1538,0.0192,44.7,present
+Saudi Arabia,PROTECT,PROTECT,NCSI Index Score,0.1538,0.0192,58.3,present
+Saudi Arabia,PROTECT,PROTECT,Public trust score,0.0769,0.0096,66.1,present
+Saudi Arabia,PROTECT,PROTECT,Ransomware attacks 30 day average,0.1538,0.0192,32.6,present
+Saudi Arabia,PROTECT,PROTECT,Ransomware victims,0.1538,0.0192,55.3,present
+Saudi Arabia,PROTECT,PROTECT,Responsible AI - Conference Submissions on RAI Topics (Total),0.0769,0.0096,40.4,present
+Saudi Arabia,PROTECT,PROTECT,Safety and security,0.0769,0.0096,55.1,present
+Saudi Arabia,PROTECT,PROTECT,Total number of email leaks,0.1538,0.0192,56.8,present
+Serbia,PROTECT,PROTECT,Cybersecurity Revenue in million USD,0.1538,0.0192,43.9,present
+Serbia,PROTECT,PROTECT,NCSI Index Score,0.1538,0.0192,61.9,present
+Serbia,PROTECT,PROTECT,Public trust score,0.0769,0.0096,41.7,present
+Serbia,PROTECT,PROTECT,Ransomware attacks 30 day average,0.1538,0.0192,57.3,present
+Serbia,PROTECT,PROTECT,Ransomware victims,0.1538,0.0192,56.6,present
+Serbia,PROTECT,PROTECT,Responsible AI - Conference Submissions on RAI Topics (Total),0.0769,0.0096,,missing
+Serbia,PROTECT,PROTECT,Safety and security,0.0769,0.0096,23.2,present
+Serbia,PROTECT,PROTECT,Total number of email leaks,0.1538,0.0192,57.4,present
+Singapore,PROTECT,PROTECT,Cybersecurity Revenue in million USD,0.1538,0.0192,44.9,present
+Singapore,PROTECT,PROTECT,NCSI Index Score,0.1538,0.0192,67.7,present
+Singapore,PROTECT,PROTECT,Public trust score,0.0769,0.0096,62.6,present
+Singapore,PROTECT,PROTECT,Ransomware attacks 30 day average,0.1538,0.0192,56.0,present
+Singapore,PROTECT,PROTECT,Ransomware victims,0.1538,0.0192,,missing
+Singapore,PROTECT,PROTECT,Responsible AI - Conference Submissions on RAI Topics (Total),0.0769,0.0096,47.3,present
+Singapore,PROTECT,PROTECT,Safety and security,0.0769,0.0096,83.3,present
+Singapore,PROTECT,PROTECT,Total number of email leaks,0.1538,0.0192,56.7,present
+Slovakia,PROTECT,PROTECT,Cybersecurity Revenue in million USD,0.1538,0.0192,43.9,present
+Slovakia,PROTECT,PROTECT,NCSI Index Score,0.1538,0.0192,70.9,present
+Slovakia,PROTECT,PROTECT,Public trust score,0.0769,0.0096,41.7,present
+Slovakia,PROTECT,PROTECT,Ransomware attacks 30 day average,0.1538,0.0192,58.3,present
+Slovakia,PROTECT,PROTECT,Ransomware victims,0.1538,0.0192,56.5,present
+Slovakia,PROTECT,PROTECT,Responsible AI - Conference Submissions on RAI Topics (Total),0.0769,0.0096,,missing
+Slovakia,PROTECT,PROTECT,Safety and security,0.0769,0.0096,23.2,present
+Slovakia,PROTECT,PROTECT,Total number of email leaks,0.1538,0.0192,57.0,present
+South Africa,PROTECT,PROTECT,Cybersecurity Revenue in million USD,0.1538,0.0192,45.2,present
+South Africa,PROTECT,PROTECT,NCSI Index Score,0.1538,0.0192,21.7,present
+South Africa,PROTECT,PROTECT,Public trust score,0.0769,0.0096,57.1,present
+South Africa,PROTECT,PROTECT,Ransomware attacks 30 day average,0.1538,0.0192,56.4,present
+South Africa,PROTECT,PROTECT,Ransomware victims,0.1538,0.0192,54.1,present
+South Africa,PROTECT,PROTECT,Responsible AI - Conference Submissions on RAI Topics (Total),0.0769,0.0096,,missing
+South Africa,PROTECT,PROTECT,Safety and security,0.0769,0.0096,31.2,present
+South Africa,PROTECT,PROTECT,Total number of email leaks,0.1538,0.0192,56.4,present
+Spain,PROTECT,PROTECT,Cybersecurity Revenue in million USD,0.1538,0.0192,51.2,present
+Spain,PROTECT,PROTECT,NCSI Index Score,0.1538,0.0192,72.9,present
+Spain,PROTECT,PROTECT,Public trust score,0.0769,0.0096,39.8,present
+Spain,PROTECT,PROTECT,Ransomware attacks 30 day average,0.1538,0.0192,44.1,present
+Spain,PROTECT,PROTECT,Ransomware victims,0.1538,0.0192,45.5,present
+Spain,PROTECT,PROTECT,Responsible AI - Conference Submissions on RAI Topics (Total),0.0769,0.0096,40.2,present
+Spain,PROTECT,PROTECT,Safety and security,0.0769,0.0096,83.3,present
+Spain,PROTECT,PROTECT,Total number of email leaks,0.1538,0.0192,52.0,present
+Sri Lanka,PROTECT,PROTECT,Cybersecurity Revenue in million USD,0.1538,0.0192,43.7,present
+Sri Lanka,PROTECT,PROTECT,NCSI Index Score,0.1538,0.0192,,missing
+Sri Lanka,PROTECT,PROTECT,Public trust score,0.0769,0.0096,41.7,present
+Sri Lanka,PROTECT,PROTECT,Ransomware attacks 30 day average,0.1538,0.0192,56.5,present
+Sri Lanka,PROTECT,PROTECT,Ransomware victims,0.1538,0.0192,56.6,present
+Sri Lanka,PROTECT,PROTECT,Responsible AI - Conference Submissions on RAI Topics (Total),0.0769,0.0096,,missing
+Sri Lanka,PROTECT,PROTECT,Safety and security,0.0769,0.0096,31.2,present
+Sri Lanka,PROTECT,PROTECT,Total number of email leaks,0.1538,0.0192,57.4,present
+Sweden,PROTECT,PROTECT,Cybersecurity Revenue in million USD,0.1538,0.0192,47.2,present
+Sweden,PROTECT,PROTECT,NCSI Index Score,0.1538,0.0192,69.8,present
+Sweden,PROTECT,PROTECT,Public trust score,0.0769,0.0096,22.7,present
+Sweden,PROTECT,PROTECT,Ransomware attacks 30 day average,0.1538,0.0192,58.4,present
+Sweden,PROTECT,PROTECT,Ransomware victims,0.1538,0.0192,53.2,present
+Sweden,PROTECT,PROTECT,Responsible AI - Conference Submissions on RAI Topics (Total),0.0769,0.0096,,missing
+Sweden,PROTECT,PROTECT,Safety and security,0.0769,0.0096,23.2,present
+Sweden,PROTECT,PROTECT,Total number of email leaks,0.1538,0.0192,56.4,present
+Switzerland,PROTECT,PROTECT,Cybersecurity Revenue in million USD,0.1538,0.0192,45.8,present
+Switzerland,PROTECT,PROTECT,NCSI Index Score,0.1538,0.0192,59.5,present
+Switzerland,PROTECT,PROTECT,Public trust score,0.0769,0.0096,22.1,present
+Switzerland,PROTECT,PROTECT,Ransomware attacks 30 day average,0.1538,0.0192,57.8,present
+Switzerland,PROTECT,PROTECT,Ransomware victims,0.1538,0.0192,51.0,present
+Switzerland,PROTECT,PROTECT,Responsible AI - Conference Submissions on RAI Topics (Total),0.0769,0.0096,45.2,present
+Switzerland,PROTECT,PROTECT,Safety and security,0.0769,0.0096,23.2,present
+Switzerland,PROTECT,PROTECT,Total number of email leaks,0.1538,0.0192,56.6,present
+Thailand,PROTECT,PROTECT,Cybersecurity Revenue in million USD,0.1538,0.0192,44.4,present
+Thailand,PROTECT,PROTECT,NCSI Index Score,0.1538,0.0192,,missing
+Thailand,PROTECT,PROTECT,Public trust score,0.0769,0.0096,91.4,present
+Thailand,PROTECT,PROTECT,Ransomware attacks 30 day average,0.1538,0.0192,57.2,present
+Thailand,PROTECT,PROTECT,Ransomware victims,0.1538,0.0192,50.3,present
+Thailand,PROTECT,PROTECT,Responsible AI - Conference Submissions on RAI Topics (Total),0.0769,0.0096,,missing
+Thailand,PROTECT,PROTECT,Safety and security,0.0769,0.0096,23.2,present
+Thailand,PROTECT,PROTECT,Total number of email leaks,0.1538,0.0192,56.4,present
+Türkiye,PROTECT,PROTECT,Cybersecurity Revenue in million USD,0.1538,0.0192,44.9,present
+Türkiye,PROTECT,PROTECT,NCSI Index Score,0.1538,0.0192,48.2,present
+Türkiye,PROTECT,PROTECT,Public trust score,0.0769,0.0096,80.9,present
+Türkiye,PROTECT,PROTECT,Ransomware attacks 30 day average,0.1538,0.0192,47.0,present
+Türkiye,PROTECT,PROTECT,Ransomware victims,0.1538,0.0192,50.8,present
+Türkiye,PROTECT,PROTECT,Responsible AI - Conference Submissions on RAI Topics (Total),0.0769,0.0096,,missing
+Türkiye,PROTECT,PROTECT,Safety and security,0.0769,0.0096,37.8,present
+Türkiye,PROTECT,PROTECT,Total number of email leaks,0.1538,0.0192,55.3,present
+Ukraine,PROTECT,PROTECT,Cybersecurity Revenue in million USD,0.1538,0.0192,43.9,present
+Ukraine,PROTECT,PROTECT,NCSI Index Score,0.1538,0.0192,71.9,present
+Ukraine,PROTECT,PROTECT,Public trust score,0.0769,0.0096,49.3,present
+Ukraine,PROTECT,PROTECT,Ransomware attacks 30 day average,0.1538,0.0192,58.2,present
+Ukraine,PROTECT,PROTECT,Ransomware victims,0.1538,0.0192,56.6,present
+Ukraine,PROTECT,PROTECT,Responsible AI - Conference Submissions on RAI Topics (Total),0.0769,0.0096,,missing
+Ukraine,PROTECT,PROTECT,Safety and security,0.0769,0.0096,47.8,present
+Ukraine,PROTECT,PROTECT,Total number of email leaks,0.1538,0.0192,54.5,present
+United Arab Emirates,PROTECT,PROTECT,Cybersecurity Revenue in million USD,0.1538,0.0192,44.8,present
+United Arab Emirates,PROTECT,PROTECT,NCSI Index Score,0.1538,0.0192,65.4,present
+United Arab Emirates,PROTECT,PROTECT,Public trust score,0.0769,0.0096,29.4,present
+United Arab Emirates,PROTECT,PROTECT,Ransomware attacks 30 day average,0.1538,0.0192,55.9,present
+United Arab Emirates,PROTECT,PROTECT,Ransomware victims,0.1538,0.0192,53.0,present
+United Arab Emirates,PROTECT,PROTECT,Responsible AI - Conference Submissions on RAI Topics (Total),0.0769,0.0096,41.6,present
+United Arab Emirates,PROTECT,PROTECT,Safety and security,0.0769,0.0096,23.2,present
+United Arab Emirates,PROTECT,PROTECT,Total number of email leaks,0.1538,0.0192,57.0,present
+United Kingdom,PROTECT,PROTECT,Cybersecurity Revenue in million USD,0.1538,0.0192,70.1,present
+United Kingdom,PROTECT,PROTECT,NCSI Index Score,0.1538,0.0192,60.7,present
+United Kingdom,PROTECT,PROTECT,Public trust score,0.0769,0.0096,29.4,present
+United Kingdom,PROTECT,PROTECT,Ransomware attacks 30 day average,0.1538,0.0192,56.6,present
+United Kingdom,PROTECT,PROTECT,Ransomware victims,0.1538,0.0192,34.0,present
+United Kingdom,PROTECT,PROTECT,Responsible AI - Conference Submissions on RAI Topics (Total),0.0769,0.0096,52.7,present
+United Kingdom,PROTECT,PROTECT,Safety and security,0.0769,0.0096,83.3,present
+United Kingdom,PROTECT,PROTECT,Total number of email leaks,0.1538,0.0192,48.0,present
+United States of America,PROTECT,PROTECT,Cybersecurity Revenue in million USD,0.1538,0.0192,100.0,present
+United States of America,PROTECT,PROTECT,NCSI Index Score,0.1538,0.0192,66.6,present
+United States of America,PROTECT,PROTECT,Public trust score,0.0769,0.0096,,missing
+United States of America,PROTECT,PROTECT,Ransomware attacks 30 day average,0.1538,0.0192,,missing
+United States of America,PROTECT,PROTECT,Ransomware victims,0.1538,0.0192,0.0,present
+United States of America,PROTECT,PROTECT,Responsible AI - Conference Submissions on RAI Topics (Total),0.0769,0.0096,99.2,present
+United States of America,PROTECT,PROTECT,Safety and security,0.0769,0.0096,83.3,present
+United States of America,PROTECT,PROTECT,Total number of email leaks,0.1538,0.0192,0.2,present
+Uzbekistan,PROTECT,PROTECT,Cybersecurity Revenue in million USD,0.1538,0.0192,43.7,present
+Uzbekistan,PROTECT,PROTECT,NCSI Index Score,0.1538,0.0192,25.3,present
+Uzbekistan,PROTECT,PROTECT,Public trust score,0.0769,0.0096,,missing
+Uzbekistan,PROTECT,PROTECT,Ransomware attacks 30 day average,0.1538,0.0192,55.6,present
+Uzbekistan,PROTECT,PROTECT,Ransomware victims,0.1538,0.0192,56.9,present
+Uzbekistan,PROTECT,PROTECT,Responsible AI - Conference Submissions on RAI Topics (Total),0.0769,0.0096,,missing
+Uzbekistan,PROTECT,PROTECT,Safety and security,0.0769,0.0096,23.2,present
+Uzbekistan,PROTECT,PROTECT,Total number of email leaks,0.1538,0.0192,57.1,present
+Viet Nam,PROTECT,PROTECT,Cybersecurity Revenue in million USD,0.1538,0.0192,44.3,present
+Viet Nam,PROTECT,PROTECT,NCSI Index Score,0.1538,0.0192,,missing
+Viet Nam,PROTECT,PROTECT,Public trust score,0.0769,0.0096,82.6,present
+Viet Nam,PROTECT,PROTECT,Ransomware attacks 30 day average,0.1538,0.0192,41.8,present
+Viet Nam,PROTECT,PROTECT,Ransomware victims,0.1538,0.0192,54.8,present
+Viet Nam,PROTECT,PROTECT,Responsible AI - Conference Submissions on RAI Topics (Total),0.0769,0.0096,,missing
+Viet Nam,PROTECT,PROTECT,Safety and security,0.0769,0.0096,23.2,present
+Viet Nam,PROTECT,PROTECT,Total number of email leaks,0.1538,0.0192,52.8,present

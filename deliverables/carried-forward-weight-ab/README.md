@@ -30,55 +30,55 @@ CHIPS hierarchy applies inside that group, not its share of the overall index.
 
 ## What changes
 
-- 32 of 71 countries change CHIPS score; 14 change
+- 71 of 71 countries change CHIPS score; 45 change
   overall rank.
-- Mean absolute CHIPS score difference: 0.05 points.
-- Largest absolute score difference: 0.33
-  points (Singapore).
-- Largest overall rank move: 3 place(s).
+- Mean absolute CHIPS score difference: 0.25 points.
+- Largest absolute score difference: 0.67
+  points (Peru).
+- Largest overall rank move: 10 place(s).
 
 ### Largest overall rank moves
 
 | Country | Rank A | Rank B | Places moved | Score difference (A − B) |
 | --- | ---: | ---: | ---: | ---: |
-| Romania | 26 | 29 | -3 | +0.00 |
-| Switzerland | 29 | 26 | +3 | -0.22 |
-| New Zealand | 37 | 35 | +2 | -0.07 |
-| Nigeria | 35 | 37 | -2 | +0.00 |
-| Denmark | 22 | 23 | -1 | -0.09 |
-| Finland | 31 | 30 | +1 | -0.15 |
-| Indonesia | 19 | 20 | -1 | +0.00 |
-| Israel | 20 | 19 | +1 | -0.32 |
+| Peru | 46 | 56 | -10 | +0.67 |
+| Italy | 25 | 32 | -7 | +0.52 |
+| Switzerland | 31 | 24 | +7 | -0.59 |
+| Finland | 33 | 28 | +5 | -0.32 |
+| Hungary | 39 | 34 | +5 | -0.49 |
+| Kazakhstan | 56 | 51 | +5 | -0.42 |
+| Romania | 26 | 31 | -5 | +0.37 |
+| Saudi Arabia | 36 | 41 | -5 | +0.42 |
 
 ### Pillars
 
-- CONNECT: 0 of 71 scored countries change rank; largest move 0 place(s).
-- HARNESS: 0 of 71 scored countries change rank; largest move 0 place(s).
+- CONNECT: 40 of 71 scored countries change rank; largest move 8 place(s).
+- HARNESS: 47 of 71 scored countries change rank; largest move 10 place(s).
 - INNOVATE: 32 of 71 scored countries change rank; largest move 5 place(s).
-- PROTECT: 0 of 71 scored countries change rank; largest move 0 place(s).
-- SUSTAINABILITY: 0 of 65 scored countries change rank; largest move 0 place(s).
+- PROTECT: 65 of 71 scored countries change rank; largest move 31 place(s).
+- SUSTAINABILITY: 59 of 71 scored countries change rank; largest move 24 place(s).
 
 ## Indicators and weights
 
 All 11 fully carried-forward indicators
-matched the framework. Of these, 2 change weight because
+matched the framework. Of these, 11 change weight because
 they share their group with at least one indicator that was not carried
-forward. The other 9 sit in groups where every member is carried forward:
+forward. The other 0 sit in groups where every member is carried forward:
 halving every member and renormalising leaves the group's shares unchanged.
 
 | Indicator | Group | Weight A | Weight B | Weight changed? |
 | --- | --- | ---: | ---: | --- |
-| Compute capacity | CONNECT · AI · AI | 33.33% | 33.33% | no (group cancels) |
-| Open Data Score | HARNESS · AI · AI | 20.00% | 20.00% | no (group cancels) |
-| Consumer Spend on Mobile Apps (millions USD) | HARNESS · Apps and platform · Apps and platform | 14.29% | 14.29% | no (group cancels) |
+| Compute capacity | CONNECT · AI · AI | 33.33% | 20.00% | yes |
+| Open Data Score | HARNESS · AI · AI | 20.00% | 11.11% | yes |
+| Consumer Spend on Mobile Apps (millions USD) | HARNESS · Apps and platform · Apps and platform | 14.29% | 7.69% | yes |
 | Newly Funded AI Companies | INNOVATE · AI · Investment & commercial | 33.33% | 20.00% | yes |
 | AI Research and Development- score | INNOVATE · AI · Research | 50.00% | 33.33% | yes |
-| Public trust score | PROTECT · AI · AI | 33.33% | 33.33% | no (group cancels) |
-| Responsible AI - Conference Submissions on RAI Topics (Total) | PROTECT · AI · AI | 33.33% | 33.33% | no (group cancels) |
-| Safety and security | PROTECT · AI · AI | 33.33% | 33.33% | no (group cancels) |
-| AAL by Climate (Million USD) for the Telecom Sector- Existing Climate | SUSTAINABILITY · Sustainability · Sustainability | 14.29% | 14.29% | no (group cancels) |
-| E-waste generated (million kg) | SUSTAINABILITY · Sustainability · Sustainability | 14.29% | 14.29% | no (group cancels) |
-| Total renewable energy production (GWh) | SUSTAINABILITY · Sustainability · Sustainability | 14.29% | 14.29% | no (group cancels) |
+| Public trust score | PROTECT · PROTECT · PROTECT | 12.50% | 7.69% | yes |
+| Responsible AI - Conference Submissions on RAI Topics (Total) | PROTECT · PROTECT · PROTECT | 12.50% | 7.69% | yes |
+| Safety and security | PROTECT · PROTECT · PROTECT | 12.50% | 7.69% | yes |
+| AAL by Climate (Million USD) for the Telecom Sector- Existing Climate | SUSTAINABILITY · Sustainability · Sustainability | 14.29% | 9.09% | yes |
+| E-waste generated (million kg) | SUSTAINABILITY · Sustainability · Sustainability | 14.29% | 9.09% | yes |
+| Total renewable energy production (GWh) | SUSTAINABILITY · Sustainability · Sustainability | 14.29% | 9.09% | yes |
 
 ## Method checks
 

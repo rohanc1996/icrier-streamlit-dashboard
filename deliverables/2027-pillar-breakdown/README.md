@@ -30,15 +30,16 @@ full_minmax/      # full-range min-max scaling
 
 ## Weights
 
-Sub-pillars are equally weighted inside every pillar; the pillars themselves are
-not equal in the index.
+Where a pillar has sub-pillars, they are equally weighted inside it; the
+pillars themselves are not equal in the index. PROTECT is flat in 2027, with no
+sub-pillars (ADR 0029).
 
 | Pillar | Weight in CHIPS | Sub-pillars | Weight each |
 |---|---|---|---|
 | CONNECT | 25% | Affordability, Quality, Access, AI | 25% |
 | HARNESS | 25% | Apps and platform, Data Intensity, Fintech, Real Economy, AI | 20% |
 | INNOVATE | 25% | Investments and Startups, Other Emerging Technology, AI | 33.3% |
-| PROTECT | 12.5% | Preparedness, Risk of Attack, AI | 33.3% |
+| PROTECT | 12.5% | None (flat pillar) | — |
 | SUSTAINABILITY | 12.5% | Sustainability | 100% |
 
 Two structural points that the tables make visible:
@@ -47,8 +48,10 @@ Two structural points that the tables make visible:
   gender-gap-in-internet-use leaf is new this edition.
 - **INNOVATE · AI is not flat.** It nests two internal groups — the research
   pair (AI Innovation - Research + AI R&D score) and the remaining three
-  indicators — so its indicators do not carry equal weight. The per-indicator
-  `weight_in_pillar` column reflects that.
+  indicators. Fully carried-forward indicators have half the weight of fresh
+  indicators in the same group (ADR 0030), so the per-indicator
+  `weight_in_pillar` column is the authoritative weight. The same rule applies
+  to carried-forward indicators in other mixed groups.
 - **SUSTAINABILITY has a single sub-pillar**, so its sub-pillar table is
   degenerate (one column repeating the pillar score). The indicator table is
   the informative one for that pillar.

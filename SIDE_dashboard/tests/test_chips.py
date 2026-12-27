@@ -880,9 +880,17 @@ def test_2027_extension() -> None:
     check("NCSI is in PROTECT", "NCSI Index Score" in names)
     check("Secure servers is not in 2027 PROTECT",
           "Number of Secure servers" not in names, str(names))
-    check("PROTECT has eight equal weights",
+    protect_carried = {
+        "Safety and security",
+        "Responsible AI - Conference Submissions on RAI Topics (Total)",
+        "Public trust score",
+    }
+    check("PROTECT has eight weights totalling one",
           len(names) == 8
-          and np.allclose([leaf.weight for leaf in protect.sub_pillars[0].leaves], 1 / 8))
+          and abs(sum(leaf.weight for leaf in protect.sub_pillars[0].leaves) - 1) < 1e-12)
+    check("PROTECT carried-forward weights are halved",
+          all(abs(leaf.weight - (1 / 13 if leaf.name in protect_carried else 2 / 13)) < 1e-12
+              for leaf in protect.sub_pillars[0].leaves))
     table = chips.chips_table(data, pillars=pillars, include_subpillars=True)
     check("chips_table omits the flat PROTECT container",
           not any(col.startswith("PROTECT · ") for col in table.columns))
@@ -907,8 +915,13 @@ def test_2027_extension() -> None:
     apps_names = [leaf.name for leaf in apps.leaves]
     check("Online Services Index is in HARNESS · Apps and platform",
           "Online Services Index" in apps_names)
-    check("Apps and platform has seven equal weights",
-          np.allclose([leaf.weight for leaf in apps.leaves], 1 / 7))
+    check("Apps and platform has seven weights totalling one",
+          len(apps.leaves) == 7
+          and abs(sum(leaf.weight for leaf in apps.leaves) - 1) < 1e-12)
+    check("carried-forward Consumer Spend has half weight",
+          all(abs(leaf.weight - (
+              1 / 13 if leaf.name == "Consumer Spend on Mobile Apps (millions USD)"
+              else 2 / 13)) < 1e-12 for leaf in apps.leaves))
 
     real = sub("HARNESS", "Real Economy")
     real_names = [leaf.name for leaf in real.leaves]
@@ -933,15 +946,30 @@ def test_2027_extension() -> None:
           "AI tech cycle trade exposure (% of GDP)" in ai_names)
     check("vibrancy skill penetration retired for 2027",
           "AI Skilled population (vibrancy)" not in ai_names)
-    check("HARNESS · AI has equal weights",
-          np.allclose([leaf.weight for leaf in ai.leaves], 1 / 5))
+    check("HARNESS · AI has five weights totalling one",
+          len(ai.leaves) == 5
+          and abs(sum(leaf.weight for leaf in ai.leaves) - 1) < 1e-12)
+    check("carried-forward Open Data has half weight",
+          all(abs(leaf.weight - (
+              1 / 9 if leaf.name == "Open Data score" else 2 / 9)) < 1e-12
+              for leaf in ai.leaves))
 
     sustain = sub("SUSTAINABILITY", "Sustainability")
     sustain_names = [leaf.name for leaf in sustain.leaves]
     check("water-stress exposure is in SUSTAINABILITY",
           "Data-centre water-stress exposure (0-100)" in sustain_names)
-    check("SUSTAINABILITY has seven equal weights",
-          np.allclose([leaf.weight for leaf in sustain.leaves], 1 / 7))
+    sustain_carried = {
+        "E-waste generated (kg per capita)",
+        "Renewable energy share of electricity production (%)",
+        "Average Annual Loss by Climate (USD million)",
+    }
+    check("SUSTAINABILITY has seven weights totalling one",
+          len(sustain.leaves) == 7
+          and abs(sum(leaf.weight for leaf in sustain.leaves) - 1) < 1e-12)
+    check("SUSTAINABILITY carried-forward weights are halved",
+          all(abs(leaf.weight - (
+              1 / 11 if leaf.name in sustain_carried else 2 / 11)) < 1e-12
+              for leaf in sustain.leaves))
     from core import loader
     check("water-stress exposure is lower-is-better",
           loader.resolve_higher_is_better(
@@ -960,10 +988,47 @@ def test_2027_extension() -> None:
         "AAL by Climate (Million USD) for the Telecom Sector- Existing Climate",
         "Consumer Spend on Mobile Apps (millions USD)",
         "Responsible AI - Conference Submissions on RAI Topics (Total)",
+        "E-waste generated (million kg)",
+        "Total renewable energy production (GWh)",
     }
     check("2027 carried-forward columns are declared", expected_cf <= set(carried))
     check("carried-forward columns point at 2026",
           all(carried.get(col) == "2026" for col in expected_cf))
+
+    manifest = pd.read_csv(
+        loader.CARRY_FORWARD_DIR / "2027 - carried forward.csv",
+        keep_default_na=False,
+    )
+    all_country = set(
+        manifest.loc[manifest["scope"].str.strip().str.lower() == "all", "indicator"]
+    )
+    partial = set(
+        manifest.loc[manifest["scope"].str.strip().str.lower() != "all", "indicator"]
+    )
+    cut_columns = set(H.CARRIED_FORWARD_WEIGHT_CUT_2027.values())
+    check("weight-cut list matches all-country carry-forwards",
+          cut_columns == all_country,
+          f"cut-only={sorted(cut_columns - all_country)}, missing={sorted(all_country - cut_columns)}")
+    check("VC carry-forward is excluded from the weight cut",
+          bool(partial) and not (partial & cut_columns), str(partial))
+
+    connect_ai = sub("CONNECT", "AI")
+    check("CONNECT · AI carried-forward Compute capacity has half weight",
+          all(abs(leaf.weight - (
+              1 / 5 if leaf.name == "Compute capacity (Govt readiness)" else 2 / 5
+          )) < 1e-12 for leaf in connect_ai.leaves))
+
+    innovate_ai = sub("INNOVATE", "AI")
+    research = next(g for g in innovate_ai.groups if g.name == "Research")
+    investment = next(g for g in innovate_ai.groups if g.name == "Investment & commercial")
+    check("INNOVATE AI Research carried-forward weight is halved",
+          all(abs(leaf.weight - (
+              1 / 3 if leaf.name == "AI Research and Development- score" else 2 / 3
+          )) < 1e-12 for leaf in research.leaves))
+    check("INNOVATE AI Investment carried-forward weight is halved",
+          all(abs(leaf.weight - (
+              1 / 5 if leaf.name == "Newly Funded AI Companies per LLC company" else 2 / 5
+          )) < 1e-12 for leaf in investment.leaves))
 
     d27 = data.numeric_df.set_index("Country")
     d26 = loader.load_app_data(loader.sources_for("2026")["Absolute"]).numeric_df.set_index("Country")

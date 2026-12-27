@@ -300,7 +300,8 @@ HIERARCHY = [
 # actually carries the corresponding columns, so earlier editions keep exactly
 # the baseline framework and scores.
 #
-# 2027 adds (all with the default equal weights inside their group):
+# 2027 adds (equal-weighted inside their group unless ADR 0030 halves a
+# fully carried-forward indicator):
 #   - CONNECT · Access        -> Gender gap in internet use
 #   - PROTECT                  -> drops its three sub-pillars, retires
 #                                "Number of Secure servers" (ADR 0025) and
@@ -315,6 +316,34 @@ HIERARCHY = [
 #                                AI Human Capital was added then dropped as
 #                                repetition of AI Talent (ADR 0023)
 #   - SUSTAINABILITY          -> Data-centre water-stress exposure (0-100)
+# 2027 indicators carried forward from the 2026 report for every country.  Their
+# weights are halved inside their existing groups and the group renormalised
+# (ADR 0030).  The partially carried VC indicator is excluded: giving a
+# country-specific weight to individual cells would change the weight of its
+# updated values too.  Values are the canonical dataset columns, so tests can
+# reconcile this mapping with data/reference/2027 - carried forward.csv.
+CARRIED_FORWARD_WEIGHT_CUT_2027 = {
+    "Compute capacity (Govt readiness)": "Compute capacity",
+    "Consumer Spend on Mobile Apps (millions USD)": (
+        "Consumer Spend on Mobile Apps (millions USD)"
+    ),
+    "Open Data score": "Open Data Score",
+    "AI Research and Development- score": "AI Research and Development- score",
+    "Newly Funded AI Companies per LLC company": "Newly Funded AI Companies",
+    "Safety and security": "Safety and security",
+    "Responsible AI - Conference Submissions on RAI Topics (Total)": (
+        "Responsible AI - Conference Submissions on RAI Topics (Total)"
+    ),
+    "Public trust score": "Public trust score",
+    "E-waste generated (kg per capita)": "E-waste generated (million kg)",
+    "Renewable energy share of electricity production (%)": (
+        "Total renewable energy production (GWh)"
+    ),
+    "Average Annual Loss by Climate (USD million)": (
+        "AAL by Climate (Million USD) for the Telecom Sector- Existing Climate"
+    ),
+}
+
 EDITION_2027_SENTINELS = {
     "NCSI Index Score",
     "Online Services Index",
@@ -337,11 +366,48 @@ def _find_sub_pillar(spec: list[dict], pillar_name: str, sub_name: str) -> dict:
     raise KeyError(f"sub-pillar not found: {pillar_name} · {sub_name}")
 
 
-def _extend_2027(spec: list[dict]) -> list[dict]:
+def _halve_carried_forward_weights(
+    spec: list[dict], names: set[str]
+) -> None:
+    """Halve named leaves and renormalise their existing leaf groups in place."""
+    remaining = set(names)
+    for pillar in spec:
+        for sub_pillar in pillar["sub_pillars"]:
+            if sub_pillar.get("internal_groups"):
+                groups = sub_pillar["internal_groups"]
+            else:
+                groups = [sub_pillar]
+            for group in groups:
+                indicators = group["indicators"]
+                matched = [name for name, _weight in indicators if name in names]
+                if not matched:
+                    continue
+                base_weights = _normalise([weight for _name, weight in indicators])
+                adjusted = [
+                    weight * (0.5 if name in names else 1.0)
+                    for (name, _weight), weight in zip(indicators, base_weights)
+                ]
+                total = sum(adjusted)
+                group["indicators"] = [
+                    (name, weight / total)
+                    for (name, _weight), weight in zip(indicators, adjusted)
+                ]
+                remaining.difference_update(matched)
+    if remaining:
+        raise KeyError(
+            f"carried-forward indicators not found in 2027 spec: {sorted(remaining)}"
+        )
+
+
+def _extend_2027(
+    spec: list[dict], *, apply_carried_forward_weight_cut: bool = True
+) -> list[dict]:
     """Return a copy of ``spec`` with the 2027-only indicators appended.
 
     Existing indicators in the affected groups are set to ``None`` so the
-    group defaults to equal weights once the new members are added.
+    group defaults to equal weights once the new members are added.  Unless
+    disabled for an A/B analysis, fully carried-forward indicators then have
+    their weights halved (ADR 0030).
     """
     out = copy.deepcopy(spec)
 
@@ -407,10 +473,20 @@ def _extend_2027(spec: list[dict]) -> list[dict]:
     sustainability = _find_sub_pillar(out, "SUSTAINABILITY", "Sustainability")
     sustainability["indicators"] = [(name, None) for name, _ in sustainability["indicators"]]
     sustainability["indicators"].append(("Data-centre water-stress exposure (0-100)", None))
+
+    # Fully carried-forward indicators have their weight halved inside their
+    # existing groups, then the group is renormalised (ADR 0030).  Apply this
+    # after all 2027 membership changes so the current group composition sets
+    # the denominator.  Equal-weight groups become explicitly weighted when
+    # they mix carried-forward and fresh indicators.
+    if apply_carried_forward_weight_cut:
+        _halve_carried_forward_weights(out, set(CARRIED_FORWARD_WEIGHT_CUT_2027))
     return out
 
 
-def spec_for_columns(columns) -> list[dict]:
+def spec_for_columns(
+    columns, *, apply_carried_forward_weight_cut: bool = True
+) -> list[dict]:
     """Baseline spec, extended when the dataset is the 2027 edition.
 
     Detection is column-based so the same file-level wiring works regardless of
@@ -419,7 +495,10 @@ def spec_for_columns(columns) -> list[dict]:
     """
     present = {str(column) for column in columns}
     if present & EDITION_2027_SENTINELS:
-        return _extend_2027(HIERARCHY)
+        return _extend_2027(
+            HIERARCHY,
+            apply_carried_forward_weight_cut=apply_carried_forward_weight_cut,
+        )
     return HIERARCHY
 
 

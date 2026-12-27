@@ -1,7 +1,7 @@
 Country,pillar,sub_pillar,Indicator,weight_in_pillar,weight_in_chips,score,status
-Algeria,CONNECT,AI,% of population that are using AI,0.0833,0.0208,42.9,present
-Algeria,CONNECT,AI,AI Infrastructure (Tortoise),0.0833,0.0208,35.1,present
-Algeria,CONNECT,AI,Compute capacity (Govt readiness),0.0833,0.0208,30.0,present
+Algeria,CONNECT,AI,% of population that are using AI,0.1,0.025,42.9,present
+Algeria,CONNECT,AI,AI Infrastructure (Tortoise),0.1,0.025,35.1,present
+Algeria,CONNECT,AI,Compute capacity (Govt readiness),0.05,0.0125,30.0,present
 Algeria,CONNECT,Access,Gender gap in internet use,0.05,0.0125,,missing
 Algeria,CONNECT,Access,Mobile cellular subscriptions,0.05,0.0125,44.7,present
 Algeria,CONNECT,Access,Number of internet users,0.05,0.0125,45.5,present
@@ -13,9 +13,9 @@ Algeria,CONNECT,Affordability,Price of mobile data and voice basket (HC) PPP,0.0
 Algeria,CONNECT,Affordability,Price of mobile data and voice basket (LC) PPP,0.0625,0.0156,35.2,present
 Algeria,CONNECT,Quality,Median Fixed Broadband Download Speeds (Mbps),0.125,0.0312,31.8,present
 Algeria,CONNECT,Quality,Median Mobile Download Speeds (Mbps),0.125,0.0312,37.7,present
-Argentina,CONNECT,AI,% of population that are using AI,0.0833,0.0208,45.4,present
-Argentina,CONNECT,AI,AI Infrastructure (Tortoise),0.0833,0.0208,41.2,present
-Argentina,CONNECT,AI,Compute capacity (Govt readiness),0.0833,0.0208,36.7,present
+Argentina,CONNECT,AI,% of population that are using AI,0.1,0.025,45.4,present
+Argentina,CONNECT,AI,AI Infrastructure (Tortoise),0.1,0.025,41.2,present
+Argentina,CONNECT,AI,Compute capacity (Govt readiness),0.05,0.0125,36.7,present
 Argentina,CONNECT,Access,Gender gap in internet use,0.05,0.0125,54.6,present
 Argentina,CONNECT,Access,Mobile cellular subscriptions,0.05,0.0125,45.7,present
 Argentina,CONNECT,Access,Number of internet users,0.05,0.0125,45.7,present
@@ -27,9 +27,9 @@ Argentina,CONNECT,Affordability,Price of mobile data and voice basket (HC) PPP,0
 Argentina,CONNECT,Affordability,Price of mobile data and voice basket (LC) PPP,0.0625,0.0156,48.9,present
 Argentina,CONNECT,Quality,Median Fixed Broadband Download Speeds (Mbps),0.125,0.0312,44.1,present
 Argentina,CONNECT,Quality,Median Mobile Download Speeds (Mbps),0.125,0.0312,35.6,present
-Australia,CONNECT,AI,% of population that are using AI,0.0833,0.0208,45.5,present
-Australia,CONNECT,AI,AI Infrastructure (Tortoise),0.0833,0.0208,50.8,present
-Australia,CONNECT,AI,Compute capacity (Govt readiness),0.0833,0.0208,74.8,present
+Australia,CONNECT,AI,% of population that are using AI,0.1,0.025,45.5,present
+Australia,CONNECT,AI,AI Infrastructure (Tortoise),0.1,0.025,50.8,present
+Australia,CONNECT,AI,Compute capacity (Govt readiness),0.05,0.0125,74.8,present
 Australia,CONNECT,Access,Gender gap in internet use,0.05,0.0125,,missing
 Australia,CONNECT,Access,Mobile cellular subscriptions,0.05,0.0125,42.5,present
 Australia,CONNECT,Access,Number of internet users,0.05,0.0125,43.5,present
@@ -41,9 +41,9 @@ Australia,CONNECT,Affordability,Price of mobile data and voice basket (HC) PPP,0
 Australia,CONNECT,Affordability,Price of mobile data and voice basket (LC) PPP,0.0625,0.0156,26.6,present
 Australia,CONNECT,Quality,Median Fixed Broadband Download Speeds (Mbps),0.125,0.0312,52.4,present
 Australia,CONNECT,Quality,Median Mobile Download Speeds (Mbps),0.125,0.0312,48.1,present
-Austria,CONNECT,AI,% of population that are using AI,0.0833,0.0208,41.3,present
-Austria,CONNECT,AI,AI Infrastructure (Tortoise),0.0833,0.0208,47.5,present
-Austria,CONNECT,AI,Compute capacity (Govt readiness),0.0833,0.0208,44.9,present
+Austria,CONNECT,AI,% of population that are using AI,0.1,0.025,41.3,present
+Austria,CONNECT,AI,AI Infrastructure (Tortoise),0.1,0.025,47.5,present
+Austria,CONNECT,AI,Compute capacity (Govt readiness),0.05,0.0125,44.9,present
 Austria,CONNECT,Access,Gender gap in internet use,0.05,0.0125,54.8,present
 Austria,CONNECT,Access,Mobile cellular subscriptions,0.05,0.0125,40.8,present
 Austria,CONNECT,Access,Number of internet users,0.05,0.0125,41.2,present
@@ -55,9 +55,9 @@ Austria,CONNECT,Affordability,Price of mobile data and voice basket (HC) PPP,0.0
 Austria,CONNECT,Affordability,Price of mobile data and voice basket (LC) PPP,0.0625,0.0156,71.1,present
 Austria,CONNECT,Quality,Median Fixed Broadband Download Speeds (Mbps),0.125,0.0312,35.5,present
 Austria,CONNECT,Quality,Median Mobile Download Speeds (Mbps),0.125,0.0312,46.4,present
-Bangladesh,CONNECT,AI,% of population that are using AI,0.0833,0.0208,47.1,present
-Bangladesh,CONNECT,AI,AI Infrastructure (Tortoise),0.0833,0.0208,30.8,present
-Bangladesh,CONNECT,AI,Compute capacity (Govt readiness),0.0833,0.0208,33.0,present
+Bangladesh,CONNECT,AI,% of population that are using AI,0.1,0.025,47.1,present
+Bangladesh,CONNECT,AI,AI Infrastructure (Tortoise),0.1,0.025,30.8,present
+Bangladesh,CONNECT,AI,Compute capacity (Govt readiness),0.05,0.0125,33.0,present
 Bangladesh,CONNECT,Access,Gender gap in internet use,0.05,0.0125,42.8,present
 Bangladesh,CONNECT,Access,Mobile cellular subscriptions,0.05,0.0125,57.1,present
 Bangladesh,CONNECT,Access,Number of internet users,0.05,0.0125,51.9,present
@@ -69,9 +69,9 @@ Bangladesh,CONNECT,Affordability,Price of mobile data and voice basket (HC) PPP,
 Bangladesh,CONNECT,Affordability,Price of mobile data and voice basket (LC) PPP,0.0625,0.0156,74.4,present
 Bangladesh,CONNECT,Quality,Median Fixed Broadband Download Speeds (Mbps),0.125,0.0312,27.2,present
 Bangladesh,CONNECT,Quality,Median Mobile Download Speeds (Mbps),0.125,0.0312,29.8,present
-Belgium,CONNECT,AI,% of population that are using AI,0.0833,0.0208,42.1,present
-Belgium,CONNECT,AI,AI Infrastructure (Tortoise),0.0833,0.0208,44.3,present
-Belgium,CONNECT,AI,Compute capacity (Govt readiness),0.0833,0.0208,44.6,present
+Belgium,CONNECT,AI,% of population that are using AI,0.1,0.025,42.1,present
+Belgium,CONNECT,AI,AI Infrastructure (Tortoise),0.1,0.025,44.3,present
+Belgium,CONNECT,AI,Compute capacity (Govt readiness),0.05,0.0125,44.6,present
 Belgium,CONNECT,Access,Gender gap in internet use,0.05,0.0125,54.9,present
 Belgium,CONNECT,Access,Mobile cellular subscriptions,0.05,0.0125,40.9,present
 Belgium,CONNECT,Access,Number of internet users,0.05,0.0125,41.6,present
@@ -83,9 +83,9 @@ Belgium,CONNECT,Affordability,Price of mobile data and voice basket (HC) PPP,0.0
 Belgium,CONNECT,Affordability,Price of mobile data and voice basket (LC) PPP,0.0625,0.0156,40.1,present
 Belgium,CONNECT,Quality,Median Fixed Broadband Download Speeds (Mbps),0.125,0.0312,43.0,present
 Belgium,CONNECT,Quality,Median Mobile Download Speeds (Mbps),0.125,0.0312,53.0,present
-Brazil,CONNECT,AI,% of population that are using AI,0.0833,0.0208,63.8,present
-Brazil,CONNECT,AI,AI Infrastructure (Tortoise),0.0833,0.0208,50.8,present
-Brazil,CONNECT,AI,Compute capacity (Govt readiness),0.0833,0.0208,72.4,present
+Brazil,CONNECT,AI,% of population that are using AI,0.1,0.025,63.8,present
+Brazil,CONNECT,AI,AI Infrastructure (Tortoise),0.1,0.025,50.8,present
+Brazil,CONNECT,AI,Compute capacity (Govt readiness),0.05,0.0125,72.4,present
 Brazil,CONNECT,Access,Gender gap in internet use,0.05,0.0125,52.0,present
 Brazil,CONNECT,Access,Mobile cellular subscriptions,0.05,0.0125,60.0,present
 Brazil,CONNECT,Access,Number of internet users,0.05,0.0125,65.3,present
@@ -97,9 +97,9 @@ Brazil,CONNECT,Affordability,Price of mobile data and voice basket (HC) PPP,0.06
 Brazil,CONNECT,Affordability,Price of mobile data and voice basket (LC) PPP,0.0625,0.0156,69.0,present
 Brazil,CONNECT,Quality,Median Fixed Broadband Download Speeds (Mbps),0.125,0.0312,67.3,present
 Brazil,CONNECT,Quality,Median Mobile Download Speeds (Mbps),0.125,0.0312,79.2,present
-Bulgaria,CONNECT,AI,% of population that are using AI,0.0833,0.0208,40.6,present
-Bulgaria,CONNECT,AI,AI Infrastructure (Tortoise),0.0833,0.0208,39.6,present
-Bulgaria,CONNECT,AI,Compute capacity (Govt readiness),0.0833,0.0208,35.6,present
+Bulgaria,CONNECT,AI,% of population that are using AI,0.1,0.025,40.6,present
+Bulgaria,CONNECT,AI,AI Infrastructure (Tortoise),0.1,0.025,39.6,present
+Bulgaria,CONNECT,AI,Compute capacity (Govt readiness),0.05,0.0125,35.6,present
 Bulgaria,CONNECT,Access,Gender gap in internet use,0.05,0.0125,55.0,present
 Bulgaria,CONNECT,Access,Mobile cellular subscriptions,0.05,0.0125,40.5,present
 Bulgaria,CONNECT,Access,Number of internet users,0.05,0.0125,40.8,present
@@ -111,9 +111,9 @@ Bulgaria,CONNECT,Affordability,Price of mobile data and voice basket (HC) PPP,0.
 Bulgaria,CONNECT,Affordability,Price of mobile data and voice basket (LC) PPP,0.0625,0.0156,22.9,present
 Bulgaria,CONNECT,Quality,Median Fixed Broadband Download Speeds (Mbps),0.125,0.0312,32.0,present
 Bulgaria,CONNECT,Quality,Median Mobile Download Speeds (Mbps),0.125,0.0312,66.8,present
-Canada,CONNECT,AI,% of population that are using AI,0.0833,0.0208,48.1,present
-Canada,CONNECT,AI,AI Infrastructure (Tortoise),0.0833,0.0208,58.7,present
-Canada,CONNECT,AI,Compute capacity (Govt readiness),0.0833,0.0208,78.1,present
+Canada,CONNECT,AI,% of population that are using AI,0.1,0.025,48.1,present
+Canada,CONNECT,AI,AI Infrastructure (Tortoise),0.1,0.025,58.7,present
+Canada,CONNECT,AI,Compute capacity (Govt readiness),0.05,0.0125,78.1,present
 Canada,CONNECT,Access,Gender gap in internet use,0.05,0.0125,54.7,present
 Canada,CONNECT,Access,Mobile cellular subscriptions,0.05,0.0125,43.3,present
 Canada,CONNECT,Access,Number of internet users,0.05,0.0125,45.3,present
@@ -125,9 +125,9 @@ Canada,CONNECT,Affordability,Price of mobile data and voice basket (HC) PPP,0.06
 Canada,CONNECT,Affordability,Price of mobile data and voice basket (LC) PPP,0.0625,0.0156,35.4,present
 Canada,CONNECT,Quality,Median Fixed Broadband Download Speeds (Mbps),0.125,0.0312,70.6,present
 Canada,CONNECT,Quality,Median Mobile Download Speeds (Mbps),0.125,0.0312,39.8,present
-Chile,CONNECT,AI,% of population that are using AI,0.0833,0.0208,42.2,present
-Chile,CONNECT,AI,AI Infrastructure (Tortoise),0.0833,0.0208,52.4,present
-Chile,CONNECT,AI,Compute capacity (Govt readiness),0.0833,0.0208,46.0,present
+Chile,CONNECT,AI,% of population that are using AI,0.1,0.025,42.2,present
+Chile,CONNECT,AI,AI Infrastructure (Tortoise),0.1,0.025,52.4,present
+Chile,CONNECT,AI,Compute capacity (Govt readiness),0.05,0.0125,46.0,present
 Chile,CONNECT,Access,Gender gap in internet use,0.05,0.0125,54.8,present
 Chile,CONNECT,Access,Mobile cellular subscriptions,0.05,0.0125,42.1,present
 Chile,CONNECT,Access,Number of internet users,0.05,0.0125,42.5,present
@@ -139,9 +139,9 @@ Chile,CONNECT,Affordability,Price of mobile data and voice basket (HC) PPP,0.062
 Chile,CONNECT,Affordability,Price of mobile data and voice basket (LC) PPP,0.0625,0.0156,59.6,present
 Chile,CONNECT,Quality,Median Fixed Broadband Download Speeds (Mbps),0.125,0.0312,86.6,present
 Chile,CONNECT,Quality,Median Mobile Download Speeds (Mbps),0.125,0.0312,38.3,present
-China,CONNECT,AI,% of population that are using AI,0.0833,0.0208,99.5,present
-China,CONNECT,AI,AI Infrastructure (Tortoise),0.0833,0.0208,99.1,present
-China,CONNECT,AI,Compute capacity (Govt readiness),0.0833,0.0208,96.4,present
+China,CONNECT,AI,% of population that are using AI,0.1,0.025,99.5,present
+China,CONNECT,AI,AI Infrastructure (Tortoise),0.1,0.025,99.1,present
+China,CONNECT,AI,Compute capacity (Govt readiness),0.05,0.0125,96.4,present
 China,CONNECT,Access,Gender gap in internet use,0.05,0.0125,50.6,present
 China,CONNECT,Access,Mobile cellular subscriptions,0.05,0.0125,99.9,present
 China,CONNECT,Access,Number of internet users,0.05,0.0125,99.9,present
@@ -153,9 +153,9 @@ China,CONNECT,Affordability,Price of mobile data and voice basket (HC) PPP,0.062
 China,CONNECT,Affordability,Price of mobile data and voice basket (LC) PPP,0.0625,0.0156,77.3,present
 China,CONNECT,Quality,Median Fixed Broadband Download Speeds (Mbps),0.125,0.0312,63.0,present
 China,CONNECT,Quality,Median Mobile Download Speeds (Mbps),0.125,0.0312,58.9,present
-Colombia,CONNECT,AI,% of population that are using AI,0.0833,0.0208,47.5,present
-Colombia,CONNECT,AI,AI Infrastructure (Tortoise),0.0833,0.0208,41.2,present
-Colombia,CONNECT,AI,Compute capacity (Govt readiness),0.0833,0.0208,36.7,present
+Colombia,CONNECT,AI,% of population that are using AI,0.1,0.025,47.5,present
+Colombia,CONNECT,AI,AI Infrastructure (Tortoise),0.1,0.025,41.2,present
+Colombia,CONNECT,AI,Compute capacity (Govt readiness),0.05,0.0125,36.7,present
 Colombia,CONNECT,Access,Gender gap in internet use,0.05,0.0125,55.9,present
 Colombia,CONNECT,Access,Mobile cellular subscriptions,0.05,0.0125,48.6,present
 Colombia,CONNECT,Access,Number of internet users,0.05,0.0125,46.0,present
@@ -167,9 +167,9 @@ Colombia,CONNECT,Affordability,Price of mobile data and voice basket (HC) PPP,0.
 Colombia,CONNECT,Affordability,Price of mobile data and voice basket (LC) PPP,0.0625,0.0156,46.7,present
 Colombia,CONNECT,Quality,Median Fixed Broadband Download Speeds (Mbps),0.125,0.0312,64.1,present
 Colombia,CONNECT,Quality,Median Mobile Download Speeds (Mbps),0.125,0.0312,31.3,present
-Costa Rica,CONNECT,AI,% of population that are using AI,0.0833,0.0208,40.4,present
-Costa Rica,CONNECT,AI,AI Infrastructure (Tortoise),0.0833,0.0208,41.2,present
-Costa Rica,CONNECT,AI,Compute capacity (Govt readiness),0.0833,0.0208,32.3,present
+Costa Rica,CONNECT,AI,% of population that are using AI,0.1,0.025,40.4,present
+Costa Rica,CONNECT,AI,AI Infrastructure (Tortoise),0.1,0.025,41.2,present
+Costa Rica,CONNECT,AI,Compute capacity (Govt readiness),0.05,0.0125,32.3,present
 Costa Rica,CONNECT,Access,Gender gap in internet use,0.05,0.0125,55.1,present
 Costa Rica,CONNECT,Access,Mobile cellular subscriptions,0.05,0.0125,40.4,present
 Costa Rica,CONNECT,Access,Number of internet users,0.05,0.0125,40.7,present
@@ -181,9 +181,9 @@ Costa Rica,CONNECT,Affordability,Price of mobile data and voice basket (HC) PPP,
 Costa Rica,CONNECT,Affordability,Price of mobile data and voice basket (LC) PPP,0.0625,0.0156,53.9,present
 Costa Rica,CONNECT,Quality,Median Fixed Broadband Download Speeds (Mbps),0.125,0.0312,53.4,present
 Costa Rica,CONNECT,Quality,Median Mobile Download Speeds (Mbps),0.125,0.0312,36.3,present
-Croatia,CONNECT,AI,% of population that are using AI,0.0833,0.0208,40.1,present
-Croatia,CONNECT,AI,AI Infrastructure (Tortoise),0.0833,0.0208,39.6,present
-Croatia,CONNECT,AI,Compute capacity (Govt readiness),0.0833,0.0208,33.2,present
+Croatia,CONNECT,AI,% of population that are using AI,0.1,0.025,40.1,present
+Croatia,CONNECT,AI,AI Infrastructure (Tortoise),0.1,0.025,39.6,present
+Croatia,CONNECT,AI,Compute capacity (Govt readiness),0.05,0.0125,33.2,present
 Croatia,CONNECT,Access,Gender gap in internet use,0.05,0.0125,54.9,present
 Croatia,CONNECT,Access,Mobile cellular subscriptions,0.05,0.0125,40.2,present
 Croatia,CONNECT,Access,Number of internet users,0.05,0.0125,40.5,present
@@ -195,9 +195,9 @@ Croatia,CONNECT,Affordability,Price of mobile data and voice basket (HC) PPP,0.0
 Croatia,CONNECT,Affordability,Price of mobile data and voice basket (LC) PPP,0.0625,0.0156,57.6,present
 Croatia,CONNECT,Quality,Median Fixed Broadband Download Speeds (Mbps),0.125,0.0312,31.8,present
 Croatia,CONNECT,Quality,Median Mobile Download Speeds (Mbps),0.125,0.0312,48.3,present
-Czechia,CONNECT,AI,% of population that are using AI,0.0833,0.0208,41.3,present
-Czechia,CONNECT,AI,AI Infrastructure (Tortoise),0.0833,0.0208,41.2,present
-Czechia,CONNECT,AI,Compute capacity (Govt readiness),0.0833,0.0208,42.7,present
+Czechia,CONNECT,AI,% of population that are using AI,0.1,0.025,41.3,present
+Czechia,CONNECT,AI,AI Infrastructure (Tortoise),0.1,0.025,41.2,present
+Czechia,CONNECT,AI,Compute capacity (Govt readiness),0.05,0.0125,42.7,present
 Czechia,CONNECT,Access,Gender gap in internet use,0.05,0.0125,55.0,present
 Czechia,CONNECT,Access,Mobile cellular subscriptions,0.05,0.0125,41.0,present
 Czechia,CONNECT,Access,Number of internet users,0.05,0.0125,41.4,present
@@ -209,9 +209,9 @@ Czechia,CONNECT,Affordability,Price of mobile data and voice basket (HC) PPP,0.0
 Czechia,CONNECT,Affordability,Price of mobile data and voice basket (LC) PPP,0.0625,0.0156,18.9,present
 Czechia,CONNECT,Quality,Median Fixed Broadband Download Speeds (Mbps),0.125,0.0312,31.6,present
 Czechia,CONNECT,Quality,Median Mobile Download Speeds (Mbps),0.125,0.0312,41.5,present
-Denmark,CONNECT,AI,% of population that are using AI,0.0833,0.0208,40.6,present
-Denmark,CONNECT,AI,AI Infrastructure (Tortoise),0.0833,0.0208,52.4,present
-Denmark,CONNECT,AI,Compute capacity (Govt readiness),0.0833,0.0208,38.6,present
+Denmark,CONNECT,AI,% of population that are using AI,0.1,0.025,40.6,present
+Denmark,CONNECT,AI,AI Infrastructure (Tortoise),0.1,0.025,52.4,present
+Denmark,CONNECT,AI,Compute capacity (Govt readiness),0.05,0.0125,38.6,present
 Denmark,CONNECT,Access,Gender gap in internet use,0.05,0.0125,55.1,present
 Denmark,CONNECT,Access,Mobile cellular subscriptions,0.05,0.0125,40.4,present
 Denmark,CONNECT,Access,Number of internet users,0.05,0.0125,40.9,present
@@ -223,9 +223,9 @@ Denmark,CONNECT,Affordability,Price of mobile data and voice basket (HC) PPP,0.0
 Denmark,CONNECT,Affordability,Price of mobile data and voice basket (LC) PPP,0.0625,0.0156,69.9,present
 Denmark,CONNECT,Quality,Median Fixed Broadband Download Speeds (Mbps),0.125,0.0312,75.1,present
 Denmark,CONNECT,Quality,Median Mobile Download Speeds (Mbps),0.125,0.0312,58.0,present
-Dominican Republic,CONNECT,AI,% of population that are using AI,0.0833,0.0208,41.2,present
-Dominican Republic,CONNECT,AI,AI Infrastructure (Tortoise),0.0833,0.0208,36.6,present
-Dominican Republic,CONNECT,AI,Compute capacity (Govt readiness),0.0833,0.0208,28.2,present
+Dominican Republic,CONNECT,AI,% of population that are using AI,0.1,0.025,41.2,present
+Dominican Republic,CONNECT,AI,AI Infrastructure (Tortoise),0.1,0.025,36.6,present
+Dominican Republic,CONNECT,AI,Compute capacity (Govt readiness),0.05,0.0125,28.2,present
 Dominican Republic,CONNECT,Access,Gender gap in internet use,0.05,0.0125,55.2,present
 Dominican Republic,CONNECT,Access,Mobile cellular subscriptions,0.05,0.0125,40.7,present
 Dominican Republic,CONNECT,Access,Number of internet users,0.05,0.0125,41.5,present
@@ -237,9 +237,9 @@ Dominican Republic,CONNECT,Affordability,Price of mobile data and voice basket (
 Dominican Republic,CONNECT,Affordability,Price of mobile data and voice basket (LC) PPP,0.0625,0.0156,23.4,present
 Dominican Republic,CONNECT,Quality,Median Fixed Broadband Download Speeds (Mbps),0.125,0.0312,27.8,present
 Dominican Republic,CONNECT,Quality,Median Mobile Download Speeds (Mbps),0.125,0.0312,48.4,present
-Ecuador,CONNECT,AI,% of population that are using AI,0.0833,0.0208,41.6,present
-Ecuador,CONNECT,AI,AI Infrastructure (Tortoise),0.0833,0.0208,,missing
-Ecuador,CONNECT,AI,Compute capacity (Govt readiness),0.0833,0.0208,31.3,present
+Ecuador,CONNECT,AI,% of population that are using AI,0.1,0.025,41.6,present
+Ecuador,CONNECT,AI,AI Infrastructure (Tortoise),0.1,0.025,,missing
+Ecuador,CONNECT,AI,Compute capacity (Govt readiness),0.05,0.0125,31.3,present
 Ecuador,CONNECT,Access,Gender gap in internet use,0.05,0.0125,55.5,present
 Ecuador,CONNECT,Access,Mobile cellular subscriptions,0.05,0.0125,41.4,present
 Ecuador,CONNECT,Access,Number of internet users,0.05,0.0125,42.1,present
@@ -251,9 +251,9 @@ Ecuador,CONNECT,Affordability,Price of mobile data and voice basket (HC) PPP,0.0
 Ecuador,CONNECT,Affordability,Price of mobile data and voice basket (LC) PPP,0.0625,0.0156,18.9,present
 Ecuador,CONNECT,Quality,Median Fixed Broadband Download Speeds (Mbps),0.125,0.0312,59.1,present
 Ecuador,CONNECT,Quality,Median Mobile Download Speeds (Mbps),0.125,0.0312,35.7,present
-Egypt,CONNECT,AI,% of population that are using AI,0.0833,0.0208,49.1,present
-Egypt,CONNECT,AI,AI Infrastructure (Tortoise),0.0833,0.0208,38.1,present
-Egypt,CONNECT,AI,Compute capacity (Govt readiness),0.0833,0.0208,32.5,present
+Egypt,CONNECT,AI,% of population that are using AI,0.1,0.025,49.1,present
+Egypt,CONNECT,AI,AI Infrastructure (Tortoise),0.1,0.025,38.1,present
+Egypt,CONNECT,AI,Compute capacity (Govt readiness),0.05,0.0125,32.5,present
 Egypt,CONNECT,Access,Gender gap in internet use,0.05,0.0125,39.1,present
 Egypt,CONNECT,Access,Mobile cellular subscriptions,0.05,0.0125,51.2,present
 Egypt,CONNECT,Access,Number of internet users,0.05,0.0125,51.3,present
@@ -265,9 +265,9 @@ Egypt,CONNECT,Affordability,Price of mobile data and voice basket (HC) PPP,0.062
 Egypt,CONNECT,Affordability,Price of mobile data and voice basket (LC) PPP,0.0625,0.0156,72.4,present
 Egypt,CONNECT,Quality,Median Fixed Broadband Download Speeds (Mbps),0.125,0.0312,34.9,present
 Egypt,CONNECT,Quality,Median Mobile Download Speeds (Mbps),0.125,0.0312,32.6,present
-Ethiopia,CONNECT,AI,% of population that are using AI,0.0833,0.0208,44.7,present
-Ethiopia,CONNECT,AI,AI Infrastructure (Tortoise),0.0833,0.0208,24.4,present
-Ethiopia,CONNECT,AI,Compute capacity (Govt readiness),0.0833,0.0208,29.5,present
+Ethiopia,CONNECT,AI,% of population that are using AI,0.1,0.025,44.7,present
+Ethiopia,CONNECT,AI,AI Infrastructure (Tortoise),0.1,0.025,24.4,present
+Ethiopia,CONNECT,AI,Compute capacity (Govt readiness),0.05,0.0125,29.5,present
 Ethiopia,CONNECT,Access,Gender gap in internet use,0.05,0.0125,47.6,present
 Ethiopia,CONNECT,Access,Mobile cellular subscriptions,0.05,0.0125,47.3,present
 Ethiopia,CONNECT,Access,Number of internet users,0.05,0.0125,43.4,present
@@ -279,9 +279,9 @@ Ethiopia,CONNECT,Affordability,Price of mobile data and voice basket (HC) PPP,0.
 Ethiopia,CONNECT,Affordability,Price of mobile data and voice basket (LC) PPP,0.0625,0.0156,84.3,present
 Ethiopia,CONNECT,Quality,Median Fixed Broadband Download Speeds (Mbps),0.125,0.0312,17.1,present
 Ethiopia,CONNECT,Quality,Median Mobile Download Speeds (Mbps),0.125,0.0312,,missing
-Finland,CONNECT,AI,% of population that are using AI,0.0833,0.0208,40.5,present
-Finland,CONNECT,AI,AI Infrastructure (Tortoise),0.0833,0.0208,55.6,present
-Finland,CONNECT,AI,Compute capacity (Govt readiness),0.0833,0.0208,47.5,present
+Finland,CONNECT,AI,% of population that are using AI,0.1,0.025,40.5,present
+Finland,CONNECT,AI,AI Infrastructure (Tortoise),0.1,0.025,55.6,present
+Finland,CONNECT,AI,Compute capacity (Govt readiness),0.05,0.0125,47.5,present
 Finland,CONNECT,Access,Gender gap in internet use,0.05,0.0125,55.0,present
 Finland,CONNECT,Access,Mobile cellular subscriptions,0.05,0.0125,40.4,present
 Finland,CONNECT,Access,Number of internet users,0.05,0.0125,40.8,present
@@ -293,9 +293,9 @@ Finland,CONNECT,Affordability,Price of mobile data and voice basket (HC) PPP,0.0
 Finland,CONNECT,Affordability,Price of mobile data and voice basket (LC) PPP,0.0625,0.0156,49.7,present
 Finland,CONNECT,Quality,Median Fixed Broadband Download Speeds (Mbps),0.125,0.0312,51.3,present
 Finland,CONNECT,Quality,Median Mobile Download Speeds (Mbps),0.125,0.0312,48.1,present
-France,CONNECT,AI,% of population that are using AI,0.0833,0.0208,56.8,present
-France,CONNECT,AI,AI Infrastructure (Tortoise),0.0833,0.0208,60.3,present
-France,CONNECT,AI,Compute capacity (Govt readiness),0.0833,0.0208,84.0,present
+France,CONNECT,AI,% of population that are using AI,0.1,0.025,56.8,present
+France,CONNECT,AI,AI Infrastructure (Tortoise),0.1,0.025,60.3,present
+France,CONNECT,AI,Compute capacity (Govt readiness),0.05,0.0125,84.0,present
 France,CONNECT,Access,Gender gap in internet use,0.05,0.0125,54.3,present
 France,CONNECT,Access,Mobile cellular subscriptions,0.05,0.0125,47.0,present
 France,CONNECT,Access,Number of internet users,0.05,0.0125,48.9,present
@@ -307,9 +307,9 @@ France,CONNECT,Affordability,Price of mobile data and voice basket (HC) PPP,0.06
 France,CONNECT,Affordability,Price of mobile data and voice basket (LC) PPP,0.0625,0.0156,63.8,present
 France,CONNECT,Quality,Median Fixed Broadband Download Speeds (Mbps),0.125,0.0312,84.5,present
 France,CONNECT,Quality,Median Mobile Download Speeds (Mbps),0.125,0.0312,52.2,present
-Germany,CONNECT,AI,% of population that are using AI,0.0833,0.0208,53.4,present
-Germany,CONNECT,AI,AI Infrastructure (Tortoise),0.0833,0.0208,55.6,present
-Germany,CONNECT,AI,Compute capacity (Govt readiness),0.0833,0.0208,87.9,present
+Germany,CONNECT,AI,% of population that are using AI,0.1,0.025,53.4,present
+Germany,CONNECT,AI,AI Infrastructure (Tortoise),0.1,0.025,55.6,present
+Germany,CONNECT,AI,Compute capacity (Govt readiness),0.05,0.0125,87.9,present
 Germany,CONNECT,Access,Gender gap in internet use,0.05,0.0125,54.2,present
 Germany,CONNECT,Access,Mobile cellular subscriptions,0.05,0.0125,49.7,present
 Germany,CONNECT,Access,Number of internet users,0.05,0.0125,51.1,present
@@ -321,9 +321,9 @@ Germany,CONNECT,Affordability,Price of mobile data and voice basket (HC) PPP,0.0
 Germany,CONNECT,Affordability,Price of mobile data and voice basket (LC) PPP,0.0625,0.0156,63.0,present
 Germany,CONNECT,Quality,Median Fixed Broadband Download Speeds (Mbps),0.125,0.0312,33.9,present
 Germany,CONNECT,Quality,Median Mobile Download Speeds (Mbps),0.125,0.0312,82.8,present
-Ghana,CONNECT,AI,% of population that are using AI,0.0833,0.0208,41.4,present
-Ghana,CONNECT,AI,AI Infrastructure (Tortoise),0.0833,0.0208,33.6,present
-Ghana,CONNECT,AI,Compute capacity (Govt readiness),0.0833,0.0208,30.9,present
+Ghana,CONNECT,AI,% of population that are using AI,0.1,0.025,41.4,present
+Ghana,CONNECT,AI,AI Infrastructure (Tortoise),0.1,0.025,33.6,present
+Ghana,CONNECT,AI,Compute capacity (Govt readiness),0.05,0.0125,30.9,present
 Ghana,CONNECT,Access,Gender gap in internet use,0.05,0.0125,,missing
 Ghana,CONNECT,Access,Mobile cellular subscriptions,0.05,0.0125,43.7,present
 Ghana,CONNECT,Access,Number of internet users,0.05,0.0125,43.3,present
@@ -335,9 +335,9 @@ Ghana,CONNECT,Affordability,Price of mobile data and voice basket (HC) PPP,0.062
 Ghana,CONNECT,Affordability,Price of mobile data and voice basket (LC) PPP,0.0625,0.0156,83.7,present
 Ghana,CONNECT,Quality,Median Fixed Broadband Download Speeds (Mbps),0.125,0.0312,24.9,present
 Ghana,CONNECT,Quality,Median Mobile Download Speeds (Mbps),0.125,0.0312,28.6,present
-Greece,CONNECT,AI,% of population that are using AI,0.0833,0.0208,40.7,present
-Greece,CONNECT,AI,AI Infrastructure (Tortoise),0.0833,0.0208,39.6,present
-Greece,CONNECT,AI,Compute capacity (Govt readiness),0.0833,0.0208,34.3,present
+Greece,CONNECT,AI,% of population that are using AI,0.1,0.025,40.7,present
+Greece,CONNECT,AI,AI Infrastructure (Tortoise),0.1,0.025,39.6,present
+Greece,CONNECT,AI,Compute capacity (Govt readiness),0.05,0.0125,34.3,present
 Greece,CONNECT,Access,Gender gap in internet use,0.05,0.0125,54.7,present
 Greece,CONNECT,Access,Mobile cellular subscriptions,0.05,0.0125,40.8,present
 Greece,CONNECT,Access,Number of internet users,0.05,0.0125,41.3,present
@@ -349,9 +349,9 @@ Greece,CONNECT,Affordability,Price of mobile data and voice basket (HC) PPP,0.06
 Greece,CONNECT,Affordability,Price of mobile data and voice basket (LC) PPP,0.0625,0.0156,39.5,present
 Greece,CONNECT,Quality,Median Fixed Broadband Download Speeds (Mbps),0.125,0.0312,31.4,present
 Greece,CONNECT,Quality,Median Mobile Download Speeds (Mbps),0.125,0.0312,51.3,present
-Guatemala,CONNECT,AI,% of population that are using AI,0.0833,0.0208,41.3,present
-Guatemala,CONNECT,AI,AI Infrastructure (Tortoise),0.0833,0.0208,,missing
-Guatemala,CONNECT,AI,Compute capacity (Govt readiness),0.0833,0.0208,30.5,present
+Guatemala,CONNECT,AI,% of population that are using AI,0.1,0.025,41.3,present
+Guatemala,CONNECT,AI,AI Infrastructure (Tortoise),0.1,0.025,,missing
+Guatemala,CONNECT,AI,Compute capacity (Govt readiness),0.05,0.0125,30.5,present
 Guatemala,CONNECT,Access,Gender gap in internet use,0.05,0.0125,54.2,present
 Guatemala,CONNECT,Access,Mobile cellular subscriptions,0.05,0.0125,41.7,present
 Guatemala,CONNECT,Access,Number of internet users,0.05,0.0125,41.8,present
@@ -363,9 +363,9 @@ Guatemala,CONNECT,Affordability,Price of mobile data and voice basket (HC) PPP,0
 Guatemala,CONNECT,Affordability,Price of mobile data and voice basket (LC) PPP,0.0625,0.0156,15.4,present
 Guatemala,CONNECT,Quality,Median Fixed Broadband Download Speeds (Mbps),0.125,0.0312,33.1,present
 Guatemala,CONNECT,Quality,Median Mobile Download Speeds (Mbps),0.125,0.0312,35.0,present
-Hungary,CONNECT,AI,% of population that are using AI,0.0833,0.0208,41.2,present
-Hungary,CONNECT,AI,AI Infrastructure (Tortoise),0.0833,0.0208,45.9,present
-Hungary,CONNECT,AI,Compute capacity (Govt readiness),0.0833,0.0208,33.8,present
+Hungary,CONNECT,AI,% of population that are using AI,0.1,0.025,41.2,present
+Hungary,CONNECT,AI,AI Infrastructure (Tortoise),0.1,0.025,45.9,present
+Hungary,CONNECT,AI,Compute capacity (Govt readiness),0.05,0.0125,33.8,present
 Hungary,CONNECT,Access,Gender gap in internet use,0.05,0.0125,55.1,present
 Hungary,CONNECT,Access,Mobile cellular subscriptions,0.05,0.0125,40.7,present
 Hungary,CONNECT,Access,Number of internet users,0.05,0.0125,41.2,present
@@ -377,9 +377,9 @@ Hungary,CONNECT,Affordability,Price of mobile data and voice basket (HC) PPP,0.0
 Hungary,CONNECT,Affordability,Price of mobile data and voice basket (LC) PPP,0.0625,0.0156,36.0,present
 Hungary,CONNECT,Quality,Median Fixed Broadband Download Speeds (Mbps),0.125,0.0312,73.4,present
 Hungary,CONNECT,Quality,Median Mobile Download Speeds (Mbps),0.125,0.0312,41.9,present
-India,CONNECT,AI,% of population that are using AI,0.0833,0.0208,99.7,present
-India,CONNECT,AI,AI Infrastructure (Tortoise),0.0833,0.0208,44.3,present
-India,CONNECT,AI,Compute capacity (Govt readiness),0.0833,0.0208,81.9,present
+India,CONNECT,AI,% of population that are using AI,0.1,0.025,99.7,present
+India,CONNECT,AI,AI Infrastructure (Tortoise),0.1,0.025,44.3,present
+India,CONNECT,AI,Compute capacity (Govt readiness),0.05,0.0125,81.9,present
 India,CONNECT,Access,Gender gap in internet use,0.05,0.0125,0.0,present
 India,CONNECT,Access,Mobile cellular subscriptions,0.05,0.0125,98.7,present
 India,CONNECT,Access,Number of internet users,0.05,0.0125,98.7,present
@@ -391,9 +391,9 @@ India,CONNECT,Affordability,Price of mobile data and voice basket (HC) PPP,0.062
 India,CONNECT,Affordability,Price of mobile data and voice basket (LC) PPP,0.0625,0.0156,73.6,present
 India,CONNECT,Quality,Median Fixed Broadband Download Speeds (Mbps),0.125,0.0312,25.8,present
 India,CONNECT,Quality,Median Mobile Download Speeds (Mbps),0.125,0.0312,48.9,present
-Indonesia,CONNECT,AI,% of population that are using AI,0.0833,0.0208,63.1,present
-Indonesia,CONNECT,AI,AI Infrastructure (Tortoise),0.0833,0.0208,35.1,present
-Indonesia,CONNECT,AI,Compute capacity (Govt readiness),0.0833,0.0208,50.1,present
+Indonesia,CONNECT,AI,% of population that are using AI,0.1,0.025,63.1,present
+Indonesia,CONNECT,AI,AI Infrastructure (Tortoise),0.1,0.025,35.1,present
+Indonesia,CONNECT,AI,Compute capacity (Govt readiness),0.05,0.0125,50.1,present
 Indonesia,CONNECT,Access,Gender gap in internet use,0.05,0.0125,38.6,present
 Indonesia,CONNECT,Access,Mobile cellular subscriptions,0.05,0.0125,69.1,present
 Indonesia,CONNECT,Access,Number of internet users,0.05,0.0125,69.0,present
@@ -405,9 +405,9 @@ Indonesia,CONNECT,Affordability,Price of mobile data and voice basket (HC) PPP,0
 Indonesia,CONNECT,Affordability,Price of mobile data and voice basket (LC) PPP,0.0625,0.0156,56.2,present
 Indonesia,CONNECT,Quality,Median Fixed Broadband Download Speeds (Mbps),0.125,0.0312,23.7,present
 Indonesia,CONNECT,Quality,Median Mobile Download Speeds (Mbps),0.125,0.0312,36.2,present
-Iraq,CONNECT,AI,% of population that are using AI,0.0833,0.0208,42.6,present
-Iraq,CONNECT,AI,AI Infrastructure (Tortoise),0.0833,0.0208,36.6,present
-Iraq,CONNECT,AI,Compute capacity (Govt readiness),0.0833,0.0208,25.9,present
+Iraq,CONNECT,AI,% of population that are using AI,0.1,0.025,42.6,present
+Iraq,CONNECT,AI,AI Infrastructure (Tortoise),0.1,0.025,36.6,present
+Iraq,CONNECT,AI,Compute capacity (Govt readiness),0.05,0.0125,25.9,present
 Iraq,CONNECT,Access,Gender gap in internet use,0.05,0.0125,49.5,present
 Iraq,CONNECT,Access,Mobile cellular subscriptions,0.05,0.0125,44.1,present
 Iraq,CONNECT,Access,Number of internet users,0.05,0.0125,45.4,present
@@ -419,9 +419,9 @@ Iraq,CONNECT,Affordability,Price of mobile data and voice basket (HC) PPP,0.0625
 Iraq,CONNECT,Affordability,Price of mobile data and voice basket (LC) PPP,0.0625,0.0156,27.6,present
 Iraq,CONNECT,Quality,Median Fixed Broadband Download Speeds (Mbps),0.125,0.0312,23.5,present
 Iraq,CONNECT,Quality,Median Mobile Download Speeds (Mbps),0.125,0.0312,36.4,present
-Ireland,CONNECT,AI,% of population that are using AI,0.0833,0.0208,41.0,present
-Ireland,CONNECT,AI,AI Infrastructure (Tortoise),0.0833,0.0208,50.8,present
-Ireland,CONNECT,AI,Compute capacity (Govt readiness),0.0833,0.0208,64.9,present
+Ireland,CONNECT,AI,% of population that are using AI,0.1,0.025,41.0,present
+Ireland,CONNECT,AI,AI Infrastructure (Tortoise),0.1,0.025,50.8,present
+Ireland,CONNECT,AI,Compute capacity (Govt readiness),0.05,0.0125,64.9,present
 Ireland,CONNECT,Access,Gender gap in internet use,0.05,0.0125,55.2,present
 Ireland,CONNECT,Access,Mobile cellular subscriptions,0.05,0.0125,40.3,present
 Ireland,CONNECT,Access,Number of internet users,0.05,0.0125,40.8,present
@@ -433,9 +433,9 @@ Ireland,CONNECT,Affordability,Price of mobile data and voice basket (HC) PPP,0.0
 Ireland,CONNECT,Affordability,Price of mobile data and voice basket (LC) PPP,0.0625,0.0156,40.5,present
 Ireland,CONNECT,Quality,Median Fixed Broadband Download Speeds (Mbps),0.125,0.0312,59.6,present
 Ireland,CONNECT,Quality,Median Mobile Download Speeds (Mbps),0.125,0.0312,37.1,present
-Israel,CONNECT,AI,% of population that are using AI,0.0833,0.0208,41.5,present
-Israel,CONNECT,AI,AI Infrastructure (Tortoise),0.0833,0.0208,52.4,present
-Israel,CONNECT,AI,Compute capacity (Govt readiness),0.0833,0.0208,49.9,present
+Israel,CONNECT,AI,% of population that are using AI,0.1,0.025,41.5,present
+Israel,CONNECT,AI,AI Infrastructure (Tortoise),0.1,0.025,52.4,present
+Israel,CONNECT,AI,Compute capacity (Govt readiness),0.05,0.0125,49.9,present
 Israel,CONNECT,Access,Gender gap in internet use,0.05,0.0125,55.1,present
 Israel,CONNECT,Access,Mobile cellular subscriptions,0.05,0.0125,41.4,present
 Israel,CONNECT,Access,Number of internet users,0.05,0.0125,41.2,present
@@ -447,9 +447,9 @@ Israel,CONNECT,Affordability,Price of mobile data and voice basket (HC) PPP,0.06
 Israel,CONNECT,Affordability,Price of mobile data and voice basket (LC) PPP,0.0625,0.0156,67.4,present
 Israel,CONNECT,Quality,Median Fixed Broadband Download Speeds (Mbps),0.125,0.0312,78.5,present
 Israel,CONNECT,Quality,Median Mobile Download Speeds (Mbps),0.125,0.0312,36.3,present
-Italy,CONNECT,AI,% of population that are using AI,0.0833,0.0208,49.2,present
-Italy,CONNECT,AI,AI Infrastructure (Tortoise),0.0833,0.0208,45.9,present
-Italy,CONNECT,AI,Compute capacity (Govt readiness),0.0833,0.0208,73.9,present
+Italy,CONNECT,AI,% of population that are using AI,0.1,0.025,49.2,present
+Italy,CONNECT,AI,AI Infrastructure (Tortoise),0.1,0.025,45.9,present
+Italy,CONNECT,AI,Compute capacity (Govt readiness),0.05,0.0125,73.9,present
 Italy,CONNECT,Access,Gender gap in internet use,0.05,0.0125,54.0,present
 Italy,CONNECT,Access,Mobile cellular subscriptions,0.05,0.0125,47.1,present
 Italy,CONNECT,Access,Number of internet users,0.05,0.0125,47.3,present
@@ -461,9 +461,9 @@ Italy,CONNECT,Affordability,Price of mobile data and voice basket (HC) PPP,0.062
 Italy,CONNECT,Affordability,Price of mobile data and voice basket (LC) PPP,0.0625,0.0156,36.8,present
 Italy,CONNECT,Quality,Median Fixed Broadband Download Speeds (Mbps),0.125,0.0312,36.1,present
 Italy,CONNECT,Quality,Median Mobile Download Speeds (Mbps),0.125,0.0312,39.8,present
-Japan,CONNECT,AI,% of population that are using AI,0.0833,0.0208,54.3,present
-Japan,CONNECT,AI,AI Infrastructure (Tortoise),0.0833,0.0208,74.3,present
-Japan,CONNECT,AI,Compute capacity (Govt readiness),0.0833,0.0208,83.5,present
+Japan,CONNECT,AI,% of population that are using AI,0.1,0.025,54.3,present
+Japan,CONNECT,AI,AI Infrastructure (Tortoise),0.1,0.025,74.3,present
+Japan,CONNECT,AI,Compute capacity (Govt readiness),0.05,0.0125,83.5,present
 Japan,CONNECT,Access,Gender gap in internet use,0.05,0.0125,47.3,present
 Japan,CONNECT,Access,Mobile cellular subscriptions,0.05,0.0125,61.6,present
 Japan,CONNECT,Access,Number of internet users,0.05,0.0125,54.4,present
@@ -475,9 +475,9 @@ Japan,CONNECT,Affordability,Price of mobile data and voice basket (HC) PPP,0.062
 Japan,CONNECT,Affordability,Price of mobile data and voice basket (LC) PPP,0.0625,0.0156,27.9,present
 Japan,CONNECT,Quality,Median Fixed Broadband Download Speeds (Mbps),0.125,0.0312,67.1,present
 Japan,CONNECT,Quality,Median Mobile Download Speeds (Mbps),0.125,0.0312,35.5,present
-Kazakhstan,CONNECT,AI,% of population that are using AI,0.0833,0.0208,41.4,present
-Kazakhstan,CONNECT,AI,AI Infrastructure (Tortoise),0.0833,0.0208,,missing
-Kazakhstan,CONNECT,AI,Compute capacity (Govt readiness),0.0833,0.0208,32.5,present
+Kazakhstan,CONNECT,AI,% of population that are using AI,0.1,0.025,41.4,present
+Kazakhstan,CONNECT,AI,AI Infrastructure (Tortoise),0.1,0.025,,missing
+Kazakhstan,CONNECT,AI,Compute capacity (Govt readiness),0.05,0.0125,32.5,present
 Kazakhstan,CONNECT,Access,Gender gap in internet use,0.05,0.0125,54.7,present
 Kazakhstan,CONNECT,Access,Mobile cellular subscriptions,0.05,0.0125,42.3,present
 Kazakhstan,CONNECT,Access,Number of internet users,0.05,0.0125,42.6,present
@@ -489,9 +489,9 @@ Kazakhstan,CONNECT,Affordability,Price of mobile data and voice basket (HC) PPP,
 Kazakhstan,CONNECT,Affordability,Price of mobile data and voice basket (LC) PPP,0.0625,0.0156,14.2,present
 Kazakhstan,CONNECT,Quality,Median Fixed Broadband Download Speeds (Mbps),0.125,0.0312,31.1,present
 Kazakhstan,CONNECT,Quality,Median Mobile Download Speeds (Mbps),0.125,0.0312,41.1,present
-Kenya,CONNECT,AI,% of population that are using AI,0.0833,0.0208,42.1,present
-Kenya,CONNECT,AI,AI Infrastructure (Tortoise),0.0833,0.0208,26.8,present
-Kenya,CONNECT,AI,Compute capacity (Govt readiness),0.0833,0.0208,34.0,present
+Kenya,CONNECT,AI,% of population that are using AI,0.1,0.025,42.1,present
+Kenya,CONNECT,AI,AI Infrastructure (Tortoise),0.1,0.025,26.8,present
+Kenya,CONNECT,AI,Compute capacity (Govt readiness),0.05,0.0125,34.0,present
 Kenya,CONNECT,Access,Gender gap in internet use,0.05,0.0125,51.8,present
 Kenya,CONNECT,Access,Mobile cellular subscriptions,0.05,0.0125,47.0,present
 Kenya,CONNECT,Access,Number of internet users,0.05,0.0125,44.1,present
@@ -503,9 +503,9 @@ Kenya,CONNECT,Affordability,Price of mobile data and voice basket (HC) PPP,0.062
 Kenya,CONNECT,Affordability,Price of mobile data and voice basket (LC) PPP,0.0625,0.0156,78.3,present
 Kenya,CONNECT,Quality,Median Fixed Broadband Download Speeds (Mbps),0.125,0.0312,19.2,present
 Kenya,CONNECT,Quality,Median Mobile Download Speeds (Mbps),0.125,0.0312,30.4,present
-Kuwait,CONNECT,AI,% of population that are using AI,0.0833,0.0208,40.3,present
-Kuwait,CONNECT,AI,AI Infrastructure (Tortoise),0.0833,0.0208,54.0,present
-Kuwait,CONNECT,AI,Compute capacity (Govt readiness),0.0833,0.0208,29.5,present
+Kuwait,CONNECT,AI,% of population that are using AI,0.1,0.025,40.3,present
+Kuwait,CONNECT,AI,AI Infrastructure (Tortoise),0.1,0.025,54.0,present
+Kuwait,CONNECT,AI,Compute capacity (Govt readiness),0.05,0.0125,29.5,present
 Kuwait,CONNECT,Access,Gender gap in internet use,0.05,0.0125,55.1,present
 Kuwait,CONNECT,Access,Mobile cellular subscriptions,0.05,0.0125,40.5,present
 Kuwait,CONNECT,Access,Number of internet users,0.05,0.0125,40.7,present
@@ -517,9 +517,9 @@ Kuwait,CONNECT,Affordability,Price of mobile data and voice basket (HC) PPP,0.06
 Kuwait,CONNECT,Affordability,Price of mobile data and voice basket (LC) PPP,0.0625,0.0156,16.2,present
 Kuwait,CONNECT,Quality,Median Fixed Broadband Download Speeds (Mbps),0.125,0.0312,72.8,present
 Kuwait,CONNECT,Quality,Median Mobile Download Speeds (Mbps),0.125,0.0312,93.1,present
-Malaysia,CONNECT,AI,% of population that are using AI,0.0833,0.0208,44.3,present
-Malaysia,CONNECT,AI,AI Infrastructure (Tortoise),0.0833,0.0208,55.6,present
-Malaysia,CONNECT,AI,Compute capacity (Govt readiness),0.0833,0.0208,48.2,present
+Malaysia,CONNECT,AI,% of population that are using AI,0.1,0.025,44.3,present
+Malaysia,CONNECT,AI,AI Infrastructure (Tortoise),0.1,0.025,55.6,present
+Malaysia,CONNECT,AI,Compute capacity (Govt readiness),0.05,0.0125,48.2,present
 Malaysia,CONNECT,Access,Gender gap in internet use,0.05,0.0125,54.8,present
 Malaysia,CONNECT,Access,Mobile cellular subscriptions,0.05,0.0125,44.3,present
 Malaysia,CONNECT,Access,Number of internet users,0.05,0.0125,44.6,present
@@ -531,9 +531,9 @@ Malaysia,CONNECT,Affordability,Price of mobile data and voice basket (HC) PPP,0.
 Malaysia,CONNECT,Affordability,Price of mobile data and voice basket (LC) PPP,0.0625,0.0156,48.3,present
 Malaysia,CONNECT,Quality,Median Fixed Broadband Download Speeds (Mbps),0.125,0.0312,52.6,present
 Malaysia,CONNECT,Quality,Median Mobile Download Speeds (Mbps),0.125,0.0312,58.8,present
-Mexico,CONNECT,AI,% of population that are using AI,0.0833,0.0208,55.3,present
-Mexico,CONNECT,AI,AI Infrastructure (Tortoise),0.0833,0.0208,41.2,present
-Mexico,CONNECT,AI,Compute capacity (Govt readiness),0.0833,0.0208,38.3,present
+Mexico,CONNECT,AI,% of population that are using AI,0.1,0.025,55.3,present
+Mexico,CONNECT,AI,AI Infrastructure (Tortoise),0.1,0.025,41.2,present
+Mexico,CONNECT,AI,Compute capacity (Govt readiness),0.05,0.0125,38.3,present
 Mexico,CONNECT,Access,Gender gap in internet use,0.05,0.0125,52.6,present
 Mexico,CONNECT,Access,Mobile cellular subscriptions,0.05,0.0125,53.4,present
 Mexico,CONNECT,Access,Number of internet users,0.05,0.0125,54.8,present
@@ -545,9 +545,9 @@ Mexico,CONNECT,Affordability,Price of mobile data and voice basket (HC) PPP,0.06
 Mexico,CONNECT,Affordability,Price of mobile data and voice basket (LC) PPP,0.0625,0.0156,55.8,present
 Mexico,CONNECT,Quality,Median Fixed Broadband Download Speeds (Mbps),0.125,0.0312,37.7,present
 Mexico,CONNECT,Quality,Median Mobile Download Speeds (Mbps),0.125,0.0312,31.4,present
-Morocco,CONNECT,AI,% of population that are using AI,0.0833,0.0208,42.1,present
-Morocco,CONNECT,AI,AI Infrastructure (Tortoise),0.0833,0.0208,38.1,present
-Morocco,CONNECT,AI,Compute capacity (Govt readiness),0.0833,0.0208,32.3,present
+Morocco,CONNECT,AI,% of population that are using AI,0.1,0.025,42.1,present
+Morocco,CONNECT,AI,AI Infrastructure (Tortoise),0.1,0.025,38.1,present
+Morocco,CONNECT,AI,Compute capacity (Govt readiness),0.05,0.0125,32.3,present
 Morocco,CONNECT,Access,Gender gap in internet use,0.05,0.0125,53.8,present
 Morocco,CONNECT,Access,Mobile cellular subscriptions,0.05,0.0125,45.2,present
 Morocco,CONNECT,Access,Number of internet users,0.05,0.0125,44.2,present
@@ -559,9 +559,9 @@ Morocco,CONNECT,Affordability,Price of mobile data and voice basket (HC) PPP,0.0
 Morocco,CONNECT,Affordability,Price of mobile data and voice basket (LC) PPP,0.0625,0.0156,80.4,present
 Morocco,CONNECT,Quality,Median Fixed Broadband Download Speeds (Mbps),0.125,0.0312,24.5,present
 Morocco,CONNECT,Quality,Median Mobile Download Speeds (Mbps),0.125,0.0312,35.7,present
-Netherlands,CONNECT,AI,% of population that are using AI,0.0833,0.0208,43.7,present
-Netherlands,CONNECT,AI,AI Infrastructure (Tortoise),0.0833,0.0208,63.3,present
-Netherlands,CONNECT,AI,Compute capacity (Govt readiness),0.0833,0.0208,73.1,present
+Netherlands,CONNECT,AI,% of population that are using AI,0.1,0.025,43.7,present
+Netherlands,CONNECT,AI,AI Infrastructure (Tortoise),0.1,0.025,63.3,present
+Netherlands,CONNECT,AI,Compute capacity (Govt readiness),0.05,0.0125,73.1,present
 Netherlands,CONNECT,Access,Gender gap in internet use,0.05,0.0125,54.7,present
 Netherlands,CONNECT,Access,Mobile cellular subscriptions,0.05,0.0125,42.0,present
 Netherlands,CONNECT,Access,Number of internet users,0.05,0.0125,42.5,present
@@ -573,9 +573,9 @@ Netherlands,CONNECT,Affordability,Price of mobile data and voice basket (HC) PPP
 Netherlands,CONNECT,Affordability,Price of mobile data and voice basket (LC) PPP,0.0625,0.0156,38.0,present
 Netherlands,CONNECT,Quality,Median Fixed Broadband Download Speeds (Mbps),0.125,0.0312,64.1,present
 Netherlands,CONNECT,Quality,Median Mobile Download Speeds (Mbps),0.125,0.0312,56.6,present
-New Zealand,CONNECT,AI,% of population that are using AI,0.0833,0.0208,40.8,present
-New Zealand,CONNECT,AI,AI Infrastructure (Tortoise),0.0833,0.0208,49.1,present
-New Zealand,CONNECT,AI,Compute capacity (Govt readiness),0.0833,0.0208,37.9,present
+New Zealand,CONNECT,AI,% of population that are using AI,0.1,0.025,40.8,present
+New Zealand,CONNECT,AI,AI Infrastructure (Tortoise),0.1,0.025,49.1,present
+New Zealand,CONNECT,AI,Compute capacity (Govt readiness),0.05,0.0125,37.9,present
 New Zealand,CONNECT,Access,Gender gap in internet use,0.05,0.0125,,missing
 New Zealand,CONNECT,Access,Mobile cellular subscriptions,0.05,0.0125,40.4,present
 New Zealand,CONNECT,Access,Number of internet users,0.05,0.0125,40.7,present
@@ -587,9 +587,9 @@ New Zealand,CONNECT,Affordability,Price of mobile data and voice basket (HC) PPP
 New Zealand,CONNECT,Affordability,Price of mobile data and voice basket (LC) PPP,0.0625,0.0156,62.1,present
 New Zealand,CONNECT,Quality,Median Fixed Broadband Download Speeds (Mbps),0.125,0.0312,60.8,present
 New Zealand,CONNECT,Quality,Median Mobile Download Speeds (Mbps),0.125,0.0312,53.8,present
-Nigeria,CONNECT,AI,% of population that are using AI,0.0833,0.0208,51.0,present
-Nigeria,CONNECT,AI,AI Infrastructure (Tortoise),0.0833,0.0208,28.1,present
-Nigeria,CONNECT,AI,Compute capacity (Govt readiness),0.0833,0.0208,34.2,present
+Nigeria,CONNECT,AI,% of population that are using AI,0.1,0.025,51.0,present
+Nigeria,CONNECT,AI,AI Infrastructure (Tortoise),0.1,0.025,28.1,present
+Nigeria,CONNECT,AI,Compute capacity (Govt readiness),0.05,0.0125,34.2,present
 Nigeria,CONNECT,Access,Gender gap in internet use,0.05,0.0125,,missing
 Nigeria,CONNECT,Access,Mobile cellular subscriptions,0.05,0.0125,56.5,present
 Nigeria,CONNECT,Access,Number of internet users,0.05,0.0125,54.2,present
@@ -601,9 +601,9 @@ Nigeria,CONNECT,Affordability,Price of mobile data and voice basket (HC) PPP,0.0
 Nigeria,CONNECT,Affordability,Price of mobile data and voice basket (LC) PPP,0.0625,0.0156,72.7,present
 Nigeria,CONNECT,Quality,Median Fixed Broadband Download Speeds (Mbps),0.125,0.0312,21.0,present
 Nigeria,CONNECT,Quality,Median Mobile Download Speeds (Mbps),0.125,0.0312,30.5,present
-Norway,CONNECT,AI,% of population that are using AI,0.0833,0.0208,41.0,present
-Norway,CONNECT,AI,AI Infrastructure (Tortoise),0.0833,0.0208,67.7,present
-Norway,CONNECT,AI,Compute capacity (Govt readiness),0.0833,0.0208,46.9,present
+Norway,CONNECT,AI,% of population that are using AI,0.1,0.025,41.0,present
+Norway,CONNECT,AI,AI Infrastructure (Tortoise),0.1,0.025,67.7,present
+Norway,CONNECT,AI,Compute capacity (Govt readiness),0.05,0.0125,46.9,present
 Norway,CONNECT,Access,Gender gap in internet use,0.05,0.0125,55.1,present
 Norway,CONNECT,Access,Mobile cellular subscriptions,0.05,0.0125,40.3,present
 Norway,CONNECT,Access,Number of internet users,0.05,0.0125,40.8,present
@@ -615,9 +615,9 @@ Norway,CONNECT,Affordability,Price of mobile data and voice basket (HC) PPP,0.06
 Norway,CONNECT,Affordability,Price of mobile data and voice basket (LC) PPP,0.0625,0.0156,8.1,present
 Norway,CONNECT,Quality,Median Fixed Broadband Download Speeds (Mbps),0.125,0.0312,46.9,present
 Norway,CONNECT,Quality,Median Mobile Download Speeds (Mbps),0.125,0.0312,52.4,present
-Pakistan,CONNECT,AI,% of population that are using AI,0.0833,0.0208,54.4,present
-Pakistan,CONNECT,AI,AI Infrastructure (Tortoise),0.0833,0.0208,26.8,present
-Pakistan,CONNECT,AI,Compute capacity (Govt readiness),0.0833,0.0208,35.1,present
+Pakistan,CONNECT,AI,% of population that are using AI,0.1,0.025,54.4,present
+Pakistan,CONNECT,AI,AI Infrastructure (Tortoise),0.1,0.025,26.8,present
+Pakistan,CONNECT,AI,Compute capacity (Govt readiness),0.05,0.0125,35.1,present
 Pakistan,CONNECT,Access,Gender gap in internet use,0.05,0.0125,31.4,present
 Pakistan,CONNECT,Access,Mobile cellular subscriptions,0.05,0.0125,58.5,present
 Pakistan,CONNECT,Access,Number of internet users,0.05,0.0125,56.6,present
@@ -629,9 +629,9 @@ Pakistan,CONNECT,Affordability,Price of mobile data and voice basket (HC) PPP,0.
 Pakistan,CONNECT,Affordability,Price of mobile data and voice basket (LC) PPP,0.0625,0.0156,78.1,present
 Pakistan,CONNECT,Quality,Median Fixed Broadband Download Speeds (Mbps),0.125,0.0312,18.2,present
 Pakistan,CONNECT,Quality,Median Mobile Download Speeds (Mbps),0.125,0.0312,28.3,present
-Peru,CONNECT,AI,% of population that are using AI,0.0833,0.0208,42.8,present
-Peru,CONNECT,AI,AI Infrastructure (Tortoise),0.0833,0.0208,42.7,present
-Peru,CONNECT,AI,Compute capacity (Govt readiness),0.0833,0.0208,32.7,present
+Peru,CONNECT,AI,% of population that are using AI,0.1,0.025,42.8,present
+Peru,CONNECT,AI,AI Infrastructure (Tortoise),0.1,0.025,42.7,present
+Peru,CONNECT,AI,Compute capacity (Govt readiness),0.05,0.0125,32.7,present
 Peru,CONNECT,Access,Gender gap in internet use,0.05,0.0125,53.9,present
 Peru,CONNECT,Access,Mobile cellular subscriptions,0.05,0.0125,43.7,present
 Peru,CONNECT,Access,Number of internet users,0.05,0.0125,43.9,present
@@ -643,9 +643,9 @@ Peru,CONNECT,Affordability,Price of mobile data and voice basket (HC) PPP,0.0625
 Peru,CONNECT,Affordability,Price of mobile data and voice basket (LC) PPP,0.0625,0.0156,61.4,present
 Peru,CONNECT,Quality,Median Fixed Broadband Download Speeds (Mbps),0.125,0.0312,69.8,present
 Peru,CONNECT,Quality,Median Mobile Download Speeds (Mbps),0.125,0.0312,34.5,present
-Philippines,CONNECT,AI,% of population that are using AI,0.0833,0.0208,52.9,present
-Philippines,CONNECT,AI,AI Infrastructure (Tortoise),0.0833,0.0208,41.2,present
-Philippines,CONNECT,AI,Compute capacity (Govt readiness),0.0833,0.0208,35.6,present
+Philippines,CONNECT,AI,% of population that are using AI,0.1,0.025,52.9,present
+Philippines,CONNECT,AI,AI Infrastructure (Tortoise),0.1,0.025,41.2,present
+Philippines,CONNECT,AI,Compute capacity (Govt readiness),0.05,0.0125,35.6,present
 Philippines,CONNECT,Access,Gender gap in internet use,0.05,0.0125,61.3,present
 Philippines,CONNECT,Access,Mobile cellular subscriptions,0.05,0.0125,52.9,present
 Philippines,CONNECT,Access,Number of internet users,0.05,0.0125,52.4,present
@@ -657,9 +657,9 @@ Philippines,CONNECT,Affordability,Price of mobile data and voice basket (HC) PPP
 Philippines,CONNECT,Affordability,Price of mobile data and voice basket (LC) PPP,0.0625,0.0156,54.4,present
 Philippines,CONNECT,Quality,Median Fixed Broadband Download Speeds (Mbps),0.125,0.0312,37.5,present
 Philippines,CONNECT,Quality,Median Mobile Download Speeds (Mbps),0.125,0.0312,35.3,present
-Poland,CONNECT,AI,% of population that are using AI,0.0833,0.0208,45.8,present
-Poland,CONNECT,AI,AI Infrastructure (Tortoise),0.0833,0.0208,47.5,present
-Poland,CONNECT,AI,Compute capacity (Govt readiness),0.0833,0.0208,66.2,present
+Poland,CONNECT,AI,% of population that are using AI,0.1,0.025,45.8,present
+Poland,CONNECT,AI,AI Infrastructure (Tortoise),0.1,0.025,47.5,present
+Poland,CONNECT,AI,Compute capacity (Govt readiness),0.05,0.0125,66.2,present
 Poland,CONNECT,Access,Gender gap in internet use,0.05,0.0125,55.0,present
 Poland,CONNECT,Access,Mobile cellular subscriptions,0.05,0.0125,44.7,present
 Poland,CONNECT,Access,Number of internet users,0.05,0.0125,44.4,present
@@ -671,9 +671,9 @@ Poland,CONNECT,Affordability,Price of mobile data and voice basket (HC) PPP,0.06
 Poland,CONNECT,Affordability,Price of mobile data and voice basket (LC) PPP,0.0625,0.0156,61.1,present
 Poland,CONNECT,Quality,Median Fixed Broadband Download Speeds (Mbps),0.125,0.0312,62.3,present
 Poland,CONNECT,Quality,Median Mobile Download Speeds (Mbps),0.125,0.0312,45.7,present
-Portugal,CONNECT,AI,% of population that are using AI,0.0833,0.0208,41.1,present
-Portugal,CONNECT,AI,AI Infrastructure (Tortoise),0.0833,0.0208,45.9,present
-Portugal,CONNECT,AI,Compute capacity (Govt readiness),0.0833,0.0208,37.3,present
+Portugal,CONNECT,AI,% of population that are using AI,0.1,0.025,41.1,present
+Portugal,CONNECT,AI,AI Infrastructure (Tortoise),0.1,0.025,45.9,present
+Portugal,CONNECT,AI,Compute capacity (Govt readiness),0.05,0.0125,37.3,present
 Portugal,CONNECT,Access,Gender gap in internet use,0.05,0.0125,55.1,present
 Portugal,CONNECT,Access,Mobile cellular subscriptions,0.05,0.0125,40.9,present
 Portugal,CONNECT,Access,Number of internet users,0.05,0.0125,41.3,present
@@ -685,9 +685,9 @@ Portugal,CONNECT,Affordability,Price of mobile data and voice basket (HC) PPP,0.
 Portugal,CONNECT,Affordability,Price of mobile data and voice basket (LC) PPP,0.0625,0.0156,63.0,present
 Portugal,CONNECT,Quality,Median Fixed Broadband Download Speeds (Mbps),0.125,0.0312,70.7,present
 Portugal,CONNECT,Quality,Median Mobile Download Speeds (Mbps),0.125,0.0312,49.8,present
-Qatar,CONNECT,AI,% of population that are using AI,0.0833,0.0208,40.5,present
-Qatar,CONNECT,AI,AI Infrastructure (Tortoise),0.0833,0.0208,54.0,present
-Qatar,CONNECT,AI,Compute capacity (Govt readiness),0.0833,0.0208,32.0,present
+Qatar,CONNECT,AI,% of population that are using AI,0.1,0.025,40.5,present
+Qatar,CONNECT,AI,AI Infrastructure (Tortoise),0.1,0.025,54.0,present
+Qatar,CONNECT,AI,Compute capacity (Govt readiness),0.05,0.0125,32.0,present
 Qatar,CONNECT,Access,Gender gap in internet use,0.05,0.0125,55.1,present
 Qatar,CONNECT,Access,Mobile cellular subscriptions,0.05,0.0125,40.2,present
 Qatar,CONNECT,Access,Number of internet users,0.05,0.0125,40.5,present
@@ -699,9 +699,9 @@ Qatar,CONNECT,Affordability,Price of mobile data and voice basket (HC) PPP,0.062
 Qatar,CONNECT,Affordability,Price of mobile data and voice basket (LC) PPP,0.0625,0.0156,50.7,present
 Qatar,CONNECT,Quality,Median Fixed Broadband Download Speeds (Mbps),0.125,0.0312,65.5,present
 Qatar,CONNECT,Quality,Median Mobile Download Speeds (Mbps),0.125,0.0312,97.6,present
-Republic of Korea,CONNECT,AI,% of population that are using AI,0.0833,0.0208,51.6,present
-Republic of Korea,CONNECT,AI,AI Infrastructure (Tortoise),0.0833,0.0208,75.6,present
-Republic of Korea,CONNECT,AI,Compute capacity (Govt readiness),0.0833,0.0208,74.8,present
+Republic of Korea,CONNECT,AI,% of population that are using AI,0.1,0.025,51.6,present
+Republic of Korea,CONNECT,AI,AI Infrastructure (Tortoise),0.1,0.025,75.6,present
+Republic of Korea,CONNECT,AI,Compute capacity (Govt readiness),0.05,0.0125,74.8,present
 Republic of Korea,CONNECT,Access,Gender gap in internet use,0.05,0.0125,55.4,present
 Republic of Korea,CONNECT,Access,Mobile cellular subscriptions,0.05,0.0125,48.4,present
 Republic of Korea,CONNECT,Access,Number of internet users,0.05,0.0125,46.5,present
@@ -713,9 +713,9 @@ Republic of Korea,CONNECT,Affordability,Price of mobile data and voice basket (H
 Republic of Korea,CONNECT,Affordability,Price of mobile data and voice basket (LC) PPP,0.0625,0.0156,35.4,present
 Republic of Korea,CONNECT,Quality,Median Fixed Broadband Download Speeds (Mbps),0.125,0.0312,69.5,present
 Republic of Korea,CONNECT,Quality,Median Mobile Download Speeds (Mbps),0.125,0.0312,74.1,present
-Romania,CONNECT,AI,% of population that are using AI,0.0833,0.0208,41.4,present
-Romania,CONNECT,AI,AI Infrastructure (Tortoise),0.0833,0.0208,47.5,present
-Romania,CONNECT,AI,Compute capacity (Govt readiness),0.0833,0.0208,38.4,present
+Romania,CONNECT,AI,% of population that are using AI,0.1,0.025,41.4,present
+Romania,CONNECT,AI,AI Infrastructure (Tortoise),0.1,0.025,47.5,present
+Romania,CONNECT,AI,Compute capacity (Govt readiness),0.05,0.0125,38.4,present
 Romania,CONNECT,Access,Gender gap in internet use,0.05,0.0125,54.9,present
 Romania,CONNECT,Access,Mobile cellular subscriptions,0.05,0.0125,41.8,present
 Romania,CONNECT,Access,Number of internet users,0.05,0.0125,42.2,present
@@ -727,9 +727,9 @@ Romania,CONNECT,Affordability,Price of mobile data and voice basket (HC) PPP,0.0
 Romania,CONNECT,Affordability,Price of mobile data and voice basket (LC) PPP,0.0625,0.0156,62.3,present
 Romania,CONNECT,Quality,Median Fixed Broadband Download Speeds (Mbps),0.125,0.0312,74.2,present
 Romania,CONNECT,Quality,Median Mobile Download Speeds (Mbps),0.125,0.0312,39.4,present
-Russian Federation,CONNECT,AI,% of population that are using AI,0.0833,0.0208,47.2,present
-Russian Federation,CONNECT,AI,AI Infrastructure (Tortoise),0.0833,0.0208,49.1,present
-Russian Federation,CONNECT,AI,Compute capacity (Govt readiness),0.0833,0.0208,50.4,present
+Russian Federation,CONNECT,AI,% of population that are using AI,0.1,0.025,47.2,present
+Russian Federation,CONNECT,AI,AI Infrastructure (Tortoise),0.1,0.025,49.1,present
+Russian Federation,CONNECT,AI,Compute capacity (Govt readiness),0.05,0.0125,50.4,present
 Russian Federation,CONNECT,Access,Gender gap in internet use,0.05,0.0125,54.6,present
 Russian Federation,CONNECT,Access,Mobile cellular subscriptions,0.05,0.0125,65.4,present
 Russian Federation,CONNECT,Access,Number of internet users,0.05,0.0125,58.7,present
@@ -741,9 +741,9 @@ Russian Federation,CONNECT,Affordability,Price of mobile data and voice basket (
 Russian Federation,CONNECT,Affordability,Price of mobile data and voice basket (LC) PPP,0.0625,0.0156,57.8,present
 Russian Federation,CONNECT,Quality,Median Fixed Broadband Download Speeds (Mbps),0.125,0.0312,,missing
 Russian Federation,CONNECT,Quality,Median Mobile Download Speeds (Mbps),0.125,0.0312,,missing
-Rwanda,CONNECT,AI,% of population that are using AI,0.0833,0.0208,40.1,present
-Rwanda,CONNECT,AI,AI Infrastructure (Tortoise),0.0833,0.0208,28.1,present
-Rwanda,CONNECT,AI,Compute capacity (Govt readiness),0.0833,0.0208,28.2,present
+Rwanda,CONNECT,AI,% of population that are using AI,0.1,0.025,40.1,present
+Rwanda,CONNECT,AI,AI Infrastructure (Tortoise),0.1,0.025,28.1,present
+Rwanda,CONNECT,AI,Compute capacity (Govt readiness),0.05,0.0125,28.2,present
 Rwanda,CONNECT,Access,Gender gap in internet use,0.05,0.0125,,missing
 Rwanda,CONNECT,Access,Mobile cellular subscriptions,0.05,0.0125,41.0,present
 Rwanda,CONNECT,Access,Number of internet users,0.05,0.0125,40.7,present
@@ -755,9 +755,9 @@ Rwanda,CONNECT,Affordability,Price of mobile data and voice basket (HC) PPP,0.06
 Rwanda,CONNECT,Affordability,Price of mobile data and voice basket (LC) PPP,0.0625,0.0156,76.3,present
 Rwanda,CONNECT,Quality,Median Fixed Broadband Download Speeds (Mbps),0.125,0.0312,21.5,present
 Rwanda,CONNECT,Quality,Median Mobile Download Speeds (Mbps),0.125,0.0312,,missing
-Saudi Arabia,CONNECT,AI,% of population that are using AI,0.0833,0.0208,46.5,present
-Saudi Arabia,CONNECT,AI,AI Infrastructure (Tortoise),0.0833,0.0208,50.8,present
-Saudi Arabia,CONNECT,AI,Compute capacity (Govt readiness),0.0833,0.0208,56.5,present
+Saudi Arabia,CONNECT,AI,% of population that are using AI,0.1,0.025,46.5,present
+Saudi Arabia,CONNECT,AI,AI Infrastructure (Tortoise),0.1,0.025,50.8,present
+Saudi Arabia,CONNECT,AI,Compute capacity (Govt readiness),0.05,0.0125,56.5,present
 Saudi Arabia,CONNECT,Access,Gender gap in internet use,0.05,0.0125,55.1,present
 Saudi Arabia,CONNECT,Access,Mobile cellular subscriptions,0.05,0.0125,44.7,present
 Saudi Arabia,CONNECT,Access,Number of internet users,0.05,0.0125,44.8,present
@@ -769,9 +769,9 @@ Saudi Arabia,CONNECT,Affordability,Price of mobile data and voice basket (HC) PP
 Saudi Arabia,CONNECT,Affordability,Price of mobile data and voice basket (LC) PPP,0.0625,0.0156,31.9,present
 Saudi Arabia,CONNECT,Quality,Median Fixed Broadband Download Speeds (Mbps),0.125,0.0312,51.6,present
 Saudi Arabia,CONNECT,Quality,Median Mobile Download Speeds (Mbps),0.125,0.0312,70.0,present
-Serbia,CONNECT,AI,% of population that are using AI,0.0833,0.0208,40.4,present
-Serbia,CONNECT,AI,AI Infrastructure (Tortoise),0.0833,0.0208,39.6,present
-Serbia,CONNECT,AI,Compute capacity (Govt readiness),0.0833,0.0208,32.5,present
+Serbia,CONNECT,AI,% of population that are using AI,0.1,0.025,40.4,present
+Serbia,CONNECT,AI,AI Infrastructure (Tortoise),0.1,0.025,39.6,present
+Serbia,CONNECT,AI,Compute capacity (Govt readiness),0.05,0.0125,32.5,present
 Serbia,CONNECT,Access,Gender gap in internet use,0.05,0.0125,54.7,present
 Serbia,CONNECT,Access,Mobile cellular subscriptions,0.05,0.0125,40.5,present
 Serbia,CONNECT,Access,Number of internet users,0.05,0.0125,40.8,present
@@ -783,9 +783,9 @@ Serbia,CONNECT,Affordability,Price of mobile data and voice basket (HC) PPP,0.06
 Serbia,CONNECT,Affordability,Price of mobile data and voice basket (LC) PPP,0.0625,0.0156,73.6,present
 Serbia,CONNECT,Quality,Median Fixed Broadband Download Speeds (Mbps),0.125,0.0312,36.8,present
 Serbia,CONNECT,Quality,Median Mobile Download Speeds (Mbps),0.125,0.0312,56.2,present
-Singapore,CONNECT,AI,% of population that are using AI,0.0833,0.0208,41.9,present
-Singapore,CONNECT,AI,AI Infrastructure (Tortoise),0.0833,0.0208,77.9,present
-Singapore,CONNECT,AI,Compute capacity (Govt readiness),0.0833,0.0208,76.0,present
+Singapore,CONNECT,AI,% of population that are using AI,0.1,0.025,41.9,present
+Singapore,CONNECT,AI,AI Infrastructure (Tortoise),0.1,0.025,77.9,present
+Singapore,CONNECT,AI,Compute capacity (Govt readiness),0.05,0.0125,76.0,present
 Singapore,CONNECT,Access,Gender gap in internet use,0.05,0.0125,55.0,present
 Singapore,CONNECT,Access,Mobile cellular subscriptions,0.05,0.0125,40.6,present
 Singapore,CONNECT,Access,Number of internet users,0.05,0.0125,40.8,present
@@ -797,9 +797,9 @@ Singapore,CONNECT,Affordability,Price of mobile data and voice basket (HC) PPP,0
 Singapore,CONNECT,Affordability,Price of mobile data and voice basket (LC) PPP,0.0625,0.0156,61.4,present
 Singapore,CONNECT,Quality,Median Fixed Broadband Download Speeds (Mbps),0.125,0.0312,95.3,present
 Singapore,CONNECT,Quality,Median Mobile Download Speeds (Mbps),0.125,0.0312,57.5,present
-Slovakia,CONNECT,AI,% of population that are using AI,0.0833,0.0208,40.4,present
-Slovakia,CONNECT,AI,AI Infrastructure (Tortoise),0.0833,0.0208,41.2,present
-Slovakia,CONNECT,AI,Compute capacity (Govt readiness),0.0833,0.0208,32.5,present
+Slovakia,CONNECT,AI,% of population that are using AI,0.1,0.025,40.4,present
+Slovakia,CONNECT,AI,AI Infrastructure (Tortoise),0.1,0.025,41.2,present
+Slovakia,CONNECT,AI,Compute capacity (Govt readiness),0.05,0.0125,32.5,present
 Slovakia,CONNECT,Access,Gender gap in internet use,0.05,0.0125,55.0,present
 Slovakia,CONNECT,Access,Mobile cellular subscriptions,0.05,0.0125,40.4,present
 Slovakia,CONNECT,Access,Number of internet users,0.05,0.0125,40.7,present
@@ -811,9 +811,9 @@ Slovakia,CONNECT,Affordability,Price of mobile data and voice basket (HC) PPP,0.
 Slovakia,CONNECT,Affordability,Price of mobile data and voice basket (LC) PPP,0.0625,0.0156,28.8,present
 Slovakia,CONNECT,Quality,Median Fixed Broadband Download Speeds (Mbps),0.125,0.0312,37.6,present
 Slovakia,CONNECT,Quality,Median Mobile Download Speeds (Mbps),0.125,0.0312,48.3,present
-South Africa,CONNECT,AI,% of population that are using AI,0.0833,0.0208,48.1,present
-South Africa,CONNECT,AI,AI Infrastructure (Tortoise),0.0833,0.0208,38.1,present
-South Africa,CONNECT,AI,Compute capacity (Govt readiness),0.0833,0.0208,61.5,present
+South Africa,CONNECT,AI,% of population that are using AI,0.1,0.025,48.1,present
+South Africa,CONNECT,AI,AI Infrastructure (Tortoise),0.1,0.025,38.1,present
+South Africa,CONNECT,AI,Compute capacity (Govt readiness),0.05,0.0125,61.5,present
 South Africa,CONNECT,Access,Gender gap in internet use,0.05,0.0125,,missing
 South Africa,CONNECT,Access,Mobile cellular subscriptions,0.05,0.0125,50.7,present
 South Africa,CONNECT,Access,Number of internet users,0.05,0.0125,46.7,present
@@ -825,9 +825,9 @@ South Africa,CONNECT,Affordability,Price of mobile data and voice basket (HC) PP
 South Africa,CONNECT,Affordability,Price of mobile data and voice basket (LC) PPP,0.0625,0.0156,63.8,present
 South Africa,CONNECT,Quality,Median Fixed Broadband Download Speeds (Mbps),0.125,0.0312,23.4,present
 South Africa,CONNECT,Quality,Median Mobile Download Speeds (Mbps),0.125,0.0312,35.8,present
-Spain,CONNECT,AI,% of population that are using AI,0.0833,0.0208,51.6,present
-Spain,CONNECT,AI,AI Infrastructure (Tortoise),0.0833,0.0208,52.4,present
-Spain,CONNECT,AI,Compute capacity (Govt readiness),0.0833,0.0208,55.3,present
+Spain,CONNECT,AI,% of population that are using AI,0.1,0.025,51.6,present
+Spain,CONNECT,AI,AI Infrastructure (Tortoise),0.1,0.025,52.4,present
+Spain,CONNECT,AI,Compute capacity (Govt readiness),0.05,0.0125,55.3,present
 Spain,CONNECT,Access,Gender gap in internet use,0.05,0.0125,55.5,present
 Spain,CONNECT,Access,Mobile cellular subscriptions,0.05,0.0125,45.7,present
 Spain,CONNECT,Access,Number of internet users,0.05,0.0125,46.3,present
@@ -839,9 +839,9 @@ Spain,CONNECT,Affordability,Price of mobile data and voice basket (HC) PPP,0.062
 Spain,CONNECT,Affordability,Price of mobile data and voice basket (LC) PPP,0.0625,0.0156,50.7,present
 Spain,CONNECT,Quality,Median Fixed Broadband Download Speeds (Mbps),0.125,0.0312,72.1,present
 Spain,CONNECT,Quality,Median Mobile Download Speeds (Mbps),0.125,0.0312,40.0,present
-Sri Lanka,CONNECT,AI,% of population that are using AI,0.0833,0.0208,40.5,present
-Sri Lanka,CONNECT,AI,AI Infrastructure (Tortoise),0.0833,0.0208,30.8,present
-Sri Lanka,CONNECT,AI,Compute capacity (Govt readiness),0.0833,0.0208,27.2,present
+Sri Lanka,CONNECT,AI,% of population that are using AI,0.1,0.025,40.5,present
+Sri Lanka,CONNECT,AI,AI Infrastructure (Tortoise),0.1,0.025,30.8,present
+Sri Lanka,CONNECT,AI,Compute capacity (Govt readiness),0.05,0.0125,27.2,present
 Sri Lanka,CONNECT,Access,Gender gap in internet use,0.05,0.0125,53.9,present
 Sri Lanka,CONNECT,Access,Mobile cellular subscriptions,0.05,0.0125,42.6,present
 Sri Lanka,CONNECT,Access,Number of internet users,0.05,0.0125,41.7,present
@@ -853,9 +853,9 @@ Sri Lanka,CONNECT,Affordability,Price of mobile data and voice basket (HC) PPP,0
 Sri Lanka,CONNECT,Affordability,Price of mobile data and voice basket (LC) PPP,0.0625,0.0156,82.0,present
 Sri Lanka,CONNECT,Quality,Median Fixed Broadband Download Speeds (Mbps),0.125,0.0312,21.0,present
 Sri Lanka,CONNECT,Quality,Median Mobile Download Speeds (Mbps),0.125,0.0312,33.3,present
-Sweden,CONNECT,AI,% of population that are using AI,0.0833,0.0208,41.6,present
-Sweden,CONNECT,AI,AI Infrastructure (Tortoise),0.0833,0.0208,55.6,present
-Sweden,CONNECT,AI,Compute capacity (Govt readiness),0.0833,0.0208,67.2,present
+Sweden,CONNECT,AI,% of population that are using AI,0.1,0.025,41.6,present
+Sweden,CONNECT,AI,AI Infrastructure (Tortoise),0.1,0.025,55.6,present
+Sweden,CONNECT,AI,Compute capacity (Govt readiness),0.05,0.0125,67.2,present
 Sweden,CONNECT,Access,Gender gap in internet use,0.05,0.0125,54.9,present
 Sweden,CONNECT,Access,Mobile cellular subscriptions,0.05,0.0125,41.1,present
 Sweden,CONNECT,Access,Number of internet users,0.05,0.0125,41.5,present
@@ -867,9 +867,9 @@ Sweden,CONNECT,Affordability,Price of mobile data and voice basket (HC) PPP,0.06
 Sweden,CONNECT,Affordability,Price of mobile data and voice basket (LC) PPP,0.0625,0.0156,54.0,present
 Sweden,CONNECT,Quality,Median Fixed Broadband Download Speeds (Mbps),0.125,0.0312,57.1,present
 Sweden,CONNECT,Quality,Median Mobile Download Speeds (Mbps),0.125,0.0312,50.4,present
-Switzerland,CONNECT,AI,% of population that are using AI,0.0833,0.0208,41.5,present
-Switzerland,CONNECT,AI,AI Infrastructure (Tortoise),0.0833,0.0208,58.7,present
-Switzerland,CONNECT,AI,Compute capacity (Govt readiness),0.0833,0.0208,64.1,present
+Switzerland,CONNECT,AI,% of population that are using AI,0.1,0.025,41.5,present
+Switzerland,CONNECT,AI,AI Infrastructure (Tortoise),0.1,0.025,58.7,present
+Switzerland,CONNECT,AI,Compute capacity (Govt readiness),0.05,0.0125,64.1,present
 Switzerland,CONNECT,Access,Gender gap in internet use,0.05,0.0125,55.0,present
 Switzerland,CONNECT,Access,Mobile cellular subscriptions,0.05,0.0125,40.8,present
 Switzerland,CONNECT,Access,Number of internet users,0.05,0.0125,41.2,present
@@ -881,9 +881,9 @@ Switzerland,CONNECT,Affordability,Price of mobile data and voice basket (HC) PPP
 Switzerland,CONNECT,Affordability,Price of mobile data and voice basket (LC) PPP,0.0625,0.0156,27.0,present
 Switzerland,CONNECT,Quality,Median Fixed Broadband Download Speeds (Mbps),0.125,0.0312,75.5,present
 Switzerland,CONNECT,Quality,Median Mobile Download Speeds (Mbps),0.125,0.0312,49.2,present
-Thailand,CONNECT,AI,% of population that are using AI,0.0833,0.0208,45.0,present
-Thailand,CONNECT,AI,AI Infrastructure (Tortoise),0.0833,0.0208,50.8,present
-Thailand,CONNECT,AI,Compute capacity (Govt readiness),0.0833,0.0208,50.2,present
+Thailand,CONNECT,AI,% of population that are using AI,0.1,0.025,45.0,present
+Thailand,CONNECT,AI,AI Infrastructure (Tortoise),0.1,0.025,50.8,present
+Thailand,CONNECT,AI,Compute capacity (Govt readiness),0.05,0.0125,50.2,present
 Thailand,CONNECT,Access,Gender gap in internet use,0.05,0.0125,53.6,present
 Thailand,CONNECT,Access,Mobile cellular subscriptions,0.05,0.0125,50.0,present
 Thailand,CONNECT,Access,Number of internet users,0.05,0.0125,48.9,present
@@ -895,9 +895,9 @@ Thailand,CONNECT,Affordability,Price of mobile data and voice basket (HC) PPP,0.
 Thailand,CONNECT,Affordability,Price of mobile data and voice basket (LC) PPP,0.0625,0.0156,42.2,present
 Thailand,CONNECT,Quality,Median Fixed Broadband Download Speeds (Mbps),0.125,0.0312,78.8,present
 Thailand,CONNECT,Quality,Median Mobile Download Speeds (Mbps),0.125,0.0312,50.5,present
-Türkiye,CONNECT,AI,% of population that are using AI,0.0833,0.0208,48.7,present
-Türkiye,CONNECT,AI,AI Infrastructure (Tortoise),0.0833,0.0208,39.6,present
-Türkiye,CONNECT,AI,Compute capacity (Govt readiness),0.0833,0.0208,39.3,present
+Türkiye,CONNECT,AI,% of population that are using AI,0.1,0.025,48.7,present
+Türkiye,CONNECT,AI,AI Infrastructure (Tortoise),0.1,0.025,39.6,present
+Türkiye,CONNECT,AI,Compute capacity (Govt readiness),0.05,0.0125,39.3,present
 Türkiye,CONNECT,Access,Gender gap in internet use,0.05,0.0125,50.2,present
 Türkiye,CONNECT,Access,Mobile cellular subscriptions,0.05,0.0125,49.0,present
 Türkiye,CONNECT,Access,Number of internet users,0.05,0.0125,50.8,present
@@ -909,9 +909,9 @@ Türkiye,CONNECT,Affordability,Price of mobile data and voice basket (HC) PPP,0.
 Türkiye,CONNECT,Affordability,Price of mobile data and voice basket (LC) PPP,0.0625,0.0156,50.2,present
 Türkiye,CONNECT,Quality,Median Fixed Broadband Download Speeds (Mbps),0.125,0.0312,30.3,present
 Türkiye,CONNECT,Quality,Median Mobile Download Speeds (Mbps),0.125,0.0312,49.5,present
-Ukraine,CONNECT,AI,% of population that are using AI,0.0833,0.0208,41.6,present
-Ukraine,CONNECT,AI,AI Infrastructure (Tortoise),0.0833,0.0208,39.6,present
-Ukraine,CONNECT,AI,Compute capacity (Govt readiness),0.0833,0.0208,36.4,present
+Ukraine,CONNECT,AI,% of population that are using AI,0.1,0.025,41.6,present
+Ukraine,CONNECT,AI,AI Infrastructure (Tortoise),0.1,0.025,39.6,present
+Ukraine,CONNECT,AI,Compute capacity (Govt readiness),0.05,0.0125,36.4,present
 Ukraine,CONNECT,Access,Gender gap in internet use,0.05,0.0125,52.6,present
 Ukraine,CONNECT,Access,Mobile cellular subscriptions,0.05,0.0125,44.1,present
 Ukraine,CONNECT,Access,Number of internet users,0.05,0.0125,45.0,present
@@ -923,9 +923,9 @@ Ukraine,CONNECT,Affordability,Price of mobile data and voice basket (HC) PPP,0.0
 Ukraine,CONNECT,Affordability,Price of mobile data and voice basket (LC) PPP,0.0625,0.0156,36.7,present
 Ukraine,CONNECT,Quality,Median Fixed Broadband Download Speeds (Mbps),0.125,0.0312,31.7,present
 Ukraine,CONNECT,Quality,Median Mobile Download Speeds (Mbps),0.125,0.0312,41.5,present
-United Arab Emirates,CONNECT,AI,% of population that are using AI,0.0833,0.0208,45.2,present
-United Arab Emirates,CONNECT,AI,AI Infrastructure (Tortoise),0.0833,0.0208,60.3,present
-United Arab Emirates,CONNECT,AI,Compute capacity (Govt readiness),0.0833,0.0208,74.4,present
+United Arab Emirates,CONNECT,AI,% of population that are using AI,0.1,0.025,45.2,present
+United Arab Emirates,CONNECT,AI,AI Infrastructure (Tortoise),0.1,0.025,60.3,present
+United Arab Emirates,CONNECT,AI,Compute capacity (Govt readiness),0.05,0.0125,74.4,present
 United Arab Emirates,CONNECT,Access,Gender gap in internet use,0.05,0.0125,55.1,present
 United Arab Emirates,CONNECT,Access,Mobile cellular subscriptions,0.05,0.0125,42.0,present
 United Arab Emirates,CONNECT,Access,Number of internet users,0.05,0.0125,41.6,present
@@ -937,9 +937,9 @@ United Arab Emirates,CONNECT,Affordability,Price of mobile data and voice basket
 United Arab Emirates,CONNECT,Affordability,Price of mobile data and voice basket (LC) PPP,0.0625,0.0156,38.3,present
 United Arab Emirates,CONNECT,Quality,Median Fixed Broadband Download Speeds (Mbps),0.125,0.0312,89.5,present
 United Arab Emirates,CONNECT,Quality,Median Mobile Download Speeds (Mbps),0.125,0.0312,99.4,present
-United Kingdom,CONNECT,AI,% of population that are using AI,0.0833,0.0208,55.4,present
-United Kingdom,CONNECT,AI,AI Infrastructure (Tortoise),0.0833,0.0208,52.4,present
-United Kingdom,CONNECT,AI,Compute capacity (Govt readiness),0.0833,0.0208,83.4,present
+United Kingdom,CONNECT,AI,% of population that are using AI,0.1,0.025,55.4,present
+United Kingdom,CONNECT,AI,AI Infrastructure (Tortoise),0.1,0.025,52.4,present
+United Kingdom,CONNECT,AI,Compute capacity (Govt readiness),0.05,0.0125,83.4,present
 United Kingdom,CONNECT,Access,Gender gap in internet use,0.05,0.0125,54.5,present
 United Kingdom,CONNECT,Access,Mobile cellular subscriptions,0.05,0.0125,47.7,present
 United Kingdom,CONNECT,Access,Number of internet users,0.05,0.0125,49.4,present
@@ -951,9 +951,9 @@ United Kingdom,CONNECT,Affordability,Price of mobile data and voice basket (HC) 
 United Kingdom,CONNECT,Affordability,Price of mobile data and voice basket (LC) PPP,0.0625,0.0156,61.9,present
 United Kingdom,CONNECT,Quality,Median Fixed Broadband Download Speeds (Mbps),0.125,0.0312,55.4,present
 United Kingdom,CONNECT,Quality,Median Mobile Download Speeds (Mbps),0.125,0.0312,37.9,present
-United States of America,CONNECT,AI,% of population that are using AI,0.0833,0.0208,88.1,present
-United States of America,CONNECT,AI,AI Infrastructure (Tortoise),0.0833,0.0208,99.5,present
-United States of America,CONNECT,AI,Compute capacity (Govt readiness),0.0833,0.0208,97.9,present
+United States of America,CONNECT,AI,% of population that are using AI,0.1,0.025,88.1,present
+United States of America,CONNECT,AI,AI Infrastructure (Tortoise),0.1,0.025,99.5,present
+United States of America,CONNECT,AI,Compute capacity (Govt readiness),0.05,0.0125,97.9,present
 United States of America,CONNECT,Access,Gender gap in internet use,0.05,0.0125,,missing
 United States of America,CONNECT,Access,Mobile cellular subscriptions,0.05,0.0125,74.8,present
 United States of America,CONNECT,Access,Number of internet users,0.05,0.0125,81.2,present
@@ -965,9 +965,9 @@ United States of America,CONNECT,Affordability,Price of mobile data and voice ba
 United States of America,CONNECT,Affordability,Price of mobile data and voice basket (LC) PPP,0.0625,0.0156,2.8,present
 United States of America,CONNECT,Quality,Median Fixed Broadband Download Speeds (Mbps),0.125,0.0312,80.5,present
 United States of America,CONNECT,Quality,Median Mobile Download Speeds (Mbps),0.125,0.0312,63.5,present
-Uzbekistan,CONNECT,AI,% of population that are using AI,0.0833,0.0208,41.0,present
-Uzbekistan,CONNECT,AI,AI Infrastructure (Tortoise),0.0833,0.0208,39.6,present
-Uzbekistan,CONNECT,AI,Compute capacity (Govt readiness),0.0833,0.0208,30.0,present
+Uzbekistan,CONNECT,AI,% of population that are using AI,0.1,0.025,41.0,present
+Uzbekistan,CONNECT,AI,AI Infrastructure (Tortoise),0.1,0.025,39.6,present
+Uzbekistan,CONNECT,AI,Compute capacity (Govt readiness),0.05,0.0125,30.0,present
 Uzbekistan,CONNECT,Access,Gender gap in internet use,0.05,0.0125,53.7,present
 Uzbekistan,CONNECT,Access,Mobile cellular subscriptions,0.05,0.0125,43.5,present
 Uzbekistan,CONNECT,Access,Number of internet users,0.05,0.0125,44.4,present
@@ -979,9 +979,9 @@ Uzbekistan,CONNECT,Affordability,Price of mobile data and voice basket (HC) PPP,
 Uzbekistan,CONNECT,Affordability,Price of mobile data and voice basket (LC) PPP,0.0625,0.0156,75.0,present
 Uzbekistan,CONNECT,Quality,Median Fixed Broadband Download Speeds (Mbps),0.125,0.0312,32.0,present
 Uzbekistan,CONNECT,Quality,Median Mobile Download Speeds (Mbps),0.125,0.0312,35.3,present
-Viet Nam,CONNECT,AI,% of population that are using AI,0.0833,0.0208,55.4,present
-Viet Nam,CONNECT,AI,AI Infrastructure (Tortoise),0.0833,0.0208,49.1,present
-Viet Nam,CONNECT,AI,Compute capacity (Govt readiness),0.0833,0.0208,36.0,present
+Viet Nam,CONNECT,AI,% of population that are using AI,0.1,0.025,55.4,present
+Viet Nam,CONNECT,AI,AI Infrastructure (Tortoise),0.1,0.025,49.1,present
+Viet Nam,CONNECT,AI,Compute capacity (Govt readiness),0.05,0.0125,36.0,present
 Viet Nam,CONNECT,Access,Gender gap in internet use,0.05,0.0125,51.0,present
 Viet Nam,CONNECT,Access,Mobile cellular subscriptions,0.05,0.0125,51.3,present
 Viet Nam,CONNECT,Access,Number of internet users,0.05,0.0125,52.3,present

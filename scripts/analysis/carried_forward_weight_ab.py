@@ -101,18 +101,23 @@ def _test_spec(
     for pillar in spec:
         for sub_pillar in pillar["sub_pillars"]:
             if sub_pillar.get("internal_groups"):
-                groups = sub_pillar["internal_groups"]
+                for group in sub_pillar["internal_groups"]:
+                    indicators, changed = _halve_carried(
+                        group["indicators"], carried, name_to_column
+                    )
+                    if changed:
+                        group["indicators"] = indicators
+                        changed_groups.add(
+                            f"{pillar['name']} · {sub_pillar['name']} · {group['name']}"
+                        )
             else:
-                groups = [{"name": sub_pillar["name"],
-                           "indicators": sub_pillar["indicators"]}]
-            for group in groups:
                 indicators, changed = _halve_carried(
-                    group["indicators"], carried, name_to_column
+                    sub_pillar["indicators"], carried, name_to_column
                 )
                 if changed:
-                    group["indicators"] = indicators
+                    sub_pillar["indicators"] = indicators
                     changed_groups.add(
-                        f"{pillar['name']} · {sub_pillar['name']} · {group['name']}"
+                        f"{pillar['name']} · {sub_pillar['name']}"
                     )
     return spec, changed_groups
 
@@ -455,7 +460,9 @@ Re-run:
 
 def main() -> None:
     data = loader.load_app_data(DATA)
-    base_spec = H.spec_for_columns(data.numeric_df.columns)
+    base_spec = H.spec_for_columns(
+        data.numeric_df.columns, apply_carried_forward_weight_cut=False
+    )
     base_pillars, base_unresolved = H.resolve_hierarchy(
         data.numeric_df.columns, base_spec
     )
