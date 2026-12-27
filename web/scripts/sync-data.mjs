@@ -10,7 +10,7 @@ const repoRoot = path.resolve(webRoot, '..');
 const source = path.join(repoRoot, 'data', 'derived', 'web');
 const target = path.join(webRoot, 'src', 'data');
 
-const chipsPath = path.join(source, '2026', 'chips.json');
+const chipsPath = path.join(source, '2027', 'chips.json');
 
 let chips;
 try {
@@ -41,7 +41,7 @@ if (!chips.methods || typeof chips.methods !== 'object') {
   }
 }
 if (problems.length > 0) {
-  console.error('[sync-data] data/derived/web/2026/chips.json is not contract v2:');
+  console.error('[sync-data] data/derived/web/2027/chips.json is not contract v2:');
   for (const problem of problems) console.error(`[sync-data]   - ${problem}`);
   console.error('[sync-data] Ask the data agent to regenerate the exporter output. Not copying.');
   process.exit(1);

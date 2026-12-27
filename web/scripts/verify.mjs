@@ -41,7 +41,7 @@ const OUT = path.join(WEB_ROOT, '.verify');
 
 // The same generated payload the site built from (prebuild copies it to src/).
 const CHIPS = JSON.parse(
-  await readFile(path.join(WEB_ROOT, 'src', 'data', '2026', 'chips.json'), 'utf8'),
+  await readFile(path.join(WEB_ROOT, 'src', 'data', '2027', 'chips.json'), 'utf8'),
 );
 const OVERVIEW = JSON.parse(
   await readFile(path.join(WEB_ROOT, 'src', 'data', 'overview.json'), 'utf8'),
@@ -785,7 +785,7 @@ try {
     return `4 sub-pillars; ${new URL(country.url()).search}`;
   });
 
-  await check('HARNESS · AI expands to 4 indicator rows', async () => {
+  await check('HARNESS · AI expands to 5 indicator rows', async () => {
     await cardButton('HARNESS').click();
     await waitOpen('HARNESS');
     await pillarPanel('HARNESS')
@@ -798,13 +798,13 @@ try {
         )?.getAttribute('aria-expanded') === 'true',
     );
     const rows = await pillarPanel('HARNESS').locator('tr[data-indicator]').count();
-    expectEqual(rows, 4, 'HARNESS · AI indicator rows');
+    expectEqual(rows, 5, 'HARNESS · AI indicator rows');
     const indicatorText = (await pillarPanel('HARNESS').locator('.indicator-table').innerText())
       .replace(/\s+/g, ' ');
-    expectMatch(indicatorText, /25%/, 'local indicator weight');
+    expectMatch(indicatorText, /20%/, 'local indicator weight');
     expect(!/1\.25%/.test(indicatorText), 'global effectiveWeight leaked into the share column');
     expectMatch(country.url(), /[?&]open=harness\.ai(&|$)/, 'HARNESS · AI URL');
-    return `4 indicators; ${new URL(country.url()).search}`;
+    return `5 indicators; ${new URL(country.url()).search}`;
   });
 
 
@@ -865,7 +865,7 @@ try {
     return 'CONNECT closed, INNOVATE open';
   });
 
-  await check('SUSTAINABILITY skips the sub-pillar level and shows 6 indicators', async () => {
+  await check('SUSTAINABILITY skips the sub-pillar level and shows 7 indicators', async () => {
     await country.goto(`${server.base}/country/IND`, { waitUntil: 'load' });
     await settle(country);
     await cardButton('SUSTAINABILITY').click();
@@ -873,26 +873,42 @@ try {
     const panel = pillarPanel('SUSTAINABILITY');
     expectEqual(await panel.locator('.subpillar-table').count(), 0, 'sub-pillar tables');
     const rows = await panel.locator('.indicator-table tbody tr').count();
-    expectEqual(rows, 6, 'SUSTAINABILITY indicator rows');
-    return '0 sub-pillar tables, 6 indicator rows';
+    expectEqual(rows, 7, 'SUSTAINABILITY indicator rows');
+    return '0 sub-pillar tables, 7 indicator rows';
   });
 
-  await check('Costa Rica dropped sub-pillar says Not scored, never 0', async () => {
-    await country.goto(`${server.base}/country/CRI?open=harness.ai`, { waitUntil: 'load' });
+  await check('PROTECT skips the sub-pillar level and shows 8 indicators', async () => {
+    await country.goto(`${server.base}/country/IND`, { waitUntil: 'load' });
+    await settle(country);
+    await cardButton('PROTECT').click();
+    await waitOpen('PROTECT');
+    const panel = pillarPanel('PROTECT');
+    expectEqual(await panel.locator('.subpillar-table').count(), 0, 'sub-pillar tables');
+    const rows = await panel.locator('.indicator-table tbody tr').count();
+    expectEqual(rows, 8, 'PROTECT indicator rows');
+    const panelText = (await panel.innerText()).replace(/\s+/g, ' ');
+    expectMatch(panelText, /no sub-pillars/i, 'flat pillar note');
+    return '0 sub-pillar tables, 8 indicator rows';
+  });
+
+  await check('Algeria dropped sub-pillar says Not scored, never 0', async () => {
+    await country.goto(`${server.base}/country/DZA?open=harness.real-economy`, {
+      waitUntil: 'load',
+    });
     await settle(country);
     await waitOpen('HARNESS');
-    const row = pillarPanel('HARNESS').locator('tr[data-subpillar="HARNESS · AI"]');
+    const row = pillarPanel('HARNESS').locator('tr[data-subpillar="HARNESS · Real Economy"]');
     const rowText = (await row.innerText()).replace(/\s+/g, ' ');
     expectMatch(rowText, /Not scored/, 'sub-pillar row');
     expectMatch(rowText, /0% \(redistributed\)/, 'redistributed weight');
     const indicators = await pillarPanel('HARNESS').locator('tr[data-indicator]').count();
-    expectEqual(indicators, 4, 'indicator rows');
+    expectEqual(indicators, 5, 'indicator rows');
     const indicatorText = (await pillarPanel('HARNESS').locator('tr[data-indicator]').allInnerTexts())
       .join(' ')
       .replace(/\s+/g, ' ');
     expectMatch(indicatorText, /Not scored/, 'indicator rows');
-    expectMatch(indicatorText, /Open data score/i, 'present indicator');
-    return 'Not scored + 0% (redistributed) + 4 indicator rows';
+    expectMatch(indicatorText, /Digitally delivered services exports/i, 'present indicator');
+    return 'Not scored + 0% (redistributed) + 5 indicator rows';
   });
 
 

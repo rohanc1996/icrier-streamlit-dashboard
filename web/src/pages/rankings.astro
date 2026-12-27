@@ -1,7 +1,7 @@
 ---
 import BaseLayout from '../components/BaseLayout.astro';
 import RankingsExplorer from '../components/RankingsExplorer.tsx';
-import { defaultScale, indicatorCount, meta, methodComparison, pillars, scaleIds, scales } from '../lib/data';
+import { defaultScale, indicatorCount, meta, methodComparison, pillars, scaleIds, scales, visibleSubPillars } from '../lib/data';
 import { formatComposite } from '../lib/format';
 import { meta as siteMeta } from '../lib/site';
 import { methodShortLabel } from '../lib/scale';
@@ -28,7 +28,7 @@ const datasets: Record<string, ScaleScores> = Object.fromEntries(
 const pillarList: PillarLite[] = pillars.map((pillar) => ({
   id: pillar.id,
   weight: pillar.weight,
-  subPillarCount: pillar.subPillars.length,
+  subPillarCount: visibleSubPillars(pillar).length,
   indicatorCount: indicatorCount(pillar),
 }));
 

@@ -42,12 +42,14 @@ export interface SubPillar {
   name: string;
   pillarId: string;
   weight: number;
+  flat?: boolean;
   leaves: Leaf[];
 }
 
 export interface Pillar {
   id: string;
   weight: number;
+  flat?: boolean;
   subPillars: SubPillar[];
 }
 

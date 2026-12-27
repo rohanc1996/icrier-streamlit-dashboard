@@ -872,14 +872,24 @@ def test_2027_extension() -> None:
                         return sp
         return None
 
-    prep = sub("PROTECT", "Preparedness")
-    names = [leaf.name for leaf in prep.leaves]
-    check("NCSI is in PROTECT · Preparedness", "NCSI Index Score" in names)
-    check("Secure servers is not in 2027 PROTECT · Preparedness",
+    protect = next(p for p in pillars if p.name == "PROTECT")
+    names = [leaf.name for leaf in protect.sub_pillars[0].leaves]
+    check("2027 PROTECT is flat", H.is_flat_pillar(protect))
+    check("PROTECT has no sub-pillar keys", not any(
+        key.startswith("PROTECT · ") for key in H.sub_pillar_keys(pillars)))
+    check("NCSI is in PROTECT", "NCSI Index Score" in names)
+    check("Secure servers is not in 2027 PROTECT",
           "Number of Secure servers" not in names, str(names))
-    check("Preparedness has two equal weights",
-          len(prep.leaves) == 2
-          and np.allclose([leaf.weight for leaf in prep.leaves], 1 / 2))
+    check("PROTECT has eight equal weights",
+          len(names) == 8
+          and np.allclose([leaf.weight for leaf in protect.sub_pillars[0].leaves], 1 / 8))
+    table = chips.chips_table(data, pillars=pillars, include_subpillars=True)
+    check("chips_table omits the flat PROTECT container",
+          not any(col.startswith("PROTECT · ") for col in table.columns))
+    res = chips.aggregate_country(data, "India", pillars=pillars)
+    frame = chips.tree_to_frame(res.chips, chips.leaf_global_weights(pillars))
+    check("treemap has no PROTECT sub-pillar level",
+          not ((frame["kind"] == "subpillar") & (frame["label"] == "PROTECT")).any())
 
     access = sub("CONNECT", "Access")
     access_names = [leaf.name for leaf in access.leaves]

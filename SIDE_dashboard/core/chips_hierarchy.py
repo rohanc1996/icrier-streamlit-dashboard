@@ -302,8 +302,9 @@ HIERARCHY = [
 #
 # 2027 adds (all with the default equal weights inside their group):
 #   - CONNECT · Access        -> Gender gap in internet use
-#   - PROTECT · Preparedness  -> NCSI Index Score (group becomes equal) and
-#                                retires "Number of Secure servers" (ADR 0025)
+#   - PROTECT                  -> drops its three sub-pillars, retires
+#                                "Number of Secure servers" (ADR 0025) and
+#                                gives all eight remaining indicators equal weight
 #   - HARNESS · Apps and platform -> Online Services Index (group becomes equal)
 #   - HARNESS · Real Economy  -> digitally delivered services (imports),
 #                                ICT Goods imports, ICT Goods exports
@@ -352,17 +353,21 @@ def _extend_2027(spec: list[dict]) -> list[dict]:
     ]
     connect_access["indicators"].append(("Gender gap in internet use", None))
 
-    # 2027 drops "Number of Secure servers": its source was not updated and the
-    # series carried forward from 2026 is a known corrupted series.  Removing
-    # it leaves Cybersecurity Revenue and NCSI as the two equal Preparedness
-    # leaves (ADR 0025).  The baseline keeps it so 2024-2026 score unchanged.
-    preparedness = _find_sub_pillar(out, "PROTECT", "Preparedness")
-    preparedness["indicators"] = [
-        (name, None)
-        for name, _ in preparedness["indicators"]
-        if name != "Number of Secure servers"
-    ]
-    preparedness["indicators"].append(("NCSI Index Score", None))
+    # 2027 drops "Number of Secure servers" (its source was not updated and
+    # the carried-forward series is corrupted, ADR 0025), retires PROTECT's
+    # three sub-pillars and gives each of its eight indicators equal weight.
+    # A single same-named container is the engine's representation of a flat
+    # pillar; it is hidden as a sub-pillar in the dashboard and web UI.  The
+    # baseline keeps the old groups so 2024-2026 scores are unchanged.
+    protect = next(pillar for pillar in out if pillar["name"] == "PROTECT")
+    leaves: list[tuple[str, float | None]] = []
+    for sub_pillar in protect["sub_pillars"]:
+        for name, _ in sub_pillar["indicators"]:
+            if name != "Number of Secure servers":
+                leaves.append((name, None))
+        if sub_pillar["name"] == "Preparedness":
+            leaves.append(("NCSI Index Score", None))
+    protect["sub_pillars"] = [{"name": "PROTECT", "indicators": leaves}]
 
     apps = _find_sub_pillar(out, "HARNESS", "Apps and platform")
     apps["indicators"] = [(name, None) for name, _ in apps["indicators"]]
@@ -668,9 +673,24 @@ def all_leaves(pillars: list[Pillar]) -> list[Leaf]:
     return out
 
 
+def is_flat_pillar(pillar: Pillar) -> bool:
+    """True when the pillar has no real sub-pillar layer.
+
+    A flat pillar is stored as one container so the aggregation engine can
+    treat it like every other pillar.  The UI and exporters must not present
+    that container as a sub-pillar.
+    """
+    return len(pillar.sub_pillars) == 1
+
+
 def sub_pillar_keys(pillars: list[Pillar]) -> list[str]:
-    """'PILLAR · SUB-PILLAR' keys used by the what-if overrides and heatmaps."""
-    return [f"{p.name} · {sp.name}" for p in pillars for sp in p.sub_pillars]
+    """'PILLAR · SUB-PILLAR' keys for real sub-pillars (flat pillars excluded)."""
+    return [
+        f"{p.name} · {sp.name}"
+        for p in pillars
+        if not is_flat_pillar(p)
+        for sp in p.sub_pillars
+    ]
 
 
 def hierarchy_table(pillars: list[Pillar], carried_forward: set[str] | None = None):
@@ -691,7 +711,7 @@ def hierarchy_table(pillars: list[Pillar], carried_forward: set[str] | None = No
                     for leaf in g.leaves:
                         rows.append({
                             "Pillar": p.name,
-                            "Sub-pillar": sp.name,
+                            "Sub-pillar": "—" if is_flat_pillar(p) else sp.name,
                             "Internal group": g.name,
                             "Indicator": leaf.name,
                             "Dataset column": leaf.column or "—",
@@ -703,7 +723,7 @@ def hierarchy_table(pillars: list[Pillar], carried_forward: set[str] | None = No
                 for leaf in sp.leaves:
                     rows.append({
                         "Pillar": p.name,
-                        "Sub-pillar": sp.name,
+                        "Sub-pillar": "—" if is_flat_pillar(p) else sp.name,
                         "Internal group": "",
                         "Indicator": leaf.name,
                         "Dataset column": leaf.column or "—",

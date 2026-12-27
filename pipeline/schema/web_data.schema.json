@@ -149,6 +149,7 @@
       "properties": {
         "id": { "type": "string", "minLength": 1 },
         "weight": { "$ref": "#/$defs/weight" },
+        "flat": { "type": "boolean" },
         "subPillars": {
           "type": "array",
           "minItems": 1,
@@ -169,6 +170,7 @@
         "name": { "type": "string", "minLength": 1 },
         "pillarId": { "type": "string", "minLength": 1 },
         "weight": { "$ref": "#/$defs/weight" },
+        "flat": { "type": "boolean" },
         "leaves": {
           "type": "array",
           "minItems": 1,

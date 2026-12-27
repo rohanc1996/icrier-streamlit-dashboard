@@ -35,7 +35,7 @@ REPO_ROOT = Path(__file__).resolve().parents[1]
 SCHEMA_PATH = REPO_ROOT / "pipeline" / "schema" / "web_data.schema.json"
 WEB_DIR = REPO_ROOT / "data" / "derived" / "web"
 EXPECTED_COUNTRIES = 71
-EXPECTED_LEAVES = 58
+EXPECTED_LEAVES_BY_YEAR = {"2026": 58, "2027": 65}
 EXPECTED_METHODS = ["full_minmax", "z"]
 
 
@@ -95,8 +95,10 @@ def validate_edition(year: str, schema: dict) -> dict:
             f"meta.countries is {meta['countries']}, expected {EXPECTED_COUNTRIES}")
 
     leaves = [leaf for pillar in pillars for sub in pillar["subPillars"] for leaf in sub["leaves"]]
-    _assert(len(leaves) == EXPECTED_LEAVES,
-            f"framework has {len(leaves)} leaves, expected {EXPECTED_LEAVES}")
+    expected_leaves = EXPECTED_LEAVES_BY_YEAR.get(year)
+    if expected_leaves is not None:
+        _assert(len(leaves) == expected_leaves,
+                f"framework has {len(leaves)} leaves, expected {expected_leaves}")
     _assert(meta["leaves"] == len(leaves), "meta.leaves disagrees with the framework")
 
     # Weights: each pillar's sub-pillars sum to 1, each sub-pillar's leaves

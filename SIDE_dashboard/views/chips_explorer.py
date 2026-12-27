@@ -127,7 +127,7 @@ def render(data, method=scaling.METHOD_Z, data_file: str | None = None,
         scores = chips.chips_table(data, pillars=pillars, method=method)
 
     n_indicators = len(H.all_leaves(pillars))
-    n_sub = sum(len(p.sub_pillars) for p in pillars)
+    n_sub = len(H.sub_pillar_keys(pillars))
     if unresolved:
         ui.explainer(
             "⚠️",

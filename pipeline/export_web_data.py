@@ -204,11 +204,13 @@ def framework_payload(pillars: list[H.Pillar], data) -> dict:
                 "name": sub.name,
                 "pillarId": pillar.name,
                 "weight": num(sub.weight),
+                "flat": H.is_flat_pillar(pillar),
                 "leaves": leaves,
             })
         out.append({
             "id": pillar.name,
             "weight": num(pillar.weight),
+            "flat": H.is_flat_pillar(pillar),
             "subPillars": sub_payload,
         })
     return {"pillars": out}

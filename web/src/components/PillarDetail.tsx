@@ -1,4 +1,5 @@
 import { formatPercent, formatScore, formatRank } from '../lib/format';
+import { isFlatPillar, visibleSubPillars } from '../lib/data';
 import type { IndicatorRow, Pillar, ScoreRow, SubPillar } from '../lib/types';
 import IndicatorTable from './IndicatorTable';
 import SubPillarTable from './SubPillarTable';
@@ -42,7 +43,8 @@ export default function PillarDetail({
   baseId,
 }: PillarDetailProps) {
   const headingId = `${panelId}-heading`;
-  const singleSubPillar = pillar.subPillars.length === 1;
+  const flatPillar = isFlatPillar(pillar);
+  const subCount = visibleSubPillars(pillar).length;
   const indicatorTotal = pillar.subPillars.reduce(
     (total, sub) => total + sub.leaves.length,
     0,
@@ -65,19 +67,21 @@ export default function PillarDetail({
             {score === null ? 'Not scored' : `Score ${formatScore(score)} of 100`} · rank{' '}
             {formatRank(rank)} of {countryCount} · weight{' '}
             {formatPercent(pillar.weight, 1)} ·{' '}
-            {notScored === 0
-              ? `all ${pillar.subPillars.length} sub-pillars scored`
-              : `${notScored} of ${pillar.subPillars.length} sub-pillars not scored`}
+            {flatPillar
+              ? `${indicatorTotal} indicators`
+              : notScored === 0
+                ? `all ${subCount} sub-pillars scored`
+                : `${notScored} of ${subCount} sub-pillars not scored`}
           </p>
         </div>
       </header>
 
       {open &&
-        (singleSubPillar ? (
+        (flatPillar ? (
           <>
             <p className="micro hint subpillar-panel__note">
-              This pillar's only sub-pillar repeats the pillar name, so the panel opens
-              straight onto its {indicatorTotal} indicators.
+              This pillar has no sub-pillars, so the panel opens straight onto its{' '}
+              {indicatorTotal} indicators.
             </p>
             <IndicatorTable
               sub={pillar.subPillars[0]}

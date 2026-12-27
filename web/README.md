@@ -1,6 +1,6 @@
 # SIDE Report web prototype
 
-Local Astro prototype for the SIDE 2026 CHIPS index. Part of the repo's
+Local Astro prototype for the SIDE 2027 CHIPS index. Part of the repo's
 `web/` tree; it does not touch the Streamlit dashboard or the data files.
 
 ## Run

@@ -1,4 +1,4 @@
-import raw from '../data/2026/chips.json';
+import raw from '../data/2027/chips.json';
 import type { ChipsData, IndicatorRow, Pillar, ScoreRow } from './types';
 import { methodLabel } from './scale';
 
@@ -10,6 +10,21 @@ const chips = raw as unknown as ChipsData;
 
 export const meta = chips.meta;
 export const pillars: Pillar[] = chips.framework.pillars;
+
+/** A flat pillar has no real sub-pillar layer; it carries one container. */
+export function isFlatPillar(pillar: Pillar): boolean {
+  return pillar.flat === true || pillar.subPillars.length === 1;
+}
+
+export function visibleSubPillars(pillar: Pillar): Pillar['subPillars'] {
+  return isFlatPillar(pillar) ? [] : pillar.subPillars;
+}
+
+const flatSubPillarKeys = new Set(
+  pillars.flatMap((pillar) =>
+    isFlatPillar(pillar) ? pillar.subPillars.map((sub) => sub.key) : [],
+  ),
+);
 
 export const scaleIds: string[] =
   Array.isArray(meta.methods) && meta.methods.length > 0
@@ -53,6 +68,7 @@ function countScoredSubPillars(scores: ScoreRow[]): Record<string, number> {
   const counts: Record<string, number> = {};
   for (const row of scores) {
     for (const [key, item] of Object.entries(row.subPillars)) {
+      if (flatSubPillarKeys.has(key)) continue;
       if (item.status === 'present' && item.score !== null) {
         counts[key] = (counts[key] ?? 0) + 1;
       }
@@ -191,14 +207,16 @@ export const methodComparison: MethodComparison = (() => {
   };
 })();
 
-/** Total sub-pillars in the framework, used in coverage lines. */
+/** Total real sub-pillars in the framework, used in coverage lines. */
 export const subPillarCount = pillars.reduce(
-  (total, pillar) => total + pillar.subPillars.length,
+  (total, pillar) => total + visibleSubPillars(pillar).length,
   0,
 );
 
 export function notScoredSubPillars(row: ScoreRow): number {
-  return Object.values(row.subPillars).filter((item) => item.status !== 'present').length;
+  return Object.entries(row.subPillars).filter(
+    ([key, item]) => !flatSubPillarKeys.has(key) && item.status !== 'present',
+  ).length;
 }
 
 export function indicatorCount(pillar: Pillar): number {

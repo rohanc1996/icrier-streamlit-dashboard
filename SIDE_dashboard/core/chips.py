@@ -426,8 +426,10 @@ def chips_table(
         for pr in res.pillars:
             row[pr.name] = pr.score
             if include_subpillars:
-                for sp in pr.children:
-                    row[f"{pr.name} · {sp.name}"] = sp.score
+                pillar = next(p for p in pillars if p.name == pr.name)
+                if not H.is_flat_pillar(pillar):
+                    for sp in pr.children:
+                        row[f"{pr.name} · {sp.name}"] = sp.score
         rows.append(row)
     df = pd.DataFrame(rows)
     # Coerce score columns to numeric.  When *every* country's score is None
@@ -454,12 +456,15 @@ def subpillar_status_matrix(
         pillars, _ = H.resolve_hierarchy(data.numeric_df.columns)
     score_df = score_matrix(data, pillars, method)
     labels = H.sub_pillar_keys(pillars)
+    flat = {p.name for p in pillars if H.is_flat_pillar(p)}
     codes: dict[str, list[int]] = {}
     reasons: dict[str, list[str]] = {}
     for country in data.country_list:
         res = aggregate_country(data, country, pillars=pillars, score_df=score_df)
         row_codes, row_reasons = [], []
         for pr in res.pillars:
+            if pr.name in flat:
+                continue
             for sp in pr.children:
                 if sp.status == "present":
                     row_codes.append(0)
@@ -510,7 +515,18 @@ def tree_to_frame(chips_node: NodeResult, leaf_weights: dict[str, float]) -> pd.
             "pillar": pillar,
         })
         for i, child in enumerate(node.children):
-            walk(child, node_id, path + [str(i)], pillar or child.name)
+            child_path = path + [str(i)]
+            # A flat pillar's container repeats the pillar name.  Do not give
+            # it a treemap level: attach its indicators directly to the pillar.
+            if (
+                node.kind == "pillar"
+                and child.kind == "subpillar"
+                and child.name == node.name
+            ):
+                for j, grandchild in enumerate(child.children):
+                    walk(grandchild, node_id, child_path + [str(j)], pillar)
+            else:
+                walk(child, node_id, child_path, pillar or child.name)
 
     walk(chips_node, "", ["root"], "")
     return pd.DataFrame(rows)

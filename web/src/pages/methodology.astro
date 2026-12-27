@@ -4,12 +4,15 @@ import {
   defaultData,
   fullCoverageCount,
   indicatorCount,
+  isFlatPillar,
   meta,
   methodComparison,
+  notScoredSubPillars,
   pillars,
   scaleIds,
   scales,
   subPillarCount,
+  visibleSubPillars,
 } from '../lib/data';
 import { formatComposite, formatScore, formatPercent } from '../lib/format';
 import { methodLabel } from '../lib/scale';
@@ -27,8 +30,7 @@ const toc = [
 
 const totalCells = meta.countries * subPillarCount;
 const missingCells = defaultData.scores.reduce(
-  (total, row) =>
-    total + Object.values(row.subPillars).filter((item) => item.status !== 'present').length,
+  (total, row) => total + notScoredSubPillars(row),
   0,
 );
 const fullCoverage = fullCoverageCount(defaultData);
@@ -50,7 +52,12 @@ let droppedFallback: DroppedExample | undefined;
 // Prefer a dropped sub-pillar that still reports something: it shows the
 // half-way rule doing work, not an entirely empty column.
 for (const row of defaultData.scores) {
-  const found = Object.entries(row.subPillars).find(([, item]) => item.status !== 'present');
+  const found = Object.entries(row.subPillars).find(
+    ([key, item]) => {
+      const [pillar, subPillar] = key.split(' · ');
+      return subPillar !== pillar && item.status !== 'present';
+    },
+  );
   if (!found) continue;
   const [key, item] = found;
   const [pillar, subPillar] = key.split(' · ');
@@ -143,8 +150,9 @@ const ranges = scaleIds.map((id) => ({
           <p>
             Each pillar carries a fixed share of the index. Inside a pillar, its
             sub-pillars split that share; each sub-pillar then splits its share across
-            its indicators. Expand a row to see the sub-pillars and their indicator
-            counts.
+            its indicators. A flat pillar has no sub-pillar layer, so its indicators
+            split the pillar's share directly. Expand a row to see the groups and their
+            indicator counts.
           </p>
           {pillars.map((pillar) => (
             <details class="pillar-details" data-pillar={pillar.id}>
@@ -154,16 +162,22 @@ const ranges = scaleIds.map((id) => ({
                 <span class="pillar-weight">{formatPercent(pillar.weight, 1)}</span>
                 <span class="pillar-count">{indicatorCount(pillar)} indicators</span>
               </summary>
-              <ul class="subpillar-list">
-                {pillar.subPillars.map((sub) => (
-                  <li>
-                    <span>{sub.name}</span>
-                    <span class="count">
-                      {sub.leaves.length} {sub.leaves.length === 1 ? 'indicator' : 'indicators'}
-                    </span>
-                  </li>
-                ))}
-              </ul>
+              {isFlatPillar(pillar) ? (
+                <p class="example-note">
+                  No sub-pillars: the {indicatorCount(pillar)} indicators count equally.
+                </p>
+              ) : (
+                <ul class="subpillar-list">
+                  {visibleSubPillars(pillar).map((sub) => (
+                    <li>
+                      <span>{sub.name}</span>
+                      <span class="count">
+                        {sub.leaves.length} {sub.leaves.length === 1 ? 'indicator' : 'indicators'}
+                      </span>
+                    </li>
+                  ))}
+                </ul>
+              )}
             </details>
           ))}
           <p class="example-note">

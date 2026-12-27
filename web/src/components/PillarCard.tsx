@@ -1,5 +1,6 @@
 import { formatPercent, formatRank, formatScore } from '../lib/format';
 import { pillarCode } from '../lib/constants';
+import { isFlatPillar, visibleSubPillars } from '../lib/data';
 import type { Pillar } from '../lib/types';
 import MissingValue from './MissingValue';
 
@@ -29,12 +30,12 @@ export default function PillarCard({
   panelId,
   onToggle,
 }: PillarCardProps) {
-  const subCount = pillar.subPillars.length;
+  const subCount = visibleSubPillars(pillar).length;
   const indicatorTotal = pillar.subPillars.reduce(
     (total, sub) => total + sub.leaves.length,
     0,
   );
-  const detail = subCount === 1 ? `${indicatorTotal} indicators` : `${subCount} sub-pillars`;
+  const detail = isFlatPillar(pillar) ? `${indicatorTotal} indicators` : `${subCount} sub-pillars`;
   const headingId = `pillar-${pillar.id}`;
 
   return (

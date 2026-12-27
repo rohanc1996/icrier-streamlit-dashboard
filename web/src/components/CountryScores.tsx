@@ -7,6 +7,7 @@ import {
   subPillarOpenSlug,
   writeOpenParam,
 } from '../lib/open';
+import { isFlatPillar } from '../lib/data';
 import { methodLabel, readScaleParam } from '../lib/scale';
 import type { IndicatorRow, Pillar, ScoreRow, SubPillar } from '../lib/types';
 import PillarCard from './PillarCard';
@@ -25,9 +26,10 @@ interface CountryScoresProps {
   coverageLine: string;
 }
 
-function notScoredForPillar(row: ScoreRow, pillarId: string): number {
+function notScoredForPillar(row: ScoreRow, pillar: Pillar): number {
+  if (isFlatPillar(pillar)) return 0;
   return Object.entries(row.subPillars).filter(
-    ([key, item]) => key.startsWith(`${pillarId} · `) && item.status !== 'present',
+    ([key, item]) => key.startsWith(`${pillar.id} · `) && item.status !== 'present',
   ).length;
 }
 
@@ -167,7 +169,7 @@ export default function CountryScores({
                 score={value?.score ?? null}
                 rank={value?.rank ?? null}
                 countryCount={countryCount}
-                notScored={notScoredForPillar(row, pillar.id)}
+                notScored={notScoredForPillar(row, pillar)}
                 open={openPillar === pillar.id}
                 panelId={panelId}
                 onToggle={(scrollIntoView) => togglePillar(pillar, scrollIntoView)}
@@ -189,7 +191,7 @@ export default function CountryScores({
                 score={value?.score ?? null}
                 rank={value?.rank ?? null}
                 countryCount={countryCount}
-                notScored={notScoredForPillar(row, pillar.id)}
+                notScored={notScoredForPillar(row, pillar)}
                 subPillars={row.subPillars}
                 subPillarOf={activeSubPillarOf}
                 indicatorRows={activeIndicators}
