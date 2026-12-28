@@ -342,6 +342,9 @@ CARRIED_FORWARD_WEIGHT_CUT_2027 = {
     "Average Annual Loss by Climate (USD million)": (
         "AAL by Climate (Million USD) for the Telecom Sector- Existing Climate"
     ),
+    "Share of energy startups that are digital": (
+        "Number of energy and digital startups"
+    ),
 }
 
 EDITION_2027_SENTINELS = {

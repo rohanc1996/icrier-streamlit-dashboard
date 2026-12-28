@@ -240,6 +240,58 @@ def main() -> int:
         == "Smart-grid patents (2000-2025)",
     )
 
+    # Energy start-ups, 2026 vintage carried forward with 7 corrected shares
+    # and products from corrected startup data.xlsx (ADR 0031).
+    es_col = "Number of energy and digital startups"
+    es_src = pd.read_csv(
+        ROOT / "data" / "2027 individual indicators" / "energy_startups_2027.csv",
+        dtype=str,
+        keep_default_na=False,
+    ).set_index("Country")
+    es_abs_src = pd.to_numeric(
+        es_src[es_col].replace("", pd.NA), errors="coerce"
+    ).reindex(a.index)
+    es_rel_src = pd.to_numeric(
+        es_src["Share of energy startups that are digital"].replace("", pd.NA),
+        errors="coerce",
+    ).reindex(r.index)
+    check(
+        "absolute energy start-ups covers 70 countries",
+        int(a[es_col].notna().sum()) == 70,
+    )
+    check(
+        "relative energy start-ups share covers 70 countries",
+        int(r[es_col].notna().sum()) == 70,
+    )
+    check(
+        "absolute energy start-ups equals source count x share",
+        ((a[es_col] - es_abs_src).abs().fillna(0) < 1e-9).all()
+        and (a[es_col].notna() == es_abs_src.notna()).all(),
+    )
+    check(
+        "relative energy start-ups equals the source share",
+        ((r[es_col] - es_rel_src).abs().fillna(0) < 1e-9).all()
+        and (r[es_col].notna() == es_rel_src.notna()).all(),
+    )
+    check(
+        "relative energy start-ups share is within 0-1",
+        r[es_col].dropna().between(0, 1).all(),
+    )
+    check(
+        "18 genuine zeros retained in both energy start-up columns",
+        int(a[es_col].eq(0).sum()) == 18 and int(r[es_col].eq(0).sum()) == 18,
+    )
+    check(
+        "Costa Rica energy start-ups stay blank in both columns",
+        pd.isna(a.at["Costa Rica", es_col]) and pd.isna(r.at["Costa Rica", es_col]),
+    )
+    check(
+        "corrected energy shares fix the 2026 >1 values",
+        abs(get(r, "New Zealand", es_col) - 0.180536459427) < 1e-9
+        and abs(get(r, "Portugal", es_col) - 1.0) < 1e-9
+        and abs(get(r, "Republic of Korea", es_col) - 0.110946303553) < 1e-9,
+    )
+
     failed = [c for c in checks if not c[1]]
     for name, ok, detail in checks:
         print(("PASS" if ok else "FAIL"), name, detail)

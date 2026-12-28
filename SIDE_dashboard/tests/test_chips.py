@@ -960,6 +960,7 @@ def test_2027_extension() -> None:
           "Data-centre water-stress exposure (0-100)" in sustain_names)
     sustain_carried = {
         "E-waste generated (kg per capita)",
+        "Share of energy startups that are digital",
         "Renewable energy share of electricity production (%)",
         "Average Annual Loss by Climate (USD million)",
     }
@@ -968,7 +969,7 @@ def test_2027_extension() -> None:
           and abs(sum(leaf.weight for leaf in sustain.leaves) - 1) < 1e-12)
     check("SUSTAINABILITY carried-forward weights are halved",
           all(abs(leaf.weight - (
-              1 / 11 if leaf.name in sustain_carried else 2 / 11)) < 1e-12
+              1 / 10 if leaf.name in sustain_carried else 2 / 10)) < 1e-12
               for leaf in sustain.leaves))
     from core import loader
     check("water-stress exposure is lower-is-better",
@@ -990,6 +991,7 @@ def test_2027_extension() -> None:
         "Responsible AI - Conference Submissions on RAI Topics (Total)",
         "E-waste generated (million kg)",
         "Total renewable energy production (GWh)",
+        "Number of energy and digital startups",
     }
     check("2027 carried-forward columns are declared", expected_cf <= set(carried))
     check("carried-forward columns point at 2026",
@@ -1037,13 +1039,45 @@ def test_2027_extension() -> None:
     # applying the 1000x unit correction.
     unit_corrections = {"Consumer Spend on Mobile Apps (millions USD)": 1000.0}
     mismatched = []
-    for col in sorted(expected_cf):
+    for col in sorted(expected_cf - {"Number of energy and digital startups"}):
         joined = d27[[col]].join(d26[[col]], rsuffix="_26").dropna()
         factor = unit_corrections.get(col, 1.0)
         if not np.allclose(joined[col] * factor, joined[col + "_26"], rtol=1e-9, atol=1e-9):
             mismatched.append(col)
     check("carried-forward values equal the 2026 source", not mismatched,
           f"mismatched: {mismatched}")
+
+    # Energy start-ups was carried forward at 2026 vintage but seven countries
+    # have corrected shares/products (ADR 0031).  The other 63 populated
+    # countries match the published 2026 values at their 2-dp rounding.
+    energy_col = "Number of energy and digital startups"
+    energy_corrected = {
+        "New Zealand": 0.18,
+        "Portugal": 1.00,
+        "Republic of Korea": 0.11,
+        "Romania": 4.23,
+        "Saudi Arabia": 1.07,
+        "Singapore": 3.68,
+        "South Africa": 2.21,
+    }
+    energy_joined = d27[[energy_col]].join(d26[[energy_col]], rsuffix="_26")
+    unchanged = energy_joined.drop(index=list(energy_corrected)).dropna()
+    check("energy-startup carry-forward matches 2026 outside the 7 corrections",
+          len(unchanged) == 63
+          and all(
+              round(float(value), 2) == float(published)
+              for value, published in zip(
+                  unchanged[energy_col], unchanged[energy_col + "_26"]
+              )
+          ))
+    check("energy-startup corrections match the corrected workbook (2 dp)",
+          all(
+              round(float(energy_joined.at[country, energy_col]), 2) == value
+              for country, value in energy_corrected.items()
+          ))
+    check("Costa Rica energy-startup values stay blank",
+          bool(pd.isna(energy_joined.at["Costa Rica", energy_col]))
+          and bool(pd.isna(energy_joined.at["Costa Rica", energy_col + "_26"])))
 
     def _walk(node):
         yield node
