@@ -82,17 +82,17 @@ DATA_SOURCES = DATASETS[DEFAULT_YEAR]
 DATA_FILE = DATA_SOURCES["Absolute"]  # headless default (scripts / tests)
 MIN_VALID_VALUES = 5
 
-# Optional provenance sidecars.  ``data/reference/<year> - carried forward.csv``
+# Optional provenance sidecars.  ``data/methodology/<year>/carried-forward.csv``
 # lists the indicators whose values were copied from an earlier edition because
 # the source did not publish them for this one.  The dashboard uses it to flag
 # those columns (and to let weights be judged with that in mind); it never
 # changes a value or the published method.
-CARRY_FORWARD_DIR = DATA_DIR / "reference"
+CARRY_FORWARD_DIR = DATA_DIR / "methodology"
 
 
 def load_carried_forward(year: str) -> dict[str, str]:
     """Indicator column -> source edition, from the year's provenance sidecar."""
-    path = CARRY_FORWARD_DIR / f"{year} - carried forward.csv"
+    path = CARRY_FORWARD_DIR / year / "carried-forward.csv"
     if not path.exists():
         return {}
     entries: dict[str, str] = {}

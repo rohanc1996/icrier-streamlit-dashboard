@@ -182,7 +182,7 @@ def main() -> int:
     sg_abs_col = "Patents filed (2000-2025) in Smart Grids"
     sg_rel_col = "Patents filed (2000-2024) in Smart Grids"
     sg_src = pd.read_csv(
-        ROOT / "data" / "2027 individual indicators" / "smart_grid_patents_2027.csv",
+        ROOT / "data" / "inputs" / "2027" / "smart-grid-patents.csv",
         dtype=str,
         keep_default_na=False,
     ).set_index("Country")
@@ -241,10 +241,10 @@ def main() -> int:
     )
 
     # Energy start-ups, 2026 vintage carried forward with 7 corrected shares
-    # and products from corrected startup data.xlsx (ADR 0031).
+    # and products from the revised startup workbook (ADR 0031).
     es_col = "Number of energy and digital startups"
     es_src = pd.read_csv(
-        ROOT / "data" / "2027 individual indicators" / "energy_startups_2027.csv",
+        ROOT / "data" / "inputs" / "2027" / "energy-startups.csv",
         dtype=str,
         keep_default_na=False,
     ).set_index("Country")

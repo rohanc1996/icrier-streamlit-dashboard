@@ -1,14 +1,11 @@
 #!/usr/bin/env python3
 """Merge a built indicator file into the 2027 Absolute and Relative editions.
 
-Several 2027 indicators are produced outside the pillar sheets — for example
-``data/2027 individual indicators/datacenter_water_stress.csv``.  This script
-takes such a file (first column ``Country``, one or more value columns) and
-writes those columns into both edition CSVs, matching on country name.
-
-It deliberately bypasses ``data/2027 pillar-wise/`` and the pillar builders:
-the individual-indicator file is the source of truth, so a refresh of the
-pillar sheets cannot silently drop the series.  Run it after rebuilding the
+Several 2027 indicators are produced as standalone tables — for example
+``data/inputs/2027/datacenter-water-stress.csv``.  This script takes such a
+file (first column ``Country``, one or more value columns) and writes those
+columns into both edition CSVs, matching on country name.  The combined
+editions are the authoritative data layer.  Run it after rebuilding the
 indicator.
 
 Behaviour:
@@ -32,7 +29,7 @@ import io
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-DEFAULT_INDICATOR = ROOT / "data" / "2027 individual indicators" / "datacenter_water_stress.csv"
+DEFAULT_INDICATOR = ROOT / "data" / "inputs" / "2027" / "datacenter-water-stress.csv"
 DEFAULT_TARGETS = (
     ROOT / "data" / "SIDE 2027 - Absolute.csv",
     ROOT / "data" / "SIDE 2027 - Relative.csv",

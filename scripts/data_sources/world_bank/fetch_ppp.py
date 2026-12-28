@@ -3,8 +3,8 @@
 
 Writes two dated WDI-wide snapshots used by ``scripts/build_denominators.py``:
 
-- ``data/reference/WB PPP conversion factor by year.csv``  (PA.NUS.PPP)
-- ``data/reference/WB official exchange rate by year.csv``  (PA.NUS.FCRF)
+- ``data/reference/world-bank/ppp-conversion-factor.csv``  (PA.NUS.PPP)
+- ``data/reference/world-bank/official-exchange-rate.csv``  (PA.NUS.FCRF)
 
 Both keep the layout of the other WDI extracts in ``data/reference`` (four
 metadata rows, then a header of years from 1960), so ``load_wdi_wide()`` reads
@@ -33,15 +33,15 @@ import urllib.request
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[3]
-REFERENCE = ROOT / "data" / "reference"
+REFERENCE = ROOT / "data" / "reference" / "world-bank"
 CACHE = Path(__file__).resolve().parent / "cache"
 
 FIRST_YEAR = 1960
 LAST_YEAR = 2025
 
 INDICATORS = {
-    "PA.NUS.PPP": REFERENCE / "WB PPP conversion factor by year.csv",
-    "PA.NUS.FCRF": REFERENCE / "WB official exchange rate by year.csv",
+    "PA.NUS.PPP": REFERENCE / "ppp-conversion-factor.csv",
+    "PA.NUS.FCRF": REFERENCE / "official-exchange-rate.csv",
 }
 
 CACHE_FILES = {

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Canonical nominal-GDP reference used by the SIDE 2027 calculations.
 
-Source: ``data/reference/GDP data for SIDE 2027.xlsx - side subset USD.csv``
+Source: ``data/reference/world-bank/gdp-2027-subset-usd.csv``
 
 The file is a CSV with World Bank country names, an ISO3 column whose header
 is misleadingly ``GDP (current US$)``, and one column per year (2019-2025).
@@ -17,7 +17,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 REFERENCE_PATH = (
-    ROOT / "data" / "reference" / "GDP data for SIDE 2027.xlsx - side subset USD.csv"
+    ROOT / "data" / "reference" / "world-bank" / "gdp-2027-subset-usd.csv"
 )
 
 YEARS: tuple[str, ...] = ("2019", "2020", "2021", "2022", "2023", "2024", "2025")

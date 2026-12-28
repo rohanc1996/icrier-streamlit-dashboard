@@ -9,7 +9,7 @@ Indicators:
     IT.NET.USER.FE.ZS  Individuals using the Internet (% of female population)
 
 Requested by ISO-3 code rather than by country name.  The hand-assembled
-``data/2027 individual indicators/gender internet users.xlsx`` labels two rows
+The source gender workbook labels two rows
 with the wrong country -- its "Nigeria" row holds Nicaragua's series and its
 "Viet Nam" row holds Venezuela's -- so the API is the source of record here.
 

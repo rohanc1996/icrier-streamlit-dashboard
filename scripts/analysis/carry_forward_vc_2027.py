@@ -4,9 +4,8 @@ The 2027 VC series covers 35 of 71 countries.  This script fills the blank
 2027 cells for countries that have a *positive* 2026 value, copying the 2026
 figure verbatim.  It never overwrites a populated 2027 cell.
 
-Targets:
-  - data/SIDE 2027 - Absolute.csv (combined file)
-  - data/2027 pillar-wise/SIDE 2027 Absolute - Sustain.csv (same values)
+Target:
+  - data/SIDE 2027 - Absolute.csv
 
 Countries whose only 2026 value is 0.0 (Chile, Türkiye) are deliberately left
 blank: a carried zero adds no information and would score them at the bottom of
@@ -20,7 +19,7 @@ run that afterwards:
     ./.venv/bin/python scripts/analysis/carry_forward_vc_2027.py
     ./.venv/bin/python scripts/build_relative_2027.py
 
-Provenance is recorded in ``data/reference/2027 - carried forward.csv``.
+Provenance is recorded in ``data/methodology/2027/carried-forward.csv``.
 """
 from __future__ import annotations
 
@@ -38,10 +37,8 @@ from core.loader import load_app_data  # noqa: E402
 
 ABS_2026 = ROOT / "data/SIDE 2026 - Absolute.csv"
 ABS_2027 = ROOT / "data/SIDE 2027 - Absolute.csv"
-PILLAR_2027 = ROOT / "data/2027 pillar-wise/SIDE 2027 Absolute - Sustain.csv"
 
 VC = "VC investments in AI and environmental sustainability by country (USD million)"
-PILLAR_PREFIX = "VC investments in AI and environmental sustainability by country"
 
 
 def fmt(value: float) -> str:
@@ -116,46 +113,6 @@ def fill_combined(path: Path, values: dict[str, float], dry_run: bool) -> int:
     return written
 
 
-def fill_pillar(path: Path, values: dict[str, float], dry_run: bool) -> int:
-    rows, newline, end_newline = read_rows(path)
-    header = rows[0]
-    country_at = header.index("Country")
-    indicator_at = header.index("Indicator") if "Indicator" in header else 1
-    countries = header[country_at + 1 :]
-
-    target = None
-    for row in rows[1:]:
-        if indicator_at < len(row) and row[indicator_at].strip().startswith(PILLAR_PREFIX):
-            target = row
-            break
-    if target is None:
-        raise SystemExit(f"{path.name}: VC indicator row not found")
-
-    written = 0
-    for offset, country in enumerate(countries):
-        country = country.strip()
-        if country not in values:
-            continue
-        index = country_at + 1 + offset
-        cell = target[index].strip() if index < len(target) else ""
-        if cell:
-            raise SystemExit(
-                f"{path.name}: {country!r} already has {cell!r}; refusing to overwrite"
-            )
-        if index < len(target):
-            target[index] = fmt(values[country])
-        else:
-            target.extend([""] * (index - len(target)) + [fmt(values[country])])
-        written += 1
-
-    missing = sorted(set(values) - {c.strip() for c in countries})
-    if missing:
-        raise SystemExit(f"{path.name}: countries not found: {missing}")
-    if not dry_run:
-        write_rows(path, rows, newline, end_newline)
-    return written
-
-
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--dry-run", action="store_true")
@@ -169,8 +126,6 @@ def main() -> int:
     print("\nWriting:")
     n_abs = fill_combined(ABS_2027, values, args.dry_run)
     print(f"  {ABS_2027.relative_to(ROOT)}: {n_abs} cells")
-    n_pillar = fill_pillar(PILLAR_2027, values, args.dry_run)
-    print(f"  {PILLAR_2027.relative_to(ROOT)}: {n_pillar} cells")
 
     if args.dry_run:
         print("\nDry run: no files written")

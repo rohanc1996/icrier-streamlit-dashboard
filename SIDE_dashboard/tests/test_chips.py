@@ -998,7 +998,7 @@ def test_2027_extension() -> None:
           all(carried.get(col) == "2026" for col in expected_cf))
 
     manifest = pd.read_csv(
-        loader.CARRY_FORWARD_DIR / "2027 - carried forward.csv",
+        loader.CARRY_FORWARD_DIR / "2027" / "carried-forward.csv",
         keep_default_na=False,
     )
     all_country = set(

@@ -321,7 +321,7 @@ HIERARCHY = [
 # (ADR 0030).  The partially carried VC indicator is excluded: giving a
 # country-specific weight to individual cells would change the weight of its
 # updated values too.  Values are the canonical dataset columns, so tests can
-# reconcile this mapping with data/reference/2027 - carried forward.csv.
+# reconcile this mapping with data/methodology/2027/carried-forward.csv.
 CARRIED_FORWARD_WEIGHT_CUT_2027 = {
     "Compute capacity (Govt readiness)": "Compute capacity",
     "Consumer Spend on Mobile Apps (millions USD)": (

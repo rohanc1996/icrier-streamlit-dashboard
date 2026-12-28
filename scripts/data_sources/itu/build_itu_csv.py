@@ -6,7 +6,7 @@ absolute numbers. Internet users are also reported as the literal average of
 the latest ITU rate and the 2024 Global Findex rate (age 15+), with ITU used as
 the fallback where Findex does not survey a country.
 
-Output: data/2027 individual indicators/itu-transposed.csv
+Output: data/inputs/2027/itu.csv
 
 Layout matches speedtest-transposed.csv: indicators as rows, countries as
 columns. The 71 SIDE countries are kept in SIDE order.
@@ -30,7 +30,7 @@ from fetch_findex import fetch as fetch_findex  # noqa: E402
 
 COUNTRY_REF = ROOT / "data" / "SIDE 2027 - Absolute.csv"
 SIDE_2026 = ROOT / "data" / "SIDE 2026 - Absolute.csv"
-OUT = ROOT / "data" / "2027 individual indicators" / "itu-transposed.csv"
+OUT = ROOT / "data" / "inputs" / "2027" / "itu.csv"
 
 MOBILE_PER_100 = "Mobile Cellular Subscriptions per 100 population (ITU)"
 MOBILE_ABS = "Mobile Cellular Subscriptions (absolute numbers)"

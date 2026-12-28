@@ -69,13 +69,13 @@ dependency without asking first.
 
 ```
 data/
-├── SIDE <year> - Absolute.csv      # editions 2024–2027
-├── SIDE <year> - Relative.csv      # 2026–2027
-├── SIDE 2027 Connect Pillar.csv
-├── 2027 individual indicators/     # raw source extracts (xlsx/csv) per indicator
-├── 2027 pillar-wise/               # SIDE 2027 Absolute - <Pillar>.csv
-├── reference/                      # GDP, schema, delta sheets
-└── WIPO Global Innovation Index/   # GII provenance + panel extracts
+├── SIDE <year> - Absolute.csv      # editions 2024–2027 (published layer)
+├── SIDE <year> - Relative.csv      # 2026–2027 (published layer)
+├── raw/<year>/<provider>/          # untouched source extracts
+├── inputs/<year>/                  # cleaned tables consumed by builders
+├── reference/<provider>/           # external reference series
+├── methodology/<year>/             # vintages, carry-forward and working-sheet metadata
+└── derived/                        # generated outputs
 ```
 
 CSV conventions:
@@ -125,8 +125,9 @@ docs/decisions/             # short ADRs for methodology choices
   `chips_hierarchy.py`, `scaling.py`, or a published CSV should start in plan
   mode. Implement only after the approach is agreed.
 - **Run the tests after any logic change** and say which ones you ran.
-- **Keep `data/2027 pillar-wise/` and `SIDE 2027 - Absolute.csv` in sync.** A
-  pillar CSV edit that isn't reflected in the combined file is a bug.
+- **The combined edition files are the authoritative data layer.** There is no
+  pillar-wise working sheet; builders merge directly into `SIDE 2027 - Absolute.csv`
+  or `SIDE 2027 - Relative.csv`. Preserve provenance in `data/methodology/2027/`.
 - **Never commit unless asked.** Keep the working tree clean enough to review.
 - **Never launch Firefox.** It is the user's personal browser, so any invocation
   — including `--headless --screenshot` — attaches to their running instance,

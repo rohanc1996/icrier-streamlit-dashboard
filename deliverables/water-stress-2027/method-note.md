@@ -60,7 +60,7 @@ facilities usually fall in one or two basins.
 
 ## Output columns
 
-### `data/2027 individual indicators/datacenter_water_stress.csv`
+### `data/inputs/2027/datacenter-water-stress.csv`
 
 The series that enters the framework: one row per SIDE country, 71 rows.
 
@@ -103,7 +103,7 @@ centres".
   absent. 36% of tracked Epoch MW has no PeeringDB facility within 30 km.
 - **Proxy weights.** 93 of 5,399 facilities have measured power.
 - **Geocoding.** 42 sites are at street address, 51 at city or coarser, 3
-  unresolved. `data/reference/epoch_sites_geocoded.csv` is the reviewable
+  unresolved. `data/inputs/2027/epoch-sites-geocoded.csv` is the reviewable
   fixture.
 - **Aqueduct vintage.** Baseline 1979–2019 is a long-run average, not current
   conditions. The 2030 BAU projection is the obvious publication variant.
@@ -123,7 +123,7 @@ centres".
 
 The last step writes the series into both `SIDE 2027 - Absolute.csv` and
 `SIDE 2027 - Relative.csv` directly from
-`data/2027 individual indicators/datacenter_water_stress.csv`. That file is the
+`data/inputs/2027/datacenter-water-stress.csv`. That file is the
 source of truth for this indicator; the pillar-wise sheet is not in the loop, so
 a refresh of the pillar sheets cannot drop the column. The merge is idempotent
 and preserves each file's line endings.

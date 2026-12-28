@@ -54,7 +54,7 @@ Two deliberate choices worth knowing:
   it with no code change. ``--years`` overrides it for experiments.
 * **``gdpPerCapita`` is ``null``.** No population series exists in the repo, and
   the exporter will not invent one. The GDP reference is joined on ISO-3 from
-  ``data/reference/GDP data for SIDE 2027.xlsx - side subset USD.csv``, column
+  ``data/reference/world-bank/gdp-2027-subset-usd.csv``, column
   ``2025`` (current US$).
 
 Usage::
@@ -100,9 +100,9 @@ SERIES_FILE = WEB_DIR / "series.json"
 OUT_FILE = WEB_DIR / "overview.json"
 CHIPS_FILE = WEB_DIR / EDITION / "chips.json"
 
-GDP_FILE = REPO_ROOT / "data" / "reference" / "GDP data for SIDE 2027.xlsx - side subset USD.csv"
+GDP_FILE = REPO_ROOT / "data" / "reference" / "world-bank" / "gdp-2027-subset-usd.csv"
 GDP_YEAR = "2025"
-GDP_SOURCE = "data/reference/GDP data for SIDE 2027.xlsx - side subset USD.csv"
+GDP_SOURCE = "data/reference/world-bank/gdp-2027-subset-usd.csv"
 GDP_ISO3_COLUMN = "GDP (current US$)"  # the source sheet's ISO-3 column (mis-headed)
 GDP_ROW_COUNTRY_COLUMN = "Country Name"
 

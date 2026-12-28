@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Write the 2027 energy start-up columns into both edition CSVs.
 
-Reads ``data/2027 individual indicators/energy_startups_2027.csv`` (built by
+Reads ``data/inputs/2027/energy-startups.csv`` (built by
 ``scripts/data_sources/startups/build_energy_startups_2027.py``) and fills:
 
 - ``data/SIDE 2027 - Absolute.csv`` -> ``Number of energy and digital startups``
@@ -26,7 +26,7 @@ import io
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-INDICATOR = ROOT / "data" / "2027 individual indicators" / "energy_startups_2027.csv"
+INDICATOR = ROOT / "data" / "inputs" / "2027" / "energy-startups.csv"
 ABSOLUTE = ROOT / "data" / "SIDE 2027 - Absolute.csv"
 RELATIVE = ROOT / "data" / "SIDE 2027 - Relative.csv"
 

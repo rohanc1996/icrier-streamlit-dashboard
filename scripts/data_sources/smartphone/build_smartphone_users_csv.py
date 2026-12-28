@@ -12,11 +12,11 @@ Qatar, Rwanda and the UAE have no Findex data, so they use Statista only;
 Uzbekistan has no Statista value, so it uses Findex only.
 
 Inputs:
-    data/2027 individual indicators/statista_2026 Smartphone Users by Country.csv
+    data/raw/2027/statista/smartphone-users-by-country-2026.csv
     scripts/data_sources/world_bank/cache/findex_smartphone_2024.json
     scripts/data_sources/undesa/cache/undes_population_15plus_2026.json
 
-Output: data/2027 individual indicators/smartphone-users-transposed.csv
+Output: data/inputs/2027/smartphone-users.csv
 
 Run:  python scripts/data_sources/smartphone/build_smartphone_users_csv.py
 """
@@ -40,15 +40,11 @@ from fetch_undes_15plus import fetch as fetch_population_15plus  # noqa: E402
 COUNTRY_REF = ROOT / "data" / "SIDE 2027 - Absolute.csv"
 STATISTA = (
     ROOT
-    / "data"
-    / "2027 individual indicators"
-    / "statista_2026 Smartphone Users by Country.csv"
+    / "data" / "raw" / "2027" / "statista" / "smartphone-users-by-country-2026.csv"
 )
 OUT = (
     ROOT
-    / "data"
-    / "2027 individual indicators"
-    / "smartphone-users-transposed.csv"
+    / "data" / "inputs" / "2027" / "smartphone-users.csv"
 )
 
 STATISTA_MILLIONS = "Statista smartphone users (millions, 2026)"

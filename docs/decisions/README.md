@@ -27,3 +27,12 @@ What this makes easy, what it makes hard, and where it is enforced in code
 
 Keep it to one screen. Link the relevant test or module so the rule is
 checkable.
+
+## Data-layout note (2026-12-28)
+
+The 2027 pillar-wise working sheets were retired; the combined `SIDE 2027 -
+Absolute.csv` and `Relative.csv` files are the authoritative data layer. The
+working sheets' recorded years, sources and remarks are preserved in
+`data/methodology/2027/pillar-working-sheet-metadata.csv`. Earlier ADR paths
+referring to `data/2027 pillar-wise/` describe the state at the time and are
+kept as historical records.

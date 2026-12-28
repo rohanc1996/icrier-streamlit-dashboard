@@ -11,7 +11,7 @@ the published USD price and affordability (% of monthly GNI per capita).
 GDIP does not publish PPP-dollar device prices, so no PPP conversion is done
 here. The 2024 file is the latest public country-level release.
 
-Output: data/2027 individual indicators/gdip-smartphone-transposed.csv
+Output: data/inputs/2027/gdip-smartphone.csv
 
 Run:  python scripts/data_sources/gdip/build_gdip_csv.py
 """
@@ -34,7 +34,7 @@ URL = (
 )
 CACHE = Path(__file__).resolve().parent / "cache" / "device_pricing_2024.json"
 COUNTRY_REF = ROOT / "data" / "SIDE 2027 - Absolute.csv"
-OUT = ROOT / "data" / "2027 individual indicators" / "gdip-smartphone-transposed.csv"
+OUT = ROOT / "data" / "inputs" / "2027" / "gdip-smartphone.csv"
 
 PRICE = "Cheapest smartphone price (USD)"
 AFFORDABILITY = "Cheapest smartphone affordability (% of monthly GNI per capita)"

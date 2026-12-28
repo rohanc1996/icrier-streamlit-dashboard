@@ -11,7 +11,7 @@ from components import country_names
 from core import chips, chips_hierarchy as H, scaling
 from core.loader import load_app_data
 
-GII_PATH = "data/WIPO Global Innovation Index/gii_indicators_side2026_countries.csv"
+GII_PATH = "data/reference/wipo/gii-indicators-side2026-countries.csv"
 OUT = Path("deliverables/gii-eye-test/pretreatment")
 OUT.mkdir(parents=True, exist_ok=True)
 

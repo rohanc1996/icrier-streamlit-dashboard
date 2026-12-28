@@ -69,7 +69,7 @@ Columns
                      smartphone-population indicator and its validation.
 ``Mobile_subscriptions``  Mobile-cellular subscriptions, count (not millions),
                      for ``Mobile_subscriptions_source_year``. Taken from
-                     ``data/reference/Mobile-cellular subscriptions.csv`` in the
+                     ``data/reference/itu/mobile-cellular-subscriptions.csv`` in the
                      year the 2027 Absolute indicator actually refers to
                      (``Mobile data year`` in the ITU sheet), not a blanket
                      2025. This is the denominator of the Relative series'
@@ -80,8 +80,8 @@ Columns
                      2025 for 68 countries, 2024 for Chile, Saudi Arabia and
                      Serbia. Not the SIDE edition year.
 ``Fixed_broadband_subscriptions``  Fixed-broadband subscriptions, count (not
-                     per 100), from ``data/reference/Fixed-broadband
-                     subscriptions.csv``. This is the denominator of the
+                     per 100), from
+                     ``data/reference/itu/fixed-broadband-subscriptions.csv``. This is the denominator of the
                      Relative series' "Fixed-broadband Internet traffic per
                      subscriber (GB)" column.
 ``Fixed_broadband_subscriptions_source_year``  2025 for 68 countries; Japan
@@ -102,23 +102,23 @@ Columns
 
 Sources
 -------
-- ``data/reference/WB GNI per capita by year.csv``      (NY.GNP.PCAP.CD)
-- ``data/reference/WB listed company counts by year.csv`` (CM.MKT.LDOM.NO),
+- ``data/reference/world-bank/gni-per-capita.csv``      (NY.GNP.PCAP.CD)
+- ``data/reference/world-bank/listed-company-counts.csv`` (CM.MKT.LDOM.NO),
   via ``data/derived/listed_companies_2025_estimates.csv``
-- ``data/reference/tracxn startups counts.csv``
-- ``data/reference/WB labour force by year.csv``           (SL.TLF.TOTL.IN)
-- ``data/reference/GDP data for SIDE 2027.xlsx - side subset USD.csv``
+- ``data/raw/2027/tracxn/startup-counts-2027.csv``
+- ``data/reference/world-bank/labour-force.csv``           (SL.TLF.TOTL.IN)
+- ``data/reference/world-bank/gdp-2027-subset-usd.csv``
 - ``scripts/data_sources/itu/cache/undes_population.json``
-- ``data/reference/Mobile-cellular subscriptions.csv``      (ITU totals)
-- ``data/reference/Fixed-broadband subscriptions.csv``      (ITU totals)
-- ``data/reference/WB PPP conversion factor by year.csv``    (PA.NUS.PPP)
-- ``data/reference/WB official exchange rate by year.csv``   (PA.NUS.FCRF)
-- ``data/2027 individual indicators/itu-transposed.csv`` ``Mobile data year``
+- ``data/reference/itu/mobile-cellular-subscriptions.csv``      (ITU totals)
+- ``data/reference/itu/fixed-broadband-subscriptions.csv``      (ITU totals)
+- ``data/reference/world-bank/ppp-conversion-factor.csv``    (PA.NUS.PPP)
+- ``data/reference/world-bank/official-exchange-rate.csv``   (PA.NUS.FCRF)
+- ``data/inputs/2027/itu.csv`` ``Mobile data year``
 - ``data/SIDE 2027 - Absolute.csv`` internet-user, smartphone-user and
   mobile-subscription columns
-- ``data/2027 individual indicators/annual-scholarly-publications-on-artificial-intelligence.filtered/annual-scholarly-publications-on-artificial-intelligence.csv``
+- ``data/inputs/2027/ai-scholarly-publications/annual-scholarly-publications-on-artificial-intelligence.csv``
   (OWID/CSET AI scholarly publications, 2024)
-- ``data/reference/WB number of llcs by country.xlsx`` (World Bank "Total
+- ``data/reference/world-bank/number-of-llcs-by-country.xlsx`` (World Bank "Total
   Number of Limited Liability Companies", latest available year per country;
   see ADR 0027). Unlike the other denominators, this one is deliberately not
   pinned to 2025: the workbook's latest year is 2024 for most countries and
@@ -143,8 +143,8 @@ Fixed broadband: 68/71 at 2025, with three carry-backs (Japan 2023, Norway
 PPP factor: 71/71. 68 countries use 2025 for both legs; Ethiopia and Viet Nam
    carry the exchange rate back to 2024, the UAE the PPP factor to 2024.
 ``AAL_exposed_value_USD``  Exposed value of telecom capital at risk from the
-   current climate, USD, from ``data/2027 individual indicators/
-   aal-transposed.csv`` (extracted from the GIRI AAL workbook). Denominator of
+   current climate, USD, from ``data/inputs/2027/aal.csv`` (extracted from the
+   GIRI AAL workbook). Denominator of
    the Relative "Relative AAL by Climate (% of Exposed value)" indicator.
 ``Total_electricity_generation_GWh``  Total national electricity generation,
    GWh, built by ``scripts/data_sources/ember/fetch_generation.py`` and read
@@ -177,29 +177,27 @@ from fetch_undes import ISO3  # noqa: E402
 from gdp_reference import gdp_usd  # noqa: E402
 
 REFERENCE = ROOT / "data" / "reference"
+INPUTS = ROOT / "data" / "inputs" / "2027"
 ABSOLUTE = ROOT / "data" / "SIDE 2027 - Absolute.csv"
 OUT = ROOT / "data" / "denominators.csv"
 
-GNI_PATH = REFERENCE / "WB GNI per capita by year.csv"
+GNI_PATH = REFERENCE / "world-bank" / "gni-per-capita.csv"
 LISTED_ESTIMATES = ROOT / "data" / "derived" / "listed_companies_2025_estimates.csv"
-STARTUPS_PATH = REFERENCE / "tracxn startups counts.csv"
-LABOUR_PATH = REFERENCE / "WB labour force by year.csv"
+STARTUPS_PATH = ROOT / "data" / "raw" / "2027" / "tracxn" / "startup-counts-2027.csv"
+LABOUR_PATH = REFERENCE / "world-bank" / "labour-force.csv"
 POP_CACHE = ROOT / "scripts" / "data_sources" / "itu" / "cache" / "undes_population.json"
-MOBILE_PATH = REFERENCE / "Mobile-cellular subscriptions.csv"
-FIXED_PATH = REFERENCE / "Fixed-broadband subscriptions.csv"
-PPP_PATH = REFERENCE / "WB PPP conversion factor by year.csv"
-EXCHANGE_RATE_PATH = REFERENCE / "WB official exchange rate by year.csv"
-ITU_SHEET = ROOT / "data" / "2027 individual indicators" / "itu-transposed.csv"
-AAL_EXPOSED_PATH = ROOT / "data" / "2027 individual indicators" / "aal-transposed.csv"
+MOBILE_PATH = REFERENCE / "itu" / "mobile-cellular-subscriptions.csv"
+FIXED_PATH = REFERENCE / "itu" / "fixed-broadband-subscriptions.csv"
+PPP_PATH = REFERENCE / "world-bank" / "ppp-conversion-factor.csv"
+EXCHANGE_RATE_PATH = REFERENCE / "world-bank" / "official-exchange-rate.csv"
+ITU_SHEET = INPUTS / "itu.csv"
+AAL_EXPOSED_PATH = INPUTS / "aal.csv"
 EMBER_GENERATION_PATH = ROOT / "data" / "derived" / "ember_total_generation.csv"
 AI_PUBLICATIONS_PATH = (
     ROOT
-    / "data"
-    / "2027 individual indicators"
-    / "annual-scholarly-publications-on-artificial-intelligence.filtered"
-    / "annual-scholarly-publications-on-artificial-intelligence.csv"
+    / "data" / "inputs" / "2027" / "ai-scholarly-publications" / "annual-scholarly-publications-on-artificial-intelligence.csv"
 )
-LLC_PATH = REFERENCE / "WB number of llcs by country.xlsx"
+LLC_PATH = REFERENCE / "world-bank" / "number-of-llcs-by-country.xlsx"
 
 # The WB LLC workbook uses WDI spellings and footnoted names for a handful of
 # SIDE countries. Trailing asterisks are stripped before this lookup.

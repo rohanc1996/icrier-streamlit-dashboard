@@ -43,7 +43,7 @@ re-ranks a country.
 
 Source data: `data/SIDE <year> - Absolute.csv` and, for 2026 only,
 `data/SIDE 2026 - Relative.csv`. GDP joins on ISO-3 from
-`data/reference/GDP data for SIDE 2027.xlsx - side subset USD.csv`, column 2025.
+`data/reference/world-bank/gdp-2027-subset-usd.csv`, column 2025.
 
 ## Editions and bases (the data limits)
 

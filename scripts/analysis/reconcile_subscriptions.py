@@ -2,7 +2,7 @@
 """Reconcile the two ITU subscription extracts used as 2027 denominators.
 
 Question: for every SIDE country, does the value in
-``data/reference/Mobile-cellular subscriptions.csv`` agree with the
+``data/reference/itu/mobile-cellular-subscriptions.csv`` agree with the
 ``Mobile Cellular Subscriptions (absolute numbers)`` column of
 ``data/SIDE 2027 - Absolute.csv``, once both are read for the same year?
 
@@ -13,7 +13,7 @@ The Absolute column is *derived*: ``build_itu_csv.py`` multiplies ITU's
 to. The reference CSV holds ITU's *reported* subscription totals. ITU's own
 rate and its own total are not always consistent with each other, so the two
 series disagree for a handful of countries. The ``Mobile data year`` column of
-``data/2027 individual indicators/itu-transposed.csv`` says which year each
+``data/inputs/2027/itu.csv`` says which year each
 country's Absolute value refers to; that is the year both sides are compared at.
 
 Fixed broadband has no counterpart in the Absolute file, so for that series the
@@ -37,9 +37,9 @@ sys.path.insert(0, str(ROOT / "SIDE_dashboard"))
 from core.loader import parse_numeric  # noqa: E402
 
 ABSOLUTE = ROOT / "data" / "SIDE 2027 - Absolute.csv"
-MOBILE_REF = ROOT / "data" / "reference" / "Mobile-cellular subscriptions.csv"
-FIXED_REF = ROOT / "data" / "reference" / "Fixed-broadband subscriptions.csv"
-ITU_SHEET = ROOT / "data" / "2027 individual indicators" / "itu-transposed.csv"
+MOBILE_REF = ROOT / "data" / "reference" / "itu" / "mobile-cellular-subscriptions.csv"
+FIXED_REF = ROOT / "data" / "reference" / "itu" / "fixed-broadband-subscriptions.csv"
+ITU_SHEET = ROOT / "data" / "inputs" / "2027" / "itu.csv"
 OUT = ROOT / "data" / "derived" / "subscription_denominator_reconciliation.csv"
 
 MOBILE_ABS_COLUMN = "Mobile Cellular Subscriptions (absolute numbers)"

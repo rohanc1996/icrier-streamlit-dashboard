@@ -35,7 +35,7 @@ from core import chips, chips_hierarchy as H, loader  # noqa: E402
 YEAR = "2027"
 OUT = (ROOT / "deliverables" / "2027-raw-data-workbook"
        / "SIDE 2027 data (pre-normalization).xlsx")
-SOURCES = ROOT / "data" / "reference" / "2027 - indicator sources and vintages.csv"
+SOURCES = ROOT / "data" / "methodology" / "2027" / "indicator-sources-and-vintages.csv"
 DATASETS = (("Absolute", "abs"), ("Relative", "rel"))
 
 FONT = "Arial"

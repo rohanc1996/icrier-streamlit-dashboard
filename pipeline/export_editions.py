@@ -58,7 +58,7 @@ BASIS_ALLOW: dict[str, tuple[str, ...]] = {
     "2027": ("absolute", "relative"),
 }
 
-GDP_FILE = REPO_ROOT / "data" / "reference" / "GDP data for SIDE 2027.xlsx - side subset USD.csv"
+GDP_FILE = REPO_ROOT / "data" / "reference" / "world-bank" / "gdp-2027-subset-usd.csv"
 GDP_YEAR = "2025"
 GDP_ISO3_COLUMN = "GDP (current US$)"
 

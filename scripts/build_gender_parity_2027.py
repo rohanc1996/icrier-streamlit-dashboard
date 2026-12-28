@@ -25,11 +25,9 @@ Outputs
 -------
 - ``data/derived/gender_parity/gender_parity_2027.csv`` -- one auditable row per
   country: year, both rates, female population and the parity count.
-- ``data/2027 individual indicators/gender-gap-transposed.csv`` -- the same
+- ``data/inputs/2027/gender-gap.csv`` -- the same
   series in the folder's indicator-rows x country-columns layout.
-- the indicator row in ``data/2027 pillar-wise/SIDE 2027 Absolute - Connect.csv``
-  (run ``scripts/build_2027_absolute.py`` afterwards to refresh the combined
-  ``data/SIDE 2027 - Absolute.csv``).
+- the matching column in ``data/SIDE 2027 - Absolute.csv``.
 
 Run:  python scripts/build_gender_parity_2027.py
       python scripts/build_gender_parity_2027.py --dry-run
@@ -38,6 +36,7 @@ from __future__ import annotations
 
 import argparse
 import csv
+import io
 import json
 import sys
 from pathlib import Path
@@ -53,17 +52,20 @@ GENDER_CACHE = (
 POPULATION_CACHE = (
     ROOT / "scripts" / "data_sources" / "undesa" / "cache" / "undes_population_female.json"
 )
-CONNECT = ROOT / "data" / "2027 pillar-wise" / "SIDE 2027 Absolute - Connect.csv"
+ABSOLUTE = ROOT / "data" / "SIDE 2027 - Absolute.csv"
 OUT = ROOT / "data" / "derived" / "gender_parity" / "gender_parity_2027.csv"
 TRANSPOSED = (
-    ROOT / "data" / "2027 individual indicators" / "gender-gap-transposed.csv"
+    ROOT / "data" / "inputs" / "2027" / "gender-gap.csv"
 )
 DENOMINATORS = ROOT / "data" / "denominators.csv"
 
 INDICATOR = "Number of women needed to reach gender parity in internet use"
-YEAR_NOTE = "2020-2025, latest per country"
+COLUMN = (
+    "Gender gap - Number of women that need to use the internet "
+    "(or stop using the internet, if negative) to achieve parity in "
+    "internet penetration rate"
+)
 MIN_YEAR = 2020
-ANCHOR = "Number of smart phone users"
 
 
 def read_inputs() -> tuple[dict, dict]:
@@ -121,7 +123,7 @@ def write_derived(rows: list[dict]) -> None:
 
 
 # Rows of the transposed extract, in the same shape as the other files in
-# ``data/2027 individual indicators/``: one row per measure, one column per
+# ``data/inputs/2027/``: one row per measure, one column per
 # country.  ``Data year`` carries the year behind every rate, because it varies
 # by country.
 TRANSPOSED_ROWS = (
@@ -169,45 +171,35 @@ def write_transposed(rows: list[dict]) -> None:
         csv.writer(handle).writerows(table)
 
 
-def write_pillar(rows: list[dict]) -> None:
-    """Insert (or refresh) the indicator row in the Connect pillar file."""
-    with CONNECT.open(newline="", encoding="utf-8") as handle:
-        table = list(csv.reader(handle))
-
+def write_absolute(rows: list[dict]) -> None:
+    """Replace the indicator's column in the combined Absolute edition."""
+    raw = ABSOLUTE.read_bytes().decode("utf-8-sig")
+    newline = "\r\n" if "\r\n" in raw else "\n"
+    had_final_newline = raw.endswith(("\n", "\r"))
+    table = list(csv.reader(raw.splitlines()))
     header = table[0]
-    indicator_col = header.index("Indicator")
-    country_start = header.index("Country") + 1
-    countries = header[country_start:]
+    country_col = header.index("Country")
+    value_col = header.index(COLUMN)
     by_country = {row["Country"]: row["Women_needed"] for row in rows}
-    values = [""] * len(countries)
-    for offset, country in enumerate(countries):
-        value = by_country.get(country, "")
-        if value != "":
-            values[offset] = f"{int(value):,}"
 
-    new_row = ["", INDICATOR, YEAR_NOTE, ""] + values
-    existing = next(
-        (i for i, row in enumerate(table) if row and row[indicator_col].strip() == INDICATOR),
-        None,
-    )
-    if existing is not None:
-        table[existing] = new_row
-    else:
-        anchor = next(
-            i for i, row in enumerate(table) if row and row[indicator_col].strip() == ANCHOR
-        )
-        table.insert(anchor + 1, new_row)
-
-    # Renumber the indicator block; the CTY row and the blank tail keep no number.
-    number = 0
-    for row in table[2:]:
-        if not row or not row[indicator_col].strip():
+    for row in table[1:]:
+        if len(row) <= country_col:
             continue
-        number += 1
-        row[0] = str(number)
+        country = row[country_col].strip()
+        if country not in by_country:
+            continue
+        value = by_country[country]
+        formatted = "" if value == "" else str(int(value))
+        if len(row) <= value_col:
+            row.extend([""] * (value_col + 1 - len(row)))
+        row[value_col] = formatted
 
-    with CONNECT.open("w", newline="", encoding="utf-8") as handle:
-        csv.writer(handle, lineterminator="\r\n").writerows(table)
+    buffer = io.StringIO()
+    csv.writer(buffer, lineterminator=newline).writerows(table)
+    text = buffer.getvalue()
+    if not had_final_newline and text.endswith(newline):
+        text = text[: -len(newline)]
+    ABSOLUTE.write_text(text, encoding="utf-8")
 
 
 def main() -> int:
@@ -227,11 +219,11 @@ def main() -> int:
             )
     else:
         write_derived(rows)
-        write_pillar(rows)
+        write_absolute(rows)
         write_transposed(rows)
         print(f"Wrote {OUT}")
         print(f"Wrote {TRANSPOSED}")
-        print(f"Updated {CONNECT}")
+        print(f"Updated {ABSOLUTE}")
 
     print(f"{len(filled)}/{len(rows)} countries; blank: {', '.join(blank) or 'none'}")
     return 0

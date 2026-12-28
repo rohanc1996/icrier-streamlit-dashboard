@@ -9,7 +9,7 @@ Columns
 ``Population_2024_m`` / ``Population_2025_m``
     UN DESA WPP 2024 total population, from the ITU population cache.
 ``Internet_Statista_2026_m``
-    ``data/reference/statista 2026 Internet User Counts.csv``.
+    ``data/raw/2027/statista/internet-user-counts-2026.csv``.
 ``Internet_SIDE2026_report_m``
     ``Number of Internet Users (absolute numbers)`` from
     ``data/SIDE 2026 - Absolute.csv``. This is NOT a Statista series: it
@@ -24,8 +24,8 @@ Columns
     it matches the SIDE 2027 method (``docs/decisions/0006``), where the
     internet Findex rate is applied to the whole population.
 ``Smartphone_Statista_2026_m``
-    ``data/2027 individual indicators/statista_2026 Smartphone Users by
-    Country.csv``. Caveat: of the 70 source links on that page, 46 are
+    ``data/raw/2027/statista/smartphone-users-by-country-2026.csv``.
+    Caveat: of the 70 source links on that page, 46 are
     Statista *mobile internet* pages and 23 are smartphone pages.
 ``Smartphone_SIDE2026_report_m``
     ``Number of smartphone users (million)`` from ``SIDE 2026 - Absolute.csv``
@@ -73,12 +73,10 @@ OUT = (
     / "internet-smartphone-source-panel.csv"
 )
 
-STATISTA_INTERNET = ROOT / "data" / "reference" / "statista 2026 Internet User Counts.csv"
+STATISTA_INTERNET = ROOT / "data" / "raw" / "2027" / "statista" / "internet-user-counts-2026.csv"
 STATISTA_SMARTPHONE = (
     ROOT
-    / "data"
-    / "2027 individual indicators"
-    / "statista_2026 Smartphone Users by Country.csv"
+    / "data" / "raw" / "2027" / "statista" / "smartphone-users-by-country-2026.csv"
 )
 SIDE_2026 = ROOT / "data" / "SIDE 2026 - Absolute.csv"
 SIDE_2027 = ROOT / "data" / "SIDE 2027 - Absolute.csv"
@@ -208,16 +206,14 @@ def main() -> int:
     st_internet = statista_internet()
     st_smartphone = statista_smartphone()
 
-    it = pd.read_csv(ROOT / "data" / "2027 individual indicators" / "itu-transposed.csv", index_col=0)
+    it = pd.read_csv(ROOT / "data" / "inputs" / "2027" / "itu.csv", index_col=0)
     sp = pd.read_csv(
-        ROOT / "data" / "2027 individual indicators" / "smartphone-users-transposed.csv",
+        ROOT / "data" / "inputs" / "2027" / "smartphone-users.csv",
         index_col=0,
     )
     inet_avg_row = (
         ROOT
-        / "data"
-        / "2027 individual indicators"
-        / "internet-users-transposed.csv"
+        / "data" / "inputs" / "2027" / "internet-users.csv"
     )
     inet = pd.read_csv(inet_avg_row, index_col=0)
     popula = json.loads(POP_CACHE.read_text(encoding="utf-8"))

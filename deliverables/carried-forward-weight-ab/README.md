@@ -8,7 +8,7 @@ rules are unchanged.
 
 VC investment is excluded because it was carried forward for only 15 countries.
 Partial coverage would give the indicator a different weight in different
-countries. The source is `data/reference/2027 - carried forward.csv`, selecting
+countries. The source is `data/methodology/2027/carried-forward.csv`, selecting
 `scope = all` and `source_edition = 2026`.
 
 ## Reading the CSVs

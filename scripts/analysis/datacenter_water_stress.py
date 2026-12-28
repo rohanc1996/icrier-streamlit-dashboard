@@ -33,7 +33,7 @@ Reads
 
 Writes
 ------
-    data/2027 individual indicators/datacenter_water_stress.csv
+    data/inputs/2027/datacenter-water-stress.csv
     deliverables/water-stress-2027/country_table.csv
 """
 
@@ -54,20 +54,6 @@ COLUMN = "Data-centre water-stress exposure (0-100)"
 KAPPA = 5.0
 KAPPA_HIGH = 15.0
 MIN_FACILITIES = 3
-
-# The pillar sheets abbreviate eight country names.
-SHORT_LABELS = {
-    "Dominican Republic": "Dom Rep",
-    "Republic of Korea": "S. Korea",
-    "Russian Federation": "Russia",
-    "Saudi Arabia": "S Arabia",
-    "South Africa": "S Africa",
-    "United Arab Emirates": "UAE",
-    "United Kingdom": "UK",
-    "United States of America": "USA",
-}
-LONG_LABELS = {short: long for long, short in SHORT_LABELS.items()}
-
 
 def weights(frame: pd.DataFrame, kappa: float) -> pd.Series:
     """Measured MW where Epoch has it, a placeholder elsewhere."""
@@ -132,14 +118,9 @@ def main() -> int:
                         default=Path("data/derived/water_stress/facilities_joined.csv"))
     parser.add_argument("--side", type=Path, default=Path("data/SIDE 2027 - Absolute.csv"))
     parser.add_argument("--indicator-out", type=Path,
-                        default=Path("data/2027 individual indicators/datacenter_water_stress.csv"))
+                        default=Path("data/inputs/2027/datacenter-water-stress.csv"))
     parser.add_argument("--table-out", type=Path,
                         default=Path("deliverables/water-stress-2027/country_table.csv"))
-    parser.add_argument("--pillar-sheet", type=Path,
-                        default=Path("data/2027 pillar-wise/SIDE 2027 Absolute - Sustain.csv"))
-    parser.add_argument("--no-sync-pillar", dest="sync_pillar", action="store_false",
-                        help="skip writing the indicator into the pillar-wise sheet")
-    parser.set_defaults(sync_pillar=True)
     args = parser.parse_args()
 
     facilities = pd.read_csv(args.facilities)
@@ -186,57 +167,7 @@ def main() -> int:
     merged.to_csv(args.table_out, index=False)
     print(f"  wrote {args.table_out}")
 
-    if args.sync_pillar:
-        sync_pillar_sheet(args.pillar_sheet, indicator)
-        print(f"  synced {args.pillar_sheet} — run scripts/build_2027_absolute.py next")
     return 0
-
-
-def sync_pillar_sheet(path: Path, indicator: pd.DataFrame) -> None:
-    """Insert or replace this indicator's row in the pillar-wise sheet.
-
-    The pillar sheets are indicator rows by country columns, with a short-label
-    header row underneath the column names.  The edit is byte-preserving for
-    every other line: these sheets mix CRLF and LF endings, and rewriting them
-    through a CSV writer would show the whole file as changed.  Idempotent: an
-    existing row for the indicator is replaced rather than duplicated.
-    """
-    import csv
-    import io
-
-    text = path.read_bytes().decode("utf-8")
-    lines = text.splitlines(keepends=True)
-    terminator = "\r\n" if text.count("\r\n") >= text.count("\n") / 2 else "\n"
-
-    def fields(line: str) -> list[str]:
-        return next(csv.reader(io.StringIO(line.rstrip("\r\n"))))
-
-    header = fields(lines[0])
-    start = header.index("Country") + 1
-    src_countries = header[start:]
-    values = dict(zip(indicator["Country"], indicator[COLUMN].astype(str)))
-
-    kept = [line for line in lines
-            if not (len(fields(line)) > 3 and fields(line)[3].strip() == COLUMN)]
-
-    numbers = [int(fields(line)[2]) for line in kept[2:]
-               if len(fields(line)) > 2 and fields(line)[2].strip().isdigit()]
-
-    row = [""] * len(header)
-    row[0] = "SUSTAINABILITY"
-    row[2] = str(max(numbers, default=0) + 1)
-    row[3] = COLUMN
-    for offset, country in enumerate(src_countries):
-        # Header may use the long name or one of the eight short labels.
-        long_name = LONG_LABELS.get(country, country)
-        value = str(values.get(country) or values.get(long_name) or "")
-        row[start + offset] = "" if value.lower() == "nan" else value
-
-    buffer = io.StringIO()
-    csv.writer(buffer, lineterminator=terminator).writerow(row)
-    if kept and not kept[-1].endswith(("\n", "\r")):
-        kept[-1] += terminator
-    path.write_bytes(("".join(kept) + buffer.getvalue()).encode("utf-8"))
 
 
 if __name__ == "__main__":

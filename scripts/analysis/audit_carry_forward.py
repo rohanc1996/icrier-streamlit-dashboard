@@ -1,8 +1,8 @@
 """Audit value carry-over and CHIPS membership changes between two editions.
 
 Read-only: prints the evidence used to curate
-``data/reference/<year> - carried forward.csv`` and
-``data/reference/<year> - CHIPS changes vs 2026.csv``.  Nothing is written.
+``data/methodology/<year>/carried-forward.csv`` and
+``data/methodology/2027/chips-changes-vs-2026.csv``.  Nothing is written.
 
 Run from the repo root:
     ./.venv/bin/python scripts/analysis/audit_carry_forward.py            # 2026 -> 2027

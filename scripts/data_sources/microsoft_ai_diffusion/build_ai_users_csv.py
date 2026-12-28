@@ -6,7 +6,7 @@ by UN DESA total population for 2026 (matching the SIDE 2026 column), and the
 share multiplied by the World Bank working-age population (15-64, 2025), which
 matches the denominator used by Microsoft's AI diffusion share.
 
-Output: data/2027 individual indicators/ai-users-transposed.csv
+Output: data/inputs/2027/ai-users.csv
 
 Run:  python scripts/data_sources/microsoft_ai_diffusion/build_ai_users_csv.py
 """
@@ -27,7 +27,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "world_bank"))
 from fetch_working_age import fetch as fetch_working_age  # noqa: E402
 
 COUNTRY_REF = ROOT / "data" / "SIDE 2027 - Absolute.csv"
-OUT = ROOT / "data" / "2027 individual indicators" / "ai-users-transposed.csv"
+OUT = ROOT / "data" / "inputs" / "2027" / "ai-users.csv"
 YEAR = "2026"
 
 SHARE = "AI user share (% of working-age population, Q2 2026)"

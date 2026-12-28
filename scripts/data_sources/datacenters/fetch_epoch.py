@@ -8,7 +8,7 @@ reviewable fixture.
 
 Geocoding order for each site:
 
-1. a manual override in ``data/reference/epoch_sites_manual_geocodes.csv``
+1. a manual override in ``data/inputs/2027/epoch-sites-manual-geocodes.csv``
    (used where the address is missing, ambiguous, or resolves to a country
    centroid -- a centroid would place the campus in an arbitrary basin);
 2. the street address, via Nominatim;
@@ -26,7 +26,7 @@ Writes
 ------
     data/derived/water_stress/raw/epoch/data_centers.csv
     data/derived/water_stress/raw/epoch/data_center_timelines.csv
-    data/reference/epoch_sites_geocoded.csv
+    data/inputs/2027/epoch-sites-geocoded.csv
 """
 
 from __future__ import annotations
@@ -134,9 +134,9 @@ def main() -> int:
     parser.add_argument("--raw", type=Path,
                         default=Path("data/derived/water_stress/raw/epoch"))
     parser.add_argument("--fixture", type=Path,
-                        default=Path("data/reference/epoch_sites_geocoded.csv"))
+                        default=Path("data/inputs/2027/epoch-sites-geocoded.csv"))
     parser.add_argument("--overrides", type=Path,
-                        default=Path("data/reference/epoch_sites_manual_geocodes.csv"))
+                        default=Path("data/inputs/2027/epoch-sites-manual-geocodes.csv"))
     parser.add_argument("--regeocode", action="store_true",
                         help="ignore the cached fixture and geocode from scratch")
     args = parser.parse_args()

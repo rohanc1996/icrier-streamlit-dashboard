@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Extract the 2027 smart-grid patent series from the IRENA INSPIRE workbook.
 
-Source:  ``data/reference/irena inspire patents.xlsx`` (sheet ``Sheet1``)
-Output:  ``data/2027 individual indicators/smart_grid_patents_2027.csv``
+Source:  ``data/raw/2027/irena/inspire-patents.xlsx`` (sheet ``Sheet1``)
+Output:  ``data/inputs/2027/smart-grid-patents.csv``
 
 The workbook carries two blocks.  The first is a 2016-2025 window; the second
 is cumulative 2000-2025 and is the one the 2027 editions use:
@@ -31,8 +31,8 @@ from pathlib import Path
 import openpyxl
 
 ROOT = Path(__file__).resolve().parents[3]
-SOURCE = ROOT / "data" / "reference" / "irena inspire patents.xlsx"
-OUT = ROOT / "data" / "2027 individual indicators" / "smart_grid_patents_2027.csv"
+SOURCE = ROOT / "data" / "raw" / "2027" / "irena" / "inspire-patents.xlsx"
+OUT = ROOT / "data" / "inputs" / "2027" / "smart-grid-patents.csv"
 ABSOLUTE = ROOT / "data" / "SIDE 2027 - Absolute.csv"
 
 SG_HEADER = "Smart Grid Patents (2000-2025)"

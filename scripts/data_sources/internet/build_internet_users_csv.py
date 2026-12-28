@@ -21,11 +21,11 @@ Qatar, Rwanda and the United Arab Emirates are not in the 2024 Findex wave,
 so they use the Statista count alone.
 
 Inputs:
-    data/reference/statista 2026 Internet User Counts.csv
+    data/raw/2027/statista/internet-user-counts-2026.csv
     scripts/data_sources/world_bank/cache/findex_internet_2024.json
     scripts/data_sources/itu/cache/undes_population.json
 
-Output: data/2027 individual indicators/internet-users-transposed.csv
+Output: data/inputs/2027/internet-users.csv
 
 Run:  python scripts/data_sources/internet/build_internet_users_csv.py
 """
@@ -46,12 +46,10 @@ from fetch_findex import fetch as fetch_findex  # noqa: E402
 from fetch_undes import ISO3, fetch as fetch_population  # noqa: E402
 
 COUNTRY_REF = ROOT / "data" / "SIDE 2027 - Absolute.csv"
-STATISTA = ROOT / "data" / "reference" / "statista 2026 Internet User Counts.csv"
+STATISTA = ROOT / "data" / "raw" / "2027" / "statista" / "internet-user-counts-2026.csv"
 OUT = (
     ROOT
-    / "data"
-    / "2027 individual indicators"
-    / "internet-users-transposed.csv"
+    / "data" / "inputs" / "2027" / "internet-users.csv"
 )
 
 POPULATION_YEAR = "2025"

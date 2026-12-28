@@ -1,14 +1,12 @@
 """Add the 2027 unicorn valuation series from the source relative sheet.
 
-Source:  ``data/2027 individual indicators/to get unicorns from - relative.csv``
+Source:  ``data/raw/2027/wipo/unicorn-valuations-relative-2027.csv``
          (a full Relative export with column 26 filled).
 
 Writes:
   - ``data/SIDE 2027 - Relative.csv``  -> the ``% of GDP`` column, copied as-is
   - ``data/SIDE 2027 - Absolute.csv``   -> ``Valuation of Unicorns (Millions of USD)``
     derived as ``pct / 100 * GDP_2025_USD / 1e6``
-  - ``data/2027 pillar-wise/SIDE 2027 Absolute - Innovate.csv`` -> same absolute
-    values on the ``Total Unicorn Valuation in`` row
 
 Viet Nam stays blank (its 2026 value is not carried).
 
@@ -30,11 +28,11 @@ import pandas as pd  # noqa: E402
 
 from core.loader import load_app_data, parse_numeric  # noqa: E402
 
-SRC = ROOT / "data/2027 individual indicators/to get unicorns from - relative.csv"
+SRC = ROOT / "data/raw/2027/wipo/unicorn-valuations-relative-2027.csv"
 REL = ROOT / "data/SIDE 2027 - Relative.csv"
 ABS = ROOT / "data/SIDE 2027 - Absolute.csv"
 ABS_2026 = ROOT / "data/SIDE 2026 - Absolute.csv"
-PILLAR = ROOT / "data/2027 pillar-wise/SIDE 2027 Absolute - Innovate.csv"
+
 DENOMINATORS = ROOT / "data/denominators.csv"
 
 REL_COLUMN = "Valuation of Unicorns as a percent of GDP"
@@ -149,24 +147,6 @@ def main() -> None:
         row[ai] = fmt(absolute.get(country))
         n += bool(row[ai])
     write_rows(ABS, abs_rows, abs_ends)
-
-    # 4. Pillar-wise Innovate sheet.
-    p_rows, p_ends = read_rows(PILLAR)
-    ph = p_rows[0]
-    pci = ph.index("Country")
-    pii = ph.index("Indicator")
-    target = None
-    for row in p_rows[1:]:
-        if pii < len(row) and row[pii].strip().startswith(PILLAR_PREFIX):
-            target = row
-            break
-    if target is None:
-        raise SystemExit(f"row not found: {PILLAR_PREFIX!r}")
-    for idx, short in enumerate(ph[pci + 1:], start=pci + 1):
-        # short names are only defined for a handful of countries
-        canonical = {v: k for k, v in COUNTRY_TO_SHORT.items()}.get(short, short)
-        target[idx] = fmt(absolute.get(canonical))
-    write_rows(PILLAR, p_rows, p_ends)
 
     print(f"absolute values: {n}")
 

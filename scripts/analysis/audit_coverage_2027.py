@@ -3,10 +3,11 @@
 
 For every indicator in each edition this records how many of the 71 countries
 have a numeric value, which are missing, where the indicator sits in the CHIPS
-framework, its source (where the pillar sheet records one) and its latest
-vintage.  Vintage comes from the pillar-wise working sheets' ``Year`` column,
-falling back to the carried-forward sidecar; indicators with neither are marked
-"not recorded" rather than guessed.
+framework, its source (where the preserved working-sheet metadata records one)
+and its latest vintage.  Vintage comes from
+``data/methodology/2027/pillar-working-sheet-metadata.csv``, falling back to the
+carried-forward sidecar; indicators with neither are marked "not recorded"
+rather than guessed.
 
 Outputs (``deliverables/coverage-audit/``):
     coverage-2027-absolute.csv
@@ -21,7 +22,6 @@ Run:
 from __future__ import annotations
 
 import csv
-import importlib.util
 import re
 import sys
 from pathlib import Path
@@ -36,49 +36,27 @@ EDITIONS = {
     "absolute": ROOT / "data" / "SIDE 2027 - Absolute.csv",
     "relative": ROOT / "data" / "SIDE 2027 - Relative.csv",
 }
-PILLAR_DIR = ROOT / "data" / "2027 pillar-wise"
+WORKING_SHEET_METADATA = (
+    ROOT / "data" / "methodology" / "2027" / "pillar-working-sheet-metadata.csv"
+)
 YEAR = "2027"
 
 
-def load_builder():
-    spec = importlib.util.spec_from_file_location(
-        "build_2027_absolute", ROOT / "scripts" / "build_2027_absolute.py"
-    )
-    module = importlib.util.module_from_spec(spec)
-    spec.loader.exec_module(module)
-    return module
-
-
 def pillar_metadata() -> dict[str, dict[str, str]]:
-    """Canonical column -> {'year': ..., 'source': ...} from the pillar sheets."""
-    builder = load_builder()
-    # The sheet's target names go through the published-header fixes and then
-    # the loader's edition aliases before they become canonical column names.
-    adjust = loader.EDITION_ADJUSTMENTS.get(YEAR, {})
+    """Canonical column -> {'year': ..., 'source': ...} from preserved metadata."""
     meta: dict[str, dict[str, str]] = {}
-    for filename, mapping in builder.MAPPING.items():
-        path = PILLAR_DIR / filename
-        if not path.exists():
-            continue
-        with path.open(newline="", encoding="utf-8-sig") as handle:
-            rows = list(csv.reader(handle))
-        header = [name.strip() for name in rows[0]]
-        indicator_at = header.index("Indicator")
-        year_at = header.index("Year") if "Year" in header else None
-        source_at = header.index("Source") if "Source" in header else None
-        for row in rows[1:]:
-            label = row[indicator_at].strip() if indicator_at < len(row) else ""
-            if not label or label not in mapping:
+    with WORKING_SHEET_METADATA.open(newline="", encoding="utf-8-sig") as handle:
+        for row in csv.DictReader(handle):
+            if row["Dataset"] != "Absolute":
                 continue
-            if not mapping[label]:
+            target = (row.get("Canonical column") or "").strip()
+            if not target:
                 continue
-            published = builder.HEADER_FIXES.get(mapping[label], mapping[label])
-            target = adjust.get(published, (published, 1.0))[0]
             meta.setdefault(
                 target,
                 {
-                    "year": row[year_at].strip() if year_at is not None and year_at < len(row) else "",
-                    "source": row[source_at].strip() if source_at is not None and source_at < len(row) else "",
+                    "year": (row.get("Year") or "").strip(),
+                    "source": (row.get("Source") or "").strip(),
                 },
             )
     return meta
@@ -270,10 +248,10 @@ def findings(results: dict[str, dict]) -> str:
         f"{pillar} {count}/{total_by[pillar]}" for pillar, count in sorted(undated_by.items())
     )
     lines.append(
-        f"{len(undated)} of the 65 framework indicators carry no usable year in the "
-        f"pillar sheets ({counts}). INNOVATE's sheet has no `Year` column at all, and "
-        "SUSTAINABILITY records only the VC year, so absence here is a property of the "
-        "working sheets, not necessarily of the data. Full list in the CSV."
+        f"{len(undated)} of the 65 framework indicators carry no usable recorded year "
+        f"({counts}). The preserved working-sheet metadata has no year for INNOVATE "
+        "and only the VC year for SUSTAINABILITY, so absence here is a gap in the "
+        "recorded provenance, not necessarily of the data. Full list in the CSV."
     )
     lines.append("")
 

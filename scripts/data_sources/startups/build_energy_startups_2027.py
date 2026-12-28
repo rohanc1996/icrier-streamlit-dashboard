@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Extract the 2027 energy start-up columns from the corrected workbook.
 
-Source:  ``data/reference/corrected startup data.xlsx`` (sheet ``Sheet1``)
-Output:  ``data/2027 individual indicators/energy_startups_2027.csv``
+Source:  ``data/reference/startups/startup-data-2026-rev2.xlsx`` (sheet ``Sheet1``)
+Output:  ``data/inputs/2027/energy-startups.csv``
 
 The workbook has no country column: its 71 data rows are in the same order as
 SIDE 2026.  The ``Old series`` column is checked against the 2026 Relative
@@ -32,9 +32,9 @@ import openpyxl
 import pandas as pd
 
 ROOT = Path(__file__).resolve().parents[3]
-SOURCE = ROOT / "data" / "reference" / "corrected startup data.xlsx"
+SOURCE = ROOT / "data" / "reference" / "startups" / "startup-data-2026-rev2.xlsx"
 RELATIVE_2026 = ROOT / "data" / "SIDE 2026 - Relative.csv"
-OUT = ROOT / "data" / "2027 individual indicators" / "energy_startups_2027.csv"
+OUT = ROOT / "data" / "inputs" / "2027" / "energy-startups.csv"
 
 COUNT_HEADER = "Number of energy startups (latest) (2023 or 2022)"
 NEW_HEADER = (

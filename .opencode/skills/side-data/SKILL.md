@@ -59,11 +59,13 @@ scoring edits.
 
 ## Writing a new indicator
 
-1. Source file goes in `data/2027 individual indicators/`.
-2. Cleaned column goes in the matching `data/2027 pillar-wise/SIDE 2027 Absolute - <Pillar>.csv`
-   **and** `data/SIDE 2027 - Absolute.csv` — both, in sync.
-3. Framework entry goes in `core/chips_hierarchy.py` under the 2027-only
+1. Untouched source extract goes in `data/raw/2027/<provider>/`.
+2. Cleaned indicator table goes in `data/inputs/2027/`; builders merge the
+   column directly into `data/SIDE 2027 - Absolute.csv` (and derive Relative
+   afterwards if needed). There is no pillar-wise working sheet.
+3. Record source, vintage and method notes in `data/methodology/2027/`.
+4. Framework entry goes in `core/chips_hierarchy.py` under the 2027-only
    extension, with a weight that keeps each level at 100%.
-4. Verify with `data.higher_is_better`, coverage counts, and the regression test.
+5. Verify with `data.higher_is_better`, coverage counts, and the regression test.
 
 Prefer `/indicator <name>` for the full workflow.

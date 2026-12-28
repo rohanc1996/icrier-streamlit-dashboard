@@ -30,7 +30,7 @@ import csv
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-WDI = ROOT / "data" / "reference" / "WB listed company counts by year.csv"
+WDI = ROOT / "data" / "reference" / "world-bank" / "listed-company-counts.csv"
 LOOKUPS = ROOT / "data" / "derived" / "listed_companies_2025_exchange_lookups.csv"
 ABSOLUTE = ROOT / "data" / "SIDE 2027 - Absolute.csv"
 OUT = ROOT / "data" / "derived" / "listed_companies_2025_estimates.csv"

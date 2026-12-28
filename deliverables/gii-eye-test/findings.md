@@ -6,7 +6,7 @@ The screen was run **before CHIPS inclusion**, on the **latest available year** 
 
 ## Scope and method
 
-- **Input**: `data/WIPO Global Innovation Index/gii_indicators_side2026_countries.csv` (71 countries × 41 columns).
+- **Input**: `data/reference/wipo/gii-indicators-side2026-countries.csv` (71 countries × 41 columns).
 - **20 numeric columns**: 18 indicators (13 fetched + 5 derived) plus 2 denominators (population and GDP, PPP).
 - **71 countries** in the dashboard universe.
 - Each indicator was assigned a plausible CHIPS home pillar, then injected as a **shadow sub-pillar** at equal weight with the existing sub-pillars in that pillar.

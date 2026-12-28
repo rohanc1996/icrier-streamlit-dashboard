@@ -8,11 +8,11 @@ one row per country, built by `scripts/analysis/build_source_panel.py`.
 | Column | Source |
 |---|---|
 | `Population_2024_m`, `Population_2025_m` | UN DESA WPP 2024, via `scripts/data_sources/itu/cache/undes_population.json` |
-| `Internet_Statista_2026_m` | `data/reference/statista 2026 Internet User Counts.csv` |
+| `Internet_Statista_2026_m` | `data/raw/2027/statista/internet-user-counts-2026.csv` |
 | `Internet_SIDE2026_report_m` | `Number of Internet Users (absolute numbers)`, `SIDE 2026 - Absolute.csv` |
 | `Internet_ITU_2024_m`, `Internet_ITU_2025_m` | ITU DataHub indicator 11624 × UN DESA population for that year |
 | `Internet_Findex_2024_totalpop_m` | Global Findex 2024, % of age 15+ × **UNDESA 2025 total** population |
-| `Smartphone_Statista_2026_m` | `data/2027 individual indicators/statista_2026 Smartphone Users by Country.csv` |
+| `Smartphone_Statista_2026_m` | `data/raw/2027/statista/smartphone-users-by-country-2026.csv` |
 | `Smartphone_SIDE2026_report_m` | `Number of smartphone users (million)`, `SIDE 2026 - Absolute.csv` (raw counts despite the name) |
 | `Smartphone_Findex_2024_m` | Findex 2024 shared + main smartphone use, as built by `build_smartphone_users_csv.py` |
 | `Internet_avg_findex24_statista26_m` | Final 2027 internet average, read from `internet-users-transposed.csv` |

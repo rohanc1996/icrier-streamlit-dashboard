@@ -2,7 +2,7 @@
 """SIDE 2027: halve the CHIPS weights of fully carried-forward indicators.
 
 A is the current 2027 CHIPS framework.  B halves the framework weight of every
-indicator recorded in ``data/reference/2027 - carried forward.csv`` with scope
+indicator recorded in ``data/methodology/2027/carried-forward.csv`` with scope
 ``all`` (the partially carried VC indicator is excluded), then redistributes
 within the same sub-pillar or internal group.  Group and pillar allocations do
 not change.
@@ -32,7 +32,7 @@ sys.path.insert(0, str(ROOT / "SIDE_dashboard"))
 from core import chips, chips_hierarchy as H, loader  # noqa: E402
 
 DATA = ROOT / "data" / "SIDE 2027 - Absolute.csv"
-CARRIED = ROOT / "data" / "reference" / "2027 - carried forward.csv"
+CARRIED = ROOT / "data" / "methodology" / "2027" / "carried-forward.csv"
 OUT = ROOT / "deliverables" / "carried-forward-weight-ab"
 COUNTRY_CSV = OUT / "country_results_2027.csv"
 STANDALONE_CSV = OUT / "before_after_results_2027.csv"
@@ -389,7 +389,7 @@ rules are unchanged.
 
 VC investment is excluded because it was carried forward for only 15 countries.
 Partial coverage would give the indicator a different weight in different
-countries. The source is `data/reference/2027 - carried forward.csv`, selecting
+countries. The source is `data/methodology/2027/carried-forward.csv`, selecting
 `scope = all` and `source_edition = 2026`.
 
 ## Reading the CSVs

@@ -54,9 +54,7 @@ from fetch_undes import ISO3  # noqa: E402
 ABSOLUTE = ROOT / "data" / "SIDE 2027 - Absolute.csv"
 STATISTA = (
     ROOT
-    / "data"
-    / "2027 individual indicators"
-    / "statista_2026 Smartphone Users by Country.csv"
+    / "data" / "raw" / "2027" / "statista" / "smartphone-users-by-country-2026.csv"
 )
 FINDEX_CACHE = (
     ROOT
