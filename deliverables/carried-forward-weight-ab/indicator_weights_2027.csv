@@ -57,10 +57,10 @@ Total number of email leaks (Quarterly average) (2022 Q3 - 2025 Q3),PROTECT,PROT
 Safety and security,PROTECT,PROTECT,PROTECT,0.12500000,0.07692308,True,True
 Responsible AI - Conference Submissions on RAI Topics (Total),PROTECT,PROTECT,PROTECT,0.12500000,0.07692308,True,True
 Public trust score,PROTECT,PROTECT,PROTECT,0.12500000,0.07692308,True,True
-E-waste generated (million kg),SUSTAINABILITY,Sustainability,Sustainability,0.14285714,0.09090909,True,True
-Number of energy and digital startups,SUSTAINABILITY,Sustainability,Sustainability,0.14285714,0.18181818,False,True
-VC investments in AI and environmental sustainability by country (USD million),SUSTAINABILITY,Sustainability,Sustainability,0.14285714,0.18181818,False,True
-Patents filed (2000-2025) in Smart Grids,SUSTAINABILITY,Sustainability,Sustainability,0.14285714,0.18181818,False,True
-Total renewable energy production (GWh),SUSTAINABILITY,Sustainability,Sustainability,0.14285714,0.09090909,True,True
-AAL by Climate (Million USD) for the Telecom Sector- Existing Climate,SUSTAINABILITY,Sustainability,Sustainability,0.14285714,0.09090909,True,True
-Data-centre water-stress exposure (0-100),SUSTAINABILITY,Sustainability,Sustainability,0.14285714,0.18181818,False,True
+E-waste generated (million kg),SUSTAINABILITY,Sustainability,Sustainability,0.14285714,0.10000000,True,True
+Number of energy and digital startups,SUSTAINABILITY,Sustainability,Sustainability,0.14285714,0.10000000,True,True
+VC investments in AI and environmental sustainability by country (USD million),SUSTAINABILITY,Sustainability,Sustainability,0.14285714,0.20000000,False,True
+Patents filed (2000-2025) in Smart Grids,SUSTAINABILITY,Sustainability,Sustainability,0.14285714,0.20000000,False,True
+Total renewable energy production (GWh),SUSTAINABILITY,Sustainability,Sustainability,0.14285714,0.10000000,True,True
+AAL by Climate (Million USD) for the Telecom Sector- Existing Climate,SUSTAINABILITY,Sustainability,Sustainability,0.14285714,0.10000000,True,True
+Data-centre water-stress exposure (0-100),SUSTAINABILITY,Sustainability,Sustainability,0.14285714,0.20000000,False,True

@@ -30,25 +30,25 @@ CHIPS hierarchy applies inside that group, not its share of the overall index.
 
 ## What changes
 
-- 71 of 71 countries change CHIPS score; 45 change
+- 70 of 71 countries change CHIPS score; 47 change
   overall rank.
-- Mean absolute CHIPS score difference: 0.25 points.
-- Largest absolute score difference: 0.67
-  points (Peru).
-- Largest overall rank move: 10 place(s).
+- Mean absolute CHIPS score difference: 0.26 points.
+- Largest absolute score difference: 0.63
+  points (Switzerland).
+- Largest overall rank move: 9 place(s).
 
 ### Largest overall rank moves
 
 | Country | Rank A | Rank B | Places moved | Score difference (A − B) |
 | --- | ---: | ---: | ---: | ---: |
-| Peru | 46 | 56 | -10 | +0.67 |
-| Italy | 25 | 32 | -7 | +0.52 |
-| Switzerland | 31 | 24 | +7 | -0.59 |
-| Finland | 33 | 28 | +5 | -0.32 |
-| Hungary | 39 | 34 | +5 | -0.49 |
-| Kazakhstan | 56 | 51 | +5 | -0.42 |
-| Romania | 26 | 31 | -5 | +0.37 |
-| Saudi Arabia | 36 | 41 | -5 | +0.42 |
+| Peru | 45 | 54 | -9 | +0.60 |
+| Kazakhstan | 59 | 51 | +8 | -0.49 |
+| Italy | 25 | 32 | -7 | +0.50 |
+| Finland | 34 | 28 | +6 | -0.37 |
+| Switzerland | 31 | 25 | +6 | -0.63 |
+| Romania | 26 | 31 | -5 | +0.33 |
+| Croatia | 49 | 45 | +4 | -0.45 |
+| Hungary | 39 | 35 | +4 | -0.55 |
 
 ### Pillars
 
@@ -56,12 +56,12 @@ CHIPS hierarchy applies inside that group, not its share of the overall index.
 - HARNESS: 47 of 71 scored countries change rank; largest move 10 place(s).
 - INNOVATE: 32 of 71 scored countries change rank; largest move 5 place(s).
 - PROTECT: 65 of 71 scored countries change rank; largest move 31 place(s).
-- SUSTAINABILITY: 59 of 71 scored countries change rank; largest move 24 place(s).
+- SUSTAINABILITY: 56 of 71 scored countries change rank; largest move 21 place(s).
 
 ## Indicators and weights
 
-All 11 fully carried-forward indicators
-matched the framework. Of these, 11 change weight because
+All 12 fully carried-forward indicators
+matched the framework. Of these, 12 change weight because
 they share their group with at least one indicator that was not carried
 forward. The other 0 sit in groups where every member is carried forward:
 halving every member and renormalising leaves the group's shares unchanged.
@@ -76,9 +76,10 @@ halving every member and renormalising leaves the group's shares unchanged.
 | Public trust score | PROTECT · PROTECT · PROTECT | 12.50% | 7.69% | yes |
 | Responsible AI - Conference Submissions on RAI Topics (Total) | PROTECT · PROTECT · PROTECT | 12.50% | 7.69% | yes |
 | Safety and security | PROTECT · PROTECT · PROTECT | 12.50% | 7.69% | yes |
-| AAL by Climate (Million USD) for the Telecom Sector- Existing Climate | SUSTAINABILITY · Sustainability · Sustainability | 14.29% | 9.09% | yes |
-| E-waste generated (million kg) | SUSTAINABILITY · Sustainability · Sustainability | 14.29% | 9.09% | yes |
-| Total renewable energy production (GWh) | SUSTAINABILITY · Sustainability · Sustainability | 14.29% | 9.09% | yes |
+| AAL by Climate (Million USD) for the Telecom Sector- Existing Climate | SUSTAINABILITY · Sustainability · Sustainability | 14.29% | 10.00% | yes |
+| E-waste generated (million kg) | SUSTAINABILITY · Sustainability · Sustainability | 14.29% | 10.00% | yes |
+| Number of energy and digital startups | SUSTAINABILITY · Sustainability · Sustainability | 14.29% | 10.00% | yes |
+| Total renewable energy production (GWh) | SUSTAINABILITY · Sustainability · Sustainability | 14.29% | 10.00% | yes |
 
 ## Method checks
 

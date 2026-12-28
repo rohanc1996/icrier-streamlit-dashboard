@@ -49,18 +49,18 @@ Robotics revenue (millions of USD),INNOVATE · Other Emerging Technology,69,2,Ch
 Total AI Private Investment in Millions,INNOVATE · AI,70,1,Algeria,"Old Source: Vibrancy Index, New source: OWID from CSET (US BLS)",not recorded,vintage not recorded; 1 missing
 Total funding till date of Startups having their Head Quarters or atleast one office location in India (Millions of USD),INNOVATE · Investments and Startups,71,0,,Traxcn,not recorded,vintage not recorded
 Valuation of Unicorns (Millions of USD),INNOVATE · Investments and Startups,70,1,Iraq,"Old source: World Population Review, New source: WIPO",not recorded,vintage not recorded; 1 missing
-Cybersecurity revenue (Mn USD),PROTECT · Preparedness,71,0,,,2026,
-NCSI Index Score,PROTECT · Preparedness,66,5,Israel; Russian Federation; Sri Lanka; Thailand; Viet Nam,,2026,5 missing
-Public trust score,PROTECT · AI,63,8,Costa Rica; Dominican Republic; Ecuador; Guatemala; Kazakhstan; Kuwait; United States of America; Uzbekistan,,2026,"sheet year field reads ""unable to open site, 'internal error' message""; carried forward from 2026; 8 missing"
-Ransomware attacks 30 day average,PROTECT · Risk of Attack,70,1,United States of America,,2026,1 missing
-Ransomware victims,PROTECT · Risk of Attack,69,2,Rwanda; Singapore,,2026,2 missing
-Responsible AI - Conference Submissions on RAI Topics (Total),PROTECT · AI,28,43,,,2026,carried forward from 2026; 43 missing
-Safety and security,PROTECT · AI,71,0,,,2025,carried forward from 2026
-Total number of email leaks (Quarterly average) (2022 Q3 - 2025 Q3),PROTECT · Risk of Attack,71,0,,,2023,
+Cybersecurity revenue (Mn USD),PROTECT · PROTECT,71,0,,,2026,
+NCSI Index Score,PROTECT · PROTECT,66,5,Israel; Russian Federation; Sri Lanka; Thailand; Viet Nam,,2026,5 missing
+Public trust score,PROTECT · PROTECT,63,8,Costa Rica; Dominican Republic; Ecuador; Guatemala; Kazakhstan; Kuwait; United States of America; Uzbekistan,,2026,"sheet year field reads ""unable to open site, 'internal error' message""; carried forward from 2026; 8 missing"
+Ransomware attacks 30 day average,PROTECT · PROTECT,70,1,United States of America,,2026,1 missing
+Ransomware victims,PROTECT · PROTECT,69,2,Rwanda; Singapore,,2026,2 missing
+Responsible AI - Conference Submissions on RAI Topics (Total),PROTECT · PROTECT,28,43,,,2026,carried forward from 2026; 43 missing
+Safety and security,PROTECT · PROTECT,71,0,,,2025,carried forward from 2026
+Total number of email leaks (Quarterly average) (2022 Q3 - 2025 Q3),PROTECT · PROTECT,71,0,,,2023,
 AAL by Climate (Million USD) for the Telecom Sector- Existing Climate,SUSTAINABILITY · Sustainability,71,0,,,2026,carried forward from 2026
 Data-centre water-stress exposure (0-100),SUSTAINABILITY · Sustainability,65,6,Algeria; Ethiopia; Iraq; Kuwait; Morocco; Sri Lanka,,not recorded,vintage not recorded; 6 missing
 E-waste generated (million kg),SUSTAINABILITY · Sustainability,71,0,,,2026,carried forward from 2026
-Number of energy and digital startups,SUSTAINABILITY · Sustainability,0,71,,,not recorded,vintage not recorded; no values
+Number of energy and digital startups,SUSTAINABILITY · Sustainability,70,1,Costa Rica,,2026,carried forward from 2026; 1 missing
 Patents filed (2000-2024) in Smart Grids,SUSTAINABILITY · Sustainability,60,11,,,not recorded,vintage not recorded; 11 missing
 Total renewable energy production (GWh),SUSTAINABILITY · Sustainability,71,0,,,2026,carried forward from 2026
 VC investments in AI and environmental sustainability by country (USD million),SUSTAINABILITY · Sustainability,50,21,,,2026,carried forward from 2026; 21 missing
